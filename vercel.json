@@ -17,8 +17,15 @@
       "destination": "/api/index?route=:route"
     },
     {
-      "source": "/",
+      "source": "/app",
       "destination": "/host.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/app",
+      "permanent": false
     }
   ]
 }
