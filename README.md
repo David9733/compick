@@ -1,470 +1,139 @@
-<img width="1344" alt="COMPICK 홈 화면" src="docs/screenshots/01_home.png" />
-
 # 🏢 COMPICK
 
-금융권 취업준비생을 위한 재무와 고용 데이터 분석 기반 기업 비교 서비스
+**금융권 취업준비생을 위한 재무·고용 공시 데이터 분석 기반 기업 비교 서비스**
 
-**문제** 금융권 중소·중견 회사는 재무·연봉·근속을 같은 기준으로 비교할 곳이 없어, 면접이 겹친 구직자가 감으로 회사를 고릅니다.<br>
-**해결** DART·저축은행중앙회·금감원 FISIS·국민연금 공시를 결측 사유와 출처까지 DB로 정리하고, 회사·고용·급여 점수와 출퇴근 시간을 내 중요도로 합쳐 두 회사를 비교합니다.<br>
+면접이 겹친 두 회사를 "감"이 아니라 **공시 숫자와 내 기준**으로 고르게 돕습니다.
+DART·저축은행중앙회·금감원 FISIS·국민연금 공시를 DB로 정리하고, 회사·고용·급여·출퇴근 점수를 내가 정한 중요도로 합쳐 비교합니다.
+
+**🔗 배포: [compick-three.vercel.app](https://compick-three.vercel.app)** &nbsp;·&nbsp; 팀 프로젝트(5인, 3주) &nbsp;·&nbsp; 담당: DB 설계, 결측 검증·보완, 데이터 분석
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/Supabase_Postgres-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ---
 
-## 📋 프로젝트 개요
-
-| 항목 | 내용 |
-|------|------|
-| **개발 기간** | 2026.10 ~ 2026.11 (3주) |
-| **프로젝트 유형** | 팀 프로젝트 (5인) · KB-Bridge AI 활용 기반 금융 데이터 분석 과정 |
-| **담당 역할** | DB 설계(정규화·비정규화 검토), 결측 원인 검증 및 보완, 데이터 분석 |
-| **핵심 기술** | Python, DuckDB, PostgreSQL(Supabase), SQLite, pandas, NumPy, Streamlit, JavaScript, Vercel |
-| **데이터&nbsp;출처** | [Open DART](https://opendart.fss.or.kr/)(핀테크·금융IT 34사 재무·직원 현황), [저축은행중앙회](https://www.fsb.or.kr/)(저축은행 79곳 결산공시)<br>[금감원 FISIS](https://fisis.fss.or.kr/)(저축은행 계정별 원자료), [공공데이터포털](https://www.data.go.kr/)(국민연금 가입 사업장), 카카오 로컬·길찾기 API |
-| **배포 링크** | [compick-three.vercel.app](https://compick-three.vercel.app) |
-
-이 프로젝트는 취업준비생이 회사를 볼 때 궁금한 **11개 분석 질문**에 답합니다. 질문마다 데이터 성격에 맞는 분석법을 골라 CRISP-DM과 KDD 순서로 접근했습니다.
-
-| # | 분석 질문 | 사용한 분석 | 결론 |
-|---|---|---|---|
-| 1 | 정산금을 맡는 회사와 아닌 회사의 부채비율 분포가 다른가? | 비교·검정 (Mann-Whitney U, 순열검정) | 분포 차이 뚜렷(p≈0.0014), 인과 단정 불가 |
-| 2 | 성장하는 회사가 실제로 사람을 뽑고 있나? | 상관 (Spearman) | 매출·국민연금 기간이 맞지 않아 **분석 불가** 판정 |
-| 3 | 국민연금 취득률·상실률로 인력 흐름을 구분할 수 있나? | 규칙 기반 분류 + 민감도 | 실제 입·퇴사를 확인할 수 없어 서비스 미사용 |
-| 4 | 3년 동안 매출과 영업이익은 같은 방향이었나? | 시계열 추세 기술 (방향 교차표) | 매출 연속 증가 19곳 중 이익도 연속 증가 14곳 |
-| 5 | 장부상 이익과 영업활동현금흐름은 얼마나 다른가? | 비교 + 상관 (부호 조합, Spearman) | 2025 흑자 29곳 중 3곳은 영업CF 음수 |
-| 6 | 평균급여는 근속·규모·정규직 비율과 함께 나타나나? | 상관 + 단순 회귀 (순열검정, Holm 보정, 부트스트랩) | 근속과 약한 경향(보정 후 p=0.103), 규모와는 뚜렷한 관계 없음 |
-| 7 | 재무 구조로 보면 핀테크는 몇 개 유형으로 나뉘나? | 군집·차원축소 (PCA + k-means) | 모든 k가 무작위 기준 미달, 유형 없음 |
-| 8 | 저축은행은 영업 방식에 따라 유형이 나뉘나? | 군집·차원축소 (PCA + k-means, 부트스트랩 Jaccard) | 유형 없음, 차이는 주로 규모를 따라 연속 |
-| 9 | 저축은행 업권의 인력·점포는 3년간 어떻게 변했나? | 시계열 추세 기술 + 부호 뒤집기 순열검정 | 집계 기준이 불명확해 서비스 미사용 |
-| 10 | 은행 규모에 따라 건전성 지표 분포가 다른가? | 비교·검정 (Kruskal-Wallis) + 회귀 | 작은 은행일수록 고정이하여신·연체율이 높은 쪽(ρ −0.36) |
-| 11 | 사업 설명 텍스트로 보면 누가 비슷한 회사인가? | 텍스트 + 네트워크 (TF-IDF, LSA, k-means) | 참고용 사업 유형 6개 도출 |
-
 ## 🎬 시연
 
-<img width="904" alt="내 점수표" src="docs/screenshots/02_scorecard.png" />
-<img width="904" alt="두 회사 비교" src="docs/screenshots/03_compare.png" />
+**① 내 기준 정하기 → 기업 TOP 3**: 중요도(0~5)를 누르는 즉시 업권 안 순위와 내 점수가 다시 계산됩니다.
 
-**내 점수표와 두 회사 비교**: 4개 기준(회사·고용·급여·출퇴근) 중요도와 출발지를 넣으면 업권 안 순위와 내 점수를 계산합니다.<br>
-값이 없는 기준은 0점으로 치지 않고 빼고 다시 나누며, 화면에 "N개 기준 반영(제외: …)"으로 밝힙니다.
+<img width="880" alt="내 점수표 시연" src="docs/demo/demo_scorecard.gif" />
 
-<img width="904" alt="기업 상세" src="docs/screenshots/04_detail.png" />
-<img width="904" alt="금융 데이터 분석" src="docs/screenshots/05_financial_analysis.png" />
+**② 두 회사 비교 → 금융 데이터 분석**: 기준별 기여 점수와 공시 원값을 나란히 보고, 이익·현금 산점도와 3개년 변화를 확인합니다.
 
-**기업 상세와 기업분석 리포트**: 지표별 원값, 업권 안 위치, 공시 접수번호 링크를 함께 보여 주고, 5개 장 리포트를 A4 PDF로 내려받습니다.
+<img width="880" alt="기업 비교와 금융 데이터 분석 시연" src="docs/demo/demo_compare.gif" />
 
-<details>
-<summary>화면 더 보기 (기업 탐색 · 뉴스 · 콕이 챗봇)</summary>
+<!-- CHATBOT_GIF -->
 
-<img width="904" alt="기업 탐색" src="docs/screenshots/06_explorer.png" />
-<img width="904" alt="기업 뉴스" src="docs/screenshots/07_news.png" />
-<img width="904" alt="콕이 챗봇" src="docs/screenshots/08_chatbot.png" />
+---
 
-</details>
+## 🔍 데이터 분석: 취업준비생이 궁금한 11개 질문
 
-| 화면 | 내용 |
-|---|---|
-| 내 점수표 | 중요도 0~5, 편도 출퇴근 시간, 업권별 TOP 3 |
-| 기업 탐색·상세 | 7개 재무지표 원값·출처, 회사·고용·급여 점수, 경고(자본잠식·적자 등) |
-| 기업 비교 | 같은 업권 두 회사의 기준별 점수·비중·기여점수와 원값 |
-| 금융 데이터 분석 | 핀테크 순이익률-영업현금흐름률 산점도, 저축은행 금리차·대손비용률 추이 |
-| 기업 소식·리포트 | 회사 뉴스, 규칙 기반 5개 장 리포트(채용·트렌드·재무·경쟁사·SWOT), PDF |
-| 재무 교실·콕이 | 재무 용어 퀴즈 188문항, 출처 번호를 다는 AI 챗봇 |
+**데이터**: 핀테크·금융IT 34사(DART 2023~2025), 저축은행 79곳(중앙회 결산공시 3개년, FISIS 원자료 146,940행), 국민연금 12개월
+**방법**: CRISP-DM 안에서 KDD 순서. 표본이 작아 예측 모델 대신 **비모수 검정·순열검정·Spearman·단순회귀·PCA+k-means·TF-IDF**를 질문마다 골라 사용. 결과는 *사실 → 인사이트 → 취업준비생 행동* 으로 정리
 
-## 🔍 분석 사례
+| # | 질문 | 분석 | 결과 |
+|---|---|---|---|
+| 1 | 정산금을 맡는 회사의 부채비율이 다른가? | Mann-Whitney U, 순열검정 | 중앙값 **126.8% vs 28.3%** (p≈0.0014). 인과는 단정하지 않음 |
+| 4 | 매출과 영업이익은 3년간 같은 방향이었나? | 추세 방향 교차표 | 매출 연속 증가 19곳 중 이익도 연속 증가 **14곳** |
+| 5 | 장부상 이익과 현금은 얼마나 다른가? | 부호 조합, Spearman | 2025 흑자 29곳 중 **3곳은 영업CF 음수** |
+| 6 | 평균급여는 근속·규모와 함께 움직이나? | Spearman, 회귀, Holm 보정 | 근속과 약한 경향(ρ +0.36, 보정 p=0.103), R² 0.27. **근속 4.7년이 같아도 3,600만 vs 8,100만** |
+| 7 | 재무 구조로 핀테크 유형이 나뉘나? | PCA + k-means, 무작위 기준 비교 | **k=2~7 모두 무작위 기준 미달 → 유형 없음** (억지로 이름 붙이지 않음) |
+| 8 | 저축은행은 영업 방식 유형이 있나? | PCA + k-means, 부트스트랩 Jaccard | 유형 없음. 차이는 **규모를 따라 연속** |
+| 10 | 은행 규모별 건전성이 다른가? | Kruskal-Wallis, 회귀 | 작은 은행일수록 고정이하여신·연체율 높음 (ρ −0.36, 3개 연도 모두 같은 방향) |
+| 11 | 사업 설명이 비슷한 회사는? | TF-IDF → LSA → k-means | 계열사 중복 문장 제거 후 **참고용 사업 유형 6개** |
+| 2·3·9 | 성장↔채용, 인력 흐름, 업권 인력 변화 | 상관, 규칙 분류, 추세 | 기간 불일치·집계 기준 문제로 **"분석 불가/미사용"으로 결론** |
 
-FY2023~2025 공시, DB 2.12.2 기준입니다. 모든 분석은 DB를 읽기 전용으로 열고, 실행 전후 SHA-256이 같은지 확인했습니다.
+> 분석 원칙: 지표 하나로 좋다/나쁘다 판단하지 않기 · 상관을 인과로 말하지 않기 · 결측은 채우지 않고 제외 수 기록 · 결과를 보기 전에 검정 규칙(시드·보정·군집 인정 기준) 고정
+> 질문별 KDD 기록·재현 스크립트·결과: [`analysis/`](analysis/) ([analysis.md](analysis/analysis.md), [scripts](analysis/scripts), [outputs](analysis/outputs))
 
-### 1. 부채비율이 높다고 같은 회사가 아니다: 정산금 보유 핀테크
+**데이터 품질**: 빈 값을 0·평균으로 채우지 않고 상태 코드(`observed`·`not_confirmed`·`exempt`·`capital_impaired` 등)와 이유를 저장 · 표본 12개사 화면 숫자 **636/636 원문 일치** · 자동 테스트 487개 통과
 
-| 2025년 부채비율 | 정산금 주의 표시 있음 (14곳) | 표시 없음 (19곳) |
-|---|---:|---:|
-| 25백분위 | 63.5% | 19.3% |
-| 중앙값 | **126.8%** | **28.3%** |
-| 75백분위 | 191.4% | 78.9% |
+---
 
-→ 두 그룹의 분포 차이는 뚜렷했습니다(U=218, 순열 p≈0.0014, 순위 효과크기 0.64).
-
-→ 다만 표시는 업종 규칙(결제·PG·VAN·송금)으로 붙인 것이라 **"정산금 때문에 부채비율이 높다"는 결론은 내리지 않았습니다.**
-
-→ 전달 문구: "부채비율을 비교하기 전에 고객 정산금 등 부채의 구성을 확인하자."
-
-### 2. 매출이 늘어도 이익은 따로 움직인다
-
-| 매출 방향 / 영업이익 방향 | 2회 연속 증가 | 2회 연속 감소 | 방향 혼합 | 합계 |
-|---|---:|---:|---:|---:|
-| 2회 연속 증가 | 14 | 1 | 4 | 19 |
-| 2회 연속 감소 | 0 | 1 | 3 | 4 |
-| 방향 혼합 | 2 | 1 | 8 | 11 |
-
-- 매출이 2회 연속 증가한 19곳 중 영업이익도 연속 증가한 곳은 **14곳**입니다.
-- 2025년 순이익 흑자 29곳 중 **3곳은 영업활동현금흐름이 음수**였습니다(이니텍, 갤럭시아머니트리, 라피치).
-
-→ 전달 문구: "매출과 영업이익의 3개년 흐름, 순이익과 영업활동현금흐름을 함께 확인하자."
-
-### 3. 평균급여는 근속이나 규모로 짐작하기 어렵다
-
-| 평균급여와의 관계 (34곳) | Spearman ρ | Holm 보정 p | 95% 구간 |
-|---|---:|---:|---|
-| 평균근속 | +0.36 | 0.103 | +0.01 ~ +0.65 |
-| 직원 수 | +0.11 | 1.000 | −0.27 ~ +0.47 |
-| 정규직 비율 | +0.11 | 1.000 | −0.26 ~ +0.46 |
-
-- 평균근속이 4.7년으로 같은 두 회사의 평균급여는 **3,600만 원과 8,100만 원**입니다.
-- 평균근속을 넣은 회귀의 R²는 0.27로, 급여 차이의 대부분은 근속으로 설명되지 않습니다.
-
-→ 전달 문구: "평균급여는 전 직원 평균이라는 점을 기억하고, 직무별 처우는 채용 공고와 면접에서 직접 확인하자."
-
-### 4. 유형으로 묶이지 않는다는 것도 결과다
-
-| k | 실루엣 | 값을 섞은 자료 95% | 최소 Jaccard | 판정 |
-|---:|---:|---:|---:|---|
-| 2 | 0.438 | 0.489 | 0.530 | 탈락 |
-| 3 | 0.286 | 0.327 | 0.527 | 탈락 |
-| 4 | 0.271 | 0.313 | 0.559 | 탈락 |
-
-- 핀테크 33곳을 재무지표 6개로 PCA + k-means 군집했지만, **k=2~7 모두 실루엣이 무작위로 섞은 자료보다 낮았습니다.**
-- 대신 지표 간 차이의 58.9%가 첫 번째 축(수익성·재무 안정성이 함께 움직이는 방향) 하나에 모였습니다.
-- 저축은행 79곳도 영업 방식 유형은 찾지 못했고, 은행 간 차이는 주로 **규모를 따라 연속적으로** 이어졌습니다.
-
-→ 유형 이름을 붙여 화면에 보여 주지 않기로 결정했습니다. 경계가 실제보다 뚜렷해 보이기 때문입니다.
-
-### 5. 저축은행 건전성은 비슷한 규모끼리 봐야 한다
-
-| 지표 (은행별 3년 평균) | 소형 | 중소형 | 중대형 | 대형 | Spearman ρ |
-|---|---:|---:|---:|---:|---:|
-| 고정이하여신비율 | 12.58% | 9.98% | 8.94% | 8.76% | −0.36 |
-| 연체율 | 8.86% | 8.29% | 7.32% | 6.86% | −0.33 |
-| BIS비율 | 14.88% | 16.25% | 14.30% | 13.95% | −0.20 |
-
-- 작은 은행일수록 고정이하여신비율·연체율이 높은 쪽에 분포했고, 3개 연도 모두 방향이 같았습니다(Kruskal-Wallis p ≤ 0.01, ε² 0.14~0.17).
-- 처음에는 237건(79곳 × 3년)을 독립 표본으로 검정했지만, 같은 은행이 세 번 들어가 p값이 작게 나와 **은행별 3년 평균으로 다시 분석**했습니다.
-
-→ 전달 문구: "건전성 지표는 업권 전체 평균보다 비슷한 규모 은행과 비교하자."
-
-### 6. 사업보고서 텍스트로 비슷한 회사를 찾는다
-
-- 34곳의 사업보고서 「사업의 내용」 본문(3,796~104,118자)을 OpenDART 원본 API로 받아 TF-IDF → LSA → k-means로 묶었습니다.
-- 처음에는 한 묶음에 18곳이 몰렸고, 계열사끼리 유사도가 비정상적으로 높았습니다(이크레더블–한국기업평가 0.78).
-- 원인은 **모회사 보고서가 자회사 사업 설명을 통째로 포함**한 것(공유 문장 99%)이라, 긴 문서에서만 공유 문장을 지워 해결했습니다.
-
-| 개선 전후 | 1차 | 개선 |
-|---|---|---|
-| 가장 큰 묶음 | 18곳 | 7곳 |
-| 이크레더블–한국기업평가 유사도 | 0.78 | 0.43 |
-
-→ 결제·송금, 신용정보·평가, 보안·인증, VAN·결제 인프라, 금융 솔루션, 금융 데이터 중계 6개 **참고용 사업 유형**을 얻었습니다. 표준산업분류가 다른 회사도 같은 사업이면 함께 묶였습니다.
-
-> 결과는 COMPICK에 담은 회사 안의 탐색적 비교이며, 인과관계나 업계 전체로 일반화할 근거가 아닙니다.
-
-## 🛠️ 기술 스택 및 선택 이유
-
-| 기술 | 버전 | 선택 이유 |
-|------|------|-----------|
-| **Python** | 3.10+ | 수집, 정제, 점수 계산, 분석과 서버를 한 언어로 구성 |
-| **DuckDB** | 2.0.0 | 서버 없이 파일 하나로 배포하고, 표준 SQL이라 PostgreSQL로 옮길 수 있음<br>분석 DB 3개(핀테크·저축은행·FISIS)를 앱이 읽기 전용으로 열어 원본 변경 차단 |
-| **SQLite** | 표준 라이브러리 | 회원·커뮤니티·출퇴근 캐시처럼 실행 중에 쓰는 데이터를 분석 DB와 분리<br>배포판은 같은 스키마의 Supabase Postgres로 전환 |
-| **pandas · NumPy** | - | 비모수 검정, 순열검정, 부트스트랩 구간, PCA와 군집 분석 |
-| **Streamlit** | 1.64.0 | HTML/JS 화면을 컴포넌트로 품어 로컬에서 한 번에 실행 |
-| **JavaScript** | - | 개인 중요도 점수와 업권별 순위를 브라우저에서 즉시 재계산 |
-| **ReportLab · Playwright** | 5.1.0 · 1.64.1 | 화면과 같은 리포트 HTML을 A4 PDF로 변환 |
-| **Gemini API** | google-genai 1.47.0 | 챗봇 답변 생성(예비 Claude → Groq). 숫자는 DB 값을 사실로 따로 전달 |
-| **Supabase (PostgreSQL)** | - | 배포판 DB. 분석 DB 3개를 스키마 3개로 옮기고(`tools/migrate_duckdb_to_supabase.py`), 회원·커뮤니티·세션 테이블은 RLS로 공개 API 차단 |
-| **Vercel** | Python 서버리스 | `api/index.py` 하나로 기업 자료·회원·챗봇·출퇴근·뉴스 API 제공, Supabase와 같은 리전(syd1) |
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-## ✨ 핵심 성과
-
-- **금융권 113곳 DB 구축**: 핀테크·금융IT 34사(DART 3개년)와 저축은행 79곳(중앙회 결산공시 3개년, FISIS 원자료 146,940행)을 DuckDB 3개로 정리
-- **3정규형 원본 + 화면용 비정규화**: 원본은 PK·FK를 선언한 3정규형, 화면은 `app_*` 테이블로 비정규화하고 정의 뷰 `v_app_*`와 행 단위로 다르면 적재 거부
-- **결측 원인 관리**: 빈 값을 0이나 평균으로 채우지 않고 상태 코드와 이유를 함께 저장, 정규직 NULL 4곳은 사업보고서 원문 합계행으로 보완해 0곳으로
-- **숫자 정확성**: 표본 12개사 화면·리포트 숫자 636개를 DART·중앙회 원문과 대조해 **636/636 일치**
-- **결측 3층 검증**: DB·계산·화면에서 결측 처리가 같은지 확인해 DB 9/9, 순위 분모 6/6, 화면 9/9 PASS
-- **데이터 분석 11개 질문**: CRISP-DM 안에서 KDD 순서로, 비교·검정, 상관, 회귀, 군집·차원축소, 시계열, 텍스트 분석 등 질문에 맞는 분석법으로 접근하고 결과마다 사실 → 인사이트 → 취업준비생 행동으로 정리
-- **테스트**: 사용자 흐름 80건 PASS, 자동 회귀 테스트 487개 PASS
-
-## 🔄 데이터 파이프라인
+## 🏗️ 구조
 
 ```mermaid
 flowchart LR
-    subgraph 수집
-        A1[Open DART<br/>재무·직원 현황]
-        A2[저축은행중앙회<br/>결산공시]
-        A3[금감원 FISIS<br/>계정별 원자료]
-        A4[국민연금<br/>가입 사업장 12개월]
-    end
-    subgraph 정제
-        B1[계정명 동의어 매핑<br/>부호 통일 필터]
-        B2[칸마다 상태 판정<br/>observed · not_confirmed · exempt ...]
-        B3[원문 합계행 대조<br/>직원 수 보완]
-    end
-    subgraph 적재
-        C1[3정규형 원본<br/>PK · FK]
-        C2[점수 계산<br/>E70 · 백분위]
-        C3[화면용 app_*<br/>v_app_* 대조]
-    end
-    A1 & A2 & A3 & A4 --> B1 --> B2 --> B3 --> C1 --> C2 --> C3
-    C3 --> D1[Streamlit 화면<br/>내 점수표 · 비교]
-    C3 --> D2[규칙 기반 리포트<br/>HTML · PDF]
-    C1 --> D3[데이터 분석<br/>질문 1~11]
+    A[DART · 저축은행중앙회<br/>FISIS · 국민연금] -->|수집·필터<br/>data_pipeline/| B[(DuckDB 3개<br/>3정규형 원본 + 화면용 app_*)]
+    B -->|분석 질문 1~11<br/>analysis/| C[인사이트]
+    B -->|로컬 실행| D[Streamlit 앱]
+    B -->|tools/migrate_duckdb_to_supabase.py| E[(Supabase Postgres<br/>기업 데이터 + 회원·커뮤니티)]
+    E --> F[Vercel 서버리스<br/>api/index.py]
+    F --> G[배포 사이트]
 ```
 
-## 🗄️ DB 설계와 의사결정
+| | 로컬 실행 | 배포 (Vercel) |
+|---|---|---|
+| 기업 재무·고용 데이터 | `db/*.duckdb` (읽기 전용) | Supabase 스키마 3개 (DuckDB와 표·행 수·결과 JSON 완전 일치 검증) |
+| 회원·커뮤니티 | SQLite | Supabase `public` 스키마 (RLS로 공개 API 차단) |
 
-### 1. 분석 DB와 실행 DB를 나눴다
+같은 코드가 환경변수 `COMPICK_DATA_SOURCE` 하나로 DuckDB/Supabase를 고릅니다 ([backend/analytics_db.py](backend/analytics_db.py)).
 
-| DB | 형식 | 내용 | 접근 |
-|---|---|---|---|
-| 핀테크 DB | DuckDB | 34사 재무지표, 회사·고용·급여 점수, 직원·국민연금 | 읽기 전용 |
-| 저축은행 중앙회 DB | DuckDB | 79곳 결산공시 3개년, 점수, 고용·급여 입력값, 본점 주소 | 읽기 전용 |
-| 저축은행 FISIS DB | DuckDB | 79곳 계정별 원자료(통계표 9종) | 읽기 전용 |
-| 회원·커뮤니티 DB | SQLite (배포: Postgres) | 회원, 글·댓글, 관심기업, 퀴즈 기록 | 읽기·쓰기 |
-| 출퇴근 캐시 DB | SQLite | 역·동 출발지별 대중교통 시간 | 읽기·쓰기 |
+---
 
-공시 데이터는 앱이 바꿀 수 없게 읽기 전용으로 두고, 사용자가 만드는 데이터만 별도 DB에 씁니다.
+## 🚀 실행 방법
 
-### 2. 원본은 정규화하고, 화면은 비정규화한다
+### 1) 바로 써 보기
+👉 **https://compick-three.vercel.app** (설치 없음)
 
-```text
-원본 테이블  = 3정규형, 같은 사실은 한 곳에만 저장, PK · FK 선언
-화면 테이블  = app_* (조인 없이 바로 읽는 비정규화 사본)
-정의 뷰      = v_app_* (화면 테이블의 계산식)
-적재 조건    = app_* 와 v_app_* 가 행 단위로 같아야 함, 다르면 적재 거부
+### 2) 내 컴퓨터에서 실행 (Python 3.10+)
+
+```bash
+git clone https://github.com/David9733/compick.git
+cd compick
+python launcher.py        # Windows: START_WINDOWS.bat 더블클릭 / macOS: START_COMPICK.command
 ```
 
-정규화 점검 도구가 새 함수 종속 후보를 찾으면, 진짜 종속인지(열을 빼고 뷰로 계산) 표본이 작아 생긴 우연인지(기준선에 기록) 하나씩 판단했습니다.
+처음 실행 때 가상환경과 패키지(`requirements-local.txt`)를 자동 설치하고 브라우저를 엽니다(3~10분).
+키 없이도 기업 탐색·점수표·비교·리포트·재무 교실·뉴스·커뮤니티가 모두 동작합니다.
 
-### 3. 빈 값은 채우지 않고 이유를 단다
+### 3) 챗봇·실시간 길찾기 켜기 (선택)
 
-| 상태 | 값 | 뜻 | 예 |
-|---|---|---|---|
-| `observed` | 있음 | 원문에서 직접 읽음 | 대부분의 값 |
-| `explicit_zero` | 0 | 원문에 실제로 0이라고 적힘 | 저축은행 "0억원" |
-| `not_confirmed` | NULL | 원문이 비었거나, 읽지 못했거나, 원문끼리 안 맞음 | 이니텍 현금창출력 |
-| `exempt` | NULL | 원문에 공시 면제라고 적힘 | 소액신용대출 면제 |
-| `presumed_exempt` | NULL | 면제 조건일 가능성이 있으나 면제 표시가 없음 | 소액신용대출 31곳 |
-| `capital_impaired` | NULL | 분모가 0 이하라 비율이 의미 없음 | 자본잠식 회사의 부채비율 |
+`.env.example`을 `.env`로 복사하고 키를 넣습니다. 배포판은 Vercel → Settings → Environment Variables에 같은 이름으로 넣습니다.
 
-값이 NULL이면 상태는 반드시 NULL 상태 넷 중 하나이고, 반대도 같도록 규칙으로 고정했습니다. 화면에는 "확인 안 됨", "공시 면제", "계산 불가(자본잠식)"처럼 이유가 그대로 보입니다.
-
-### 4. 결측이 합당한지 판단하고, 합당하지 않으면 원문으로 채운다
-
-| 사례 | 판단 | 처리 |
+| 환경변수 | 기능 | 발급 (무료) |
 |---|---|---|
-| 정규직 수 NULL 4곳 | API 응답 누락일 뿐 원문에는 값이 있음 | 사업보고서 원문 합계행으로 보완 → 0곳 |
-| 계약직 수 NULL 3곳 | 원문이 '-'이고 정규직 = 합계 | 결측 유지, 이유 기록 |
-| 정규직 + 계약직 ≠ 합계 | 원문끼리 충돌 | 정규직을 NULL로 두고 합계는 공시값 유지 |
-| 평균근속 합계 없음 | 남녀 값은 있음 | 팀이 승인한 식(남녀 인원 가중평균)으로 계산, 계산값 표시 |
-| 소액신용대출 공란 | 면제 표시 여부가 다름 | `exempt`와 `presumed_exempt`로 구분 |
+| `GEMINI_API_KEY` | 콕이 챗봇 | [Google AI Studio](https://aistudio.google.com/apikey) → Create API key |
+| `KAKAO_REST_API_KEY` | 출퇴근 길찾기 | [Kakao Developers](https://developers.kakao.com) → 앱 만들기 → 앱 키의 **REST API 키**, 카카오맵 사용 설정 ON |
 
-## 🔬 분석 방법론과 의사결정
+### 4) 내 Supabase·Vercel로 배포
 
-### 1. CRISP-DM 안에서 KDD로 분석
-
-프로젝트 전체 틀은 CRISP-DM이고, 데이터를 직접 다루는 부분은 KDD 순서로 진행했습니다. 11개 질문 모두 KDD 다섯 단계를 표로 남겼습니다.
-
-| CRISP-DM | KDD | COMPICK에서 한 일 |
-|---|---|---|
-| 1. 비즈니스 이해 | (KDD 이전) | 취업준비생이 회사를 볼 때 궁금한 질문 11개 정하기 |
-| 2. 데이터 이해 | Selection | DuckDB에서 질문에 필요한 테이블·컬럼 고르기 |
-| 3. 데이터 준비 | Preprocessing | 결측·면제·자본잠식·기준연도 확인, NULL은 채우지 않고 제외 회사 수 기록 |
-| | Transformation | 비율·증감률·로그·표준화 같은 파생 지표 만들기 |
-| 4. 모델링 | Data Mining | 예측 모델 대신 기술통계·검정·상관·회귀·군집·텍스트 분석 |
-| 5. 평가 | Interpretation / Evaluation | 결과가 취업준비생에게 의미 있는지, 과장이 없는지 검토 |
-| 6. 배포 | (KDD 이후) | 사실 → 인사이트 → 행동 문구로 정리, 서비스 적용 여부 결정 |
-
-### 2. 데이터 성격에 맞는 여러 분석법
-
-핀테크 34곳, 3개 시점이라는 작은 표본이라 예측 모델링은 하지 않고, 질문마다 쓸 수 있는 분석법을 먼저 판단했습니다.
-
-| 분석 방법 | 사용 | 이유 | 적용 질문 |
-|---|---|---|---|
-| 비교·검정 | ✅ | 그룹이 작아 정규분포 가정 대신 Mann-Whitney U, Kruskal-Wallis | 1, 10 |
-| 상관 | ✅ | 표본이 작고 이상값이 있어 Spearman 순위상관 우선 | 2, 5, 6, 10 |
-| 회귀 | △ | 설명변수 1~2개의 단순 회귀만, 인과 해석 안 함 | 6, 10 |
-| 군집·차원축소 | ✅ | PCA로 요약하고 k-means로 유형화, 무작위 기준과 비교 | 7, 8 |
-| 시계열 | △ | 연간 3개 시점이라 ARIMA 불가, 방향·변화량 기술만 | 4, 9 |
-| 규칙 기반 분류 | ✅ | 경계가 드러나는 중앙값 기준 분류 | 3 |
-| 텍스트·네트워크 | △ | 사업보고서 본문 TF-IDF 유사도로 비슷한 회사 연결 | 11 |
-| 생존 분석 | ❌ | 폐업·퇴사 시점 자료 없음 | - |
-
-질문마다 근거 논문을 붙였습니다. 예: 부채비율은 Frank & Goyal(2009), 기업 규모와 임금은 Brown & Medoff(1989), 은행 사업모델 군집은 BIS(2014), 텍스트 유사도는 Hoberg & Phillips(2016).
-
-### 3. 결과를 보기 전에 규칙을 고정
-
-순열검정 시드(20261102), 반복 횟수, 보정 방법, 제외 기준, 군집 인정 기준을 먼저 정한 뒤 결과를 봤습니다.
-
-```text
-군집 인정 기준 = 모든 묶음 5곳 이상
-              + 실루엣 > 값을 섞은 자료의 95% 지점
-              + 부트스트랩 Jaccard 0.6 이상
-              + 시드 3개 모두 통과
+```bash
+# 1. Supabase 프로젝트 생성 후 .env 에 DATABASE_URL(Session pooler 주소) 입력
+python tools/migrate_duckdb_to_supabase.py    # DuckDB → Supabase 이관 + 표마다 행 수 대조
+# 2. Vercel에서 이 저장소 Import → 환경변수 DATABASE_URL(Transaction pooler), SESSION_SECRET, COMPICK_DATA_SOURCE=supabase
 ```
 
-회사를 한 곳씩 빼거나 계산값을 빼는 민감도 분석으로 결과가 한두 회사에 끌려가지 않는지 확인했습니다.
-
-### 4. 분석할 수 없는 질문은 분석 불가로, 쓸 수 없는 결과는 쓰지 않음
-
-- **질문 2**: 매출(회계연도)과 국민연금(12개월 구간)의 기간이 맞지 않아 **분석 불가**로 결론 냈습니다. 같은 기간 자료가 쌓이면 다시 분석합니다.
-- **질문 3, 9**: 분석은 끝냈지만 국민연금 상실에는 납부예외가 섞이고, 저축은행 임직원 수는 순증감이라 채용 규모를 알 수 없어 서비스에 쓰지 않았습니다.
-- **질문 8**: 1차 분석(점포·거래자 수를 임의로 제외)과 2차 재분석(비율 설계)은 검토에서 문제가 지적돼 폐기하고, 처음부터 다시 분석한 결과만 결론으로 썼습니다.
-
-### 5. 재현 가능성
-
-- 모든 분석은 DB를 `read_only=True`로 열고, 실행 전후 DB 파일의 SHA-256이 같은지 확인했습니다.
-- 질문마다 재현 스크립트(`scripts/q*.py`)와 결과 파일(`outputs/q*.json`, 회사별 값 `q*_companies.csv`)을 남겼습니다.
-
-## 🧹 데이터 품질 관리
-
-| 문제 | 처리 |
-|---|---|
-| 회사마다 다른 DART 계정명 | 동의어 매핑과 부호 통일 필터로 표준 계정에 맞춤 |
-| 원문끼리 숫자가 다름 | 그해 공시 → 감사받은 재무제표 본문 → 원문 합계행 순서로 채택 |
-| 국민연금 사업장과 회사가 맞지 않음 | 가입자 50명 미만이거나 가입자÷직원이 0.8~1.2 밖이면 상실률 제외 |
-| 화면과 계산식 불일치 | `app_*`와 `v_app_*` 행 단위 대조, 다르면 적재 거부 |
-| 점수 규칙 변경 | 점수 행마다 `rule_version` 기록, 변경 시 다시 계산하고 DB 버전 갱신 |
-
-원문끼리 숫자가 달랐던 실제 사례입니다.
-
-| 회사 | 항목 | 원문 A | 원문 B |
-|---|---|---|---|
-| 대아저축은행 | 2024 ROE | 2024 공시 −224.28% | 2025 공시 전년 칸 −22.42% |
-| 로지시스 | 평균근속 | DART API 6.39년 | 원문 합계행 4.7년 |
-| 머니무브 | 요약 손익계산서 | 두 해 값이 동일(오기) | 감사받은 재무제표 본문 |
-
-## 📊 점수 설계
-
-| 기준 | 핀테크·금융IT 34사 | 저축은행 79곳 |
-|---|---|---|
-| 회사·사업 | 7개 재무지표 E70 점수 가중합 (성장 15 · 수익 31 · 재무구조 31 · 현금 23) | 9지표 중간순위 백분위 (수익 15 · 건전성 40 · 자본 30 · 유동성 15) |
-| 고용 | 정규직 비율 20 · 근속 40 · 국민연금 상실률 40 | H4 고용 참고점수 |
-| 급여 | 공시 평균급여 백분위 | 국민연금 기준 추정 연봉 백분위 |
-| 출퇴근 | 편도 30분 100점 → 90분 0점 | 같음 |
-
-```text
-개인 총점 = Σ(기준 점수 × 중요도) ÷ Σ(점수가 있는 기준의 중요도)
-```
-
-두 업권은 모형과 비교 집단이 달라 서로 비교하지 않고, 순위도 업권 안에서만 매깁니다. 7개 지표 중 하나라도 없으면 회사 점수를 보류합니다.
-
-## 🔧 트러블슈팅
-
-| 문제 | 원인 | 해결 |
-|---|---|---|
-| DART 재무 값 누락 | 회사마다 계정명이 제각각 | 계정 필터를 직접 만들어 표준 계정으로 매핑 |
-| 저축은행 평가 기준 부재 | 대부분 사업보고서가 없음 | 결산공시·FISIS 건전성 9지표로 별도 모형 설계 |
-| 업종 간 비교 왜곡 | 같은 '부채'도 정산금과 예금은 성격이 다름 | 같은 업권끼리만 비교하고 업권을 섞은 순위 삭제 |
-| 정규직 수 결측 | API 응답에 값이 비어 있음 | 사업보고서 원문 합계행을 대조해 보완 |
-| 산점도 한쪽 쏠림 | 자본잠식 회사의 극단값 | 5~95 백분위로 축 범위 설정 |
-| 군집 결과 과신 위험 | 34곳이라 군집이 불안정 | 무작위 기준과 비교해 통과 못하면 유형 미사용 |
-| 한국어 Windows 실행 오류 | 기본 인코딩 cp949 | UTF-8 지정과 `PYTHONUTF8` 설정 |
-
-## ☁️ 배포 구조 (Vercel + Supabase)
-
-로컬은 DuckDB 파일을 그대로 읽고, 배포판은 **같은 테이블을 Supabase PostgreSQL에서** 읽습니다. 코드는 하나이고 `COMPICK_DATA_SOURCE` 환경변수로만 갈립니다(`backend/analytics_db.py`).
-
-```mermaid
-flowchart LR
-    U[브라우저] -->|정적 화면| V[Vercel CDN<br/>frontend/]
-    U -->|/api/*| F[Vercel Python 함수<br/>api/index.py · syd1]
-    F -->|기업 재무·고용 읽기| S1[(Supabase<br/>compick_general · compick_finance · compick_fisis)]
-    F -->|회원·커뮤니티·세션 읽기/쓰기| S2[(Supabase<br/>public 스키마 · RLS)]
-    D[(DuckDB 3개<br/>db/*.duckdb)] -.->|tools/migrate_duckdb_to_supabase.py| S1
-```
-
-| 구분 | 로컬 (Streamlit) | 배포 (Vercel) |
-|---|---|---|
-| 기업 재무·고용 자료 | `db/*.duckdb` 읽기 전용 | Supabase 스키마 3개 (DuckDB 파일 1개 = 스키마 1개) |
-| 회원·커뮤니티·퀴즈 | `runtime/community.sqlite` | Supabase `public` 스키마 (RLS 켬) |
-| 로그인 상태 | Streamlit 세션 | 서명한 쿠키(세션 id) + `web_sessions` 테이블 |
-| 기업 자료 전달 | 정적 JSON 파일 | `/api/snapshot` (gzip, CDN 하루 캐시) |
-| 보고서 PDF | 서버에서 생성 | 새 탭에서 인쇄 → PDF 저장 |
-
-### 직접 배포하기
-
-1. Supabase 프로젝트를 만들고(지역 Seoul) **Connect → Session pooler** 주소를 복사합니다.
-2. 분석 DB를 Supabase로 옮깁니다. 행 수를 DuckDB와 표마다 대조합니다.
-
-   ```powershell
-   $env:DATABASE_URL = "postgresql://..."   # 키는 파일·깃에 쓰지 않습니다
-   .venv\Scripts\python tools\migrate_duckdb_to_supabase.py
-   ```
-3. Vercel에서 이 저장소를 Import하고 환경변수를 넣습니다.
-
-   | 이름 | 값 |
-   |---|---|
-   | `DATABASE_URL` | Supabase **Transaction pooler**(6543) 주소 |
-   | `SESSION_SECRET` | 32자 이상 임의 문자열 |
-   | `COMPICK_DATA_SOURCE` | `supabase` |
-   | `GEMINI_API_KEY` · `KAKAO_REST_API_KEY` · `OPINET_API_KEY` | 선택 (챗봇·길찾기·유가) |
-
-> API 키·DB 주소는 Vercel 환경변수에만 둡니다. `.env`, `runtime/`(회원 DB) 등은 `.gitignore`로 저장소에 올라가지 않습니다.
+---
 
 ## 📁 폴더 구조
 
 ```text
 compick/
-├─ app.py, launcher.py        로컬 실행 (Streamlit)
-├─ api/index.py               Vercel 서버 함수
-├─ backend/                   점수·리포트·챗봇·출퇴근·커뮤니티 로직, DB 어댑터(analytics_db.py, db_adapter.py)
-├─ frontend/                  화면 (HTML/CSS/JS)
-├─ db/                        분석 DB(DuckDB 3개)와 참조 JSON
-├─ analysis/                  데이터 분석 11개 질문: 기록(analysis.md)·재현 스크립트·결과
-├─ data_pipeline/             DART·중앙회·FISIS·국민연금 수집·필터·적재 코드
-├─ tools/                     Supabase 이관, 정적 자료 생성, 로컬 Vercel 시험 서버
-├─ tests/                     자동 테스트
-└─ docs/                      실행 가이드, 변경 기록, 시연 캡처
+├─ analysis/        데이터 분석 11개 질문: 기록·재현 스크립트·결과 CSV/JSON
+├─ data_pipeline/   DART·중앙회·FISIS·국민연금 수집·필터·DB 적재 코드
+├─ db/              분석 DB (DuckDB 3개)
+├─ backend/         점수·리포트·챗봇·출퇴근·커뮤니티, DB 어댑터
+├─ frontend/        화면 (HTML/CSS/JS)
+├─ api/index.py     Vercel 서버 함수
+├─ tools/           Supabase 이관, 로컬 배포 시험 서버
+├─ tests/           자동 테스트
+└─ docs/            시연 GIF·캡처, 상세 문서
 ```
 
-## 🚀 빠른 시작
+## ⚠️ 한계
 
-```bash
-git clone https://github.com/David9733/compick.git
-cd compick
-```
+- 점수는 같은 업권 안 상대 위치이며 좋은 회사 판정·실적 예측이 아닙니다. 공시 평균급여는 신입 연봉이 아닙니다.
+- 분석은 COMPICK에 담은 회사 안의 탐색적 비교로, 업계 전체로 일반화하지 않습니다.
 
-```bash
-python launcher.py          # Windows: py -3 launcher.py
-```
+<details>
+<summary><b>더 보기</b>: DB 설계 · 점수 산식 · 분석 방법론 · 트러블슈팅</summary>
 
-처음 실행하면 가상환경(`.venv`)과 필수 패키지(`requirements-local.txt`)를 자동으로 설치하고 브라우저를 엽니다(3~10분). Windows는 `START_WINDOWS.bat`, macOS는 `START_COMPICK.command`를 더블클릭해도 됩니다.
+[docs/PROJECT_DETAILS.md](docs/PROJECT_DETAILS.md)에 분석 사례별 수치표, 3정규형/비정규화 설계, 결측 상태 코드, 점수 설계, 데이터 품질 관리, 트러블슈팅을 정리했습니다.
 
-API 키가 없어도 기업 탐색, 내 점수표, 비교, 리포트·PDF, 재무 교실, 뉴스, 커뮤니티는 모두 동작합니다. 챗봇(`GEMINI_API_KEY`)과 실시간 출퇴근 조회(`KAKAO_REST_API_KEY`)만 키가 필요하며, `.env.example`을 복사해 `.env`로 설정합니다.
-
-```bash
-python -m pytest -q tests   # 테스트
-```
-
-## ⚠️ 한계와 향후 개선
-
-**해석 시 한계**
-
-- 점수는 같은 업권 안 상대 위치이며, 좋은 회사 판정이나 미래 실적·부도 가능성 예측이 아닙니다.
-- 공시 평균급여는 직원 1인 평균이며 신입 연봉이 아닙니다.
-- 국민연금 상실률은 납부예외를 포함해 실제 퇴사율과 다릅니다.
-- 저축은행 급여는 국민연금 기준 추정치이며 고연봉일수록 낮게 추정됩니다.
-- 분석 결과는 COMPICK에 담은 회사 안의 탐색적 비교이며 업계 전체로 일반화할 수 없습니다.
-- 원문 대조는 113곳 전체가 아니라 12개사 표본입니다.
-
-**향후 개선**
-
-- 원문 대조를 113곳 전체로 확대
-- 매년 새 공시를 수집·적재하는 DB 자동 갱신 스케줄러
-- 국민연금 자료가 쌓이면 매출 성장과 인력 순증가의 같은 기간 재분석
-- 취업준비생 3~5명 대상 사용성 테스트로 "고른 이유의 공시 근거 수" 측정
-- 업권 공통 지표만 원값으로 나란히 비교하는 화면
-
-## 📚 문서
-
-- 점수 설계서: 회사·고용·급여·출퇴근 점수 산식과 보류 규칙
-- ERD · 테이블 명세서: DuckDB 3개와 SQLite 2개의 전체 테이블·열·키
-- DB 적재 규정: 값 상태 코드, 결측 처리, 정규화·비정규화 규칙
-- [데이터 분석 기록](analysis/analysis.md): 질문 1~11의 KDD 과정, 결과, 검증과 재현 스크립트 ([scripts](analysis/scripts), [outputs](analysis/outputs))
-- [수집·필터 코드 안내](data_pipeline/00_안내.md)
-- [로컬 실행·API 키 가이드](docs/실행가이드.md)
-- 통합 테스트 결과보고서: 사용자 흐름, 결측 3층 검증, 원문 대조 결과
+</details>
