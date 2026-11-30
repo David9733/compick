@@ -5,7 +5,7 @@
 면접이 겹친 두 회사를 "감"이 아니라 **공시 숫자와 내 기준**으로 고르게 돕습니다.
 DART·저축은행중앙회·금감원 FISIS·국민연금 공시를 DB로 정리하고, 회사·고용·급여·출퇴근 점수를 내가 정한 중요도로 합쳐 비교합니다.
 
-**🔗 배포: [compick-three.vercel.app](https://compick-three.vercel.app)** &nbsp;·&nbsp; 팀 프로젝트(5인, 3주) &nbsp;·&nbsp; 담당: DB 설계, 결측 검증·보완, 데이터 분석
+**🔗 배포: [compick-service.vercel.app](https://compick-service.vercel.app)** &nbsp;·&nbsp; 팀 프로젝트(5인, 3주) &nbsp;·&nbsp; 담당: DB 설계, 결측 검증·보완, 데이터 분석
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
@@ -85,7 +85,7 @@ flowchart LR
 ## 🚀 실행 방법
 
 ### 1) 바로 써 보기
-👉 **https://compick-three.vercel.app** (설치 없음)
+👉 **https://compick-service.vercel.app** (설치 없음)
 
 ### 2) 내 컴퓨터에서 실행 (Python 3.10+)
 
