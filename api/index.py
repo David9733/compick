@@ -40,6 +40,10 @@ if os.environ.get('VERCEL'):
     # 서버리스에서 쓸 수 있는 곳은 /tmp 뿐이다. 분석 자료는 Supabase에서 읽는다
     os.environ.setdefault('COMPICK_RUNTIME_DIR', '/tmp/compick-runtime')
     os.environ.setdefault('COMPICK_DATA_SOURCE', 'supabase')
+    # Vercel 서버 시계는 UTC다. 글 작성 시각·조회 시각이 한국 시간으로 남게 프로세스 시간대를 서울로 맞춘다
+    os.environ['TZ'] = 'Asia/Seoul'
+    if hasattr(time, 'tzset'):
+        time.tzset()
 
 COOKIE = 'compick_sid'
 SESSION_DAYS = 30
