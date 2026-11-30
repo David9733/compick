@@ -49,6 +49,15 @@
 
 **기업 상세와 기업분석 리포트**: 지표별 원값, 업권 안 위치, 공시 접수번호 링크를 함께 보여 주고, 5개 장 리포트를 A4 PDF로 내려받습니다.
 
+<details>
+<summary>화면 더 보기 (기업 탐색 · 뉴스 · 콕이 챗봇)</summary>
+
+<img width="904" alt="기업 탐색" src="docs/screenshots/06_explorer.png" />
+<img width="904" alt="기업 뉴스" src="docs/screenshots/07_news.png" />
+<img width="904" alt="콕이 챗봇" src="docs/screenshots/08_chatbot.png" />
+
+</details>
+
 | 화면 | 내용 |
 |---|---|
 | 내 점수표 | 중요도 0~5, 편도 출퇴근 시간, 업권별 TOP 3 |

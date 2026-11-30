@@ -139,6 +139,11 @@ def main():
     ap.add_argument('--db-dir', default=str(ROOT / 'db'))
     args = ap.parse_args()
     url = (os.environ.get('DATABASE_URL') or '').strip()
+    env_file = ROOT / '.env'
+    if not url and env_file.exists():   # 저장소 루트 .env (깃에 올라가지 않는다)
+        for line in env_file.read_text(encoding='utf-8-sig').splitlines():
+            if line.strip().startswith('DATABASE_URL='):
+                url = line.split('=', 1)[1].strip().strip('"').strip("'")
     if not url.startswith(('postgres://', 'postgresql://')):
         sys.exit('DATABASE_URL 환경변수에 Supabase Postgres 주소를 넣어 주세요.')
     db_dir = Path(args.db_dir)
