@@ -124,6 +124,9 @@ def _open():
     if not url:
         raise DataSourceError('COMPICK_DATA_SOURCE=supabase 인데 DATABASE_URL이 비어 있어요.')
     # 읽기만 하므로 autocommit. prepare_threshold=None: Supabase 트랜잭션 풀러와 충돌하지 않게
+    # 이 연결은 SET search_path·extra_float_digits 같은 세션 설정을 쓴다. Supabase 트랜잭션 풀러(6543)는
+    # 질의마다 다른 DB 연결로 보낼 수 있어 설정이 사라진다(UndefinedTable). 같은 주소의 세션 풀러(5432)로 접속한다
+    url = url.replace('.pooler.supabase.com:6543/', '.pooler.supabase.com:5432/')
     con = psycopg.connect(url, autocommit=True, prepare_threshold=None, connect_timeout=10)
     # Supabase 풀러는 extra_float_digits=0(유효숫자 15자리)으로 실수를 보낸다. DuckDB와 같은 값이 나오게 전체 자릿수로 받는다
     con.execute('SET extra_float_digits = 3')
