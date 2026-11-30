@@ -7,7 +7,15 @@
 <title>COMPICK, 나의 기준으로, 더 나은 선택</title>
 <style>
 html,body{margin:0;padding:0;background:#fbfaf7}
-#app{display:block;width:100%;height:100vh;border:0}
+#app{display:block;width:100%;height:100vh;border:0;opacity:0;transition:opacity .18s ease}
+#app.ready{opacity:1}
+/* 화면 자료가 준비될 때까지 보이는 안내. 준비되면 사라진다(첫 화면이 잠깐 다른 화면으로 깜빡이지 않게) */
+#boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
+  font:600 15px/1.4 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#6b6f76;background:#fbfaf7;transition:opacity .18s ease}
+#boot b{font-size:26px;letter-spacing:-.5px;color:#24272b}
+#boot i{width:28px;height:28px;border:3px solid #f1e3b8;border-top-color:#ffbc00;border-radius:50%;animation:spin .8s linear infinite}
+#boot.gone{opacity:0;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
 </style>
 </head>
 <body>
@@ -18,6 +26,7 @@ html,body{margin:0;padding:0;background:#fbfaf7}
   - 기업 자료와 회원 DB는 모두 Supabase(Postgres)에서 읽는다.
   - 로그인 상태는 서버가 서명한 쿠키로 유지한다. 화면 상태는 이 탭의 sessionStorage에만 둔다.
 -->
+<div id="boot" role="status" aria-live="polite"><b>COMPICK</b><i></i><span>기업 자료를 불러오는 중이에요</span></div>
 <iframe id="app" title="COMPICK" src="index.html?host=static" allow="clipboard-write"></iframe>
 <script>
 (() => {
@@ -87,6 +96,20 @@ html,body{margin:0;padding:0;background:#fbfaf7}
     else if (m.type === 'streamlit:setFrameHeight' && Number.isFinite(m.height)) frame.style.height = Math.max(200, m.height) + 'px';
     else if (m.type === 'streamlit:setComponentValue') onValue(m.value);
   });
+  // 2026-11-30 첫 화면 깜빡임: 화면(index.html)은 자료가 오기 전에 기본 화면을 먼저 그린다.
+  // 기업 자료가 화면에 들어간 뒤(COMPICKData.available) 두 프레임 기다렸다가 보여 준다. 15초가 지나면 그냥 보여 준다
+  const started = Date.now();
+  (function reveal() {
+    let ok = false;
+    try { ok = !!frame.contentWindow?.COMPICKData?.available?.(); } catch (e) { ok = true; }
+    if (ok || Date.now() - started > 15000) {
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        frame.classList.add('ready'); document.getElementById('boot').classList.add('gone');
+      }));
+      return;
+    }
+    setTimeout(reveal, 80);
+  })();
   boot();
 })();
 </script>
