@@ -1,0 +1,16 @@
+[theme]
+base="light"
+primaryColor="#ffbc00"
+backgroundColor="#f7f8fa"
+secondaryBackgroundColor="#ffffff"
+textColor="#24272b"
+font="sans-serif"
+
+[server]
+headless=true
+address="127.0.0.1"
+port=8532
+fileWatcherType="none"
+
+[browser]
+gatherUsageStats=false

@@ -1,0 +1,20 @@
+# Vercel에 올리지 않는 파일. 배포판은 분석 DB를 Supabase에서 읽으므로 DuckDB 파일은 필요 없다
+.venv/
+.env
+.env.*
+!.env.example
+runtime/
+db/*.duckdb
+*.sqlite
+__pycache__/
+.idea/
+.vscode/
+analysis/
+data_pipeline/
+tests/
+docs/
+screenshots/
+frontend/data/snapshot.json
+frontend/data/version.json
+frontend/snapshot/
+frontend/pdf/

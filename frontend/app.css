@@ -1,0 +1,29 @@
+@font-face{font-family:'IBM Plex Sans KR';src:url('assets/IBMPlexSansKR-Regular.woff2') format('woff2'),url('assets/IBMPlexSansKR-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'IBM Plex Sans KR';src:url('assets/IBMPlexSansKR-Medium.woff2') format('woff2'),url('assets/IBMPlexSansKR-Medium.ttf') format('truetype');font-weight:500;font-display:swap}
+@font-face{font-family:'IBM Plex Sans KR';src:url('assets/IBMPlexSansKR-SemiBold.woff2') format('woff2'),url('assets/IBMPlexSansKR-SemiBold.ttf') format('truetype');font-weight:600;font-display:swap}
+@font-face{font-family:'IBM Plex Sans KR';src:url('assets/IBMPlexSansKR-Bold.woff2') format('woff2'),url('assets/IBMPlexSansKR-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:Inter;src:url('assets/Inter.ttf');font-weight:100 900;font-display:block}
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:#f7f8fa;color:#24272b;font-family:'IBM Plex Sans KR',sans-serif}body{overflow-x:hidden}
+#app{position:relative;margin:0 auto;max-width:100%;overflow:clip}.screen{position:absolute!important;top:0;transform-origin:top left}
+.node{position:absolute;min-width:0;min-height:0;flex-shrink:0}.text{white-space:pre-wrap;word-break:keep-all;overflow-wrap:break-word;margin:0}
+.interactive{cursor:pointer;user-select:none}.interactive:focus-visible{outline:2px solid #ffbc00;outline-offset:3px}.interactive:hover{filter:brightness(.985)}
+.asset{display:block;position:absolute;left:0;top:0;pointer-events:none;max-width:none}.field{margin:0;outline:none;font:inherit;color:inherit;background:transparent;border:0;resize:none;width:100%;height:100%;padding:0;white-space:pre-wrap}.field::placeholder{color:#72777f}.field:focus{outline:none}
+.editable:focus-within{outline:2px solid #ffbc00;outline-offset:1px}
+.report-company-logo{width:40px;height:40px;flex:0 0 40px;object-fit:contain}
+.report-company-label{min-width:0}.report-company-eyebrow{font-size:12px;line-height:18px;color:#72777f;margin-bottom:5px}
+.report-company-name{font-size:34px;line-height:1.35;font-weight:700;margin:0;color:#24272b;word-break:keep-all}
+.report-company-meta{font-size:13px;line-height:1.5;color:#72777f;margin-top:5px;word-break:keep-all}
+.report-details-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;width:100%}
+.report-criterion-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;width:100%}
+.report-details-toggle{border:1px solid #e7e9ed;border-radius:8px;background:#fff7db;padding:8px 12px;color:#24272b;font:500 13px/1.5 'IBM Plex Sans KR',sans-serif;cursor:pointer;flex:0 0 auto}
+.report-details-toggle:focus-visible{outline:2px solid #ffbc00;outline-offset:2px}
+.report-details-body{display:flex;flex-direction:column;width:100%;min-width:0;align-items:stretch}
+.report-details-body[hidden]{display:none}
+@media print{body{background:white}#app{transform:none!important}.screen{transform:none!important}.interactive{filter:none}}
+.motion-action,.motion-link,.report-details-toggle{transition:background-color .18s ease,border-color .18s ease,box-shadow .2s ease,filter .18s ease,translate .2s cubic-bezier(.22,1,.36,1)}
+@media(hover:hover){.motion-action:hover,.report-details-toggle:hover{translate:0 -1px;box-shadow:0 4px 12px #24272b0d}.motion-link:hover{filter:brightness(.85)}}
+.motion-action:active,.report-details-toggle:active{translate:0 1px;box-shadow:none}
+.report-details-toggle:disabled{cursor:wait}
+html{-webkit-font-smoothing:antialiased;scrollbar-color:#c9cdd3 transparent;scrollbar-width:thin}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{.motion-action,.motion-link{translate:none!important;box-shadow:none!important}}

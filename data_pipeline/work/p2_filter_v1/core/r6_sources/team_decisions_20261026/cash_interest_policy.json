@@ -1,0 +1,8 @@
+{
+ "decision_id": "R6-c-operating-interest-policy-2026-10-26",
+ "authority": "사용자가 채팅에 붙여넣은 팀 결정문(2026-10-26) '현금흐름 6칸 결정'",
+ "scope": "R6 2024 현금창출력 c 입력(included_operating_interest_t)만. 2022·2023 현금 파생 필수칸은 변경하지 않음",
+ "rule_1": {"companies": ["00139083","00153861","00486370"], "condition": "이자 지급을 재무활동에 별도 표시(ifrs-full_InterestPaidClassifiedAsFinancingActivities)", "basis": "K-IFRS 1007 문단 31 일관 분류", "treatment": "보정하지 않음. c = 공시 영업CF / 평균총자산", "status": "보정 불필요(재무활동 분류)", "not_zero_approval": true},
+ "rule_2": {"companies": ["00125725","00540571","01344336"], "step_1": "재무활동 이자 줄 재확인(있으면 rule_1)", "step_2": "없으면 금융원가 전액을 더한 c_상한 계산", "same_band": "업종 내 점수(중간순위 백분위)가 c와 같으면 공시값 사용, 상태 '보정 미확인(영향 미미)'", "different_band": "c는 점수 없이 '확인 안 됨'", "log": "두 경우 모두 c와 c_상한을 검증 로그에 기록"},
+ "implementation_interpretation": {"score": "R6 문서 4-1 중간순위 백분위 100×(L+0.5T)/n", "reference_group": "일반 47개사 중 7지표 유효 기업(규칙1 반영 후), KSIC 중분류 n>=5, 부족시 대분류 n>=10, 부족시 비교 불가 → '확인 안 됨'(보수적)", "finance_cost": "포괄손익계산서 ifrs-full_FinanceCosts 당기 금액"}
+}

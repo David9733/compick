@@ -1,0 +1,13 @@
+{
+  "archive": "COMPICK_DB_v2.12.2_20261102.zip",
+  "package_version": "2.12.2",
+  "sha256": {
+    "compick_finance_fsb_3y.duckdb": "33ba05a55696bc90af258d9794158e93d4823dfac95c23546acdc437683a5d71",
+    "compick_fsb_fisis_v1.duckdb": "0946283b5f44c4689297b270ee703fe657a796e4795322011964f120f4e4ed69",
+    "compick_general_p2_fy2025.duckdb": "63614fb5f0d32b2998a00be7a0819984717df811f1848af8c70b42d2d883da8b"
+  },
+  "backup": "work/archive_bak/frontend_20261103/db/*.bak_* (11/03 앱 폴더 정리 때 옮김)",
+  "source_files_modified": false,
+  "finance_fisis_policy": "Raw source retained; no unapproved bank matching, metric calculation or scores.",
+  "note": "2026-11-03: 앱 db/ 의 DuckDB 3개가 work/db/COMPICK_DB_package(2.12.2)와 SHA-256까지 같음을 확인하고 기록을 맞춤"
+}

@@ -1,0 +1,2344 @@
+{
+ "checked_at": "2026-11-01",
+ "method": "회사 공식 홈페이지·채용 페이지(그룹 공통은 표시)에서 확인한 것만. 별도 검증자가 원문과 하나씩 대조(맞지 않는 항목 삭제·문구 수정). 2026-11-01 추가분: 홈페이지 크롤링 원문(work/company_values_v2/raw)에서 Claude가 인용과 함께 뽑고, 인용이 원문에 글자 그대로 있는 항목만 남김(사람 검증 전).",
+ "general": {
+  "00264547": {
+   "name": "KG이니시스",
+   "mission": "",
+   "vision": "",
+   "values": [
+    {
+     "name": "상상을 일상으로",
+     "desc": "상상해온 커머스를 현실로 만든다는 취지"
+    }
+   ],
+   "talent": [
+    {
+     "name": "학습인",
+     "desc": "담당 분야 최고 전문가를 향해 꾸준히 학습"
+    },
+    {
+     "name": "조직인",
+     "desc": "협조로 조직 목표를 달성하고 솔선수범"
+    },
+    {
+     "name": "창조인",
+     "desc": "기존 틀에 얽매이지 않고 변화를 모색·도전"
+    },
+    {
+     "name": "미래인",
+     "desc": "인재 양성과 신뢰 구축으로 미래를 선도"
+    },
+    {
+     "name": "성취인",
+     "desc": "어려움에도 유연하게 대처해 목표 완수"
+    }
+   ],
+   "scope": "회사",
+   "source_url": "https://careers.inicis.com/career_person.html",
+   "verify": {
+    "ok": 1,
+    "fixed": 5,
+    "dropped": []
+   },
+   "origin": "v1_manual"
+  },
+  "00363769": {
+   "name": "NICE인프라",
+   "mission": "우리는 정보와 혁신의 네트워크를 구축하여, 모든 이들이 가치 있게 사용하도록 합니다.",
+   "vision": "세상을 편리하고 안전하게 만드는 최고의 무인운영솔루션 기업",
+   "values": [
+    {
+     "name": "정도",
+     "desc": "원칙이 존중되는 정도(正道)경영. 기업본연의 목적에 부합하는 경영으로 기업의 지속적 성장을 구현"
+    },
+    {
+     "name": "자율",
+     "desc": "스스로 경쟁하는 자율(自律)경영. 적정 권한부여와 자율성을 보장하고 조직원의 능동성과 창의력을 최대한 존중"
+    },
+    {
+     "name": "공평",
+     "desc": "모두가 발전하는 공평(公平)경영. 능력과 성과로 인정받은 공평무사(公平無私)한 기업문화를 정착"
+    }
+   ],
+   "talent": [
+    {
+     "name": "열정",
+     "desc": "無에서 有를 창조하고, 불가능을 가능케 할 수 있는 열정을 가진 사람. 현실에 안주하지 않으며, 항상 긍정적 변화를 열망하는 사람"
+    },
+    {
+     "name": "프로정신",
+     "desc": "시작한 일은 끝장을 보는 끈질긴 승부근성. 전문 지식을 갖추어 근본 원인을 해결. 의견 경청, 건설적으로 조정할 수 있는 역량"
+    },
+    {
+     "name": "도전",
+     "desc": "중장기 관점을 가지고 크고, 위험하며, 대담한 목표(BHAGs)에 도전하는 사람. 큰 꿈을 상상하고 이에 도달하려는 사람"
+    }
+   ],
+   "scope": "그룹",
+   "source_url": "https://www.niceinfra.co.kr/pages/company/value.jsp",
+   "verify": {
+    "method": "official-quote-pieces",
+    "checked_at": "2026-11-02",
+    "note": "원문 문장을 그대로 옮김(띄어쓰기·한자 병기만 정리). 요약하지 않음"
+   },
+   "origin": "v3_official_quote",
+   "source_urls": [
+    "https://www.niceinfra.co.kr/pages/company/value.jsp",
+    "https://www.niceinfra.co.kr/pages/recruitment/talent.jsp"
+   ],
+   "fetched_at": "2026-11-02"
+  },
+  "00158325": {
+   "name": "NICE평가정보",
+   "mission": "우리는 정보와 혁신의 네트워크를 구축하여, 모든 이들이 가치 있게 사용하도록 합니다.",
+   "vision": "현 분야에서 1등을 넘어, 최강자의 위치 확보, 존경 받는 회사.",
+   "values": [
+    {
+     "name": "정도경영",
+     "desc": "원칙이 존중되는 정도경영. 기업본연의 목적에 부합하는 경영으로 기업의 지속적 성장을 구현"
+    },
+    {
+     "name": "자율경영",
+     "desc": "스스로 경쟁하는 자율경영. 적정 권한부여와 자율성을 보장하고 조직원의 능동성과 창의력을 최대한 존중"
+    },
+    {
+     "name": "공평경영",
+     "desc": "모두가 발전하는 공평경영. 능력과 성과로 인정받은 공평무사한 기업문화를 정착"
+    }
+   ],
+   "talent": [
+    {
+     "name": "열정",
+     "desc": "일에 대한 주인의식, 목표지향적 몰입"
+    },
+    {
+     "name": "도전",
+     "desc": "5%보다는 5배의 Stretching 목표 도전, 상상 + 실행"
+    },
+    {
+     "name": "Professionalism",
+     "desc": "끈질긴 승부근성, 전문지식, 팀웍, 가치공유"
+    }
+   ],
+   "scope": "그룹",
+   "source_url": "https://www.niceinfo.co.kr/introduction/vision.nice",
+   "verify": {
+    "method": "official-quote-pieces",
+    "checked_at": "2026-11-02",
+    "note": "원문 문장을 그대로 옮김(띄어쓰기·한자 병기만 정리). 요약하지 않음"
+   },
+   "origin": "v3_official_quote",
+   "source_urls": [
+    "https://www.niceinfo.co.kr/introduction/vision.nice"
+   ],
+   "fetched_at": "2026-11-02"
+  },
+  "00336297": {
+   "name": "고려신용정보",
+   "mission": "",
+   "vision": "3가지(내부역량, 채권추심, 목표) 한계를 뛰어넘는 서비스 혁신을 통해, 다양한 산업군에 최고 수준의 원스탑 솔루션 서비스를 제공하는 기업.",
+   "values": [
+    {
+     "name": "고객지향",
+     "desc": "고객 우선, 잠재 요구까지 파악"
+    },
+    {
+     "name": "상호존중",
+     "desc": "다름을 인정하고 조화·상생 지향"
+    },
+    {
+     "name": "인재제일",
+     "desc": "인재가 능력을 발휘할 기회 제공"
+    },
+    {
+     "name": "변화와 혁신",
+     "desc": "위기의식으로 신속·주도적 변화 실행"
+    },
+    {
+     "name": "윤리의식",
+     "desc": "기본과 원칙, 정직·투명한 행동"
+    }
+   ],
+   "talent": [
+    {
+     "name": "도덕성",
+     "desc": "높은 윤리의식과 올바름을 추구하는 인재"
+    },
+    {
+     "name": "열정",
+     "desc": "주체적이고 책임감 있게 일하는 인재"
+    },
+    {
+     "name": "변화추구",
+     "desc": "변화를 두려워 않고 창의적으로 실천하는 인재"
+    }
+   ],
+   "scope": "회사",
+   "source_url": "https://koreaci.co.kr/2026/ko/company/manage.php",
+   "verify": {
+    "ok": 8,
+    "fixed": 1,
+    "dropped": []
+   },
+   "origin": "v1_manual"
+  },
+  "01563667": {
+   "name": "더즌",
+   "mission": "",
+   "vision": "",
+   "values": [
+    {
+     "name": "Beyond Partnership",
+     "desc": "파트너 이상의 역할로 최상의 고객 경험 제공"
+    },
+    {
+     "name": "Challenging",
+     "desc": "도전할 용기를 환영"
+    },
+    {
+     "name": "Tech-Oriented",
+     "desc": "테크 중심 문화"
+    },
+    {
+     "name": "Teamwork",
+     "desc": "신뢰·존중·배려 기반 협업"
+    },
+    {
+     "name": "Work Efficiency",
+     "desc": "집중해 정확하게 일함"
+    },
+    {
+     "name": "The Value of Rest",
+     "desc": "휴식의 가치를 중시"
+    }
+   ],
+   "talent": [],
+   "scope": "회사",
+   "source_url": "https://dozn.career.greetinghr.com/ko/intro",
+   "verify": {
+    "ok": 6,
+    "fixed": 0,
+    "dropped": []
+   },
+   "origin": "v1_manual"
+  },
+  "01138595": {
+   "name": "뱅크웨어글로벌",
+   "mission": "정보기술로 세계 금융서비스를 혁신한다",
+   "vision": "100년 지속 가능한 기업",
+   "values": [
+    {
+     "name": "고객의 비즈니스 성공을 위한 헌신",
+     "desc": ""
+    },
+    {
+     "name": "세상을 위한 지속적인 혁신",
+     "desc": ""
+    },
+    {
+     "name": "모든 관계에서의 신뢰와 배려",
+     "desc": ""
+    },
+    {
+     "name": "글로벌 최고 수준의 품질",
+     "desc": ""
+    },
+    {
+     "name": "모든 비즈니스를 정직하고 윤리적으로 대하는 태도",
+     "desc": ""
+    }
+   ],
+   "talent": [],
+   "scope": "회사",
+   "source_url": "https://www.bankwareglobal.com/aboutus/culture.php",
+   "verify": {
+    "ok": 7,
+    "fixed": 0,
+    "dropped": []
+   },
+   "origin": "v1_manual"
+  },
+  "00331016": {
+   "name": "에프앤가이드",
+   "mission": "모든 사람이 쉽고 편하게 금융데이터를 이용할 수 있는 세상을 만들고자 합니다",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "scope": "회사",
+   "source_url": "https://corp.fnguide.com",
+   "verify": {
+    "ok": 0,
+    "fixed": 1,
+    "dropped": []
+   },
+   "origin": "v1_manual"
+  },
+  "00353610": {
+   "name": "이니텍",
+   "mission": "",
+   "vision": "The 1st AI-inside Security Company",
+   "values": [],
+   "talent": [
+    {
+     "name": "기본과 원칙을 지키는 인재",
+     "desc": "주인의식과 윤리를 갖고 결과에 책임진다"
+    },
+    {
+     "name": "벽 없이 소통하는 인재",
+     "desc": "동료와 적극 소통하며 협력한다"
+    },
+    {
+     "name": "고객을 존중하는 인재",
+     "desc": "고객 이익과 만족을 우선하고 약속을 지킨다"
+    },
+    {
+     "name": "끊임없이 도전하는 인재",
+     "desc": "좌절에도 목표를 추구하며 변화와 혁신을 이끈다"
+    }
+   ],
+   "scope": "회사",
+   "source_url": "https://www.initech.com/html/sub/recr/recr_huma.html",
+   "verify": {
+    "ok": 5,
+    "fixed": 0,
+    "dropped": []
+   },
+   "origin": "v1_manual"
+  },
+  "00634728": {
+   "name": "이크레더블",
+   "mission": "",
+   "vision": "",
+   "values": [
+    {
+     "name": "전문성(Expertise)",
+     "desc": "차별화된 역량과 통찰을 갖춘 전문가 집단 지향"
+    },
+    {
+     "name": "탁월함(Excellence)",
+     "desc": "최상의 서비스와 가치를 지향하는 문화"
+    },
+    {
+     "name": "효율성(Efficiency)",
+     "desc": "고객 관점에서 최고의 효율을 추구"
+    }
+   ],
+   "talent": [],
+   "scope": "회사",
+   "source_url": "https://www.ecredible.co.kr/ecred/hmpg/ECR03010100.do",
+   "verify": {
+    "ok": 3,
+    "fixed": 0,
+    "dropped": []
+   },
+   "origin": "v1_manual"
+  },
+  "00491415": {
+   "name": "인포바인",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [
+    {
+     "name": "올바른 가치관을 지닌 사회인",
+     "desc": "서로 신뢰·존중하며 역할과 책임을 다하는 사람"
+    },
+    {
+     "name": "최고를 목표로 도전하는 전문인",
+     "desc": "끊임없이 공부하며 높은 목표에 도전하는 사람"
+    },
+    {
+     "name": "새로운 가치를 창출하는 창조인",
+     "desc": "창의적 발상으로 새 가치와 아이디어를 만드는 사람"
+    }
+   ],
+   "scope": "회사",
+   "source_url": "https://www.infovine.co.kr/m61.php",
+   "verify": {
+    "ok": 3,
+    "fixed": 0,
+    "dropped": []
+   },
+   "origin": "v1_manual"
+  },
+  "01244601": {
+   "name": "카카오페이",
+   "mission": "",
+   "vision": "",
+   "values": [
+    {
+     "name": "고민은 사용자로부터",
+     "desc": "사용자 관점에서 금융을 쉽고 간편하게 설계"
+    },
+    {
+     "name": "우리의 목표 모두 함께",
+     "desc": "동료·팀과 공동 목표를 향해 협업"
+    },
+    {
+     "name": "소통은 친절하고 치열하게",
+     "desc": "존중하되 수평적으로 치열하게 토론"
+    },
+    {
+     "name": "결정은 명료하게, 실행은 속도있게",
+     "desc": "일 중심으로 명확히 결정하고 빠르게 실행"
+    },
+    {
+     "name": "도전은 용감한 시작으로부터",
+     "desc": "시장을 선도하며 금융 변화에 용감히 도전"
+    },
+    {
+     "name": "자율성은 전문성으로부터",
+     "desc": "서로의 역량을 믿고 주도적으로 일함"
+    },
+    {
+     "name": "건강한 문화는 나로부터",
+     "desc": "구성원 각자의 긍정적 영향이 문화를 만듦"
+    }
+   ],
+   "talent": [
+    {
+     "name": "해결",
+     "desc": "주어진 문제를 넘어 문제를 정의하고 주도적으로 해결"
+    },
+    {
+     "name": "결과",
+     "desc": "빠르게 움직이며 전문성으로 뚜렷한 성과를 냄"
+    },
+    {
+     "name": "책임",
+     "desc": "내 업무를 넘어 팀 전체의 성장까지 책임"
+    }
+   ],
+   "scope": "회사",
+   "source_url": "https://careers.kakaopay.com/ko/culture",
+   "verify": {
+    "ok": 10,
+    "fixed": 0,
+    "dropped": []
+   },
+   "origin": "v1_manual"
+  },
+  "00349732": {
+   "name": "코나아이",
+   "mission": "기술로 세상을 이롭게",
+   "vision": "함께 나누는 플랫폼",
+   "values": [
+    {
+     "name": "도전",
+     "desc": "실패해도 피하지 않고 정면돌파"
+    },
+    {
+     "name": "협업",
+     "desc": "집단지성으로 함께 성장"
+    },
+    {
+     "name": "성장",
+     "desc": "회사와 직원이 끊임없이 성장"
+    },
+    {
+     "name": "소통",
+     "desc": "사실에 근거해 솔직하되 배려하며 소통"
+    }
+   ],
+   "talent": [],
+   "scope": "회사",
+   "source_url": "https://www.konai.com/about",
+   "verify": {
+    "ok": 6,
+    "fixed": 0,
+    "dropped": []
+   },
+   "origin": "v1_manual"
+  },
+  "01142075": {
+   "name": "핑거",
+   "mission": "핀테크로 인류의 모든 불편을 해소하고 경이로운 세상을 만든다.",
+   "vision": "",
+   "values": [
+    {
+     "name": "자발적 성장",
+     "desc": ""
+    },
+    {
+     "name": "협력적 의사소통",
+     "desc": ""
+    },
+    {
+     "name": "창의적 변혁",
+     "desc": ""
+    },
+    {
+     "name": "고객가치 옹호",
+     "desc": ""
+    }
+   ],
+   "talent": [],
+   "scope": "회사",
+   "source_url": "https://www.finger.co.kr/homepage/html/com/com-04-01.html?cate=com&sub=04&page=01",
+   "verify": {
+    "ok": 5,
+    "fixed": 0,
+    "dropped": [
+     "창의적인 인재",
+     "진취적인 인재",
+     "긍정적인 인재"
+    ]
+   },
+   "origin": "v1_manual"
+  },
+  "00156956": {
+   "name": "한국기업평가",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [
+    {
+     "name": "신용평가·투자평가 분야에서 전문성을 확보하는 사람",
+     "desc": ""
+    },
+    {
+     "name": "창의적이고 도전적인 사고로 신용사회 형성에 기여하는 사람",
+     "desc": ""
+    },
+    {
+     "name": "새로운 가치를 창조할 수 있는 사람",
+     "desc": ""
+    }
+   ],
+   "scope": "회사",
+   "source_url": "https://www.korearatings.com/cms/frCmnCon/index.do?MENU_ID=1220",
+   "verify": {
+    "ok": 0,
+    "fixed": 3,
+    "dropped": [
+     "공정성",
+     "독립성",
+     "투명성"
+    ]
+   },
+   "origin": "v1_manual"
+  },
+  "00306454": {
+   "name": "한국정보인증",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [
+    {
+     "name": "한정인(人)",
+     "desc": "주어진 일을 완벽·신속히 완수하고 고객중심으로 주도적으로 문제 해결"
+    }
+   ],
+   "scope": "회사",
+   "source_url": "https://www.kica.co.kr/kica/recruit/hrInfo/formRecruitHrInfo.sg",
+   "verify": {
+    "ok": 1,
+    "fixed": 0,
+    "dropped": []
+   },
+   "origin": "v1_manual"
+  },
+  "00159342": {
+   "name": "한국정보통신",
+   "mission": "Total Bridging People & Shop: 고객과 가맹점을 연결하여 무한한 가치를 창출하는 기업",
+   "vision": "",
+   "values": [
+    {
+     "name": "모두가 하나",
+     "desc": "신뢰를 바탕으로 비전을 공유하고 하나로 달림"
+    },
+    {
+     "name": "나날이 전진",
+     "desc": "자발적 목표 설정과 몰입으로 매일 성장"
+    },
+    {
+     "name": "창의와 실천",
+     "desc": "새로운 생각을 행동으로 옮김"
+    },
+    {
+     "name": "자율과 질서",
+     "desc": "공유 가치 안에서 자율적으로 일함"
+    },
+    {
+     "name": "사회 봉사",
+     "desc": "상생 정신으로 사회공헌에 참여"
+    }
+   ],
+   "talent": [
+    {
+     "name": "Performance Leader",
+     "desc": ""
+    },
+    {
+     "name": "Change Creator",
+     "desc": ""
+    },
+    {
+     "name": "Professional Developer",
+     "desc": ""
+    }
+   ],
+   "scope": "회사",
+   "source_url": "https://www.kicc.co.kr/company/about",
+   "verify": {
+    "ok": 6,
+    "fixed": 1,
+    "dropped": []
+   },
+   "origin": "v1_manual"
+  },
+  "00763701": {
+   "name": "헥토파이낸셜",
+   "mission": "우리는 혁신적인 기술을 통해 모든 사람들이 쉽고 안전하게 금융 서비스를 이용할 수 있도록 합니다.",
+   "vision": "",
+   "values": [
+    {
+     "name": "삶에 대한 자부심",
+     "desc": "자율성과 주체성을 부여해 삶에 자부심을 느끼게 함"
+    },
+    {
+     "name": "긍정과 열정",
+     "desc": "긍정적 사고와 꾸준한 열정으로 일상의 제약 해소"
+    },
+    {
+     "name": "내일을 위한 혁신",
+     "desc": "기술·데이터로 개인의 가능성을 실현"
+    },
+    {
+     "name": "지속 가능한 믿음",
+     "desc": "도덕적이고 선한 영향력을 지향"
+    }
+   ],
+   "talent": [],
+   "scope": "회사",
+   "source_url": "https://hectofinancial.co.kr/corp/company/about",
+   "verify": {
+    "ok": 5,
+    "fixed": 0,
+    "dropped": []
+   },
+   "origin": "v1_manual"
+  },
+  "00260745": {
+   "name": "서울평가정보(주)",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "데이터 경제 활성화를 통한 지속성장으로 기업가치를 높이겠습니다.",
+   "scope": "회사",
+   "source_url": "https://www.sci.co.kr/cio/ceo_message.do",
+   "source_urls": [
+    "https://www.sci.co.kr/cio/ceo_message.do"
+   ],
+   "fetched_at": "2026-11-01T15:16:45+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 1,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "00323868": {
+   "name": "웹케시(주)",
+   "mission": "",
+   "vision": "",
+   "values": [
+    {
+     "name": "좋은 회사, 좋은 경영진, 좋은 직원",
+     "desc": "CORE VALUE: 좋은 회사, 좋은 경영진, 좋은 직원"
+    },
+    {
+     "name": "신의",
+     "desc": "CORE VALUE: 신의/성실/정직 중 신의"
+    },
+    {
+     "name": "성실",
+     "desc": "CORE VALUE: 신의/성실/정직 중 성실"
+    },
+    {
+     "name": "정직",
+     "desc": "CORE VALUE: 신의/성실/정직 중 정직"
+    }
+   ],
+   "talent": [],
+   "ceo_message": "",
+   "scope": "그룹",
+   "source_url": "https://webcashgroup.career.greetinghr.com/ko/home",
+   "source_urls": [
+    "https://webcashgroup.career.greetinghr.com/ko/home"
+   ],
+   "fetched_at": "2026-11-01T15:16:47+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 4,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "00389970": {
+   "name": "(주)다날",
+   "mission": "",
+   "vision": "다날은 조화, 사람, 창의를 바탕으로 유무선 인터넷 서비스 글로벌리더를 지향하고 있습니다.",
+   "values": [
+    {
+     "name": "조화 중심(Harmony)",
+     "desc": "조직과 사람, 서비스를 하나로 묶어 최고의 시너지 창출"
+    },
+    {
+     "name": "사람 우선(Human)",
+     "desc": "구성원의 발전과 자기개발을 최우선으로 생각"
+    },
+    {
+     "name": "창의 지향(Creativity)",
+     "desc": "남들이 가지 않은 길, 생각지 못한 길을 개척하는 정신"
+    }
+   ],
+   "talent": [],
+   "ceo_message": "도전과 혁신으로 IT산업을 이끌고, 일상을 바꾸는 다양한 플랫폼으로 미래를 선도하는 기업이 되겠습니다.",
+   "scope": "회사",
+   "source_url": "https://www.danal.co.kr/danal/ideology",
+   "source_urls": [
+    "https://www.danal.co.kr/danal/ideology",
+    "https://www.danal.co.kr/danal/greeting"
+   ],
+   "fetched_at": "2026-11-01T15:16:04+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 5,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "00405278": {
+   "name": "(주)케이지파이낸셜",
+   "mission": "",
+   "vision": "KG파이낸셜은 사람과 기업을 연결하는 신뢰 기반의 디지털 금융 기업으로서, \"결제를 넘어 금융으로\" 더 넓은 금융의 미래를 열어가겠습니다.",
+   "values": [],
+   "talent": [],
+   "ceo_message": "",
+   "scope": "회사",
+   "source_url": "https://www.mobilians.co.kr/mpay/moi/moiqMobilInfoInq/index.do",
+   "source_urls": [
+    "https://www.mobilians.co.kr/mpay/moi/moiqMobilInfoInq/index.do"
+   ],
+   "fetched_at": "2026-11-01T15:16:48+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 1,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "00587457": {
+   "name": "갤럭시아머니트리(주)",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "디지털 자산의 효율적 관리를 위한 파트너로서 국내뿐만 아니라 해외 핀테크 시장에서도 고객의 나침반 역할을 하는 기업으로 성장",
+   "scope": "회사",
+   "source_url": "https://www.galaxiamoneytree.co.kr/jsp/front/ceo.jsp",
+   "source_urls": [
+    "https://www.galaxiamoneytree.co.kr/jsp/front/ceo.jsp"
+   ],
+   "fetched_at": "2026-11-01T15:16:44+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 1,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "00606293": {
+   "name": "(주)나이스디앤비",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [
+    {
+     "name": "열정",
+     "desc": "無에서 有를 창조하고, 불가능을 가능케 할 수 있는 열정을 가진 사람. 현실에 안주하지 않으며, 항상 긍정적 변화를 원하는 사람"
+    },
+    {
+     "name": "도전",
+     "desc": "대담한 목표(BHAGS)에 도전하고, 5%보다는 5배의 Stretching 목표를 세워 도전한다. 환경을 창조하고 지배하기 위한 도전정신"
+    },
+    {
+     "name": "프로정신",
+     "desc": "한 번 시작한 일은 끝장을 보는 끈질긴 승부근성. 이해 관계자의 의견을 건설적으로 조정할 수 있는 역량"
+    }
+   ],
+   "ceo_message": "혁신적인 고품질 데이터를 더 많이 창출하고, 편리한 디지털 플랫폼 서비스를 통해 고객을 위한 가치를 만들어 나가겠습니다.",
+   "scope": "그룹",
+   "source_url": "https://www.nicednb.com/ep/employment04.do",
+   "source_urls": [
+    "https://www.nicednb.com/ep/employment04.do",
+    "https://www.nicednb.com/cp/company02.do"
+   ],
+   "fetched_at": "2026-11-02",
+   "verify": {
+    "method": "official-quote-pieces",
+    "checked_at": "2026-11-02",
+    "note": "원문 문장을 그대로 옮김(띄어쓰기·한자 병기만 정리). 요약하지 않음"
+   },
+   "origin": "v3_official_quote"
+  },
+  "01311055": {
+   "name": "(주)쿠콘",
+   "mission": "",
+   "vision": "",
+   "values": [
+    {
+     "name": "신의/성실/정직",
+     "desc": "CORE VALUE: 좋은 회사, 좋은 경영진, 좋은 직원"
+    }
+   ],
+   "talent": [],
+   "ceo_message": "",
+   "scope": "그룹",
+   "source_url": "https://webcashgroup.career.greetinghr.com/ko/home",
+   "source_urls": [
+    "https://webcashgroup.career.greetinghr.com/ko/home"
+   ],
+   "fetched_at": "2026-11-01T15:16:54+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 1,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  }
+ },
+ "finance": {
+  "fb159": {
+   "name": "SBI저축은행",
+   "mission": "",
+   "vision": "한계를 넘는 자기 진화로 종합금융 역량을 갖춘 신금융 이노베이터를 지향",
+   "values": [
+    {
+     "name": "사회적 책임 완수",
+     "desc": "사회 유지·발전에 지속적으로 공헌한다."
+    },
+    {
+     "name": "윤리적 가치관 확립",
+     "desc": "사회정의에 부합하게 기업을 운영한다."
+    },
+    {
+     "name": "新산업 크리에이터 지향",
+     "desc": "핵심 산업을 이끄는 리딩 컴퍼니를 지향한다."
+    },
+    {
+     "name": "금융 이노베이터로의 성장",
+     "desc": "금융 구조 혁신으로 높은 수준의 서비스를 제공한다."
+    },
+    {
+     "name": "끊임없는 자기혁신",
+     "desc": "창의적 사고와 변화에 유연하게 대응한다."
+    }
+   ],
+   "talent": [],
+   "scope": "그룹",
+   "source_url": "https://www.sbisb.co.kr/itd0010700.act",
+   "origin": "v1_manual"
+  },
+  "fb141": {
+   "name": "흥국저축은행",
+   "mission": "",
+   "vision": "신뢰와 감동, 행복을 드리는 초우량 저축은행을 지향",
+   "values": [
+    {
+     "name": "고객만족",
+     "desc": "고객 만족을 최우선 가치로 둠"
+    },
+    {
+     "name": "창조적 열정",
+     "desc": "창의와 열정으로 일함"
+    },
+    {
+     "name": "정직과 전문성",
+     "desc": "정직한 태도와 전문 역량 강조"
+    },
+    {
+     "name": "존중과 배려",
+     "desc": "상대를 존중하고 배려함"
+    },
+    {
+     "name": "자기계발",
+     "desc": "스스로 역량을 키움"
+    }
+   ],
+   "talent": [
+    {
+     "name": "진취성",
+     "desc": "변화를 선도하는 진취적 금융인"
+    },
+    {
+     "name": "창의성",
+     "desc": "창의력을 발휘하며 노력하는 금융인"
+    },
+    {
+     "name": "도전성",
+     "desc": "적극적 행동으로 도전하는 금융인"
+    },
+    {
+     "name": "미래지향",
+     "desc": "자기계발로 미래를 준비하는 금융인"
+    },
+    {
+     "name": "예의",
+     "desc": "회사·동료·가정에 감사하는 금융인"
+    }
+   ],
+   "scope": "회사",
+   "source_url": "https://www.hkbanking.co.kr/sub6/sub6_2_2.php",
+   "origin": "v1_manual"
+  },
+  "fb161": {
+   "name": "에스앤티저축은행",
+   "mission": "",
+   "vision": "극히 적은 분야에서 최고를 지향하는 기업(목표)",
+   "values": [
+    {
+     "name": "미래지향",
+     "desc": "회사 사훈"
+    },
+    {
+     "name": "적극적인 사고방식의 정착",
+     "desc": "경영방침"
+    },
+    {
+     "name": "생각 즉시 행동 후 보고",
+     "desc": "행동지침"
+    }
+   ],
+   "talent": [],
+   "scope": "회사",
+   "source_url": "http://www.hisntm.com/kor/sub03_05.html",
+   "origin": "v1_manual"
+  },
+  "fb232": {
+   "name": "웰컴저축은행",
+   "mission": "사람과 지식으로 최고의 가치를 창출해 인류사회에 공헌(웰컴금융그룹 경영이념)",
+   "vision": "신뢰 기반 세계적 경쟁력의 초우량 디지털 종합금융그룹(그룹)",
+   "values": [
+    {
+     "name": "자주적 참여",
+     "desc": "주인의식으로 그룹 발전에 함께 참여"
+    },
+    {
+     "name": "진취적 도전",
+     "desc": "환경변화에 앞서 대응해 미래 개척"
+    },
+    {
+     "name": "창의적 열정",
+     "desc": "새 사업영역과 가치를 만드는 기업가적 열정"
+    },
+    {
+     "name": "지속적 신뢰",
+     "desc": "원칙 존중과 투명성으로 신뢰 확보"
+    },
+    {
+     "name": "자율적 실천",
+     "desc": "권한과 책임에 따라 스스로 결정·실천"
+    }
+   ],
+   "talent": [],
+   "scope": "그룹",
+   "source_url": "https://www.welcomebank.co.kr/ib20/mnu/IBNBKIBKG003",
+   "origin": "v1_manual"
+  },
+  "fb157": {
+   "name": "애큐온저축은행",
+   "mission": "고객의 일상과 함께하는 생활금융의 동반자",
+   "vision": "고객 신뢰 바탕으로 지역사회에 기여하는 최고의 서민금융기관",
+   "values": [
+    {
+     "name": "동반성장",
+     "desc": "고객·지역사회와 함께 성장하고 책임을 다함"
+    },
+    {
+     "name": "정도경영",
+     "desc": "신의와 성실, 법규·윤리 준수"
+    },
+    {
+     "name": "최고의 전문성",
+     "desc": "자기개발로 최고 수준 금융 역량 확보"
+    },
+    {
+     "name": "도전과 혁신",
+     "desc": "안주하지 않고 변화와 혁신 선도"
+    }
+   ],
+   "talent": [],
+   "scope": "회사",
+   "source_url": "https://www.acuonsb.co.kr/sv_hki0010130.act",
+   "origin": "v1_manual"
+  },
+  "fb225": {
+   "name": "하나저축은행",
+   "mission": "",
+   "vision": "혁신으로 연결된 생활 속의 행복한 금융(2030)",
+   "values": [
+    {
+     "name": "Our value(손님)",
+     "desc": "손님 중심 실현으로 하나만의 가치 실현"
+    },
+    {
+     "name": "New value(사회)",
+     "desc": "지속가능경영으로 새로운 가치 제공"
+    },
+    {
+     "name": "Extra value(혁신)",
+     "desc": "적극적 변화 대응으로 더 나은 가치 창출"
+    }
+   ],
+   "talent": [],
+   "scope": "회사",
+   "source_url": "https://www.hanasavings.com/ABO/ABO0101",
+   "origin": "v1_manual"
+  },
+  "fb053": {
+   "name": "키움저축은행",
+   "mission": "고객과 함께하며 행복한 사회를 만들어간다",
+   "vision": "저축은행의 미래를 선도하는 Strong&Clean키움",
+   "values": [
+    {
+     "name": "지식과 경험(Know-how)",
+     "desc": "전문 지식과 경험을 쌓아 높은 성과 창출"
+    },
+    {
+     "name": "혁신(Innovation)",
+     "desc": "현실에 안주하지 않고 변화와 혁신을 주도"
+    },
+    {
+     "name": "고객지향(With-Customer)",
+     "desc": "고객 만족을 최우선으로 신뢰 확보"
+    },
+    {
+     "name": "열린마음(Openmind)",
+     "desc": "유연하고 개방적인 사고로 다양한 가치 수용"
+    },
+    {
+     "name": "주인의식(Ownership)",
+     "desc": "투철한 사명감과 책임감을 갖고 행동"
+    }
+   ],
+   "talent": [
+    {
+     "name": "창조적인 사고를 갖춘 인재",
+     "desc": "창조적 사고"
+    },
+    {
+     "name": "끊임없이 도전하는 인재",
+     "desc": "최고를 위해 도전"
+    },
+    {
+     "name": "열정을 갖춘 인재",
+     "desc": "끊임없이 발전하려는 열정"
+    }
+   ],
+   "scope": "회사",
+   "source_url": "https://www.kiwoombank.com/!/introduction09p.do",
+   "origin": "v1_manual"
+  },
+  "fb219": {
+   "name": "BNK저축은행",
+   "mission": "금융을 편리하게, 미래를 풍요롭게 (BNK금융그룹 미션)",
+   "vision": "고객·임직원·사회구성원의 가슴을 뛰게 하는 금융그룹",
+   "values": [
+    {
+     "name": "바른",
+     "desc": "기본과 원칙을 준수한다"
+    },
+    {
+     "name": "새로운",
+     "desc": "이전에 없던 놀라운 결과를 만든다"
+    },
+    {
+     "name": "함께하는",
+     "desc": "직원·그룹·고객·지역이 함께 상생한다"
+    }
+   ],
+   "talent": [],
+   "scope": "그룹",
+   "source_url": "https://mw.bnksb.com/html/co/comp020000.jsp?menuNum=501",
+   "origin": "v1_manual"
+  },
+  "fb019": {
+   "name": "푸른저축은행",
+   "mission": "",
+   "vision": "금융의 새 패러다임을 창조하는 초우량 저축은행",
+   "values": [
+    {
+     "name": "인화",
+     "desc": "고객을 최고의 자산으로 여기는 은행의 주춧돌"
+    },
+    {
+     "name": "성실",
+     "desc": "신뢰할 수 있는 투명한 경영, 변함없는 서비스"
+    },
+    {
+     "name": "창의",
+     "desc": "새로운 것에 끊임없이 도전하는 발전의 원동력"
+    },
+    {
+     "name": "도전(Pioneer)",
+     "desc": "개척자 정신으로 새 가치 창출에 끊임없이 도전"
+    },
+    {
+     "name": "근성(Passion)",
+     "desc": "맡은 일에 최선을 다하는 열정"
+    },
+    {
+     "name": "자신감(Pride)",
+     "desc": "최고와 최선을 지향하며 신뢰를 공유하는 자존심"
+    }
+   ],
+   "talent": [
+    {
+     "name": "도전(Pioneer)",
+     "desc": "새로운 영역에 도전하고 새 가치를 만드는 인재"
+    },
+    {
+     "name": "근성(Passion)",
+     "desc": "열정으로 개인과 은행의 경쟁력을 키우는 인재"
+    },
+    {
+     "name": "자신감(Pride)",
+     "desc": "신뢰를 공유하며 더 나은 미래를 만드는 인재"
+    }
+   ],
+   "scope": "회사",
+   "source_url": "https://www.pureunbank.co.kr/prsb/prwww.html?w2xPath=/w2/itb/main.xml&menu=7&menuNo=705",
+   "origin": "v1_manual"
+  },
+  "fb124": {
+   "name": "스마트저축은행",
+   "mission": "",
+   "vision": "금융산업을 선도하는 글로벌 스마트 저축은행",
+   "values": [
+    {
+     "name": "신뢰하는 마음",
+     "desc": "도덕성 바탕으로 신뢰받고 책임을 다하는 인재"
+    },
+    {
+     "name": "창조하는 사고",
+     "desc": "최고 전문가를 향해 학습하고 새 분야를 개척"
+    },
+    {
+     "name": "도전하는 행동",
+     "desc": "실패를 두려워 않고 변화를 추구"
+    }
+   ],
+   "talent": [],
+   "scope": "회사",
+   "source_url": "https://www.smartbank.co.kr/566_BnkList_012.act",
+   "origin": "v1_manual"
+  },
+  "fb166": {
+   "name": "금화저축은행",
+   "mission": "고객과 함께 행복한 미래를 열어가는 금융 동반자",
+   "vision": "The Hidden Champion",
+   "values": [
+    {
+     "name": "정도경영",
+     "desc": ""
+    },
+    {
+     "name": "고객지향",
+     "desc": ""
+    },
+    {
+     "name": "전문성",
+     "desc": ""
+    },
+    {
+     "name": "혁신성",
+     "desc": ""
+    }
+   ],
+   "talent": [],
+   "scope": "회사",
+   "source_url": "https://www.kuemhwabank.co.kr/153_BnkList_012.act",
+   "origin": "v1_manual"
+  },
+  "fb049": {
+   "name": "모아저축은행",
+   "mission": "창조적 열정으로 시장 선도, 안정적 수익 창출",
+   "vision": "초우량 금융회사로 도약",
+   "values": [
+    {
+     "name": "고객우선(Customer First)",
+     "desc": "가치 있는 서비스로 고객 창출·사회 공헌 최우선"
+    },
+    {
+     "name": "도전과 실행(Challenge & Execution)",
+     "desc": "목표 정하면 끝까지 달성"
+    },
+    {
+     "name": "창조적 열정(Grit)",
+     "desc": "열정이 발전·고객 창출·사회공헌의 열쇠"
+    },
+    {
+     "name": "기본과 원칙(Basic & Principles)",
+     "desc": "기본과 원칙 준수가 성공의 길"
+    },
+    {
+     "name": "자부심과 정직",
+     "desc": "금융인 자부심과 품위, 정직·선량한 행동"
+    }
+   ],
+   "talent": [],
+   "scope": "회사",
+   "source_url": "https://www.moasb.co.kr/162_BnkList_012.act",
+   "origin": "v1_manual"
+  },
+  "fb134": {
+   "name": "고려저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [
+    {
+     "name": "도전(Challenge)",
+     "desc": "새로운 변화에 도전"
+    },
+    {
+     "name": "협력과 시너지(Cooperation and Synergy)",
+     "desc": "상호협력으로 최고 성과 도출"
+    },
+    {
+     "name": "창조(Creativity)",
+     "desc": "차별화된 상품·서비스 제공"
+    },
+    {
+     "name": "고객만족경영(Customer Satisfaction)",
+     "desc": "항상 고객 우선"
+    },
+    {
+     "name": "소통(Communication)",
+     "desc": "막힘없는 대화의 장 마련"
+    }
+   ],
+   "talent": [],
+   "scope": "회사",
+   "source_url": "https://www.goryosb.co.kr/intro/intro_philosophy",
+   "origin": "v1_manual"
+  },
+  "fb027": {
+   "name": "다올저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [
+    {
+     "name": "가치창출",
+     "desc": "적극적인 수익 창출로 기업가치 제고"
+    },
+    {
+     "name": "원칙준수",
+     "desc": "금융인의 기본 자세로서 원칙과 선관주의 의무에 충실"
+    }
+   ],
+   "talent": [],
+   "ceo_message": "고객의 목소리에 귀 기울이며 최상의 서비스를 제공하고, 원칙을 준수하며 사회적 책임에 충실한 저축은행으로 성장하겠습니다.",
+   "scope": "회사",
+   "source_url": "https://www.daolsb.com/bankInfo/bankGdcc/greeting.do",
+   "source_urls": [
+    "https://www.daolsb.com/bankInfo/bankGdcc/greeting.do",
+    "https://www.daolsb.com/bankInfo/bankGdcc/companyInfo.do"
+   ],
+   "fetched_at": "2026-11-01T15:20:39+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 3,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb036": {
+   "name": "우리저축은행",
+   "mission": "",
+   "vision": "경쟁력있는 21세기형 초우량 서민금융기관으로 도약",
+   "values": [],
+   "talent": [],
+   "ceo_message": "급변하는 금융시장에서 한걸음 더 도약하여, 고객께서 항상 신뢰하는 서민금융기관으로 발돋움하겠습니다.",
+   "scope": "회사",
+   "source_url": "https://www.wooleebank.co.kr/120_BnkList_012.act",
+   "source_urls": [
+    "https://www.wooleebank.co.kr/120_BnkList_012.act",
+    "https://www.wooleebank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:14+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 2,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb041": {
+   "name": "대백저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "고객님을 가장 소중히 모시는 저축은행으로서 고객님과 더불어 번영해 나갈 수 있는 금융기관으로 성장하고자 노력하겠습니다",
+   "scope": "회사",
+   "source_url": "https://www.debecbank.co.kr/BnkList_012.act",
+   "source_urls": [
+    "https://www.debecbank.co.kr/BnkList_012.act",
+    "https://www.debecbank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:20:41+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 7,
+    "dropped": [
+     "vision: 17곳 공통 홈페이지 기본 문구",
+     "values: 13곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb054": {
+   "name": "삼정저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "正直, 正確, 正道의 경영이념으로 서민과 중소기업의 든든한 후원자로서 고객의 소중한 재산을 보호하고 증진",
+   "scope": "회사",
+   "source_url": "https://www.samjungsavingsbank.co.kr/BnkList_012.act",
+   "source_urls": [
+    "https://www.samjungsavingsbank.co.kr/BnkList_012.act",
+    "https://www.samjungsavingsbank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:20:55+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 7,
+    "dropped": [
+     "vision: 17곳 공통 홈페이지 기본 문구",
+     "values: 13곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb058": {
+   "name": "페퍼저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [
+    {
+     "name": "미래를 스스로 만들어 갈 인재",
+     "desc": "페퍼저축은행의 미래를 스스로 만들어 갈 인재"
+    }
+   ],
+   "ceo_message": "자산 건전성을 바탕으로 고객의 신뢰를 지키며, 일상에 도움이 되는 금융서비스를 제공하는 저축은행으로 자리해 나가겠습니다.",
+   "scope": "회사",
+   "source_url": "https://www.pepperbank.kr/aboutus/overview/greeting.pepper",
+   "source_urls": [
+    "https://www.pepperbank.kr/aboutus/overview/greeting.pepper",
+    "https://www.pepperbank.kr/aboutus/recruitment/staff/list.pepper"
+   ],
+   "fetched_at": "2026-11-01T15:21:30+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 2,
+    "dropped": [
+     "talent 고객앞에서 정직: 설명이 원문 주변과 다름",
+     "talent 도전앞에서 당당: 설명이 원문 주변과 다름"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb059": {
+   "name": "안양저축은행",
+   "mission": "",
+   "vision": "내일의 행복을 약속하는 안양저축은행",
+   "values": [
+    {
+     "name": "내실주의 경영",
+     "desc": "자산 건전성 확보를 최우선 목표로 함"
+    },
+    {
+     "name": "경쟁우위 체제확림",
+     "desc": "고객과의 밀착화를 위한 서비스의 극대화"
+    },
+    {
+     "name": "기업 문화 강화",
+     "desc": "대외적인 신뢰도를 축적하고 국제적인 금융기관으로서 입지 확립"
+    }
+   ],
+   "talent": [],
+   "ceo_message": "중소 상공인과 지역 주민들의 가까운 이웃과도 같은 지역금융기관이 되고자 노력",
+   "scope": "회사",
+   "source_url": "https://www.anyangbank.co.kr/BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.anyangbank.co.kr/BnkEmpmList_002.act",
+    "https://www.anyangbank.co.kr/320_BnkList_012.act",
+    "https://www.anyangbank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:05+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 9,
+    "dropped": [
+     "talent: 16곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb081": {
+   "name": "오투저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "우수인력 양성, 철저한 리스크관리, 차별화된 서비스로 신뢰를 쌓고 고객님의 귀중한 재산을 안정적으로 지켜내며 지속적인 성장 도모",
+   "scope": "회사",
+   "source_url": "https://www.o2banking.com/461_BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.o2banking.com/461_BnkEmpmList_002.act",
+    "https://www.o2banking.com/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:14+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 5,
+    "dropped": [
+     "talent: 16곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb084": {
+   "name": "아산저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "투명하고 건전한 경영윤리를 계승하여 고객과 함께하는 은행, 사회적으로 사랑받는 은행으로 계속 성장",
+   "scope": "회사",
+   "source_url": "https://www.asanbank.co.kr/BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.asanbank.co.kr/BnkEmpmList_002.act",
+    "https://www.asanbank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:03+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 5,
+    "dropped": [
+     "values 성근(誠勤): 설명이 원문 주변과 다름",
+     "values 정직(正直): 설명이 원문 주변과 다름",
+     "values 궁행(躬行): 설명이 원문 주변과 다름",
+     "values 실천(實踐): 설명이 원문 주변과 다름",
+     "talent: 16곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb101": {
+   "name": "라온저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "차별화된 영업전략, 도덕성에 바탕을 둔 투명정도 경영, 안정적 자금운영으로 전국 제일의 우량저축은행 달성",
+   "scope": "회사",
+   "source_url": "https://www.raonsb.co.kr/BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.raonsb.co.kr/BnkEmpmList_002.act",
+    "https://www.raonsb.co.kr/BnkList_012.act",
+    "https://www.raonsb.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:20:50+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 6,
+    "dropped": [
+     "values 고객중심: 이름이 원문 주변에 없음",
+     "values 전문성: 이름이 원문 주변에 없음",
+     "values 혁신주도: 이름이 원문 주변에 없음",
+     "values 신뢰정직: 이름이 원문 주변에 없음",
+     "values 동반성장: 이름이 원문 주변에 없음",
+     "vision: 17곳 공통 홈페이지 기본 문구",
+     "talent: 16곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb103": {
+   "name": "드림저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "고객 여러분의 사랑을 받는 믿음직한 은행, 내실있는 강소은행으로 성장하고 꿈과 희망을 드릴 수 있는 서민 금융회사가 되겠다",
+   "scope": "회사",
+   "source_url": "https://www.dreamsb.com/BnkList_010.act",
+   "source_urls": [
+    "https://www.dreamsb.com/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:20:49+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 1,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb107": {
+   "name": "참저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "지역과 중소기업, 소상공인을 위한 책임 있는 사회 구성원으로서, 금융의 공공성과 고객의 신뢰를 바탕으로 진정한 가치를 만들어가겠습니다.",
+   "scope": "회사",
+   "source_url": "https://www.charmbank.co.kr/bnk/listBnk101",
+   "source_urls": [
+    "https://www.charmbank.co.kr/bnk/listBnk101"
+   ],
+   "fetched_at": "2026-11-01T15:21:27+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 1,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb114": {
+   "name": "대명저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "더욱더 믿음직하고 건실한 지역금융기관으로 지역민들과 같이 성장하고 번영해 나가는 금융기관이 될 것을 약속",
+   "scope": "회사",
+   "source_url": "https://www.daemyungbank.co.kr/BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.daemyungbank.co.kr/BnkEmpmList_002.act",
+    "https://www.daemyungbank.co.kr/BnkList_012.act",
+    "https://www.daemyungbank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:20:38+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 11,
+    "dropped": [
+     "vision: 17곳 공통 홈페이지 기본 문구",
+     "values: 13곳 공통 홈페이지 기본 문구",
+     "talent: 16곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb115": {
+   "name": "청주저축은행",
+   "mission": "고객에게 만족을 주는 은행, 인재를 아끼고 키우는 은행, 지역사회 발전에 이바지하는 은행",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "일관된 정도 경영, 투명 경영으로 신뢰받는 서민금융의 역할을 충실히 수행하는 지역밀착형 저축은행",
+   "scope": "회사",
+   "source_url": "https://www.cheongjubank.com/BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.cheongjubank.com/BnkEmpmList_002.act",
+    "https://www.cheongjubank.com/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:26+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 6,
+    "dropped": [
+     "talent: 16곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb117": {
+   "name": "우리금융저축은행",
+   "mission": "",
+   "vision": "오늘의 혁신으로 내일의 가치를 만드는 우리금융저축은행",
+   "values": [],
+   "talent": [],
+   "ceo_message": "서민과 중·소상공인을 최상의 금융 서비스를 제공하는 최고의 금융 파트너가 되기 위해 노력",
+   "scope": "회사",
+   "source_url": "https://woorisavingsbank.com/Introduction/guidance/vision.do",
+   "source_urls": [
+    "https://woorisavingsbank.com/Introduction/guidance/vision.do",
+    "https://woorisavingsbank.com/introduction/guidance/greeting.do"
+   ],
+   "fetched_at": "2026-11-01T15:21:15+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 2,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb119": {
+   "name": "CK저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "고객 제일주의, 인간성 존중의 경영으로 고객 만족을 최우선 경영목표로 투명하고 합리적인 경영을 실천",
+   "scope": "회사",
+   "source_url": "https://www.cksavingsbank.co.kr/BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.cksavingsbank.co.kr/BnkEmpmList_002.act",
+    "https://www.cksavingsbank.co.kr/BnkList_012.act",
+    "https://www.cksavingsbank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:20:30+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 11,
+    "dropped": [
+     "vision: 17곳 공통 홈페이지 기본 문구",
+     "values: 13곳 공통 홈페이지 기본 문구",
+     "talent: 16곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb120": {
+   "name": "대한저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "건전경영을 기반으로 계속 변화하고 도전하는 기업문화를 만들어 강하고, 알찬 저축은행으로 거듭날 것을 약속",
+   "scope": "회사",
+   "source_url": "https://www.daehanbank.co.kr/BnkList_010.act",
+   "source_urls": [
+    "https://www.daehanbank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:20:43+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 1,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb121": {
+   "name": "동양저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "경영이념인 ‘신용과 정직’을 바탕으로 고객의 신뢰를 지켜 나가는 바른 경영을 실천하고 지역민과 함께 나눔 경영",
+   "scope": "회사",
+   "source_url": "https://www.dysbank.com/BnkList_012.act",
+   "source_urls": [
+    "https://www.dysbank.com/BnkList_012.act",
+    "https://www.dysbank.com/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:20:44+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 2,
+    "dropped": [
+     "values 고객중심: 이름이 원문 주변에 없음",
+     "values 전문성: 이름이 원문 주변에 없음",
+     "values 혁신주도: 이름이 원문 주변에 없음",
+     "values 신뢰정직: 이름이 원문 주변에 없음",
+     "values 동반성장: 이름이 원문 주변에 없음",
+     "vision: 17곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb122": {
+   "name": "라인저축은행",
+   "mission": "전 임직원이 혼연일체가 되어 진취적이고 창의적인 투명경영을 통해 지역경제를 선도하며, 우리지역에서 경쟁력있는 초우량 서민금융기관으로 확고한 자리매김하여 대고객 만족을 통한 지역사회 발전에 공헌한다.",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "고객과 함께 동반 성장하며, 정직과 신뢰를 바탕으로 윤리경영을 실천하는 최고의 저축은행으로 발전하겠다",
+   "scope": "회사",
+   "source_url": "https://www.linesb.co.kr/557_BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.linesb.co.kr/557_BnkEmpmList_002.act",
+    "https://www.linesb.co.kr/557_BnkList_012.act",
+    "https://www.linesb.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:20:50+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 6,
+    "dropped": [
+     "talent: 16곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb123": {
+   "name": "센트럴저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "고객을 위해 최선을 다하는 센트럴저축은행이 되겠습니다. 친철봉사, 정직성실, 인화단결을 사훈으로 고객의 재산증식에 노력",
+   "scope": "회사",
+   "source_url": "https://www.centralbank.co.kr/BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.centralbank.co.kr/BnkEmpmList_002.act",
+    "https://www.centralbank.co.kr/BnkList_012.act",
+    "https://www.centralbank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:02+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 11,
+    "dropped": [
+     "vision: 17곳 공통 홈페이지 기본 문구",
+     "values: 13곳 공통 홈페이지 기본 문구",
+     "talent: 16곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb128": {
+   "name": "오성저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "초우량 저축은행으로서 내실 있는 경영과 양질의 금융 서비스제공에 최대의 노력을 경주할 것입니다.",
+   "scope": "회사",
+   "source_url": "https://www.osungbank.co.kr/616_BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.osungbank.co.kr/616_BnkEmpmList_002.act",
+    "https://www.osungbank.co.kr/BnkList_012.act",
+    "https://www.osungbank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:14+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 6,
+    "dropped": [
+     "values 고객중심: 이름이 원문 주변에 없음",
+     "values 전문성: 이름이 원문 주변에 없음",
+     "values 혁신주도: 이름이 원문 주변에 없음",
+     "values 신뢰정직: 이름이 원문 주변에 없음",
+     "values 동반성장: 이름이 원문 주변에 없음",
+     "vision: 17곳 공통 홈페이지 기본 문구",
+     "talent: 16곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb130": {
+   "name": "엠에스저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "전국적인 우량 저축은행으로 우뚝서는 비전을 실현하고, 신뢰받는 저축은행으로 거듭날 것을 약속",
+   "scope": "회사",
+   "source_url": "https://www.mssb.co.kr/BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.mssb.co.kr/BnkEmpmList_002.act",
+    "https://www.mssb.co.kr/BnkList_012.act",
+    "https://www.mssb.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:06+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 11,
+    "dropped": [
+     "vision: 17곳 공통 홈페이지 기본 문구",
+     "values: 13곳 공통 홈페이지 기본 문구",
+     "talent: 16곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb135": {
+   "name": "국제저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "고객 여러분의 행복을 지켜드리는 든든한 동반자로 항상 신뢰받는 은행이 되도록 최선의 노력을 다할 것을 약속",
+   "scope": "회사",
+   "source_url": "https://kukjebank.co.kr/CompanyOverview_11",
+   "source_urls": [
+    "https://kukjebank.co.kr/CompanyOverview_11"
+   ],
+   "fetched_at": "2026-11-01T15:20:35+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 1,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb140": {
+   "name": "DH저축은행",
+   "mission": "세상을 바꾸는 금융",
+   "vision": "",
+   "values": [],
+   "talent": [
+    {
+     "name": "열정과 몰입으로 미래에 도전하는 인재",
+     "desc": "일에 대한 열정과 조직 일체감·자부심으로 미래에 도전"
+    }
+   ],
+   "ceo_message": "윤리경영·투명경영·준법경영을 바탕으로 지역 금융기관으로서의 사회적 역할과 책임을 다하겠다",
+   "scope": "회사",
+   "source_url": "https://www.dhsavingsbank.co.kr/BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.dhsavingsbank.co.kr/BnkEmpmList_002.act",
+    "https://www.dhsavingsbank.co.kr/115_BnkList_012.act",
+    "https://www.dhsavingsbank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:20:30+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 9,
+    "dropped": [
+     "vision: 17곳 공통 홈페이지 기본 문구",
+     "values: 13곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb142": {
+   "name": "더케이저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "고객 재산을 안전하게 관리·증식하고, 고객 여러분과 함께 안정적으로 성장해 나가는 The-K저축은행이 될 것을 약속",
+   "scope": "회사",
+   "source_url": "https://www.thekbank.co.kr/company/ceo.do",
+   "source_urls": [
+    "https://www.thekbank.co.kr/company/ceo.do"
+   ],
+   "fetched_at": "2026-11-01T15:20:44+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 1,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb143": {
+   "name": "민국저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "1원의 가치를 소중히 여기는 수신제도와 신속하고 친절한 대출제도로 고객이 만족할 수 있도록 최선을 다하는 금융기관",
+   "scope": "회사",
+   "source_url": "https://www.mkb.co.kr/BnkList_012.act",
+   "source_urls": [
+    "https://www.mkb.co.kr/BnkList_012.act",
+    "https://www.mkb.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:20:51+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 7,
+    "dropped": [
+     "vision: 17곳 공통 홈페이지 기본 문구",
+     "values: 13곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb144": {
+   "name": "HB저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "고객님의 마음 안으로 향하는 친밀한 저축은행이 되겠습니다. 최고의 건전성과 안전성을 기반으로 고객과 함께하는 저축은행",
+   "scope": "회사",
+   "source_url": "https://www.hbsb.co.kr/ceo-message",
+   "source_urls": [
+    "https://www.hbsb.co.kr/ceo-message"
+   ],
+   "fetched_at": "2026-11-01T15:20:29+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 1,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb145": {
+   "name": "키움YES저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "자영업자, 소상공인을 위한 상생금융을 지원하며, 지역경제발전을 위해 힘쓰고 고객에게 먼저 다가가는 저축은행이 되겠다",
+   "scope": "회사",
+   "source_url": "https://www.kiwoomyesbank.com/BnkList_010.act",
+   "source_urls": [
+    "https://www.kiwoomyesbank.com/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:28+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 1,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb149": {
+   "name": "스카이저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "건전경영의 반석위에서 끊임없이 변화하고 도전하는 기업문화를 만들어 초 일류은행으로 거듭 날 것을 약속",
+   "scope": "회사",
+   "source_url": "https://www.skysb.co.kr/BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.skysb.co.kr/BnkEmpmList_002.act",
+    "https://www.skysb.co.kr/BnkList_012.act",
+    "https://www.skysb.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:02+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 6,
+    "dropped": [
+     "values 고객중심: 이름이 원문 주변에 없음",
+     "values 전문성: 이름이 원문 주변에 없음",
+     "values 혁신주도: 이름이 원문 주변에 없음",
+     "values 신뢰정직: 이름이 원문 주변에 없음",
+     "values 동반성장: 이름이 원문 주변에 없음",
+     "vision: 17곳 공통 홈페이지 기본 문구",
+     "talent: 16곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb150": {
+   "name": "조은저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "안정적인 성장을 바탕으로 믿음과 신뢰를 드리는 금융 기관이 되겠습니다.",
+   "scope": "회사",
+   "source_url": "https://www.choeunbank.com/BnkList_010.act",
+   "source_urls": [
+    "https://www.choeunbank.com/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:22+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 1,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb151": {
+   "name": "바로저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "높은 수익과 안전성을 가진 초우량 저축은행, 저축은행업계 최고의 능력과 자질을 가진 저축은행으로 거듭나겠습니다.",
+   "scope": "회사",
+   "source_url": "https://www.barosavings.com/BnkList_010.act",
+   "source_urls": [
+    "https://www.barosavings.com/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:20:52+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 1,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb156": {
+   "name": "OSB저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [
+    {
+     "name": "자부심 Pride",
+     "desc": "자기계발로 가치를 높이고 회사와 일에 자부심을 가지는 사람"
+    },
+    {
+     "name": "신뢰 Trust",
+     "desc": "건전한 윤리의식과 좋은 성품, 뛰어난 역량으로 신뢰감을 주는 사람"
+    },
+    {
+     "name": "존경 Respect",
+     "desc": "유연한 사고로 동료와 고객을 존경하며 상호 협력하는 사람"
+    }
+   ],
+   "ceo_message": "",
+   "scope": "회사",
+   "source_url": "https://www.osb.co.kr/ib20/mnu/HOM00033",
+   "source_urls": [
+    "https://www.osb.co.kr/ib20/mnu/HOM00033"
+   ],
+   "fetched_at": "2026-11-01T15:20:32+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 3,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb158": {
+   "name": "유안타저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "건전경영과 지속적인 성장추구라는 경영목표를 견지하고 고객님의 재산이 안전하게 증식될 수 있도록 충실한 금융기관으로서의 역할을 다 하겠습니다.",
+   "scope": "회사",
+   "source_url": "https://www.yuantasavings.co.kr/BnkList_010.act",
+   "source_urls": [
+    "https://www.yuantasavings.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:17+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 1,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb164": {
+   "name": "진주저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "올바르고 정직한 금융문화를 지키며, 신뢰와 감동을 드릴 수 있는 우량진주저축은행으로 거듭나도록 노력하겠습니다.",
+   "scope": "회사",
+   "source_url": "https://www.jinjubank.net/BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.jinjubank.net/BnkEmpmList_002.act",
+    "https://www.jinjubank.net/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:25+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 5,
+    "dropped": [
+     "talent: 16곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb167": {
+   "name": "남양저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "고객 여러분의 이익을 위해 최선을 다하여 모든 고객으로 부터 사랑받는 저축은행으로 발전해 나갈 것을 다짐합니다.",
+   "scope": "회사",
+   "source_url": "https://www.nybank.co.kr/BnkList_012.act",
+   "source_urls": [
+    "https://www.nybank.co.kr/BnkList_012.act",
+    "https://www.nybank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:20:35+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 7,
+    "dropped": [
+     "vision: 17곳 공통 홈페이지 기본 문구",
+     "values: 13곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb168": {
+   "name": "부림저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "투명하고 건전한 경영으로 안정적으로 성장 발전하고, 나눔의 경영을 실천하며 고객과 같이 성장 발전하는 저축은행",
+   "scope": "회사",
+   "source_url": "https://www.bulimbank.co.kr/BnkList_012.act",
+   "source_urls": [
+    "https://www.bulimbank.co.kr/BnkList_012.act",
+    "https://www.bulimbank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:20:54+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 7,
+    "dropped": [
+     "vision: 17곳 공통 홈페이지 기본 문구",
+     "values: 13곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb169": {
+   "name": "한화저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "고객이 최우선 가치인 한화저축은행은 업계를 선도하는 Leading Bank로 도약하며, 고객의 자산을 안전하게 보호하고 높은 수익을 안겨 드리고자 끊임없이 노력합니다.",
+   "scope": "회사",
+   "source_url": "https://www.hanwhasbank.com/BnkList_010.act",
+   "source_urls": [
+    "https://www.hanwhasbank.com/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:36+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 1,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb171": {
+   "name": "안국저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "투명한 경영과 미래지향적인 고객 서비스로 지역을 대표하는 금융기관으로서 그 역할과 의무를 다하겠습니다.",
+   "scope": "회사",
+   "source_url": "https://www.angukbank.co.kr/BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.angukbank.co.kr/BnkEmpmList_002.act",
+    "https://www.angukbank.co.kr/BnkList_012.act",
+    "https://www.angukbank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:03+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 11,
+    "dropped": [
+     "vision: 17곳 공통 홈페이지 기본 문구",
+     "values: 13곳 공통 홈페이지 기본 문구",
+     "talent: 16곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb173": {
+   "name": "영진저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "'고객의 재산이 곧 우리의 재산'이라는 책임감으로, 내실 있는 경영을 통해 '작지만 알차고 튼튼한 은행', 고객의 든든한 동반자가 될 것을 약속드립니다.",
+   "scope": "회사",
+   "source_url": "https://www.yjbank.co.kr/company/greeting.php",
+   "source_urls": [
+    "https://www.yjbank.co.kr/company/greeting.php"
+   ],
+   "fetched_at": "2026-11-01T15:21:06+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 1,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb174": {
+   "name": "융창저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "빠르고 정확한 금융, 효율적인 금융, 실질적인 금융 지원으로 고객과 지역의 성장을 함께하는 책임 있는 금융기관이 되겠다",
+   "scope": "회사",
+   "source_url": "https://www.ycbank.co.kr/BnkList_012.act",
+   "source_urls": [
+    "https://www.ycbank.co.kr/BnkList_012.act",
+    "https://www.ycbank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:17+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 7,
+    "dropped": [
+     "vision: 17곳 공통 홈페이지 기본 문구",
+     "values: 13곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb175": {
+   "name": "인성저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [
+    {
+     "name": "Execution(실행력)",
+     "desc": "약속 및 주어진 업무를 지속적으로 수행하는 실행력"
+    },
+    {
+     "name": "Education(자기계발)",
+     "desc": "교양과 지식을 쌓고 인적 Network를 구축"
+    },
+    {
+     "name": "Ethic(윤리)",
+     "desc": "옳고 그름을 판단·실천하며 지켜야할 도리를 준수"
+    },
+    {
+     "name": "Edge(결단력)",
+     "desc": "의사 결정에서 '예'와 '아니오'를 분명히 말하는 결단력"
+    },
+    {
+     "name": "Energize(동기부여)",
+     "desc": "목표 달성을 위해 다른 사람들에게 활력을 불어넣는 능력"
+    },
+    {
+     "name": "Energetic(에너지)",
+     "desc": "무슨 일이든 열정을 가지고 정진하는 강력한 에너지"
+    }
+   ],
+   "ceo_message": "지역사회와 함께 발전하는 동반자가 되겠습니다. 고객이 믿고 찾을 수 있는 밝은은행으로 만들어 갈 것을 약속",
+   "scope": "회사",
+   "source_url": "https://www.insungsavingsbank.co.kr/151_BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.insungsavingsbank.co.kr/151_BnkEmpmList_002.act",
+    "https://www.insungsavingsbank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:20+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 7,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb177": {
+   "name": "평택저축은행",
+   "mission": "고객과 더불어 미래의 풍요로운 가치를 창조하는 은행",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "고객님의 자산이 곧 당행의 자산이라는 원칙 아래 '신속, 정확, 철저'로 항상 믿고 거래하실 수 있는 은행이 되겠다",
+   "scope": "회사",
+   "source_url": "https://www.ptbank.co.kr/BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.ptbank.co.kr/BnkEmpmList_002.act",
+    "https://www.ptbank.co.kr/317_BnkList_012.act",
+    "https://www.ptbank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:29+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 6,
+    "dropped": [
+     "talent: 16곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  },
+  "fb183": {
+   "name": "스타저축은행",
+   "mission": "우리가 일해서 우리들의 생활을 향상시키고 보다 좋은 지역사회를 만든다",
+   "vision": "",
+   "values": [],
+   "talent": [
+    {
+     "name": "자신의 부끄러움을 정직하게 표현하는 용기있는 사람",
+     "desc": "부끄러움을 정직하게 표현하는 용기있는 사람"
+    },
+    {
+     "name": "고객의 행복을 위해 궂은일도 마다하지 않는 헌신적인 사람",
+     "desc": "고객의 행복을 위해 궂은일도 마다하지 않는 헌신적인 사람"
+    },
+    {
+     "name": "일상의 평범함 에서 새로운것 을 찾아내는 끈기있는 사람",
+     "desc": "일상의 평범함에서 새로운 것을 찾아내는 끈기있는 사람"
+    }
+   ],
+   "ceo_message": "언제나 고객의 입장에서 생각하고 내실 있는 성장과 안정적인 수익원 창출을 최우선으로 하여 고객과 함께 발전하는 은행",
+   "scope": "회사",
+   "source_url": "https://www.estarbank.co.kr/506_BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.estarbank.co.kr/506_BnkEmpmList_002.act",
+    "https://www.estarbank.co.kr/506_BnkList_012.act",
+    "https://www.estarbank.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:21:03+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 5,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb195": {
+   "name": "예가람저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [
+    {
+     "name": "신의(Faith)",
+     "desc": "함께 일하고 원칙을 준수하며 신뢰를 쌓는 사람"
+    },
+    {
+     "name": "변화(Change)",
+     "desc": "늘 새롭게 변화하고 성장하는 사람"
+    },
+    {
+     "name": "실행(Execution)",
+     "desc": "현장에서 답을 찾고 앞장서 실천하는 사람"
+    }
+   ],
+   "ceo_message": "",
+   "scope": "그룹",
+   "source_url": "http://www.yegaramsb.co.kr/intro/talent01.frm",
+   "source_urls": [
+    "http://www.yegaramsb.co.kr/intro/talent01.frm"
+   ],
+   "fetched_at": "2026-11-01T15:21:14+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 3,
+    "dropped": []
+   },
+   "origin": "v2_crawl"
+  },
+  "fb199": {
+   "name": "삼호저축은행",
+   "mission": "",
+   "vision": "",
+   "values": [],
+   "talent": [],
+   "ceo_message": "소비자의 이익과 기업의 이윤을 상호존중하며, 최종 목표는 고객님의 행복을 찾아 드리는 것",
+   "scope": "회사",
+   "source_url": "https://www.samhosb.co.kr/510_BnkEmpmList_002.act",
+   "source_urls": [
+    "https://www.samhosb.co.kr/510_BnkEmpmList_002.act",
+    "https://www.samhosb.co.kr/BnkList_010.act"
+   ],
+   "fetched_at": "2026-11-01T15:20:55+09:00",
+   "verify": {
+    "method": "quote-in-source",
+    "kept": 5,
+    "dropped": [
+     "talent: 16곳 공통 홈페이지 기본 문구"
+    ]
+   },
+   "origin": "v2_crawl"
+  }
+ }
+}

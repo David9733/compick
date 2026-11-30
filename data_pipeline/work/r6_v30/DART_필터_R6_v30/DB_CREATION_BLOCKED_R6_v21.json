@@ -1,0 +1,18 @@
+{
+  "version": 21,
+  "database_creation_allowed": false,
+  "reason": "R6 current12 and preserved legacy162 unresolved; current source/test integrity must be freshly checked separately",
+  "fixed_company_count": 49,
+  "R6_required_inputs_per_company": 11,
+  "R6_input_cells": 539,
+  "R6_current_unresolved": 12,
+  "preserved_legacy_required_unresolved": 162,
+  "numeric_recovery_in_this_change": 0,
+  "score_release_allowed": false,
+  "score_holds": [
+    "aggregate_and_other_inner_weights_unconfirmed",
+    "historical_industry_reference_unverified"
+  ],
+  "original_raw_unchanged": true,
+  "database_created": false
+}

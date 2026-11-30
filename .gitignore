@@ -1,0 +1,35 @@
+# ---- 비밀값: 절대 올리지 않는다 ----
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# ---- 실행 중 생기는 파일 (회원 DB·캐시) ----
+runtime/
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+frontend/snapshot/
+frontend/pdf/
+frontend/data/snapshot.json
+frontend/data/version.json
+
+# ---- 파이썬·도구 ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vercel/
+node_modules/
+
+# ---- 편집기·OS ----
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ---- 분석: 원문 재배포 금지 (fetch_business_text.py로 다시 받는다) ----
+analysis/outputs/business_text/

@@ -1,0 +1,145 @@
+{
+ "meta": {
+  "purpose": "결제와 정산 회사의 고객과 가맹점 정산금(회사가 받아서 돌려줘야 하는 돈) 금액. 참고값 계산용이며 점수에 쓰지 않는다.",
+  "fiscal_year": 2025,
+  "scope": "별도재무제표(OFS), FY2025 사업보고서 첨부 감사보고서(_00760) 주석. 쿠콘은 감사보고서 첨부가 없어 사업보고서 본문 주석.",
+  "unit": "천원",
+  "rule": "회계정책과 각주가 그 계정을 고객과 가맹점(거래상대방)에게 지급할 돈이라고 설명하거나, 계정명 자체가 고객 정산금임을 밝힌 경우만 confirmed. basis로 근거 종류(policy=회계정책 정의, footnote=각주 정의, account_name=계정명)를 남긴다. 계정명만 일반적이거나 다른 항목과 합산된 계정은 not_confirmed로 두고 값을 넣지 않는다.",
+  "recorded": "2026-10-27",
+  "review": "2026-10-27 독립 검토 반영: 헥토파이낸셜 confirmed→not_confirmed(지급 대상 설명 없음), 나이스정보통신 not_found→not_confirmed(선수금 혼합 계정), 한국정보통신 사유 정정"
+ },
+ "cells": [
+  {
+   "corp_code": "00264547",
+   "name": "KG이니시스",
+   "status": "confirmed",
+   "account": "금융예수금",
+   "amount": 350038465,
+   "current": true,
+   "rcept_no": "20260318000474",
+   "file": "20260318000474_00760.xml",
+   "evidence": "회계정책 2.16: 원천사로부터 대금을 수령한 시점부터 가맹점에게 지급할 의무를 가지고, 해당 채무를 재무상태표상 '금융예수금'으로 표시. DART API BS dart_DepositsReceived 350038464780원과 일치",
+   "basis": "policy"
+  },
+  {
+   "corp_code": "00405278",
+   "name": "KG파이낸셜",
+   "status": "confirmed",
+   "account": "금융예수금",
+   "amount": 78356472,
+   "current": true,
+   "rcept_no": "20260313001362",
+   "file": "20260313001362_00760.xml",
+   "evidence": "회계정책: 가맹점에게 지급할 의무를 가지고 해당 채무를 금융예수금으로 계상. API BS dart_ShortTermWithholdings 78356471830원과 일치",
+   "basis": "policy"
+  },
+  {
+   "corp_code": "01311055",
+   "name": "쿠콘",
+   "status": "confirmed",
+   "account": "고객정산예수금",
+   "amount": 115240654,
+   "current": true,
+   "rcept_no": "20260319001041",
+   "file": "20260319001041.xml",
+   "evidence": "기타금융부채 내 계정명 '고객정산예수금' 당기말 115,240,654천원(유동성위험 각주, 현금및현금성자산과 연계). 지급 대상 설명 문장은 없음. 같은 표의 '정산예수금' 670,150,024원은 제외",
+   "basis": "account_name"
+  },
+  {
+   "corp_code": "00763701",
+   "name": "헥토파이낸셜",
+   "status": "not_confirmed",
+   "account": "서비스예수금 293,722,680",
+   "amount": null,
+   "reason": "각주는 '서비스예수금 중 현금및현금성자산에 포함된 금액 199,314백만원'뿐이고, 누구에게 지급할 돈인지 설명이 없음(계정명만)"
+  },
+  {
+   "corp_code": "01244601",
+   "name": "카카오페이",
+   "status": "confirmed",
+   "account": "예수금",
+   "amount": 600838192,
+   "current": true,
+   "rcept_no": "20260312001366",
+   "file": "20260312001366_00760.xml",
+   "evidence": "금융부채 분류표 예수금(주1) 600,838,192; (주1) 거래상대방이 지급 요청시 지급해야하는 요구불예금 등으로 구성. 비금융 예수금(부가세 등) 19,988,879는 별도. API BS 600838191549원과 일치. 근거가 '등'을 포함해 약한 편",
+   "basis": "footnote"
+  },
+  {
+   "corp_code": "01445024",
+   "name": "한패스",
+   "status": "confirmed",
+   "account": "고객예수금",
+   "amount": 36151208,
+   "current": true,
+   "rcept_no": "20260327001386",
+   "file": "20260327001386_00760.xml",
+   "evidence": "(*1) 해외에 외화송금을 위해 고객이 맡긴 금액, (*2) 해외에서 송금요청을 받아 고객에게 지급하기 위해 수취한 금액. API BS 고객예수금 36151207955원과 일치",
+   "basis": "footnote"
+  },
+  {
+   "corp_code": "00349732",
+   "name": "코나아이",
+   "status": "not_confirmed",
+   "account": "예수부채 32,263,462",
+   "amount": null,
+   "reason": "선불충전금 신탁 설명은 있으나 예수부채가 선불충전금이라는 직접 연결 문장이 없음. 미지급금 173,597,669의 성격도 미기재"
+  },
+  {
+   "corp_code": "00159342",
+   "name": "한국정보통신",
+   "status": "not_confirmed",
+   "account": "예수금과 선수금 내역(PG 73,208,288 등 합계 99,556,761)",
+   "amount": null,
+   "reason": "주석 17 선수금 내역표(PG 73,208,288, 정산대행, 기타 2,712,784, 합계 99,556,761)는 금융부채로 잡힌 선수금 95,233,978과 다른 혼합 계정이라 정산금만 분리할 수 없음"
+  },
+  {
+   "corp_code": "00587457",
+   "name": "갤럭시아머니트리",
+   "status": "not_confirmed",
+   "account": "미지급금 94,764,295",
+   "amount": null,
+   "reason": "미지급금 중 가맹점 정산금 비중 미기재"
+  },
+  {
+   "corp_code": "00357740",
+   "name": "NHN KCP",
+   "status": "not_confirmed",
+   "account": "미지급금 321,016,502",
+   "amount": null,
+   "reason": "미지급금 각주는 부가세 제외 설명뿐, 가맹점 정산금 금액 미기재"
+  },
+  {
+   "corp_code": "00389970",
+   "name": "다날",
+   "status": "not_confirmed",
+   "account": "예수금 40,077,528",
+   "amount": null,
+   "reason": "예수금 성격 설명 없음"
+  },
+  {
+   "corp_code": "00264945",
+   "name": "나이스정보통신",
+   "status": "not_confirmed",
+   "account": "유동 선수금 627,996,069 (전기 52,897,365)",
+   "amount": null,
+   "reason": "주석상 환불부채 등이 포함된 선수금 혼합 계정이라 정산금만 분리할 수 없음"
+  },
+  {
+   "corp_code": "00363769",
+   "name": "NICE인프라",
+   "status": "not_found",
+   "account": null,
+   "amount": null,
+   "reason": "주석에서 정산금 성격의 부채 계정을 찾지 못함"
+  },
+  {
+   "corp_code": "00238199",
+   "name": "로지시스",
+   "status": "not_found",
+   "account": null,
+   "amount": null,
+   "reason": "주석에서 정산금 성격의 부채 계정을 찾지 못함 (예수금 10,865 등 소액만)"
+  }
+ ]
+}

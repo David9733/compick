@@ -1,0 +1,2627 @@
+{
+ "mapping_version": "fsb-bank-mapping-v1",
+ "rule": "정규화 이름 → 로마자 자모 읽기 → 검토 별칭표 순서. 같은 연도 총자산 2% 이내 3개년 중 2개년 이상 + 1:1이면 verified",
+ "counts": {
+  "total_fisis": 79,
+  "total_fsb": 79,
+  "pairs": 79,
+  "verified": 79,
+  "review": 0,
+  "by_method": {
+   "exact_name": 66,
+   "latin_transliteration": 11,
+   "reviewed_alias": 2
+  },
+  "asset_all_3_years_within_2pct": 78
+ },
+ "pairs": [
+  {
+   "fisis_code": "0010345",
+   "fisis_name": "애큐온저축은행",
+   "fsb_corp_code": "fb157",
+   "fsb_name": "애큐온",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 53418.03,
+     "fsb_total_assets_eok": 53418.0,
+     "rel_diff": 1e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 53999.71,
+     "fsb_total_assets_eok": 54000.0,
+     "rel_diff": 5e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 50177.64,
+     "fsb_total_assets_eok": 50178.0,
+     "rel_diff": 7e-06,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010346",
+   "fisis_name": "오에스비저축은행",
+   "fsb_corp_code": "fb156",
+   "fsb_name": "OSB",
+   "match_method": "latin_transliteration",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 27595.61,
+     "fsb_total_assets_eok": 27596.0,
+     "rel_diff": 1.4e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 23034.21,
+     "fsb_total_assets_eok": 23034.0,
+     "rel_diff": 9e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 21245.13,
+     "fsb_total_assets_eok": 21245.0,
+     "rel_diff": 6e-06,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010349",
+   "fisis_name": "디비저축은행",
+   "fsb_corp_code": "fb002",
+   "fsb_name": "DB",
+   "match_method": "latin_transliteration",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 24385.88,
+     "fsb_total_assets_eok": 24386.0,
+     "rel_diff": 5e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 27075.72,
+     "fsb_total_assets_eok": 27076.0,
+     "rel_diff": 1e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 31300.68,
+     "fsb_total_assets_eok": 31301.0,
+     "rel_diff": 1e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010350",
+   "fisis_name": "스카이저축은행",
+   "fsb_corp_code": "fb149",
+   "fsb_name": "스카이",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 5793.49,
+     "fsb_total_assets_eok": 5793.0,
+     "rel_diff": 8.5e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 5426.74,
+     "fsb_total_assets_eok": 5427.0,
+     "rel_diff": 4.8e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 5401.51,
+     "fsb_total_assets_eok": 5402.0,
+     "rel_diff": 9.1e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010354",
+   "fisis_name": "민국저축은행",
+   "fsb_corp_code": "fb143",
+   "fsb_name": "민국",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 4000.18,
+     "fsb_total_assets_eok": 4000.0,
+     "rel_diff": 4.5e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 3678.89,
+     "fsb_total_assets_eok": 3679.0,
+     "rel_diff": 3e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 3578.09,
+     "fsb_total_assets_eok": 3578.0,
+     "rel_diff": 2.5e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010356",
+   "fisis_name": "푸른저축은행",
+   "fsb_corp_code": "fb019",
+   "fsb_name": "푸른",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 14075.16,
+     "fsb_total_assets_eok": 14316.0,
+     "rel_diff": 0.017111,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 13104.49,
+     "fsb_total_assets_eok": 13261.0,
+     "rel_diff": 0.011943,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 15432.4,
+     "fsb_total_assets_eok": 15580.0,
+     "rel_diff": 0.009564,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010358",
+   "fisis_name": "HB저축은행",
+   "fsb_corp_code": "fb144",
+   "fsb_name": "HB",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 10686.71,
+     "fsb_total_assets_eok": 10687.0,
+     "rel_diff": 2.7e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 10116.72,
+     "fsb_total_assets_eok": 10117.0,
+     "rel_diff": 2.8e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 12684.67,
+     "fsb_total_assets_eok": 12685.0,
+     "rel_diff": 2.6e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010359",
+   "fisis_name": "키움예스저축은행",
+   "fsb_corp_code": "fb145",
+   "fsb_name": "키움YES",
+   "match_method": "reviewed_alias",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 20025.25,
+     "fsb_total_assets_eok": 20025.0,
+     "rel_diff": 1.2e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 17886.52,
+     "fsb_total_assets_eok": 17887.0,
+     "rel_diff": 2.7e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 16782.33,
+     "fsb_total_assets_eok": 16782.0,
+     "rel_diff": 2e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010363",
+   "fisis_name": "더케이저축은행",
+   "fsb_corp_code": "fb142",
+   "fsb_name": "더케이",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 7630.15,
+     "fsb_total_assets_eok": 7630.0,
+     "rel_diff": 2e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 7302.62,
+     "fsb_total_assets_eok": 7303.0,
+     "rel_diff": 5.2e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 9801.39,
+     "fsb_total_assets_eok": 9801.0,
+     "rel_diff": 4e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010366",
+   "fisis_name": "조은저축은행",
+   "fsb_corp_code": "fb150",
+   "fsb_name": "조은",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 4646.34,
+     "fsb_total_assets_eok": 4646.0,
+     "rel_diff": 7.3e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 5381.5,
+     "fsb_total_assets_eok": 5382.0,
+     "rel_diff": 9.3e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 6812.46,
+     "fsb_total_assets_eok": 6812.0,
+     "rel_diff": 6.8e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010370",
+   "fisis_name": "에스비아이저축은행",
+   "fsb_corp_code": "fb159",
+   "fsb_name": "SBI",
+   "match_method": "latin_transliteration",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 154948.64,
+     "fsb_total_assets_eok": 154949.0,
+     "rel_diff": 2e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 140289.46,
+     "fsb_total_assets_eok": 140289.0,
+     "rel_diff": 3e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 131315.59,
+     "fsb_total_assets_eok": 131316.0,
+     "rel_diff": 3e-06,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010378",
+   "fisis_name": "바로저축은행",
+   "fsb_corp_code": "fb151",
+   "fsb_name": "바로",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 18165.13,
+     "fsb_total_assets_eok": 18165.0,
+     "rel_diff": 7e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 22081.79,
+     "fsb_total_assets_eok": 22082.0,
+     "rel_diff": 1e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 19498.74,
+     "fsb_total_assets_eok": 19499.0,
+     "rel_diff": 1.3e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010388",
+   "fisis_name": "다올저축은행",
+   "fsb_corp_code": "fb027",
+   "fsb_name": "다올",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 43105.49,
+     "fsb_total_assets_eok": 43105.0,
+     "rel_diff": 1.1e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 43296.43,
+     "fsb_total_assets_eok": 43296.0,
+     "rel_diff": 1e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 44157.91,
+     "fsb_total_assets_eok": 44158.0,
+     "rel_diff": 2e-06,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010389",
+   "fisis_name": "유안타저축은행",
+   "fsb_corp_code": "fb158",
+   "fsb_name": "유안타",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 6771.75,
+     "fsb_total_assets_eok": 6772.0,
+     "rel_diff": 3.7e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 6720.19,
+     "fsb_total_assets_eok": 6720.0,
+     "rel_diff": 2.8e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 7377.42,
+     "fsb_total_assets_eok": 7377.0,
+     "rel_diff": 5.7e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010390",
+   "fisis_name": "고려저축은행",
+   "fsb_corp_code": "fb134",
+   "fsb_name": "고려",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 16343.71,
+     "fsb_total_assets_eok": 16344.0,
+     "rel_diff": 1.8e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 15193.39,
+     "fsb_total_assets_eok": 15193.0,
+     "rel_diff": 2.6e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 20590.73,
+     "fsb_total_assets_eok": 20591.0,
+     "rel_diff": 1.3e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010391",
+   "fisis_name": "국제저축은행",
+   "fsb_corp_code": "fb135",
+   "fsb_name": "국제",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 2023.26,
+     "fsb_total_assets_eok": 2023.0,
+     "rel_diff": 0.000129,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 2042.24,
+     "fsb_total_assets_eok": 2042.0,
+     "rel_diff": 0.000118,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 2146.17,
+     "fsb_total_assets_eok": 2146.0,
+     "rel_diff": 7.9e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010404",
+   "fisis_name": "디에이치저축은행",
+   "fsb_corp_code": "fb140",
+   "fsb_name": "DH",
+   "match_method": "latin_transliteration",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 2833.18,
+     "fsb_total_assets_eok": 2833.0,
+     "rel_diff": 6.4e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 2739.28,
+     "fsb_total_assets_eok": 2739.0,
+     "rel_diff": 0.000102,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 2681.04,
+     "fsb_total_assets_eok": 2681.0,
+     "rel_diff": 1.5e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010416",
+   "fisis_name": "흥국저축은행",
+   "fsb_corp_code": "fb141",
+   "fsb_name": "흥국",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 5055.23,
+     "fsb_total_assets_eok": 5055.0,
+     "rel_diff": 4.5e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 5511.23,
+     "fsb_total_assets_eok": 5511.0,
+     "rel_diff": 4.2e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 5496.76,
+     "fsb_total_assets_eok": 5497.0,
+     "rel_diff": 4.4e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010418",
+   "fisis_name": "우리저축은행",
+   "fsb_corp_code": "fb036",
+   "fsb_name": "우리",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 3153.86,
+     "fsb_total_assets_eok": 3154.0,
+     "rel_diff": 4.4e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 3447.52,
+     "fsb_total_assets_eok": 3448.0,
+     "rel_diff": 0.000139,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 3270.06,
+     "fsb_total_assets_eok": 3270.0,
+     "rel_diff": 1.8e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010419",
+   "fisis_name": "인성저축은행",
+   "fsb_corp_code": "fb175",
+   "fsb_name": "인성",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 2,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 5979.97,
+     "fsb_total_assets_eok": 5980.0,
+     "rel_diff": 5e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 5139.84,
+     "fsb_total_assets_eok": 6022.0,
+     "rel_diff": 0.171632,
+     "within_tolerance": false
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 5409.89,
+     "fsb_total_assets_eok": 5410.0,
+     "rel_diff": 2e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010421",
+   "fisis_name": "금화저축은행",
+   "fsb_corp_code": "fb166",
+   "fsb_name": "금화",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 6457.14,
+     "fsb_total_assets_eok": 6457.0,
+     "rel_diff": 2.2e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 6523.44,
+     "fsb_total_assets_eok": 6523.0,
+     "rel_diff": 6.7e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 6631.6,
+     "fsb_total_assets_eok": 6632.0,
+     "rel_diff": 6e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010426",
+   "fisis_name": "인천저축은행",
+   "fsb_corp_code": "fb176",
+   "fsb_name": "인천",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 5053.63,
+     "fsb_total_assets_eok": 5054.0,
+     "rel_diff": 7.3e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 5409.95,
+     "fsb_total_assets_eok": 5410.0,
+     "rel_diff": 9e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 5320.01,
+     "fsb_total_assets_eok": 5320.0,
+     "rel_diff": 2e-06,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010430",
+   "fisis_name": "모아저축은행",
+   "fsb_corp_code": "fb049",
+   "fsb_name": "모아",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 25790.5,
+     "fsb_total_assets_eok": 25791.0,
+     "rel_diff": 1.9e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 20297.7,
+     "fsb_total_assets_eok": 20298.0,
+     "rel_diff": 1.5e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 20910.84,
+     "fsb_total_assets_eok": 20911.0,
+     "rel_diff": 8e-06,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010437",
+   "fisis_name": "대백저축은행",
+   "fsb_corp_code": "fb041",
+   "fsb_name": "대백",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 2394.06,
+     "fsb_total_assets_eok": 2394.0,
+     "rel_diff": 2.5e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 2599.16,
+     "fsb_total_assets_eok": 2599.0,
+     "rel_diff": 6.2e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 2718.16,
+     "fsb_total_assets_eok": 2718.0,
+     "rel_diff": 5.9e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010438",
+   "fisis_name": "유니온상호저축은행",
+   "fsb_corp_code": "fb129",
+   "fsb_name": "유니온",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 3049.62,
+     "fsb_total_assets_eok": 3049.0,
+     "rel_diff": 0.000203,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 3381.32,
+     "fsb_total_assets_eok": 3381.0,
+     "rel_diff": 9.5e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 3487.15,
+     "fsb_total_assets_eok": 3487.0,
+     "rel_diff": 4.3e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010439",
+   "fisis_name": "엠에스상호저축은행",
+   "fsb_corp_code": "fb130",
+   "fsb_name": "엠에스",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 4561.07,
+     "fsb_total_assets_eok": 4561.0,
+     "rel_diff": 1.5e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 4245.16,
+     "fsb_total_assets_eok": 4245.0,
+     "rel_diff": 3.8e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 4121.86,
+     "fsb_total_assets_eok": 4122.0,
+     "rel_diff": 3.4e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010448",
+   "fisis_name": "안국저축은행",
+   "fsb_corp_code": "fb171",
+   "fsb_name": "안국",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 4164.76,
+     "fsb_total_assets_eok": 4165.0,
+     "rel_diff": 5.8e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 3276.15,
+     "fsb_total_assets_eok": 3276.0,
+     "rel_diff": 4.6e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 2558.25,
+     "fsb_total_assets_eok": 2558.0,
+     "rel_diff": 9.8e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010449",
+   "fisis_name": "남양저축은행",
+   "fsb_corp_code": "fb167",
+   "fsb_name": "남양",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 6178.83,
+     "fsb_total_assets_eok": 6179.0,
+     "rel_diff": 2.8e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 6032.32,
+     "fsb_total_assets_eok": 6032.0,
+     "rel_diff": 5.3e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 5563.32,
+     "fsb_total_assets_eok": 5563.0,
+     "rel_diff": 5.8e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010453",
+   "fisis_name": "부림저축은행",
+   "fsb_corp_code": "fb168",
+   "fsb_name": "부림",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 3771.52,
+     "fsb_total_assets_eok": 3771.0,
+     "rel_diff": 0.000138,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 3683.4,
+     "fsb_total_assets_eok": 3683.0,
+     "rel_diff": 0.000109,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 4252.39,
+     "fsb_total_assets_eok": 4252.0,
+     "rel_diff": 9.2e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010456",
+   "fisis_name": "키움저축은행",
+   "fsb_corp_code": "fb053",
+   "fsb_name": "키움",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 23094.44,
+     "fsb_total_assets_eok": 23094.0,
+     "rel_diff": 1.9e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 19583.0,
+     "fsb_total_assets_eok": 19583.0,
+     "rel_diff": 0.0,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 19027.77,
+     "fsb_total_assets_eok": 19028.0,
+     "rel_diff": 1.2e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010457",
+   "fisis_name": "삼정저축은행",
+   "fsb_corp_code": "fb054",
+   "fsb_name": "삼정",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 4298.18,
+     "fsb_total_assets_eok": 4298.0,
+     "rel_diff": 4.2e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 4575.43,
+     "fsb_total_assets_eok": 4575.0,
+     "rel_diff": 9.4e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 4627.0,
+     "fsb_total_assets_eok": 4627.0,
+     "rel_diff": 0.0,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010460",
+   "fisis_name": "평택저축은행",
+   "fsb_corp_code": "fb177",
+   "fsb_name": "평택",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 1697.08,
+     "fsb_total_assets_eok": 1697.0,
+     "rel_diff": 4.7e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 1620.14,
+     "fsb_total_assets_eok": 1620.0,
+     "rel_diff": 8.6e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 1738.94,
+     "fsb_total_assets_eok": 1739.0,
+     "rel_diff": 3.5e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010463",
+   "fisis_name": "안양저축은행",
+   "fsb_corp_code": "fb059",
+   "fsb_name": "안양",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 5714.96,
+     "fsb_total_assets_eok": 5715.0,
+     "rel_diff": 7e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 5379.22,
+     "fsb_total_assets_eok": 5379.0,
+     "rel_diff": 4.1e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 5695.26,
+     "fsb_total_assets_eok": 5695.0,
+     "rel_diff": 4.6e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010464",
+   "fisis_name": "영진저축은행",
+   "fsb_corp_code": "fb173",
+   "fsb_name": "영진",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 2590.89,
+     "fsb_total_assets_eok": 2591.0,
+     "rel_diff": 4.2e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 2470.53,
+     "fsb_total_assets_eok": 2471.0,
+     "rel_diff": 0.00019,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 2319.03,
+     "fsb_total_assets_eok": 2319.0,
+     "rel_diff": 1.3e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010467",
+   "fisis_name": "융창저축은행",
+   "fsb_corp_code": "fb174",
+   "fsb_name": "융창",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 4390.89,
+     "fsb_total_assets_eok": 4391.0,
+     "rel_diff": 2.5e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 4188.67,
+     "fsb_total_assets_eok": 4189.0,
+     "rel_diff": 7.9e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 4658.89,
+     "fsb_total_assets_eok": 4659.0,
+     "rel_diff": 2.4e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010468",
+   "fisis_name": "세람상호저축은행",
+   "fsb_corp_code": "fb062",
+   "fsb_name": "세람",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 6784.53,
+     "fsb_total_assets_eok": 6785.0,
+     "rel_diff": 6.9e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 6903.52,
+     "fsb_total_assets_eok": 6904.0,
+     "rel_diff": 7e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 7179.61,
+     "fsb_total_assets_eok": 7180.0,
+     "rel_diff": 5.4e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010471",
+   "fisis_name": "페퍼저축은행",
+   "fsb_corp_code": "fb058",
+   "fsb_name": "페퍼",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 47188.71,
+     "fsb_total_assets_eok": 47188.0,
+     "rel_diff": 1.5e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 28913.85,
+     "fsb_total_assets_eok": 28914.0,
+     "rel_diff": 5e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 22564.98,
+     "fsb_total_assets_eok": 22565.0,
+     "rel_diff": 1e-06,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010473",
+   "fisis_name": "상상인저축은행",
+   "fsb_corp_code": "fb066",
+   "fsb_name": "상상인",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 28165.91,
+     "fsb_total_assets_eok": 28166.0,
+     "rel_diff": 3e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 23763.17,
+     "fsb_total_assets_eok": 23763.0,
+     "rel_diff": 7e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 20068.71,
+     "fsb_total_assets_eok": 20069.0,
+     "rel_diff": 1.4e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010477",
+   "fisis_name": "한화저축은행",
+   "fsb_corp_code": "fb169",
+   "fsb_name": "한화",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 13713.29,
+     "fsb_total_assets_eok": 13713.0,
+     "rel_diff": 2.1e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 13946.4,
+     "fsb_total_assets_eok": 13946.0,
+     "rel_diff": 2.9e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 13422.6,
+     "fsb_total_assets_eok": 13423.0,
+     "rel_diff": 3e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010478",
+   "fisis_name": "CK저축은행",
+   "fsb_corp_code": "fb119",
+   "fsb_name": "CK",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 4215.49,
+     "fsb_total_assets_eok": 4215.0,
+     "rel_diff": 0.000116,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 4301.2,
+     "fsb_total_assets_eok": 4301.0,
+     "rel_diff": 4.6e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 3969.32,
+     "fsb_total_assets_eok": 3969.0,
+     "rel_diff": 8.1e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010485",
+   "fisis_name": "대명상호저축은행",
+   "fsb_corp_code": "fb114",
+   "fsb_name": "대명",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 2328.62,
+     "fsb_total_assets_eok": 2329.0,
+     "rel_diff": 0.000163,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 2305.06,
+     "fsb_total_assets_eok": 2305.0,
+     "rel_diff": 2.6e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 2265.97,
+     "fsb_total_assets_eok": 2266.0,
+     "rel_diff": 1.3e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010488",
+   "fisis_name": "우리금융저축은행",
+   "fsb_corp_code": "fb117",
+   "fsb_name": "우리금융",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 19543.82,
+     "fsb_total_assets_eok": 19544.0,
+     "rel_diff": 9e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 19069.64,
+     "fsb_total_assets_eok": 19070.0,
+     "rel_diff": 1.9e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 20759.34,
+     "fsb_total_assets_eok": 20759.0,
+     "rel_diff": 1.6e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010489",
+   "fisis_name": "청주저축은행",
+   "fsb_corp_code": "fb115",
+   "fsb_name": "청주",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 4110.11,
+     "fsb_total_assets_eok": 4110.0,
+     "rel_diff": 2.7e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 4182.66,
+     "fsb_total_assets_eok": 4183.0,
+     "rel_diff": 8.1e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 4545.11,
+     "fsb_total_assets_eok": 4545.0,
+     "rel_diff": 2.4e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010492",
+   "fisis_name": "한성저축은행",
+   "fsb_corp_code": "fb118",
+   "fsb_name": "한성",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 3373.5,
+     "fsb_total_assets_eok": 3374.0,
+     "rel_diff": 0.000148,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 3433.21,
+     "fsb_total_assets_eok": 3433.0,
+     "rel_diff": 6.1e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 3449.48,
+     "fsb_total_assets_eok": 3449.0,
+     "rel_diff": 0.000139,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010508",
+   "fisis_name": "상상인플러스저축은행",
+   "fsb_corp_code": "fb083",
+   "fsb_name": "상상인플러스",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 14357.24,
+     "fsb_total_assets_eok": 14357.0,
+     "rel_diff": 1.7e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 13356.6,
+     "fsb_total_assets_eok": 13357.0,
+     "rel_diff": 3e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 12599.52,
+     "fsb_total_assets_eok": 12600.0,
+     "rel_diff": 3.8e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010509",
+   "fisis_name": "아산저축은행",
+   "fsb_corp_code": "fb084",
+   "fsb_name": "아산",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 2404.78,
+     "fsb_total_assets_eok": 2405.0,
+     "rel_diff": 9.1e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 2393.87,
+     "fsb_total_assets_eok": 2394.0,
+     "rel_diff": 5.4e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 2330.78,
+     "fsb_total_assets_eok": 2331.0,
+     "rel_diff": 9.4e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010510",
+   "fisis_name": "오투저축은행",
+   "fsb_corp_code": "fb081",
+   "fsb_name": "오투",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 4150.36,
+     "fsb_total_assets_eok": 4150.0,
+     "rel_diff": 8.7e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 4483.47,
+     "fsb_total_assets_eok": 4483.0,
+     "rel_diff": 0.000105,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 4589.09,
+     "fsb_total_assets_eok": 4589.0,
+     "rel_diff": 2e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010521",
+   "fisis_name": "스타저축은행",
+   "fsb_corp_code": "fb183",
+   "fsb_name": "스타",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 1620.58,
+     "fsb_total_assets_eok": 1620.0,
+     "rel_diff": 0.000358,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 1632.88,
+     "fsb_total_assets_eok": 1632.0,
+     "rel_diff": 0.000539,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 1494.06,
+     "fsb_total_assets_eok": 1494.0,
+     "rel_diff": 4e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010526",
+   "fisis_name": "대한저축은행",
+   "fsb_corp_code": "fb120",
+   "fsb_name": "대한",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 4992.62,
+     "fsb_total_assets_eok": 4993.0,
+     "rel_diff": 7.6e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 4787.04,
+     "fsb_total_assets_eok": 4787.0,
+     "rel_diff": 8e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 5054.04,
+     "fsb_total_assets_eok": 5054.0,
+     "rel_diff": 8e-06,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010527",
+   "fisis_name": "동양저축은행",
+   "fsb_corp_code": "fb121",
+   "fsb_name": "동양",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 5334.78,
+     "fsb_total_assets_eok": 5335.0,
+     "rel_diff": 4.1e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 4071.68,
+     "fsb_total_assets_eok": 4072.0,
+     "rel_diff": 7.9e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 3546.07,
+     "fsb_total_assets_eok": 3546.0,
+     "rel_diff": 2e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010528",
+   "fisis_name": "더블저축은행",
+   "fsb_corp_code": "fb122",
+   "fsb_name": "라인",
+   "match_method": "reviewed_alias",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 5426.25,
+     "fsb_total_assets_eok": 5426.0,
+     "rel_diff": 4.6e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 4924.27,
+     "fsb_total_assets_eok": 4924.0,
+     "rel_diff": 5.5e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 4789.92,
+     "fsb_total_assets_eok": 4790.0,
+     "rel_diff": 1.7e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010533",
+   "fisis_name": "센트럴저축은행",
+   "fsb_corp_code": "fb123",
+   "fsb_name": "센트럴",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 1524.18,
+     "fsb_total_assets_eok": 1524.0,
+     "rel_diff": 0.000118,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 1332.69,
+     "fsb_total_assets_eok": 1333.0,
+     "rel_diff": 0.000233,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 1294.63,
+     "fsb_total_assets_eok": 1295.0,
+     "rel_diff": 0.000286,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010534",
+   "fisis_name": "스마트저축은행",
+   "fsb_corp_code": "fb124",
+   "fsb_name": "스마트",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 11167.58,
+     "fsb_total_assets_eok": 11168.0,
+     "rel_diff": 3.8e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 12012.62,
+     "fsb_total_assets_eok": 12013.0,
+     "rel_diff": 3.2e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 12156.82,
+     "fsb_total_assets_eok": 12157.0,
+     "rel_diff": 1.5e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010537",
+   "fisis_name": "한국투자저축은행",
+   "fsb_corp_code": "fb073",
+   "fsb_name": "한국투자",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 84370.75,
+     "fsb_total_assets_eok": 84371.0,
+     "rel_diff": 3e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 90714.9,
+     "fsb_total_assets_eok": 90715.0,
+     "rel_diff": 1e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 75054.71,
+     "fsb_total_assets_eok": 75055.0,
+     "rel_diff": 4e-06,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010550",
+   "fisis_name": "라온저축은행",
+   "fsb_corp_code": "fb101",
+   "fsb_name": "라온",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 1480.65,
+     "fsb_total_assets_eok": 1480.7,
+     "rel_diff": 3.4e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 1330.38,
+     "fsb_total_assets_eok": 1330.38,
+     "rel_diff": 0.0,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 1444.95,
+     "fsb_total_assets_eok": 1444.95,
+     "rel_diff": 0.0,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010551",
+   "fisis_name": "드림저축은행",
+   "fsb_corp_code": "fb103",
+   "fsb_name": "드림",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 4764.21,
+     "fsb_total_assets_eok": 4764.0,
+     "rel_diff": 4.4e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 3481.38,
+     "fsb_total_assets_eok": 3481.0,
+     "rel_diff": 0.000109,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 3301.89,
+     "fsb_total_assets_eok": 3302.0,
+     "rel_diff": 3.3e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010553",
+   "fisis_name": "대아상호저축은행",
+   "fsb_corp_code": "fb104",
+   "fsb_name": "대아",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 89.37,
+     "fsb_total_assets_eok": 89.0,
+     "rel_diff": 0.00414,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 89.88,
+     "fsb_total_assets_eok": 90.0,
+     "rel_diff": 0.001335,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 87.76,
+     "fsb_total_assets_eok": 88.0,
+     "rel_diff": 0.002735,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010556",
+   "fisis_name": "머스트삼일저축은행",
+   "fsb_corp_code": "fb127",
+   "fsb_name": "머스트삼일",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 2886.7,
+     "fsb_total_assets_eok": 2887.0,
+     "rel_diff": 0.000104,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 3188.47,
+     "fsb_total_assets_eok": 3188.0,
+     "rel_diff": 0.000147,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 3414.64,
+     "fsb_total_assets_eok": 3415.0,
+     "rel_diff": 0.000105,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010560",
+   "fisis_name": "참저축은행",
+   "fsb_corp_code": "fb107",
+   "fsb_name": "참",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 6627.22,
+     "fsb_total_assets_eok": 6627.0,
+     "rel_diff": 3.3e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 6434.27,
+     "fsb_total_assets_eok": 6434.0,
+     "rel_diff": 4.2e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 8066.63,
+     "fsb_total_assets_eok": 8067.0,
+     "rel_diff": 4.6e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010562",
+   "fisis_name": "오성저축은행",
+   "fsb_corp_code": "fb128",
+   "fsb_name": "오성",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 1238.36,
+     "fsb_total_assets_eok": 1238.0,
+     "rel_diff": 0.000291,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 1157.91,
+     "fsb_total_assets_eok": 1158.0,
+     "rel_diff": 7.8e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 1222.93,
+     "fsb_total_assets_eok": 1223.0,
+     "rel_diff": 5.7e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010568",
+   "fisis_name": "대원상호저축은행",
+   "fsb_corp_code": "fb105",
+   "fsb_name": "대원",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 45.62,
+     "fsb_total_assets_eok": 46.0,
+     "rel_diff": 0.00833,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 37.73,
+     "fsb_total_assets_eok": 38.0,
+     "rel_diff": 0.007156,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 33.83,
+     "fsb_total_assets_eok": 34.0,
+     "rel_diff": 0.005025,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010569",
+   "fisis_name": "에스앤티저축은행",
+   "fsb_corp_code": "fb161",
+   "fsb_name": "에스앤티",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 1485.83,
+     "fsb_total_assets_eok": 1486.0,
+     "rel_diff": 0.000114,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 1754.29,
+     "fsb_total_assets_eok": 1754.0,
+     "rel_diff": 0.000165,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 1631.47,
+     "fsb_total_assets_eok": 1631.0,
+     "rel_diff": 0.000288,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010572",
+   "fisis_name": "솔브레인저축은행",
+   "fsb_corp_code": "fb162",
+   "fsb_name": "솔브레인",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 2313.13,
+     "fsb_total_assets_eok": 2313.0,
+     "rel_diff": 5.6e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 1731.01,
+     "fsb_total_assets_eok": 1731.0,
+     "rel_diff": 6e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 1646.44,
+     "fsb_total_assets_eok": 1646.0,
+     "rel_diff": 0.000267,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010574",
+   "fisis_name": "동원제일저축은행",
+   "fsb_corp_code": "fb090",
+   "fsb_name": "동원제일",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 8908.02,
+     "fsb_total_assets_eok": 8908.0,
+     "rel_diff": 2e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 6763.65,
+     "fsb_total_assets_eok": 6764.0,
+     "rel_diff": 5.2e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 6210.79,
+     "fsb_total_assets_eok": 6211.0,
+     "rel_diff": 3.4e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010575",
+   "fisis_name": "조흥저축은행",
+   "fsb_corp_code": "fb091",
+   "fsb_name": "조흥",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 2885.15,
+     "fsb_total_assets_eok": 2885.0,
+     "rel_diff": 5.2e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 2724.08,
+     "fsb_total_assets_eok": 2724.0,
+     "rel_diff": 2.9e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 2666.13,
+     "fsb_total_assets_eok": 2666.0,
+     "rel_diff": 4.9e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0010576",
+   "fisis_name": "진주저축은행",
+   "fsb_corp_code": "fb164",
+   "fsb_name": "진주",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 6096.89,
+     "fsb_total_assets_eok": 6097.0,
+     "rel_diff": 1.8e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 5852.34,
+     "fsb_total_assets_eok": 5852.0,
+     "rel_diff": 5.8e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 6720.22,
+     "fsb_total_assets_eok": 6720.0,
+     "rel_diff": 3.3e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0011551",
+   "fisis_name": "예가람저축은행",
+   "fsb_corp_code": "fb195",
+   "fsb_name": "예가람",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 19330.03,
+     "fsb_total_assets_eok": 19330.0,
+     "rel_diff": 2e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 18819.38,
+     "fsb_total_assets_eok": 18819.0,
+     "rel_diff": 2e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 24128.62,
+     "fsb_total_assets_eok": 24129.0,
+     "rel_diff": 1.6e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0011767",
+   "fisis_name": "제이티저축은행",
+   "fsb_corp_code": "fb197",
+   "fsb_name": "JT",
+   "match_method": "latin_transliteration",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 20319.36,
+     "fsb_total_assets_eok": 20319.0,
+     "rel_diff": 1.8e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 19154.23,
+     "fsb_total_assets_eok": 19154.0,
+     "rel_diff": 1.2e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 21884.03,
+     "fsb_total_assets_eok": 21884.0,
+     "rel_diff": 1e-06,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0012120",
+   "fisis_name": "삼호저축은행",
+   "fsb_corp_code": "fb199",
+   "fsb_name": "삼호",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 3059.57,
+     "fsb_total_assets_eok": 3060.0,
+     "rel_diff": 0.000141,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 2779.42,
+     "fsb_total_assets_eok": 2779.0,
+     "rel_diff": 0.000151,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 2662.05,
+     "fsb_total_assets_eok": 2662.0,
+     "rel_diff": 1.9e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0012711",
+   "fisis_name": "엔에이치저축은행",
+   "fsb_corp_code": "fb146",
+   "fsb_name": "NH",
+   "match_method": "latin_transliteration",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 22717.43,
+     "fsb_total_assets_eok": 22717.0,
+     "rel_diff": 1.9e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 23460.35,
+     "fsb_total_assets_eok": 23460.0,
+     "rel_diff": 1.5e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 20557.57,
+     "fsb_total_assets_eok": 20557.0,
+     "rel_diff": 2.8e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0012840",
+   "fisis_name": "대신저축은행",
+   "fsb_corp_code": "fb216",
+   "fsb_name": "대신",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 23195.38,
+     "fsb_total_assets_eok": 23195.0,
+     "rel_diff": 1.6e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 21106.61,
+     "fsb_total_assets_eok": 21107.0,
+     "rel_diff": 1.8e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 22364.61,
+     "fsb_total_assets_eok": 22365.0,
+     "rel_diff": 1.7e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0012889",
+   "fisis_name": "아이비케이저축은행",
+   "fsb_corp_code": "fb217",
+   "fsb_name": "IBK",
+   "match_method": "latin_transliteration",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 17373.8,
+     "fsb_total_assets_eok": 17374.0,
+     "rel_diff": 1.2e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 17078.42,
+     "fsb_total_assets_eok": 17078.0,
+     "rel_diff": 2.5e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 15235.4,
+     "fsb_total_assets_eok": 15235.0,
+     "rel_diff": 2.6e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0013002",
+   "fisis_name": "비엔케이저축은행",
+   "fsb_corp_code": "fb219",
+   "fsb_name": "BNK",
+   "match_method": "latin_transliteration",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 17729.99,
+     "fsb_total_assets_eok": 17730.0,
+     "rel_diff": 1e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 19436.68,
+     "fsb_total_assets_eok": 19437.0,
+     "rel_diff": 1.6e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 18321.0,
+     "fsb_total_assets_eok": 18321.0,
+     "rel_diff": 0.0,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0013127",
+   "fisis_name": "케이비저축은행",
+   "fsb_corp_code": "fb222",
+   "fsb_name": "KB",
+   "match_method": "latin_transliteration",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 26162.96,
+     "fsb_total_assets_eok": 26163.0,
+     "rel_diff": 2e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 25580.17,
+     "fsb_total_assets_eok": 25580.0,
+     "rel_diff": 7e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 22022.28,
+     "fsb_total_assets_eok": 22022.0,
+     "rel_diff": 1.3e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0013166",
+   "fisis_name": "하나저축은행",
+   "fsb_corp_code": "fb225",
+   "fsb_name": "하나",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 25966.85,
+     "fsb_total_assets_eok": 25967.0,
+     "rel_diff": 6e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 26945.55,
+     "fsb_total_assets_eok": 26946.0,
+     "rel_diff": 1.7e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 26727.52,
+     "fsb_total_assets_eok": 26728.0,
+     "rel_diff": 1.8e-05,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0013308",
+   "fisis_name": "제이티친애저축은행",
+   "fsb_corp_code": "fb227",
+   "fsb_name": "JT친애",
+   "match_method": "latin_transliteration",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 24103.58,
+     "fsb_total_assets_eok": 24104.0,
+     "rel_diff": 1.7e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 23206.52,
+     "fsb_total_assets_eok": 23207.0,
+     "rel_diff": 2.1e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 26445.89,
+     "fsb_total_assets_eok": 26446.0,
+     "rel_diff": 4e-06,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0013313",
+   "fisis_name": "신한저축은행",
+   "fsb_corp_code": "fb218",
+   "fsb_name": "신한",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 30003.65,
+     "fsb_total_assets_eok": 30004.0,
+     "rel_diff": 1.2e-05,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 28490.91,
+     "fsb_total_assets_eok": 28491.0,
+     "rel_diff": 3e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 29679.79,
+     "fsb_total_assets_eok": 29680.0,
+     "rel_diff": 7e-06,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0013350",
+   "fisis_name": "웰컴저축은행",
+   "fsb_corp_code": "fb232",
+   "fsb_name": "웰컴",
+   "match_method": "exact_name",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 58952.68,
+     "fsb_total_assets_eok": 58953.0,
+     "rel_diff": 5e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 58229.2,
+     "fsb_total_assets_eok": 58229.0,
+     "rel_diff": 3e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 60900.21,
+     "fsb_total_assets_eok": 60900.0,
+     "rel_diff": 3e-06,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  },
+  {
+   "fisis_code": "0013351",
+   "fisis_name": "오케이저축은행",
+   "fsb_corp_code": "fb231",
+   "fsb_name": "OK",
+   "match_method": "latin_transliteration",
+   "asset_years_within_2pct": 3,
+   "asset_checks": [
+    {
+     "year": 2023,
+     "fisis_total_assets_eok": 139091.88,
+     "fsb_total_assets_eok": 139092.0,
+     "rel_diff": 1e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2024,
+     "fisis_total_assets_eok": 135889.87,
+     "fsb_total_assets_eok": 135890.0,
+     "rel_diff": 1e-06,
+     "within_tolerance": true
+    },
+    {
+     "year": 2025,
+     "fisis_total_assets_eok": 121540.1,
+     "fsb_total_assets_eok": 121540.0,
+     "rel_diff": 1e-06,
+     "within_tolerance": true
+    }
+   ],
+   "one_to_one": true,
+   "verified": true
+  }
+ ],
+ "review": []
+}

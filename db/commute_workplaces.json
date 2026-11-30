@@ -1,0 +1,317 @@
+{
+  "rule": {
+    "version": "commute-v3-30-90",
+    "full_min": 30,
+    "zero_min": 90,
+    "note": "대중교통 편도 30분 이하 100점, 60분 50점, 90분 이상 0점 (직선). 30분은 2020년 전국 평균 통근 30.8분, 60분 초과는 열악 통근(한국의 사회동향 2025), 90분은 이직의향 연구 경계를 빌린 팀 가정"
+  },
+  "source": "COMPICK_DB_20261028_출퇴근추가.zip, workplaces/commute_rules",
+  "companies": {
+    "00156956": {
+      "corp_code": "00156956",
+      "address_raw": "서울특별시 영등포구 의사당대로 97 교보증권 7층",
+      "address_clean": "서울특별시 영등포구 의사당대로 97",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "5270fdc1dfb43fa15d17a8eef69913446aa2a10d9836a0cc52e4016610dc2710",
+      "name": "한국기업평가"
+    },
+    "00158325": {
+      "corp_code": "00158325",
+      "address_raw": "서울특별시 영등포구 은행로 17",
+      "address_clean": "서울특별시 영등포구 은행로 17",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "ec1baf8e3975c82a6004020a90e7e6f309d8b33a82056e9670760286d421d947",
+      "name": "NICE평가정보"
+    },
+    "00159342": {
+      "corp_code": "00159342",
+      "address_raw": "서울특별시 중구  세종대로 39 대한서울상공회의소 7층",
+      "address_clean": "서울특별시 중구 세종대로 39",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "8e46054b0c76b67756e7ad880aef83753cc5db956042257095f52f89f74d42d0",
+      "name": "한국정보통신"
+    },
+    "00238199": {
+      "corp_code": "00238199",
+      "address_raw": "서울특별시 마포구 독막로 281",
+      "address_clean": "서울특별시 마포구 독막로 281",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "1740530ddc4c8434f9787f619c74fc99389ae93c69b9716876dbe13c1307d46a",
+      "name": "로지시스"
+    },
+    "00260745": {
+      "corp_code": "00260745",
+      "address_raw": "서울특별시 영등포구 국회대로70길 23 -",
+      "address_clean": "서울특별시 영등포구 국회대로70길 23",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "8acb21fcd8e16ed79e1ab7f87dc7f88a58338a280a63aa972a490a4ce368ecea",
+      "name": "서울평가정보"
+    },
+    "00264547": {
+      "corp_code": "00264547",
+      "address_raw": "서울특별시 중구 통일로 92 케이지타워 14,15층",
+      "address_clean": "서울특별시 중구 통일로 92",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "4cfe77c6926339a9d749a770871f005c71395b7ec5629a460f324bfb52560568",
+      "name": "KG이니시스"
+    },
+    "00264945": {
+      "corp_code": "00264945",
+      "address_raw": "서울특별시 영등포구 은행로 17 NICE 그룹1사옥",
+      "address_clean": "서울특별시 영등포구 은행로 17",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "c38f2bedaead9d7ff8708f415348f5c5562863f7831e2361e78be12b7b121d97",
+      "name": "나이스정보통신"
+    },
+    "00306454": {
+      "corp_code": "00306454",
+      "address_raw": "경기도 성남시 수정구 금토로 69 6층(금토동, 다우디지털스퀘어)",
+      "address_clean": "경기도 성남시 수정구 금토로 69",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "4edccdc3fba72c70c8346db9fcd5fcc4f513d35400fcd5cf0f5f32b79158ec92",
+      "name": "한국정보인증"
+    },
+    "00323868": {
+      "corp_code": "00323868",
+      "address_raw": "서울특별시 영등포구 영신로 220 KnK 디지털타워 20층",
+      "address_clean": "서울특별시 영등포구 영신로 220",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "e0771e45372f152efece9a9971f12b4d08446985e8de05ac00954bc8208a2af2",
+      "name": "웹케시"
+    },
+    "00331016": {
+      "corp_code": "00331016",
+      "address_raw": "서울특별시 강서구 마곡중앙2로 61",
+      "address_clean": "서울특별시 강서구 마곡중앙2로 61",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "300fd872255011b5a0bcc9191cb99f6cad0514da08caff7fdc3b0ead5611fe21",
+      "name": "에프앤가이드"
+    },
+    "00336297": {
+      "corp_code": "00336297",
+      "address_raw": "서울특별시 서초구 서초대로 353 (서초동, 유니온타워)",
+      "address_clean": "서울특별시 서초구 서초대로 353",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "740f64f38c42f63f44ee9fab4bf5d33b77ab44d7c2e4c73795b534bef0e1d697",
+      "name": "고려신용정보"
+    },
+    "00349732": {
+      "corp_code": "00349732",
+      "address_raw": "서울특별시 영등포구  은행로 3 익스콘벤처타워 8층",
+      "address_clean": "서울특별시 영등포구 은행로 3",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "20fe64f2ddccefec6133c988ef2a266ce0587919a010abdf6565be591213e329",
+      "name": "코나아이"
+    },
+    "00353610": {
+      "corp_code": "00353610",
+      "address_raw": "서울특별시 구로구 디지털로26길 61 (구로동, 에이스하이앤드2차11층)",
+      "address_clean": "서울특별시 구로구 디지털로26길 61",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "2a064328744ea3eb4aca40f1469bf07f66e9c05cc81c84aa437eabe00cdd77ff",
+      "name": "이니텍"
+    },
+    "00357740": {
+      "corp_code": "00357740",
+      "address_raw": "서울특별시 구로구 디지털로26길 72 -",
+      "address_clean": "서울특별시 구로구 디지털로26길 72",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "7eba63ddae4679e4d2e25f614e0c44d600f5af6643581d2eb6da229898ad9d6d",
+      "name": "NHN KCP"
+    },
+    "00363769": {
+      "corp_code": "00363769",
+      "address_raw": "서울특별시 마포구 새창로 7 6층, 7층, 8층(도화동)",
+      "address_clean": "서울특별시 마포구 새창로 7",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "fac14b03161c59e71492819f859c1f6990c83d057a20c6d0ad63d7fcf092a4e1",
+      "name": "NICE인프라"
+    },
+    "00389970": {
+      "corp_code": "00389970",
+      "address_raw": "경기도 성남시 분당구 분당로 55, 9층(서현동, 분당퍼스트타워)",
+      "address_clean": "경기도 성남시 분당구 분당로 55",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "56b05108eab9255339e837d17b8cb32175b56298c57a18c011e4bc672fc8b1b7",
+      "name": "다날"
+    },
+    "00405278": {
+      "corp_code": "00405278",
+      "address_raw": "서울특별시 중구 통일로 92 케이지타워 16층",
+      "address_clean": "서울특별시 중구 통일로 92",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "485e82559e005e5e44f6be8037123fd3bfd5d7c5b239fb86e00e8232dfc529fd",
+      "name": "KG파이낸셜"
+    },
+    "00491415": {
+      "corp_code": "00491415",
+      "address_raw": "서울특별시 영등포구 여의대로 24 전국경제인연합회관 40층",
+      "address_clean": "서울특별시 영등포구 여의대로 24",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "69aedd8bfd774fb32232b9bbdc94ae96d8924ed340a25e01f4f232cb746417c5",
+      "name": "인포바인"
+    },
+    "00587457": {
+      "corp_code": "00587457",
+      "address_raw": "서울시 강남구 수서동 715번지 수서오피스 빌딩 12층",
+      "address_clean": "서울시 강남구 수서동 715",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "2eefa39aa89ce331c5a387d0162ff44f345295fd12cbdd0bad48df06096cee68",
+      "name": "갤럭시아머니트리"
+    },
+    "00595182": {
+      "corp_code": "00595182",
+      "address_raw": "서울특별시 성동구 상원12길 34 서울숲에이원센터 12층",
+      "address_clean": "서울특별시 성동구 상원12길 34",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "55f9f0f4b449b057d3aac2c0cd694501634e2bf8cef869169376d5fbc9174b6c",
+      "name": "아톤"
+    },
+    "00606293": {
+      "corp_code": "00606293",
+      "address_raw": "서울특별시 중구 소공로 70 -",
+      "address_clean": "서울특별시 중구 소공로 70",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "0637910449227e75f19b1a8c508dd4c2da753267c8aee042b658f2e2b2069ad2",
+      "name": "나이스디앤비"
+    },
+    "00634728": {
+      "corp_code": "00634728",
+      "address_raw": "서울특별시 구로구 디지털로33길 27 삼성IT밸리 8층",
+      "address_clean": "서울특별시 구로구 디지털로33길 27",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "65ea5618888574a383f3ffd0de38ddf62fd06a1455f4d654d50843ce2f55fe56",
+      "name": "이크레더블"
+    },
+    "00641171": {
+      "corp_code": "00641171",
+      "address_raw": "서울특별시 강남구 테헤란로 131 16층",
+      "address_clean": "서울특별시 강남구 테헤란로 131",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "8e3f1b60f4d9e569620c1b9f4d16ef0e3da4da2dd3627de66130a620e18e209a",
+      "name": "인지소프트"
+    },
+    "00763701": {
+      "corp_code": "00763701",
+      "address_raw": "서울특별시 강남구 테헤란로34길 6, 9~10층",
+      "address_clean": "서울특별시 강남구 테헤란로34길 6",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "cce8e34896588ad276803f102c82569a0e3b1b60397f9e2c9b6c7d248ee416be",
+      "name": "헥토파이낸셜"
+    },
+    "00978075": {
+      "corp_code": "00978075",
+      "address_raw": "서울특별시 강남구 논현로150길 23 3층 (논현동, 연호빌딩)",
+      "address_clean": "서울특별시 강남구 논현로150길 23",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "0638cc13c912eef15c705400ad4abfef5622e63cc0f2fbec4c5af957bf62e1fb",
+      "name": "머니무브"
+    },
+    "01113499": {
+      "corp_code": "01113499",
+      "address_raw": "경기도 과천시 과천대로12길 117 (갈현동, 과천펜타원)",
+      "address_clean": "경기도 과천시 과천대로12길 117",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "fd10517a93531b18fa96dda21dd7c6ba649d02a8efaa6a4bd2417e37ca31fadb",
+      "name": "아이티센피엔에스"
+    },
+    "01138595": {
+      "corp_code": "01138595",
+      "address_raw": "서울특별시 중구 서소문로11길 19 B동 12층",
+      "address_clean": "서울특별시 중구 서소문로11길 19",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "33f86f4bad24cdf44b8fab9dbb01669b17d4a6e990853627a3e6f835db633b00",
+      "name": "뱅크웨어글로벌"
+    },
+    "01142075": {
+      "corp_code": "01142075",
+      "address_raw": "서울특별시 영등포구 여의대로 24, 43층(여의도동, 전국경제인연합회회관)",
+      "address_clean": "서울특별시 영등포구 여의대로 24",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "a02448d2e64ad70da5bc52ac3e99e783614fe76722cb8353082a1ff52a240756",
+      "name": "핑거"
+    },
+    "01244601": {
+      "corp_code": "01244601",
+      "address_raw": "경기도 성남시 분당구 판교역로 166 카카오페이판교아지트 B동 15층",
+      "address_clean": "경기도 성남시 분당구 판교역로 166",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "1d41329fd3ed555bfda0044388b89cdc0900b583fde086059bd12f82fe141283",
+      "name": "카카오페이"
+    },
+    "01311055": {
+      "corp_code": "01311055",
+      "address_raw": "서울특별시 영등포구 영신로 220, KnK디지털타워 19층",
+      "address_clean": "서울특별시 영등포구 영신로 220",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "9fe65e5cd34ce8bb9995672d3ba58c79820a60e236fe4b7caef5fe27a22f1b0f",
+      "name": "쿠콘"
+    },
+    "01429840": {
+      "corp_code": "01429840",
+      "address_raw": "서울특별시 영등포구 은행로 37, 5층",
+      "address_clean": "서울특별시 영등포구 은행로 37",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "bf0675424c941a59be1a87fe43ea0b1c2b3f53f6300ce5c05eca3e0fea622576",
+      "name": "아이티아이즈"
+    },
+    "01445024": {
+      "corp_code": "01445024",
+      "address_raw": "서울특별시 성동구 아차산로 92 4층(성수동2가, S TOWER)",
+      "address_clean": "서울특별시 성동구 아차산로 92",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "5fe5683fd78244fd0c1780c75b2c427c385cc4657d9746f9bd543fb65f196c9e",
+      "name": "한패스"
+    },
+    "01466832": {
+      "corp_code": "01466832",
+      "address_raw": "서울특별시 강남구 도곡로8길 6, 3층(도곡동, 지호빌딩)",
+      "address_clean": "서울특별시 강남구 도곡로8길 6",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "58bed5a133cf603e669616ff798e9d7a8c89fcb58e93c145b19bc420533d7c38",
+      "name": "라피치"
+    },
+    "01563667": {
+      "corp_code": "01563667",
+      "address_raw": "서울특별시 서초구 강남대로 465",
+      "address_clean": "서울특별시 서초구 강남대로 465",
+      "address_status": "auto",
+      "address_problem": null,
+      "raw_sha256": "96fdd2a2bb39210263ac5ee233c416de58bd2aa743739b0e26f29ed7a97625a3",
+      "name": "더즌"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+'use strict';
+let financialPreviewCompany=null,financialChartObserver=null,financialMotionGeneration=0;
+function enhanceFinancialReport(root,screen,context){
+ financialChartObserver?.disconnect();financialChartObserver=null;const generation=++financialMotionGeneration;
+ if(!screen.n.includes('기업 분석 보고서 미리보기')){financialPreviewCompany=null;return false;}
+ const company=context.companies.find(c=>screen.n.includes(c)),data=context.financialExamples?.companies[company];if(!data)return false;
+ const enter=financialPreviewCompany!==company;financialPreviewCompany=company;const motionTargets=[];
+ const examples=context.financialExamples,make=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e};
+ const svgNS='http://www.w3.org/2000/svg',svg=(tag,attrs,text)=>{const e=document.createElementNS(svgNS,tag);for(const[k,v]of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=text;return e};
+ const fmt=n=>Number(n).toLocaleString('ko-KR',{maximumFractionDigits:1});
+ const names=['회사·사업 현황','고용 안정·채용 조건','급여·복리후생','근무지·출퇴근'];
+ let weights=names.map(n=>Number(context.named('입력값/'+n)||0));if(!weights.some(Boolean))weights=[4,3,5,2];const sum=weights.reduce((a,b)=>a+b,0),ratios=weights.map(n=>n/sum),score=data.scores.reduce((s,n,i)=>s+n*ratios[i],0);
+ const rounded=ratios.map(n=>Math.floor(n*100)),order=ratios.map((n,i)=>({i,f:n*100-rounded[i]})).sort((a,b)=>b.f-a.f||a.i-b.i);for(let i=0,remaining=100-rounded.reduce((a,b)=>a+b,0);i<remaining;i++)rounded[order[i].i]++;
+ const walk=n=>[n,...(n.children||[]).flatMap(walk)],backNode=walk(screen).find(n=>n.n==='← 돌아가기'),backActions=backNode?.reactions?.find(r=>r.trigger?.type==='ON_CLICK')?.actions;
+ const toolbar=make('div','fr-toolbar');toolbar.dataset.nodeId='financial-toolbar';
+ const toolbarTitle=make('div','fr-toolbar-title','현재 기준 미리보기 · PDF는 기본 기준 예시');const controls=make('div','fr-toolbar-actions');
+ const download=make('button','fr-button fr-button-primary','기본 기준 PDF 다운로드 ↓');download.type='button';download.addEventListener('click',()=>{context.actions([{type:'URL',url:'download.pdf'}])});
+ const back=make('button','fr-button','← 돌아가기');back.type='button';back.addEventListener('click',()=>{context.actions(backActions||[{type:'BACK'}]);context.onChange()});controls.append(download,back);toolbar.append(toolbarTitle,controls);
+ const paper=make('article','fr-paper');paper.dataset.nodeId='financial-paper';paper.dataset.company=company;
+ const header=make('header','fr-header'),identity=make('div','fr-identity'),nameRow=make('div','fr-name-row');
+ const assetPath=asset=>typeof asset==='string'?asset:asset?.file;
+ const fallbackLogo=assetPath(context.assets[JSON.stringify(['공통 기업 로고',40,40])]);
+ const logoSource=assetPath(context.assets[JSON.stringify([company==='가온케미칼'?'가온케미칼 실제 로고':'공통 기업 로고',40,40])])||fallbackLogo;
+ if(logoSource){const logo=make('img','fr-company-logo');logo.src=logoSource;logo.width=48;logo.height=48;logo.alt=company==='가온케미칼'?company+' 로고':'기업 대표 아이콘';logo.addEventListener('error',()=>{if(fallbackLogo&&!logo.dataset.fallback){logo.dataset.fallback='true';logo.src=fallbackLogo;logo.alt='기업 대표 아이콘'}});nameRow.append(logo);}
+ nameRow.append(make('h1','',company+' 기업 분석 보고서'));identity.append(make('p','fr-eyebrow','PERSONAL COMPANY REPORT'),nameRow,make('p','fr-meta',data.industry+'  |  '+data.region));
+ const match=make('div','fr-match');match.append(make('span','','나의 기준 적합도'),make('strong','',score.toFixed(1)),make('span','fr-match-unit','/ 100'));header.append(identity,match);
+ const notice=make('div','fr-data-notice');notice.append(make('span','fr-example-badge','가상 예시 데이터'),make('p','','모든 차트·점수는 화면 검토용입니다. 실제 기업 공시나 실적을 나타내지 않습니다.'));
+ paper.append(header,notice);
+ function section(title,meta){const s=make('section','fr-section'),head=make('div','fr-section-heading');head.append(make('h2','',title));if(meta)head.append(make('span','fr-section-meta',meta));s.append(head);paper.append(s);return s}
+ const trends=section('01  3개년 재무 실적',examples.years[0]+'–'+examples.years[2]+' · 단위: '+examples.unit),trendGrid=make('div','fr-trend-grid');trends.append(trendGrid);
+ function barChart(title,key){
+  const values=data[key],card=make('div','fr-chart-card');card.dataset.metric=key;const heading=make('div','fr-chart-heading');heading.append(make('h3','',title),make('span','fr-mini-badge','예시'));card.append(heading);
+  const chart=svg('svg',{viewBox:'0 0 360 178',role:'img','aria-label':title+' · '+examples.years.map((y,i)=>y+'년 '+values[i]+'억 원').join(', ')});const maxValue=Math.max(0,...values),minValue=Math.min(0,...values),step=10**Math.floor(Math.log10(Math.max(1,maxValue-minValue)))/2,max=Math.max(step,Math.ceil(maxValue/step)*step),min=Math.floor(minValue/step)*step,range=max-min||1,y=v=>136-(v-min)/range*108;
+  for(const v of [min,(min+max)/2,max]){const at=y(v);chart.append(svg('line',{x1:44,y1:at,x2:352,y2:at,stroke:'#e8e9eb','stroke-width':1}),svg('text',{x:36,y:at+4,'text-anchor':'end',class:'fr-axis-label'},fmt(v)))}
+  values.forEach((value,i)=>{const x=74+i*104,zero=y(0),at=y(value),bar=svg('rect',{x,y:Math.min(zero,at),width:48,height:Math.max(value===0?0:1,Math.abs(zero-at)),rx:4,fill:['#d8d3cb','#ffcc00','#ffbc00'][i],class:'fr-animated-bar'});bar.dataset.value=value;bar.dataset.year=examples.years[i];bar.style.transformBox='fill-box';bar.style.transformOrigin=value<0?'center top':'center bottom';chart.append(bar,svg('text',{x:x+24,y:value>=0?at-8:at+15,'text-anchor':'middle',class:'fr-bar-value'},fmt(value)),svg('text',{x:x+24,y:160,'text-anchor':'middle',class:'fr-year-label'},String(examples.years[i])))});
+  motionTargets.push({element:chart,animate(){chart.dataset.motion='rising';chart.querySelectorAll('.fr-animated-bar').forEach((bar,i)=>bar.animate([{transform:'scaleY(0)'},{transform:'scaleY(1)'}],{duration:720,delay:i*85,easing:'cubic-bezier(.22,1,.36,1)',fill:'backwards'}))}});
+  card.append(chart);trendGrid.append(card);
+ }
+ barChart('매출액','revenue');barChart('영업이익','operatingProfit');barChart('당기순이익','netIncome');
+ const capital=section('02  자본과 부채 구조','2025년 말 기준 · 예시'),pieGrid=make('div','fr-pie-grid');capital.append(pieGrid);
+ function pieCard(title,labels,values,colors,formula){
+  const total=values.reduce((a,b)=>a+b,0),card=make('div','fr-pie-card');card.dataset.chart=title;card.append(make('h3','',title));const body=make('div','fr-pie-body'),chart=svg('svg',{viewBox:'0 0 150 150',role:'img','aria-label':title+' · '+labels.map((label,i)=>label+' '+fmt(values[i]/total*100)+'%').join(', ')}),slices=svg('g',{class:'fr-pie-slices'});chart.append(slices);let angle=-Math.PI/2;
+  values.forEach((value,i)=>{const next=angle+value/total*Math.PI*2,x1=75+62*Math.cos(angle),y1=75+62*Math.sin(angle),x2=75+62*Math.cos(next),y2=75+62*Math.sin(next);slices.append(svg('path',{class:'fr-pie-slice',d:`M75 75 L${x1} ${y1} A62 62 0 ${next-angle>Math.PI?1:0} 1 ${x2} ${y2} Z`,fill:colors[i],stroke:'#fff','stroke-width':2}));angle=next});
+  const revealId='fr-pie-reveal-'+context.companies.indexOf(company)+'-'+pieGrid.children.length;
+  motionTargets.push({element:chart,animate(){chart.dataset.motion='clockwise';const defs=svg('defs',{}),clip=svg('clipPath',{id:revealId,clipPathUnits:'userSpaceOnUse'}),wedge=svg('path',{});clip.append(wedge);defs.append(clip);chart.prepend(defs);slices.setAttribute('clip-path','url(#'+revealId+')');const start=performance.now(),duration=1100;
+   function tick(now){if(generation!==financialMotionGeneration)return;const progress=Math.min(1,Math.max(0,(now-start)/duration)),sweep=(1-(1-progress)**3)*Math.PI*2;if(progress>=1){slices.removeAttribute('clip-path');defs.remove();chart.dataset.motion='complete';return;}const end=sweep-Math.PI/2;wedge.setAttribute('d',`M75 75 L75 -35 A110 110 0 ${sweep>Math.PI?1:0} 1 ${75+110*Math.cos(end)} ${75+110*Math.sin(end)} Z`);requestAnimationFrame(tick)}requestAnimationFrame(tick);
+  }});
+  const legend=make('div','fr-pie-legend');values.forEach((value,i)=>{const row=make('div','fr-legend-row'),dot=make('span','fr-dot');dot.style.background=colors[i];row.append(dot,make('span','fr-legend-name',labels[i]),make('strong','',fmt(value/total*100)+'%'),make('span','fr-legend-amount',fmt(value)+'억 원'));legend.append(row)});body.append(chart,legend);card.append(body,make('p','fr-formula',formula));pieGrid.append(card);
+ }
+ const liabilities=data.borrowings+data.otherLiabilities;
+ pieCard('자기자본비율',['자기자본','부채'],[data.equity,liabilities],['#ffbc00','#60584c'],'자기자본 ÷ 총자산 × 100 · 총자산 = 자기자본 + 부채');
+ pieCard('부채구성',['차입금','기타부채'],[data.borrowings,data.otherLiabilities],['#ffbc00','#60584c'],'부채 총액 '+fmt(liabilities)+'억 원 중 차입금과 기타부채의 비중');
+ const bottom=make('div','fr-bottom-grid');paper.append(bottom);const scoreCard=make('section','fr-score-card');scoreCard.append(make('h2','','03  내 점수표 반영 내역'));
+ const table=make('table','fr-score-table');table.setAttribute('aria-label','기준별 점수와 총점 기여도');const thead=make('thead'),hr=make('tr');['기준','예시 점수','내 비중','총점 기여'].forEach(x=>hr.append(make('th','',x)));thead.append(hr);const tbody=make('tbody');names.forEach((name,i)=>{const row=make('tr');row.append(make('th','',name),make('td','',data.scores[i]+'점'),make('td','',rounded[i]+'%'),make('td','',(data.scores[i]*ratios[i]).toFixed(2)+'점'));tbody.append(row)});const foot=make('tfoot'),tr=make('tr'),th=make('th','','합계 · 나의 기준 적합도');th.colSpan=3;tr.append(th,make('td','',score.toFixed(1)+' / 100'));foot.append(tr);table.append(thead,tbody,foot);scoreCard.append(table,make('p','fr-formula','선택 중요도 '+weights.join(' : ')+'로 가중 합산 · 표시 비중은 반올림'));bottom.append(scoreCard);
+ const contributionColors=['#ffbc00','#ffcc00','#60584c','#a9a39a'],contributions=data.scores.map((n,i)=>n*ratios[i]),largest=contributions.indexOf(Math.max(...contributions));
+ const breakdown=make('div','fr-score-breakdown'),breakdownHead=make('div','fr-breakdown-heading');breakdownHead.append(make('span','','총점 구성'),make('div','fr-breakdown-total',score.toFixed(1)+'점'));const stack=make('div','fr-contribution-stack');stack.setAttribute('role','img');stack.setAttribute('aria-label','총점 '+score.toFixed(1)+'점. '+names.map((n,i)=>n+' '+contributions[i].toFixed(2)+'점').join(', '));
+ contributions.forEach((value,i)=>{const part=make('span','fr-contribution-segment');part.style.width=value+'%';part.style.background=contributionColors[i];part.dataset.contribution=value;part.title=names[i]+' · '+value.toFixed(2)+'점';stack.append(part)});
+ breakdown.append(breakdownHead,stack,make('p','fr-formula','색상별 길이는 각 기준의 총점 기여도입니다. 전체 막대는 100점 기준입니다.'));scoreCard.insertBefore(breakdown,table);
+ [...tbody.rows].forEach((row,i)=>{const cell=row.cells[0],label=make('span','fr-criterion-name'),dot=make('span','fr-dot');dot.style.background=contributionColors[i];label.append(dot,make('span','',names[i]));cell.replaceChildren(label);const weightCell=row.cells[2],weight=make('span','fr-weight-track'),fill=make('span');fill.style.width=rounded[i]+'%';fill.style.background=contributionColors[i];weight.append(fill);weightCell.append(weight);row.cells[3].classList.add('fr-contribution-value');if(i===largest){row.classList.add('fr-largest-contribution');row.cells[3].title='총점에 가장 크게 반영되는 기준'}});
+ const source=make('section','fr-source-card');source.append(make('h2','','04  자료와 산정 기준'));const tiles=make('div','fr-financial-scores');['성장성','수익성','건전성'].forEach((label,i)=>{const tile=make('div');tile.append(make('span','',label),make('strong','',data.financialScores[i]+'점'));tiles.append(tile)});source.append(tiles,make('p','','재무 3축은 동종 업종 내 위치를 표현하는 상대점수의 예시입니다. 위 차트 수치에서 계산된 점수가 아닙니다.'),make('div','fr-source-status','출처 상태  ·  공시/API 미연결'),make('p','fr-formula','매출액·영업이익은 기존 시안 값입니다. 당기순이익·자본·부채는 차트 구성을 위한 가상 예시이며 실제 자료와 연결 시 교체합니다.'));bottom.append(source);
+ const footer=make('footer','fr-footer');footer.append(make('span','','COMPICK · 나의 점수표로 보는 기업 분석'),make('span','','2023–2025 · 가상 예시 / 실제 공시 아님'));paper.append(footer);
+ root.classList.add('financial-preview');root.replaceChildren(toolbar,paper);const mobile=screen.w<=700;Object.assign(toolbar.style,{position:'absolute',top:'16px',left:mobile?'16px':'32px',width:screen.w-(mobile?32:64)+'px'});Object.assign(paper.style,{position:'absolute',top:mobile?'112px':'82px',left:mobile?'16px':'32px',width:screen.w-(mobile?32:64)+'px'});
+ if(enter&&!matchMedia('(prefers-reduced-motion: reduce)').matches){motionTargets.forEach(target=>target.element.dataset.motion='pending');requestAnimationFrame(()=>{if(generation!==financialMotionGeneration)return;financialChartObserver=new IntersectionObserver(entries=>{for(const entry of entries){if(!entry.isIntersecting)continue;const target=motionTargets.find(t=>t.element===entry.target);if(target){target.animate();financialChartObserver?.unobserve(entry.target)}}},{threshold:.15});motionTargets.forEach(target=>financialChartObserver.observe(target.element));});}
+ return true;
+}

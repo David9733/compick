@@ -1,0 +1,45 @@
+/* 2026-10-30 디자이너 리뷰(v13) 반영. 마지막에 로드 */
+/* ① 비교: 금융 데이터 분석 버튼을 제목 줄 오른쪽으로 */
+@media (min-width:701px){
+ [data-name="Page title"]:has(> .fa-entry){display:grid!important;grid-template-columns:minmax(0,1fr) auto;column-gap:16px;align-items:center}
+ [data-name="Page title"]:has(> .fa-entry) > :not(.fa-entry){grid-column:1}
+ [data-name="Page title"] > .fa-entry{grid-column:2;grid-row:1 / span 3;align-self:center;margin:0}
+}
+/* ② 상세: 버튼을 행동 버튼 묶음 바로 아래로 */
+[data-name="Report actions"] > [data-name="Divider"],[data-name="Report actions"] > [data-name="Divider"] ~ *{order:2}
+[data-name="Report actions"] > .fa-entry.fa-entry{order:1;width:100%;min-height:44px;margin:0}
+/* ③ 점수표: 반복 각주·제목은 한 번만, 칩 여백 축소 */
+.cp-score-results .fb-result:not(:last-of-type) .fb-contribution-rounding{display:none}
+.cp-score-results .fb-result ~ .fb-result .fb-contribution-heading{display:none}
+.cp-score-results .fb-chips{gap:6px;margin:4px 0 2px}
+.cp-score-results .fb-chip{padding:5px 8px}
+.cp-score-results .fb-contribution-group .fb-chip-value{font-size:16px;margin:2px 0 4px}
+/* ④ 0선(실선)과 중앙값(점선) 구분 */
+.fa-zero{stroke:#b3babd;stroke-dasharray:none;stroke-width:1}
+/* ⑤ 최소 12px */
+.fa-eyebrow{font-size:12px;letter-spacing:1px}
+.fa-stat small,.fa-legend,.fa-table caption,.fa-method .fa-table,.fa-dialog-footer{font-size:12px}
+.fb-contribution-heading{font-size:12px!important}
+.fb-contribution-rounding,.fb-contribution-method{font-size:12px!important}
+@media(max-width:700px){
+ /* ⑥ 탐색: 모바일은 목록 먼저 */
+ .cp-explorer-layout > .cp-scorecard-sidebar{order:2}
+ /* ⑦ 모달 연도 select 잘림 */
+ .fa-controls,.fa-controls-general{grid-template-columns:minmax(0,1fr) 116px}
+ .fa-control select{padding-right:28px}
+ .fa-table,.fa-table caption,.fa-method{font-size:12px}
+ #compick-previous{min-height:44px}
+}
+/* ⑪ 저축은행 비중 막대: 노랑은 선택 상태 전용 */
+.tf-bank-areas b{background:#8a6a00!important}
+/* 2026-10-30 테스터 A: 모바일에서 떠 있는 '← 이전'이 비교 숫자 등을 가렸다. 모바일은 기기 뒤로가기와 메뉴로 이동한다 */
+@media(max-width:700px){#compick-previous{display:none!important}}
+/* 2026-10-30 승연: 재무 교실 카드 위 분류 표시(핀테크·금융IT / 저축은행)는 필요 없다 */
+.kq-dialog .kq-category{display:none!important}
+/* 2026-10-30 승연: 점수표 TOP3 회사명 박스 버튼이 투박했다. 박스 없이 굵은 회사명 + '보고서 ›' 표시로 눌리는 걸 알린다 */
+.fb-scorecard .cp-score-results .fb-result-head button.tf-company-report{border:0!important;background:transparent!important;padding:2px 0!important;min-height:0;border-radius:6px!important;box-shadow:none!important;transform:none!important;font-size:19px!important;font-weight:800!important;color:#24272b!important;display:inline-flex!important;align-items:baseline;gap:8px}
+.fb-scorecard .cp-score-results .fb-result-head button.tf-company-report::after{content:'보고서 ›';font-size:12.5px;font-weight:700;color:#8d6a00;padding:3px 8px;border-radius:999px;background:#fff6d6;transition:background .15s}
+.fb-scorecard .cp-score-results .fb-result-head button.tf-company-report:hover{background:transparent!important;border:0!important;transform:none!important;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px;text-decoration-color:#f5b800}
+.fb-scorecard .cp-score-results .fb-result-head button.tf-company-report:hover::after{background:#ffe9a3}
+.fb-scorecard .cp-score-results .fb-result-head button.tf-company-report:focus-visible{outline:2px solid #856000!important;outline-offset:4px;background:transparent!important;border:0!important}
+@media(max-width:700px){.fb-scorecard .cp-score-results .fb-result-head button.tf-company-report{font-size:16px!important}}

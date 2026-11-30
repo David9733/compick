@@ -1,0 +1,12 @@
+{
+  "version": 23,
+  "allowed": false,
+  "database_created": false,
+  "R6_current_unresolved": 10,
+  "current_all_required_unresolved": 160,
+  "preserved_historical_missing_ledger": 162,
+  "source_promotions": 2,
+  "test_gate": "PASS",
+  "source_integrity_gate": "PASS",
+  "reason": "Current required source gaps remain; fresh require_database_readiness must run before any creation"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "illustrative",
+  "source": "UI 검토용 가상 예시 데이터 · 공시/API 미연결",
+  "years": [2023, 2024, 2025],
+  "unit": "억 원",
+  "companies": {
+    "가온케미칼": {"industry":"화학원료 무역·유통", "region":"경기", "revenue":[920,1060,1240], "operatingProfit":[65,82,105], "netIncome":[46,59,78], "equity":650, "borrowings":210, "otherLiabilities":140, "scores":[85,79,82,60], "financialScores":[80,90,85]},
+    "한빛소재": {"industry":"기능성 소재 제조", "region":"경기", "revenue":[720,810,930], "operatingProfit":[44,58,72], "netIncome":[31,42,53], "equity":540, "borrowings":180, "otherLiabilities":180, "scores":[78,74,86,95], "financialScores":[75,81,78]},
+    "새봄화학": {"industry":"정밀 화학소재 제조업", "region":"충남", "revenue":[640,700,780], "operatingProfit":[28,33,41], "netIncome":[18,23,30], "equity":440, "borrowings":240, "otherLiabilities":120, "scores":[74,85,73,80], "financialScores":[71,77,74]}
+  }
+}

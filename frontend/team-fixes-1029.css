@@ -1,0 +1,165 @@
+/* 2026-10-29 팀 수정 목록 (team-fixes-1029.js 짝) */
+.tf-hidden{display:none!important}
+.dp-imp-share{display:none!important}
+
+/* 콕이 말풍선 */
+.fb-persona.tf-say{background:none!important;padding:0!important;margin:4px 0 12px!important;gap:10px!important;align-items:flex-end!important}
+.fb-persona.tf-say .fb-kokki-inline{width:40px!important}
+.fb-persona.tf-say>span{position:relative;padding:9px 14px;border-radius:14px 14px 14px 4px;background:#fff3c4;border:1px solid #f3dc8a;color:#3d3420;font:600 13.5px/1.45 'IBM Plex Sans KR',sans-serif}
+.fb-persona.tf-say>span::before{content:'';position:absolute;left:-7px;bottom:6px;width:10px;height:10px;background:#fff3c4;border-left:1px solid #f3dc8a;border-bottom:1px solid #f3dc8a;transform:rotate(45deg)}
+
+/* 점수 읽는 법 */
+.tf-guide{margin:12px 0 4px;padding:12px 14px;border-radius:12px;background:#f6f4ef;border:1px solid #ebe7dc;display:flex;flex-direction:column;gap:10px;font-family:'IBM Plex Sans KR',sans-serif}
+.tf-guide-title{font-size:13px;color:#24272b}
+.tf-guide-row{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:center}
+.tf-guide-label{font-size:12.5px;font-weight:600;color:#4a4d52}
+.tf-guide-text{margin:0;font-size:12.5px;line-height:1.5;color:#4a4d52;word-break:keep-all}
+.tf-scale{display:grid;grid-template-columns:repeat(3,1fr);position:relative;padding-top:8px}
+.tf-scale::before{content:'';position:absolute;left:0;right:0;top:0;height:5px;border-radius:3px;background:linear-gradient(90deg,#2f9e5b,#f5b800 50%,#d9534f)}
+.tf-scale-stop{display:flex;flex-direction:column;gap:1px;font-size:12px;color:#4a4d52}
+.tf-scale-stop:nth-child(2){align-items:center;text-align:center}
+.tf-scale-stop:nth-child(3){align-items:flex-end;text-align:right}
+.tf-scale-stop b{font:700 13px/1.2 Inter,'IBM Plex Sans KR',sans-serif;color:#24272b}
+.tf-scale-stop small{font-size:11.5px;color:#6b6e73}
+
+/* 비교함 (어두운 카드 / 밝은 카드) */
+.tf-card-body{display:flex;flex-direction:column;gap:12px;margin:6px 0 12px;min-width:0}
+.tf-compare{display:flex;flex-direction:column;gap:8px;min-width:0;font-family:'IBM Plex Sans KR',sans-serif}
+.tf-compare-head{display:flex;align-items:center;justify-content:space-between}
+.tf-compare-head strong{font-size:15px!important;line-height:1.3!important}
+.tf-compare-count{font:600 12px/1 Inter,sans-serif;padding:4px 8px;border-radius:999px}
+.tf-slot{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 10px 0 12px;border-radius:12px;font-size:14px;box-sizing:border-box;width:100%}
+.tf-slot-no{flex:0 0 auto;width:20px;height:20px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font:700 11px/1 Inter,sans-serif}
+.tf-slot-name{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.tf-slot-score{flex:0 0 auto;font:600 14px/1 Inter,'IBM Plex Sans KR',sans-serif;font-variant-numeric:tabular-nums}
+button.tf-slot-remove{flex:0 0 auto;width:28px;height:28px;padding:0;margin:0;border:0;border-radius:8px;background:transparent;font-size:18px;line-height:1;cursor:pointer;opacity:.7}
+button.tf-slot-remove:hover{opacity:1}
+button.tf-slot.tf-slot-empty{justify-content:center;margin:0;font:500 14px/1 'IBM Plex Sans KR',sans-serif;cursor:pointer;border-radius:12px!important;min-height:44px}
+button.tf-compare-go{margin:2px 0 0;min-height:40px;border-radius:999px}
+
+.tf-compare-dark .tf-compare-head strong{color:#fff}
+.tf-compare-dark .tf-compare-count{background:#ffffff1f;color:#fff}
+.tf-compare-dark .tf-slot{background:#ffffff14;color:#fff}
+.tf-compare-dark .tf-slot-no{background:#ffc21a;color:#24272b}
+.tf-compare-dark .tf-slot-remove{color:#fff}
+.tf-compare-dark button.tf-slot-empty{background:transparent!important;border:1px dashed #ffffff4d!important;color:#e3e5ea!important}
+.tf-compare-dark button.tf-slot-empty:hover{border-color:#ffc21a!important;color:#ffc21a!important}
+.tf-compare-dark button.tf-compare-go{background:transparent!important;border:1px solid #ffffff66!important;color:#fff!important}
+
+.tf-compare-light{align-self:stretch;width:100%;box-sizing:border-box;margin-top:16px;padding-top:14px;border-top:1px solid #eeebe3}
+.tf-compare-light .tf-compare-head strong{color:#24272b}
+.tf-compare-light .tf-compare-count{background:#f3f1ec;color:#4a4d52}
+.tf-compare-light .tf-slot{background:#f8f6f1;color:#24272b}
+.tf-compare-light .tf-slot-no{background:#24272b;color:#fff}
+.tf-compare-light .tf-slot-remove{color:#4a4d52}
+.tf-compare-light button.tf-slot-empty{background:#fff!important;border:1px dashed #d8d3c6!important;color:#6b6e73!important}
+.tf-compare-light button.tf-slot-empty:hover{border-color:#f5b800!important;color:#8d6a00!important}
+.tf-compare-light button.tf-compare-go{background:#ffc21a!important;border:0!important;color:#24272b!important;font-weight:600}
+.tf-side{height:auto!important;min-height:0!important}
+
+/* 관심기업: 이름을 줄바꿈해서 다 보이게 */
+.tf-favs{display:flex;flex-direction:column;gap:6px;min-width:0}
+.tf-favs-title{font-size:13px;color:#c9ccd3}
+.tf-favs-list{display:flex;flex-wrap:wrap;gap:5px}
+.tf-fav{font-size:12.5px;line-height:1;padding:6px 9px;border-radius:999px;background:#ffffff14;color:#eef0f3;max-width:100%;overflow-wrap:anywhere}
+.tf-fav-more{background:transparent;border:1px solid #ffffff33}
+
+/* 콕이: 제목 옆 대신 카드 아래 빈 곳 */
+.fb-action-card .fb-kokki-point.tf-kokki-bottom{position:static!important;align-self:flex-end;width:64px!important;margin:auto 4px 6px 0!important}
+.fb-action-head strong{padding-right:0!important}
+
+/* TOP 3 아래 전체 순위 버튼 */
+.cp-score-results button.tf-all-ranks{position:static!important;display:flex!important;align-items:center;justify-content:center;width:100%!important;margin:12px 0 0!important;min-height:40px;border-radius:999px;transform:none!important}
+
+/* 기업 탐색: 행마다 비교 담기 */
+.tf-name-line{display:flex!important;align-items:center;gap:8px}
+.tf-row-compare{flex:0 0 auto;margin:0;padding:0 9px;height:24px;border-radius:999px;border:1px solid #e4e1d8;background:#fff;color:#4a4d52;font:500 12px/1 'IBM Plex Sans KR',sans-serif;cursor:pointer;white-space:nowrap}
+.tf-row-compare:hover{border-color:#f5b800;color:#8d6a00}
+.tf-row-compare.is-on{background:#24272b;border-color:#24272b;color:#fff}
+.tf-row-compare:focus-visible,.tf-slot:focus-visible,.tf-slot-remove:focus-visible{outline:2px solid #f5b800;outline-offset:2px}
+
+/* 페이지 번호 생략 */
+.cp-pager-gap{display:inline-flex;align-items:center;padding:0 4px;color:#8a8d92}
+.tf-compare-light .tf-slot-hint{justify-content:center;border:1px dashed #d8d3c6;background:#fff;color:#8a8d92;font-size:13px}
+
+/* 기업 상세 */
+.tf-kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:0 0 12px}
+.tf-kpi{display:flex;flex-direction:column;gap:4px;padding:12px;border-radius:12px;background:#fff;border:1px solid #ebe7dc;min-width:0}
+.tf-kpi-label{font-size:12px;color:#6b6e73}
+.tf-kpi-value{font:700 18px/1.2 Inter,'IBM Plex Sans KR',sans-serif;color:#24272b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:tabular-nums}
+.tf-kpi-note{grid-column:1/-1;margin:0;font-size:12px;color:#8a8d92}
+.tf-extra{display:flex;flex-direction:column;gap:6px;margin-top:8px}
+.tf-rank{font-size:12.5px;font-weight:600;color:#8d6a00}
+.tf-axes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.tf-axis{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:6px;font-size:12px;color:#4a4d52}
+.tf-axis em{font-style:normal}
+.tf-axis-bar{min-width:48px;height:5px;border-radius:3px;background:#eeebe3;overflow:hidden}
+.tf-axis-bar b{display:block;height:100%;background:#f5b800;border-radius:3px}
+.tf-axis strong{font:700 12px/1 Inter,sans-serif;color:#24272b}
+.tf-axis.is-missing{opacity:.5}
+.tf-company-basis{padding:8px 10px;border:1px solid #e4e1d7;border-radius:9px;background:#faf9f5;min-width:0}
+.tf-company-basis>summary{font:600 12px/1.55 'IBM Plex Sans KR',sans-serif;color:#5a5d5d;cursor:pointer;word-break:keep-all}
+.tf-company-basis>summary:focus-visible{outline:2px solid #856000;outline-offset:3px;border-radius:3px}
+.tf-company-basis .tf-axes{margin:10px 0}
+.tf-company-basis-note{margin:7px 0 0!important;font:400 11px/1.6 'IBM Plex Sans KR',sans-serif!important;color:#6b7075;word-break:keep-all}
+.tf-company-basis .tf-axis.is-missing{opacity:1}
+.tf-company-basis .tf-axis.is-missing strong{font:500 10px/1.5 'IBM Plex Sans KR',sans-serif;color:#73787d}
+.tf-facts{font-size:12.5px;color:#4a4d52;line-height:1.5}
+.tf-note{color:#8a8d92}
+.tf-news{display:flex;flex-direction:column;gap:8px;margin-top:14px;padding-top:14px;border-top:1px solid #eeebe3;font-family:'IBM Plex Sans KR',sans-serif}
+.tf-news-title{font-size:14px;color:#24272b}
+.tf-news-item{display:flex;flex-direction:column;gap:2px}
+.tf-news-link{font-size:13.5px;font-weight:500;line-height:1.45;color:#24272b;text-decoration:none;overflow-wrap:anywhere}
+.tf-news-link:hover{text-decoration:underline;text-underline-offset:3px}
+.tf-news-item small{font-size:12px;color:#8a8d92}
+.tf-news-empty{margin:0;font-size:12.5px;color:#8a8d92}
+button.tf-news-more{align-self:flex-start;margin:2px 0 0;padding:0;border:0;background:none;color:#8d6a00;font:600 13px/1.4 'IBM Plex Sans KR',sans-serif;cursor:pointer;min-height:28px}
+@media(max-width:700px){.tf-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.tf-axes{grid-template-columns:repeat(2,minmax(0,1fr))}.report-company-label{flex:1 1 auto!important;min-width:160px!important;width:auto!important}}
+.tf-bank-areas{margin:0 0 10px}
+
+/* 규진 피드백 10/29: TOP 3 총점 색, 중요도·TOP 3 배너 크기 통일 */
+.cp-score-results .fb-result-total.tf-score-hi{color:#b98700}
+.fb-scorecard .fb-persona.tf-say,.fb-scorecard .cp-score-results .fb-banner{min-height:52px;box-sizing:border-box;margin:4px 0 10px!important}
+.fb-scorecard .cp-score-results .fb-banner{padding:10px 14px!important;border-radius:14px;font-size:13.5px!important;font-weight:600}
+.fb-scorecard .fb-persona.tf-say>span{min-height:44px;display:block;box-sizing:border-box;word-break:keep-all;overflow-wrap:normal}
+
+/* 10/29 Slack: 기업명 자체가 보고서 버튼임을 모양·포커스·가벼운 확대 동작으로 알린다. */
+.fb-scorecard .cp-score-results .fb-result-head button.tf-company-report{flex:0 1 auto;text-align:left!important;justify-content:flex-start!important;min-height:36px;padding:7px 11px!important;border:1px solid #d6d3ca!important;border-radius:8px!important;background:#fff!important;color:#353a3e;line-height:1.45;cursor:pointer;transform-origin:center;transition:transform .14s ease,background-color .14s ease,border-color .14s ease}
+.fb-scorecard .cp-score-results .fb-result-head button.tf-company-report:hover{background:#fff8e1!important;border-color:#c69b31!important;transform:scale(1.025)}
+.fb-scorecard .cp-score-results .fb-result-head button.tf-company-report:focus-visible{outline:2px solid #856000;outline-offset:3px;border-color:#856000!important;background:#fff8e1!important}
+@media(prefers-reduced-motion:reduce){.fb-scorecard .cp-score-results .fb-result-head button.tf-company-report{transition:none}.fb-scorecard .cp-score-results .fb-result-head button.tf-company-report:hover{transform:none}}
+
+/* 규진 피드백 10/29: 탐색 페이지 번호 가운데, 목록 점수 막대 제거(숫자만), 「+ 비교」 더 잘 보이게 */
+.cp-pager{justify-content:center!important;margin-left:auto!important;margin-right:auto!important}
+.fb-mini .fb-mini-bar{display:none!important}
+.fb-mini .fb-mini-item{gap:3px!important}
+.tf-row-compare{border-color:#f1d777;background:#fffbea;color:#7a5600;font-weight:600}
+
+/* 규진 피드백 10/29: 문장은 어절 단위로 줄바꿈(단어 중간에서 끊지 않음). 상속되므로 루트에 한 번 */
+body,#app{word-break:keep-all;overflow-wrap:break-word;line-break:strict}
+
+/* 어두운 카드 위 콕이: 검정 다리·외곽선이 배경에 묻혀서 밝은 1px 픽셀 테두리 + 발밑 밝은 그림자 (10/29) */
+.fb-action-card .fb-kokki{filter:drop-shadow(1px 0 0 #f4efe2) drop-shadow(-1px 0 0 #f4efe2) drop-shadow(0 1px 0 #f4efe2) drop-shadow(0 -1px 0 #f4efe2);transform:translateZ(0);backface-visibility:hidden}
+.fb-action-card .fb-kokki-point.tf-kokki-bottom{padding-bottom:6px;background:radial-gradient(ellipse 30px 5px at 50% calc(100% - 3px),#ffffff38,transparent 70%)}
+.tf-name-line{flex-wrap:wrap;row-gap:4px}
+.km-talk-bubble b{white-space:nowrap}
+@media(max-width:700px){.tf-name-line{font-size:14px!important;letter-spacing:-.2px}}
+
+/* 2026-10-29 탐색 저축은행 패널 (슬랙 피드백) */
+.tf-bank-sum{display:flex;flex-direction:column;gap:10px}
+.tf-bank-sum h2{margin:0;font-size:18px;line-height:1.35}
+.tf-bank-sum .cp-muted{margin:0;font-size:13px;line-height:1.55}
+.tf-bank-areas{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.tf-bank-areas li{display:grid;grid-template-columns:76px 1fr 38px;align-items:center;gap:10px;font-size:13.5px;color:#3d3a33}
+.tf-bank-areas i{display:block;height:8px;border-radius:4px;background:#f1eee6;overflow:hidden}
+.tf-bank-areas b{display:block;height:100%;border-radius:4px;background:#f5b800}
+.tf-bank-areas strong{text-align:right;font-weight:700;color:#24272b}
+.tf-bank-foot{padding-top:6px;border-top:1px solid #eeece6}
+.tf-zero-note{margin:10px 0 0;padding:10px 14px;border-radius:12px;background:#fff1ec;color:#8a3b12;font-size:14px;font-weight:600}
+.tf-weight-cap{margin:6px 0 0;font-size:13px;font-weight:600;color:#5d6168}
+
+/* 10/31 규진: 상세 머리의 출퇴근 기여 칩 이름을 줄임표 없이 표시한다. */
+.dp-report-chips .fb-chip-top{overflow:visible!important;white-space:normal!important;flex-wrap:wrap;row-gap:2px}
+.dp-report-chips .fb-chip-name{overflow:visible!important;text-overflow:clip!important;white-space:normal!important;word-break:keep-all}
+.dp-report-chips .fb-chips{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:1000px){.dp-report-chips .fb-chips{grid-template-columns:repeat(2,minmax(0,1fr))}}

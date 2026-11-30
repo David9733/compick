@@ -1,0 +1,614 @@
+{
+  "2": {
+    "silhouette": 0.317,
+    "null95": 0.281,
+    "profile": [
+      {
+        "cluster": 0,
+        "n": 50,
+        "jaccard": 0.957,
+        "same_all_years": 47,
+        "center_z": {
+          "ldr": -0.02,
+          "log_cust_per_branch": -0.39,
+          "staff_per_branch": -0.27,
+          "log_cust_per_staff": -0.29,
+          "overdraft_share": 0.4,
+          "loan_yield": -0.18
+        },
+        "medians": {
+          "sb_total_assets": 4220.5,
+          "sb_branches": 2.0,
+          "sb_staff_total": 32.33,
+          "sb_customers": 13666.83,
+          "cust_per_branch": 9088.93,
+          "cust_per_staff": 406.94,
+          "staff_per_branch": 20.08,
+          "assets_per_staff": 108.99,
+          "sb_loan_deposit_ratio": 88.87,
+          "loan_yield": 6.72,
+          "overdraft_share": 27.33,
+          "general_loan_share": 62.44,
+          "other_loan_share": 4.68,
+          "small_loan_share": 0.29,
+          "loan_share": 76.2,
+          "securities_share": 6.8,
+          "exp_ratio": 1.18,
+          "sb_substandard_ratio": 9.82,
+          "delinq": 7.87,
+          "sb_bis_ratio": 15.63,
+          "sb_roa": 0.09
+        },
+        "small_loan_known": 19,
+        "banks": [
+          "한국투자",
+          "OSB",
+          "모아",
+          "대신",
+          "푸른",
+          "한화",
+          "더케이",
+          "동원제일",
+          "유안타",
+          "금화",
+          "진주",
+          "남양",
+          "인성",
+          "조은",
+          "안양",
+          "스카이",
+          "흥국",
+          "인천",
+          "라인",
+          "대한",
+          "삼정",
+          "융창",
+          "오투",
+          "엠에스",
+          "청주",
+          "CK",
+          "부림",
+          "드림",
+          "민국",
+          "한성",
+          "안국",
+          "유니온",
+          "우리",
+          "머스트삼일",
+          "조흥",
+          "DH",
+          "대백",
+          "영진",
+          "아산",
+          "대명",
+          "국제",
+          "솔브레인",
+          "평택",
+          "에스앤티",
+          "스타",
+          "라온",
+          "센트럴",
+          "오성",
+          "대아",
+          "대원"
+        ],
+        "boundary": []
+      },
+      {
+        "cluster": 1,
+        "n": 29,
+        "jaccard": 0.917,
+        "same_all_years": 26,
+        "center_z": {
+          "ldr": -0.5,
+          "log_cust_per_branch": 0.85,
+          "staff_per_branch": 1.05,
+          "log_cust_per_staff": 0.83,
+          "overdraft_share": -0.55,
+          "loan_yield": 1.04
+        },
+        "medians": {
+          "sb_total_assets": 20568.33,
+          "sb_branches": 3.67,
+          "sb_staff_total": 159.33,
+          "sb_customers": 123669.33,
+          "cust_per_branch": 41067.56,
+          "cust_per_staff": 793.61,
+          "staff_per_branch": 50.33,
+          "assets_per_staff": 132.57,
+          "sb_loan_deposit_ratio": 87.03,
+          "loan_yield": 8.52,
+          "overdraft_share": 15.65,
+          "general_loan_share": 78.45,
+          "other_loan_share": 4.18,
+          "small_loan_share": 0.73,
+          "loan_share": 80.48,
+          "securities_share": 6.87,
+          "exp_ratio": 1.29,
+          "sb_substandard_ratio": 9.17,
+          "delinq": 7.25,
+          "sb_bis_ratio": 13.93,
+          "sb_roa": -0.64
+        },
+        "small_loan_known": 27,
+        "banks": [
+          "SBI",
+          "OK",
+          "웰컴",
+          "애큐온",
+          "다올",
+          "페퍼",
+          "신한",
+          "DB",
+          "하나",
+          "KB",
+          "JT친애",
+          "상상인",
+          "NH",
+          "예가람",
+          "키움",
+          "JT",
+          "바로",
+          "우리금융",
+          "BNK",
+          "키움YES",
+          "고려",
+          "IBK",
+          "상상인플러스",
+          "스마트",
+          "HB",
+          "참",
+          "세람",
+          "동양",
+          "삼호"
+        ],
+        "boundary": [
+          "DB",
+          "키움",
+          "세람",
+          "상상인",
+          "참",
+          "동양",
+          "스마트",
+          "삼호",
+          "BNK",
+          "JT친애"
+        ]
+      }
+    ],
+    "same_all_years": 73,
+    "yearly_refit_ari": {
+      "2023": 0.851,
+      "2024": 0.9,
+      "2025": 0.9
+    },
+    "sensitivity_ari": {
+      "no_clip": -0.02,
+      "drop_ldr": 0.949,
+      "drop_log_cust_per_branch": 1.0,
+      "drop_staff_per_branch": 0.758,
+      "drop_log_cust_per_staff": 0.805,
+      "drop_overdraft_share": 0.669,
+      "drop_loan_yield": 0.804,
+      "drop_samho": 1.0,
+      "drop_daea_daewon": 1.0
+    },
+    "size_kw": {
+      "n": 79,
+      "h": 35.342094827586216,
+      "p": 9.999000099990002e-05,
+      "epsilon2": 0.45310377984084893
+    },
+    "outside_variables": {
+      "general_loan_share": {
+        "n": 79,
+        "h": 15.81527586206897,
+        "p": 9.999000099990002e-05,
+        "epsilon2": 0.2027599469496022
+      },
+      "other_loan_share": {
+        "n": 79,
+        "h": 0.24837931034482713,
+        "p": 0.6281371862813718,
+        "epsilon2": 0.003184350132625989
+      },
+      "small_loan_share": {
+        "n": 46,
+        "h": 4.779892994898595,
+        "p": 0.028397160283971604,
+        "epsilon2": 0.10621984433107988
+      },
+      "loan_share": {
+        "n": 79,
+        "h": 13.258344827586203,
+        "p": 0.00019998000199980003,
+        "epsilon2": 0.16997877984084875
+      },
+      "securities_share": {
+        "n": 79,
+        "h": 0.00837931034482756,
+        "p": 0.9322067793220677,
+        "epsilon2": 0.00010742705570291743
+      },
+      "exp_ratio": {
+        "n": 79,
+        "h": 2.833474137931034,
+        "p": 0.09259074092590741,
+        "epsilon2": 0.03632659151193633
+      },
+      "sb_substandard_ratio": {
+        "n": 79,
+        "h": 1.1954741379310327,
+        "p": 0.27377262273772623,
+        "epsilon2": 0.015326591511936317
+      },
+      "delinq": {
+        "n": 79,
+        "h": 2.6981637931034474,
+        "p": 0.10308969103089691,
+        "epsilon2": 0.03459184350132625
+      },
+      "sb_bis_ratio": {
+        "n": 79,
+        "h": 8.760103448275864,
+        "p": 0.0024997500249975004,
+        "epsilon2": 0.11230901856763928
+      },
+      "sb_roa": {
+        "n": 79,
+        "h": 2.867818965517239,
+        "p": 0.08699130086991301,
+        "epsilon2": 0.036766909814323574
+      }
+    }
+  },
+  "4": {
+    "silhouette": 0.272,
+    "null95": 0.22,
+    "profile": [
+      {
+        "cluster": 0,
+        "n": 41,
+        "jaccard": 0.753,
+        "same_all_years": 28,
+        "center_z": {
+          "ldr": 0.37,
+          "log_cust_per_branch": -0.28,
+          "staff_per_branch": -0.18,
+          "log_cust_per_staff": -0.22,
+          "overdraft_share": 0.45,
+          "loan_yield": -0.17
+        },
+        "medians": {
+          "sb_total_assets": 4309.33,
+          "sb_branches": 2.0,
+          "sb_staff_total": 35.0,
+          "sb_customers": 14451.67,
+          "cust_per_branch": 10089.67,
+          "cust_per_staff": 407.05,
+          "staff_per_branch": 23.33,
+          "assets_per_staff": 112.45,
+          "sb_loan_deposit_ratio": 90.08,
+          "loan_yield": 6.66,
+          "overdraft_share": 27.69,
+          "general_loan_share": 62.23,
+          "other_loan_share": 6.92,
+          "small_loan_share": 0.31,
+          "loan_share": 77.31,
+          "securities_share": 6.86,
+          "exp_ratio": 1.17,
+          "sb_substandard_ratio": 9.9,
+          "delinq": 8.05,
+          "sb_bis_ratio": 16.36,
+          "sb_roa": 0.14
+        },
+        "small_loan_known": 18,
+        "banks": [
+          "한국투자",
+          "OSB",
+          "모아",
+          "대신",
+          "푸른",
+          "한화",
+          "더케이",
+          "동원제일",
+          "유안타",
+          "금화",
+          "남양",
+          "인성",
+          "조은",
+          "안양",
+          "스카이",
+          "흥국",
+          "인천",
+          "라인",
+          "대한",
+          "오투",
+          "엠에스",
+          "청주",
+          "CK",
+          "부림",
+          "드림",
+          "민국",
+          "한성",
+          "유니온",
+          "머스트삼일",
+          "조흥",
+          "DH",
+          "대백",
+          "영진",
+          "아산",
+          "대명",
+          "국제",
+          "솔브레인",
+          "평택",
+          "에스앤티",
+          "스타",
+          "오성"
+        ],
+        "boundary": []
+      },
+      {
+        "cluster": 1,
+        "n": 21,
+        "jaccard": 0.674,
+        "same_all_years": 16,
+        "center_z": {
+          "ldr": 0.13,
+          "log_cust_per_branch": 0.73,
+          "staff_per_branch": 1.15,
+          "log_cust_per_staff": 0.57,
+          "overdraft_share": -0.43,
+          "loan_yield": 1.24
+        },
+        "medians": {
+          "sb_total_assets": 20452.33,
+          "sb_branches": 3.67,
+          "sb_staff_total": 160.67,
+          "sb_customers": 84566.33,
+          "cust_per_branch": 39479.0,
+          "cust_per_staff": 666.41,
+          "staff_per_branch": 53.56,
+          "assets_per_staff": 127.25,
+          "sb_loan_deposit_ratio": 88.47,
+          "loan_yield": 8.91,
+          "overdraft_share": 20.05,
+          "general_loan_share": 73.32,
+          "other_loan_share": 5.39,
+          "small_loan_share": 0.69,
+          "loan_share": 78.56,
+          "securities_share": 8.38,
+          "exp_ratio": 1.2,
+          "sb_substandard_ratio": 9.17,
+          "delinq": 7.32,
+          "sb_bis_ratio": 12.56,
+          "sb_roa": -0.16
+        },
+        "small_loan_known": 19,
+        "banks": [
+          "SBI",
+          "OK",
+          "웰컴",
+          "애큐온",
+          "다올",
+          "페퍼",
+          "DB",
+          "JT친애",
+          "상상인",
+          "키움",
+          "JT",
+          "바로",
+          "키움YES",
+          "고려",
+          "상상인플러스",
+          "스마트",
+          "HB",
+          "참",
+          "세람",
+          "동양",
+          "삼호"
+        ],
+        "boundary": [
+          "DB",
+          "키움",
+          "상상인",
+          "참",
+          "동양",
+          "고려",
+          "SBI",
+          "삼호"
+        ]
+      },
+      {
+        "cluster": 2,
+        "n": 8,
+        "jaccard": 0.705,
+        "same_all_years": 6,
+        "center_z": {
+          "ldr": -2.15,
+          "log_cust_per_branch": 1.16,
+          "staff_per_branch": 0.79,
+          "log_cust_per_staff": 1.5,
+          "overdraft_share": -0.89,
+          "loan_yield": 0.52
+        },
+        "medians": {
+          "sb_total_assets": 21502.0,
+          "sb_branches": 3.5,
+          "sb_staff_total": 154.67,
+          "sb_customers": 244769.5,
+          "cust_per_branch": 65298.78,
+          "cust_per_staff": 1399.66,
+          "staff_per_branch": 46.8,
+          "assets_per_staff": 135.26,
+          "sb_loan_deposit_ratio": 67.98,
+          "loan_yield": 7.3,
+          "overdraft_share": 12.03,
+          "general_loan_share": 84.95,
+          "other_loan_share": 3.66,
+          "small_loan_share": 1.11,
+          "loan_share": 86.98,
+          "securities_share": 2.95,
+          "exp_ratio": 1.62,
+          "sb_substandard_ratio": 8.97,
+          "delinq": 6.86,
+          "sb_bis_ratio": 14.94,
+          "sb_roa": -0.87
+        },
+        "small_loan_known": 8,
+        "banks": [
+          "신한",
+          "하나",
+          "KB",
+          "NH",
+          "예가람",
+          "우리금융",
+          "BNK",
+          "IBK"
+        ],
+        "boundary": [
+          "예가람",
+          "BNK"
+        ]
+      },
+      {
+        "cluster": 3,
+        "n": 9,
+        "jaccard": 0.567,
+        "same_all_years": 5,
+        "center_z": {
+          "ldr": -1.78,
+          "log_cust_per_branch": -0.93,
+          "staff_per_branch": -0.68,
+          "log_cust_per_staff": -0.57,
+          "overdraft_share": 0.2,
+          "loan_yield": -0.25
+        },
+        "medians": {
+          "sb_total_assets": 3290.67,
+          "sb_branches": 2.0,
+          "sb_staff_total": 25.33,
+          "sb_customers": 7554.67,
+          "cust_per_branch": 3102.67,
+          "cust_per_staff": 270.7,
+          "staff_per_branch": 12.67,
+          "assets_per_staff": 86.56,
+          "sb_loan_deposit_ratio": 72.85,
+          "loan_yield": 6.9,
+          "overdraft_share": 24.31,
+          "general_loan_share": 69.46,
+          "other_loan_share": 3.45,
+          "small_loan_share": 0.29,
+          "loan_share": 62.95,
+          "securities_share": 5.08,
+          "exp_ratio": 1.44,
+          "sb_substandard_ratio": 9.09,
+          "delinq": 5.65,
+          "sb_bis_ratio": 13.69,
+          "sb_roa": -0.27
+        },
+        "small_loan_known": 1,
+        "banks": [
+          "진주",
+          "삼정",
+          "융창",
+          "안국",
+          "우리",
+          "라온",
+          "센트럴",
+          "대아",
+          "대원"
+        ],
+        "boundary": [
+          "센트럴",
+          "진주"
+        ]
+      }
+    ],
+    "same_all_years": 55,
+    "yearly_refit_ari": {
+      "2023": 0.608,
+      "2024": 0.675,
+      "2025": 0.587
+    },
+    "sensitivity_ari": {
+      "no_clip": 0.798,
+      "drop_ldr": 0.227,
+      "drop_log_cust_per_branch": 0.848,
+      "drop_staff_per_branch": 0.753,
+      "drop_log_cust_per_staff": 0.847,
+      "drop_overdraft_share": 0.922,
+      "drop_loan_yield": 0.818,
+      "drop_samho": 0.888,
+      "drop_daea_daewon": 0.296
+    },
+    "size_kw": {
+      "n": 79,
+      "h": 38.00335568003057,
+      "p": 9.999000099990002e-05,
+      "epsilon2": 0.48722250871834066
+    },
+    "outside_variables": {
+      "general_loan_share": {
+        "n": 79,
+        "h": 22.900733618547758,
+        "p": 9.999000099990002e-05,
+        "epsilon2": 0.29359914895574046
+      },
+      "other_loan_share": {
+        "n": 79,
+        "h": 3.771550228612593,
+        "p": 0.28817118288171184,
+        "epsilon2": 0.0483532080591358
+      },
+      "small_loan_share": {
+        "n": 46,
+        "h": 6.342084976548679,
+        "p": 0.071992800719928,
+        "epsilon2": 0.14093522170108175
+      },
+      "loan_share": {
+        "n": 79,
+        "h": 27.479889350769636,
+        "p": 9.999000099990002e-05,
+        "epsilon2": 0.35230627372781587
+      },
+      "securities_share": {
+        "n": 79,
+        "h": 7.823673899939723,
+        "p": 0.04739526047395261,
+        "epsilon2": 0.10030351153768875
+      },
+      "exp_ratio": {
+        "n": 79,
+        "h": 9.491435642063246,
+        "p": 0.0212978702129787,
+        "epsilon2": 0.12168507233414418
+      },
+      "sb_substandard_ratio": {
+        "n": 79,
+        "h": 2.3031840138417214,
+        "p": 0.5287471252874713,
+        "epsilon2": 0.029528000177457967
+      },
+      "delinq": {
+        "n": 79,
+        "h": 7.483345439325779,
+        "p": 0.056394360563943605,
+        "epsilon2": 0.0959403261452023
+      },
+      "sb_bis_ratio": {
+        "n": 79,
+        "h": 14.065455768792543,
+        "p": 0.0017998200179982,
+        "epsilon2": 0.1803263560101608
+      },
+      "sb_roa": {
+        "n": 79,
+        "h": 6.226932915802934,
+        "p": 0.09429057094290572,
+        "epsilon2": 0.0798324732795248
+      }
+    }
+  }
+}

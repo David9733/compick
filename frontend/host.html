@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google" content="notranslate">
+<title>COMPICK, 나의 기준으로, 더 나은 선택</title>
+<style>
+html,body{margin:0;padding:0;background:#fbfaf7}
+#app{display:block;width:100%;height:100vh;border:0}
+</style>
+</head>
+<body>
+<!--
+  2026-11-03 Vercel 배포용 화면 주인(host). Streamlit이 하던 일을 대신한다.
+  - 화면(index.html)을 iframe으로 띄우고, Streamlit 컴포넌트와 같은 메시지(streamlit:render / setComponentValue)로 대화한다.
+  - 서버 일은 /api/* (Vercel 서버 함수)로 보낸다: 기업 자료(snapshot), 회원·커뮤니티·퀴즈·챗봇(server), 출퇴근(commute), 뉴스(news), 처음 설정(config).
+  - 기업 자료와 회원 DB는 모두 Supabase(Postgres)에서 읽는다.
+  - 로그인 상태는 서버가 서명한 쿠키로 유지한다. 화면 상태는 이 탭의 sessionStorage에만 둔다.
+-->
+<iframe id="app" title="COMPICK" src="index.html?host=static" allow="clipboard-write"></iframe>
+<script>
+(() => {
+  const frame = document.getElementById('app');
+  const STATE_KEY = 'compick.host.state.v1';
+  let state = {};
+  try { state = JSON.parse(sessionStorage.getItem(STATE_KEY) || '{}') || {}; } catch (e) { state = {}; }
+  const args = {ui_version: 'static', initial_state: state, data_snapshot: null, download: null, news_response: null,
+                commute_config: null, commute_response: null, server_response: null, account: null};
+  const handled = {server: null, commute: null, pdf: null, rss: null};
+
+  async function api(path, body) {
+    const res = await fetch('/api/' + path, {method: 'POST', headers: {'Content-Type': 'application/json'},
+                                             credentials: 'same-origin', body: JSON.stringify(body || {})});
+    if (!res.ok) throw new Error('api ' + path + ' ' + res.status);
+    return res.json();
+  }
+  function render() { frame.contentWindow?.postMessage({type: 'streamlit:render', args: {...args, initial_state: state}}, '*'); }
+  function saveState() { try { sessionStorage.setItem(STATE_KEY, JSON.stringify(state)); } catch (e) { /* 저장 못 해도 이 화면은 동작 */ } }
+
+  async function boot() {
+    // 2026-11-30 Supabase 배포: 기업 자료도 서버 함수가 Supabase에서 읽어 /api/snapshot 으로 준다(CDN 캐시).
+    // config 응답에 자료 버전이 같이 오므로, 버전을 받은 뒤 그 버전 주소로 자료를 띄운다
+    try {
+      const cfg = await api('config');
+      Object.assign(args, {commute_config: cfg.commute_config, account: cfg.account});
+      if (cfg.snapshot_version) args.data_snapshot = {version: cfg.snapshot_version, url: '/api/snapshot?v=' + cfg.snapshot_version};
+    } catch (e) { /* 서버가 답하지 않으면 기본 화면만 보인다 */ }
+    render();
+  }
+
+  async function onValue(value) {
+    if (!value || typeof value !== 'object') return;
+    const {commute_request: commute, server_request: server, ...rest} = value;
+    state = rest; saveState();
+    const jobs = [];
+    if (commute?.token && commute.token !== handled.commute) {
+      handled.commute = commute.token;
+      jobs.push(api('commute', commute).then(r => { args.commute_response = r.response; })
+        .catch(() => { args.commute_response = {token: commute.token, error: '길찾기 서버에 연결하지 못했어요. 잠시 후 다시 시도해 주세요.'}; }));
+    }
+    if (server?.token && server.token !== handled.server) {
+      handled.server = server.token;
+      jobs.push(api('server', server).then(r => { args.server_response = r.response; args.account = r.account; })
+        .catch(() => { args.server_response = {token: server.token, action: server.action, ok: false, error: '서버에 연결하지 못했어요. 잠시 후 다시 시도해 주세요.'}; }));
+    }
+    const rss = rest.user?.rssRequest;
+    if (typeof rss === 'string' && rss !== handled.rss) {
+      handled.rss = rss;
+      jobs.push(api('news', {request: rss}).then(r => { args.news_response = r.response; }).catch(() => {}));
+    }
+    const pdf = rest.user?.dbPdfRequest;
+    if (pdf?.token && pdf.token !== handled.pdf) {
+      // Vercel에서는 서버에서 PDF를 만들지 않는다. 화면의 '보고서 열기' 단추로 보고서를 새 탭에 열어 인쇄(PDF로 저장)한다
+      handled.pdf = pdf.token;
+      args.download = {token: pdf.token, error: '이 배포 주소에서는 보고서를 새 탭으로 열어 인쇄 → PDF로 저장해 주세요.'};
+    }
+    if (jobs.length) await Promise.all(jobs);
+    render();
+  }
+
+  window.addEventListener('message', e => {
+    if (e.source !== frame.contentWindow) return;
+    const m = e.data || {};
+    if (!m.isStreamlitMessage) return;
+    if (m.type === 'streamlit:componentReady') render();
+    else if (m.type === 'streamlit:setFrameHeight' && Number.isFinite(m.height)) frame.style.height = Math.max(200, m.height) + 'px';
+    else if (m.type === 'streamlit:setComponentValue') onValue(m.value);
+  });
+  boot();
+})();
+</script>
+</body>
+</html>

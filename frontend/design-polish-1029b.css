@@ -1,0 +1,36 @@
+/* 2026-10-29 디자이너 리뷰 반영 (마지막에 로드). 기존 클래스만 덮는다 */
+/* 1. 탐색·관심기업 한 화면 맞춤 */
+.cp-explorer .cp-company-row.ui-card{padding-top:8px!important;padding-bottom:8px!important}
+.cp-explorer .cp-company-scroll{gap:6px!important;padding-right:0!important}
+.cp-favorites-page .cp-company-scroll{flex:0 1 auto!important;max-height:420px}
+/* 2. 모바일 '← 이전' 버튼이 본문을 덜 가리게 */
+@media(max-width:700px){#compick-previous{left:12px;bottom:calc(12px + env(safe-area-inset-bottom));padding:8px 14px;font-size:13px;box-shadow:0 2px 8px #0000001f}.content-scroll{padding-bottom:72px!important}}
+/* 3. 상세 항목 행이 패널만큼 늘어나지 않게 */
+.company-report .cp-detail-criterion{flex:0 0 auto!important;justify-content:flex-start!important;padding:16px 0!important}
+.company-report .report-details-panel{align-self:start}
+/* 5. 상태 문구 대비 */
+.fb-chip.is-missing .fb-chip-value,.fb-mini-item.is-missing strong{color:#6b6f76!important}
+.tf-compare-light .tf-slot-hint{color:#6b6f76!important}
+.rss-meta .rss-star{color:#72777f!important;display:inline-flex!important;align-items:center;justify-content:center}
+.rss-meta .rss-star.is-active{color:#8d6a00!important}
+/* 6. 모바일 작은 버튼 */
+@media(max-width:700px){.db-button{font-size:13px!important;min-height:40px}.report-details-toggle{font-size:12px!important;min-height:40px}}
+/* 7. 점수표 세 열 높이 */
+.cp-score-results{align-self:stretch}
+/* 9. 콕이 한마디 말풍선 폭 */
+.km-talk .km-chick{width:56px!important}
+.km-talk-bubble{padding:10px 12px!important;font-size:13px!important;line-height:1.55!important}
+.km-talk{gap:4px!important}
+/* 10. 커뮤니티 기준선을 다른 화면(120~1320)과 맞춤 */
+.lv-inner{max-width:1200px!important}
+/* 11. 뉴스 모바일 필터 줄이기 */
+@media(max-width:700px){.rss-sidebar{padding:14px!important}.rss-filters .rss-chips{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}}
+/* 12. 작은 글씨·버튼 */
+.hc-pan-rig{border-top:0!important;opacity:.4!important}
+.hc-card-score{font-size:11px!important;line-height:13px!important}
+.tf-row-compare{position:relative;height:28px!important;padding:0 11px!important}
+.tf-row-compare::after{content:"";position:absolute;inset:-6px}
+
+/* 키보드 포커스는 밝은 화면에서 진한 테두리, 어두운 카드에서는 밝은 테두리로 표시한다. */
+#app :is(button,a,input,select,textarea,[tabindex]):focus-visible{outline:2px solid #735300!important;outline-offset:3px}
+#app .fb-action-card :is(button,a,[tabindex]):focus-visible{outline-color:#fff4cc!important}

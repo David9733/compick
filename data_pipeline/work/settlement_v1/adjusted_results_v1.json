@@ -1,0 +1,284 @@
+{
+ "meta": {
+  "rule": "Reference ratios with confirmed customer settlement money removed (not used for scoring).",
+  "fiscal_year": 2025,
+  "confirmed": 5,
+  "not_confirmed": 7,
+  "not_found": 2
+ },
+ "firms": [
+  {
+   "corp_code": "00264547",
+   "name": "KG이니시스",
+   "settlement_eok": 3500,
+   "share_of_liabilities": 0.62,
+   "equity_ratio": 0.4138,
+   "equity_ratio_adj": 0.6501,
+   "current_ratio": 0.6541,
+   "current_ratio_adj": 0.0742,
+   "balance_before": 20.6,
+   "balance_after": 28.5,
+   "balance_after_equity_only": 29.6,
+   "score_before": 34.7,
+   "score_after": 37.2,
+   "score_after_equity_only": 37.5,
+   "rank_before": 26,
+   "rank_after": 26,
+   "rank_after_equity_only": 25
+  },
+  {
+   "corp_code": "00405278",
+   "name": "KG파이낸셜",
+   "settlement_eok": 784,
+   "share_of_liabilities": 0.481,
+   "equity_ratio": 0.6854,
+   "equity_ratio_adj": 0.8075,
+   "current_ratio": 2.5208,
+   "current_ratio_adj": 3.9505,
+   "balance_before": 57.4,
+   "balance_after": 75.5,
+   "balance_after_equity_only": 66.4,
+   "score_before": 40.1,
+   "score_after": 45.7,
+   "score_after_equity_only": 42.9,
+   "rank_before": 23,
+   "rank_after": 20,
+   "rank_after_equity_only": 21
+  },
+  {
+   "corp_code": "01311055",
+   "name": "쿠콘",
+   "settlement_eok": 1152,
+   "share_of_liabilities": 0.806,
+   "equity_ratio": 0.5438,
+   "equity_ratio_adj": 0.8599,
+   "current_ratio": 1.2347,
+   "current_ratio_adj": 2.524,
+   "balance_before": 36.5,
+   "balance_after": 76.7,
+   "balance_after_equity_only": 65.3,
+   "score_before": 53.7,
+   "score_after": 66.2,
+   "score_after_equity_only": 62.7,
+   "rank_before": 17,
+   "rank_after": 6,
+   "rank_after_equity_only": 10
+  },
+  {
+   "corp_code": "01244601",
+   "name": "카카오페이",
+   "settlement_eok": 6008,
+   "share_of_liabilities": 0.481,
+   "equity_ratio": 0.6384,
+   "equity_ratio_adj": 0.7727,
+   "current_ratio": 2.1221,
+   "current_ratio_adj": 3.3197,
+   "balance_before": 49.2,
+   "balance_after": 64.8,
+   "balance_after_equity_only": 54.6,
+   "score_before": 38.2,
+   "score_after": 43.0,
+   "score_after_equity_only": 39.9,
+   "rank_before": 24,
+   "rank_after": 22,
+   "rank_after_equity_only": 24
+  },
+  {
+   "corp_code": "01445024",
+   "name": "한패스",
+   "settlement_eok": 362,
+   "share_of_liabilities": 0.453,
+   "equity_ratio": 0.3483,
+   "equity_ratio_adj": 0.4945,
+   "current_ratio": 1.3679,
+   "current_ratio_adj": 1.7667,
+   "balance_before": 23.7,
+   "balance_after": 36.8,
+   "balance_after_equity_only": 34.5,
+   "score_before": 41.9,
+   "score_after": 45.9,
+   "score_after_equity_only": 45.2,
+   "rank_before": 21,
+   "rank_after": 19,
+   "rank_after_equity_only": 20
+  }
+ ],
+ "groups": [
+  {
+   "group": "결제와 정산 14",
+   "n": 14,
+   "balance_before": 32.6,
+   "balance_after": 34.7,
+   "balance_after_equity_only": 34.7,
+   "score_before": 41.6,
+   "score_after": 45.8,
+   "score_after_equity_only": 44.1
+  },
+  {
+   "group": "정산금 확인 5",
+   "n": 5,
+   "balance_before": 36.5,
+   "balance_after": 64.8,
+   "balance_after_equity_only": 54.6,
+   "score_before": 40.1,
+   "score_after": 45.7,
+   "score_after_equity_only": 42.9
+  },
+  {
+   "group": "그 외 20",
+   "n": 20,
+   "balance_before": 68.5,
+   "balance_after": 60.8,
+   "balance_after_equity_only": 63.0,
+   "score_before": 61.5,
+   "score_after": 60.3,
+   "score_after_equity_only": 61.0
+  }
+ ],
+ "rank_moves": [
+  {
+   "name": "쿠콘",
+   "before": 17,
+   "after": 6,
+   "move": 11
+  },
+  {
+   "name": "NICE평가정보",
+   "before": 6,
+   "after": 10,
+   "move": -4
+  },
+  {
+   "name": "핑거",
+   "before": 20,
+   "after": 23,
+   "move": -3
+  },
+  {
+   "name": "KG파이낸셜",
+   "before": 23,
+   "after": 20,
+   "move": 3
+  },
+  {
+   "name": "인포바인",
+   "before": 9,
+   "after": 7,
+   "move": 2
+  },
+  {
+   "name": "NHN KCP",
+   "before": 16,
+   "after": 18,
+   "move": -2
+  },
+  {
+   "name": "아톤",
+   "before": 19,
+   "after": 21,
+   "move": -2
+  },
+  {
+   "name": "한패스",
+   "before": 21,
+   "after": 19,
+   "move": 2
+  },
+  {
+   "name": "헥토파이낸셜",
+   "before": 22,
+   "after": 24,
+   "move": -2
+  },
+  {
+   "name": "카카오페이",
+   "before": 24,
+   "after": 22,
+   "move": 2
+  },
+  {
+   "name": "갤럭시아머니트리",
+   "before": 30,
+   "after": 28,
+   "move": 2
+  },
+  {
+   "name": "에프앤가이드",
+   "before": 4,
+   "after": 5,
+   "move": -1
+  },
+  {
+   "name": "코나아이",
+   "before": 5,
+   "after": 4,
+   "move": 1
+  },
+  {
+   "name": "인지소프트",
+   "before": 7,
+   "after": 8,
+   "move": -1
+  },
+  {
+   "name": "나이스디앤비",
+   "before": 8,
+   "after": 9,
+   "move": -1
+  },
+  {
+   "name": "한국정보인증",
+   "before": 10,
+   "after": 11,
+   "move": -1
+  },
+  {
+   "name": "웹케시",
+   "before": 11,
+   "after": 12,
+   "move": -1
+  },
+  {
+   "name": "고려신용정보",
+   "before": 12,
+   "after": 13,
+   "move": -1
+  },
+  {
+   "name": "더즌",
+   "before": 13,
+   "after": 14,
+   "move": -1
+  },
+  {
+   "name": "로지시스",
+   "before": 14,
+   "after": 15,
+   "move": -1
+  },
+  {
+   "name": "한국정보통신",
+   "before": 15,
+   "after": 16,
+   "move": -1
+  },
+  {
+   "name": "나이스정보통신",
+   "before": 18,
+   "after": 17,
+   "move": 1
+  },
+  {
+   "name": "다날",
+   "before": 28,
+   "after": 29,
+   "move": -1
+  },
+  {
+   "name": "뱅크웨어글로벌",
+   "before": 29,
+   "after": 30,
+   "move": -1
+  }
+ ]
+}

@@ -1,0 +1,2325 @@
+[
+  {
+    "corp_code": "00114765",
+    "company_name": "케이비아이동국실업(주)",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.02844973046412813,
+      "a": 0.08301485758383276,
+      "p": 0.010922868940791848,
+      "r": 0.04806983426272815,
+      "e": 0.4259053861247504,
+      "q": 0.7439625944305878,
+      "c": 0.054177432238308405
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 434420932971,
+      "assets_prior": 455759646203,
+      "revenue_t": 422061774520,
+      "assets_t": 493594468325,
+      "current_liab_t": 249279832777,
+      "average_assets": 474677057264.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 474677057264.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "303",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": [
+      "assets_increase_while_revenue_decreases"
+    ]
+  },
+  {
+    "corp_code": "00125725",
+    "company_name": "(주)디모아",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.21000291863689458,
+      "a": 0.1594183961943414,
+      "p": 0.11506107148938904,
+      "r": 0.035845552931425904,
+      "e": 0.6754958441663174,
+      "q": 2.2863199701640444,
+      "c": null
+    },
+    "ratio_hold_reasons": {
+      "c": {
+        "type": "missing_required_input",
+        "inputs": [
+          "included_operating_interest_t"
+        ]
+      }
+    },
+    "current_t_missing_input_keys": [
+      "included_operating_interest_t"
+    ],
+    "denominators": {
+      "revenue_prior": 25241522896,
+      "assets_prior": 82348604624,
+      "revenue_t": 19940729417,
+      "assets_t": 95476487102,
+      "current_liab_t": 29893705979,
+      "average_assets": 88912545863.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 88912545863.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": false,
+    "all_seven_and_positive_equity": false,
+    "all_three_year_OCF_and_interest_basis_available": false,
+    "conditional_all_seven_plus_three_year_classification": false,
+    "industry_returned_code": "467",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": [
+      "assets_increase_while_revenue_decreases"
+    ]
+  },
+  {
+    "corp_code": "00127200",
+    "company_name": "삼영전자공업(주)",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.04898370600608881,
+      "a": 0.006346021948544278,
+      "p": 0.024224269697986363,
+      "r": 0.029157239302078274,
+      "e": 0.9733433169083594,
+      "q": 25.351450041346357,
+      "c": 0.07258433578430522
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 155120765098,
+      "assets_prior": 484820798911,
+      "revenue_t": 147522375145,
+      "assets_t": 487897482342,
+      "current_liab_t": 12059958217,
+      "average_assets": 486359140626.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 486359140626.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "26291",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": [
+      "assets_increase_while_revenue_decreases"
+    ]
+  },
+  {
+    "corp_code": "00128032",
+    "company_name": "삼일제약(주)",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.11894207904004284,
+      "a": 0.04569699877630429,
+      "p": 0.051041722110662324,
+      "r": 0.00591988400537256,
+      "e": 0.46628222588820456,
+      "q": 0.7625328420849914,
+      "c": 0.029912370296355975
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 196345807846,
+      "assets_prior": 344907259909,
+      "revenue_t": 219699586442,
+      "assets_t": 360668486543,
+      "current_liab_t": 103054206619,
+      "average_assets": 352787873226.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 352787873226.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "212",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00139083",
+    "company_name": "아진산업(주)",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.39995298751512487,
+      "a": 0.303828677470636,
+      "p": 0.07990886790145235,
+      "r": 0.021284849585383472,
+      "e": 0.3783270998246233,
+      "q": 0.9510565691575599,
+      "c": null
+    },
+    "ratio_hold_reasons": {
+      "c": {
+        "type": "missing_required_input",
+        "inputs": [
+          "included_operating_interest_t"
+        ]
+      }
+    },
+    "current_t_missing_input_keys": [
+      "included_operating_interest_t"
+    ],
+    "denominators": {
+      "revenue_prior": 359105047199,
+      "assets_prior": 664704341961,
+      "revenue_t": 502730183658,
+      "assets_t": 866660583088,
+      "current_liab_t": 364027418743,
+      "average_assets": 765682462524.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 765682462524.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": false,
+    "all_seven_and_positive_equity": false,
+    "all_three_year_OCF_and_interest_basis_available": false,
+    "conditional_all_seven_plus_three_year_classification": false,
+    "industry_returned_code": "303",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00144252",
+    "company_name": "(주)유니온",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.00489757494657983,
+      "a": -0.14698571779451286,
+      "p": 0.034086268908018205,
+      "r": -0.10681678330903545,
+      "e": 0.5981171032608297,
+      "q": 0.6856384997532783,
+      "c": 0.042243416502646756
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 107966915620,
+      "assets_prior": 209789605233,
+      "revenue_t": 108495691681,
+      "assets_t": 178953529522,
+      "current_liab_t": 60132788968,
+      "average_assets": 194371567377.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 194371567377.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "23311",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00152686",
+    "company_name": "(주)코리아써키트",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.1360402920367596,
+      "a": -0.06023950414410639,
+      "p": -0.05861602440493359,
+      "r": -0.17063771950943307,
+      "e": 0.407210152389653,
+      "q": 1.8723921488057567,
+      "c": 0.04650594860342554
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 634387851488,
+      "assets_prior": 822986503033,
+      "revenue_t": 720690160069,
+      "assets_t": 773410204173,
+      "current_liab_t": 168311133547,
+      "average_assets": 798198353603.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 798198353603.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "2622",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00152729",
+    "company_name": "광전자(주)",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.05654083709294211,
+      "a": 0.03920613204114587,
+      "p": 0.016584925024959087,
+      "r": 0.04341395420173457,
+      "e": 0.9162866839408668,
+      "q": 6.5856931906410185,
+      "c": 0.04602204738565129
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 122117863937,
+      "assets_prior": 250447678789,
+      "revenue_t": 129022510188,
+      "assets_t": 260266763553,
+      "current_liab_t": 21742623837,
+      "average_assets": 255357221171.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 255357221171.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "2612",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00153861",
+    "company_name": "(주)태영건설",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.21189475644511901,
+      "a": -0.170248097099731,
+      "p": -0.02819345738212256,
+      "r": 0.011013520869622553,
+      "e": 0.1609831013274933,
+      "q": 1.1902477347625517,
+      "c": null
+    },
+    "ratio_hold_reasons": {
+      "c": {
+        "type": "missing_required_input",
+        "inputs": [
+          "included_operating_interest_t"
+        ]
+      }
+    },
+    "current_t_missing_input_keys": [
+      "included_operating_interest_t"
+    ],
+    "denominators": {
+      "revenue_prior": 3206421378426,
+      "assets_prior": 2728860576984,
+      "revenue_t": 2526997501384,
+      "assets_t": 2264277256502,
+      "current_liab_t": 1439702860940,
+      "average_assets": 2496568916743.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 2496568916743.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": false,
+    "all_seven_and_positive_equity": false,
+    "all_three_year_OCF_and_interest_basis_available": false,
+    "conditional_all_seven_plus_three_year_classification": false,
+    "industry_returned_code": "41221",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00155212",
+    "company_name": "(주)포스코디엑스",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.0034177272085692545,
+      "a": -0.00034427018013527544,
+      "p": 0.07371215896661718,
+      "r": 0.09958607062894197,
+      "e": 0.5907210277017074,
+      "q": 1.9003188242160602,
+      "c": 0.10840478442995731
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 1445325769305,
+      "assets_prior": 871342725304,
+      "revenue_t": 1440386040098,
+      "assets_t": 871042747987,
+      "current_liab_t": 346020639722,
+      "average_assets": 871192736645.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 871192736645.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "72129",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00158963",
+    "company_name": "한국유나이티드제약(주)",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.03500149651052653,
+      "a": 0.01080944040170917,
+      "p": 0.19494941356161627,
+      "r": 0.06884465049883944,
+      "e": 0.8571060491494854,
+      "q": 5.078409253342121,
+      "c": 0.05911584669664077
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 278943296812,
+      "assets_prior": 468860417714,
+      "revenue_t": 288706729642,
+      "assets_t": 473928536456,
+      "current_liab_t": 48194834231,
+      "average_assets": 471394477085.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 471394477085.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "212",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00162911",
+    "company_name": "한일사료(주)",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.05485250933385455,
+      "a": 0.13008700679961738,
+      "p": 0.02437127733698562,
+      "r": 0.17150654649061595,
+      "e": 0.6618380395393961,
+      "q": 2.2294950598469825,
+      "c": 0.13109294087832735
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 160695074064,
+      "assets_prior": 76723205880,
+      "revenue_t": 151880546014,
+      "assets_t": 86703898085,
+      "current_liab_t": 23930152787,
+      "average_assets": 81713551982.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 81713551982.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "109",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": [
+      "assets_increase_while_revenue_decreases"
+    ]
+  },
+  {
+    "corp_code": "00253985",
+    "company_name": "(주)국보디자인",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.08164613588233816,
+      "a": 0.2761388237327633,
+      "p": 0.0929389652962961,
+      "r": 0.11145513658912114,
+      "e": 0.6520201951758008,
+      "q": 1.5674457939259914,
+      "c": 0.10391559981721829
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 373078950814,
+      "assets_prior": 312999430307,
+      "revenue_t": 342618496101,
+      "assets_t": 399430724821,
+      "current_liab_t": 132918703794,
+      "average_assets": 356215077564.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 356215077564.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "424",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": [
+      "assets_increase_while_revenue_decreases"
+    ]
+  },
+  {
+    "corp_code": "00264671",
+    "company_name": "(주)세중",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.027689420858394875,
+      "a": -0.10485512153019316,
+      "p": 0.011210489694336603,
+      "r": 0.01460514823581626,
+      "e": 0.8706154407584505,
+      "q": 10.03150391112187,
+      "c": -0.007984137037346899
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 36300830203,
+      "assets_prior": 131031483217,
+      "revenue_t": 37305979168,
+      "assets_t": 117292161120,
+      "current_liab_t": 6746919650,
+      "average_assets": 124161822168.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 124161822168.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "582",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00300405",
+    "company_name": "(주)오리엔트정공",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.14707971806200804,
+      "a": 0.19640708307057597,
+      "p": 0.020845909720725492,
+      "r": 0.037860668053116664,
+      "e": 0.5163266097380634,
+      "q": 0.9363786396885156,
+      "c": 0.03873147786517433
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 127912066979,
+      "assets_prior": 77278804062,
+      "revenue_t": 146725337727,
+      "assets_t": 92456908551,
+      "current_liab_t": 29646498295,
+      "average_assets": 84867856306.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 84867856306.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "303",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00359580",
+    "company_name": "(주)아이디스홀딩스",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.08261333061210596,
+      "a": -0.0026559175755530573,
+      "p": 0.46347733194331026,
+      "r": 0.015081126830007154,
+      "e": 0.604181348150559,
+      "q": 0.03795754564946086,
+      "c": 0.03599964882148276
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 8362324529,
+      "assets_prior": 270702761493,
+      "revenue_t": 9053164010,
+      "assets_t": 269983797271,
+      "current_liab_t": 100900088203,
+      "average_assets": 270343279382.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 270343279382.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "71600",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00364467",
+    "company_name": "(주)드림어스컴퍼니",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.0970050693118919,
+      "a": 0.020353702121155504,
+      "p": -0.04497865687110342,
+      "r": -0.09925178962021156,
+      "e": 0.5965894451695197,
+      "q": 1.6700469532250795,
+      "c": 0.12144482711972703
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 205877766303,
+      "assets_prior": 230109314567,
+      "revenue_t": 185906579313,
+      "assets_t": 234792891011,
+      "current_liab_t": 92581232762,
+      "average_assets": 232451102789.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 232451102789.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "603",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": [
+      "assets_increase_while_revenue_decreases",
+      "assets_increase_while_operating_loss"
+    ]
+  },
+  {
+    "corp_code": "00364847",
+    "company_name": "(주)이글루코퍼레이션",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.056944210761683545,
+      "a": 0.04629356541184326,
+      "p": 0.0546708205445001,
+      "r": 0.06836260119699049,
+      "e": 0.8343617550451538,
+      "q": 2.7949348168663026,
+      "c": 0.06725777281754876
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 104763902813,
+      "assets_prior": 86922154779,
+      "revenue_t": 110729600575,
+      "assets_t": 90946091237,
+      "current_liab_t": 13699408564,
+      "average_assets": 88934123008.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 88934123008.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "639",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00365758",
+    "company_name": "(주)아이앤씨테크놀로지",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.6142924544610253,
+      "a": -0.23616954968385984,
+      "p": -0.42009940704539933,
+      "r": -0.1969209027376637,
+      "e": 0.591687069328764,
+      "q": 1.0630049107439479,
+      "c": -0.02268374778018002
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 63415796473,
+      "assets_prior": 63323056461,
+      "revenue_t": 24459951206,
+      "assets_t": 48368078732,
+      "current_liab_t": 18545173800,
+      "average_assets": 55845567596.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 55845567596.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "2611",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00398808",
+    "company_name": "(주)디지털대성",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.001358621134482707,
+      "a": 0.1878613925113759,
+      "p": 0.08857903278696846,
+      "r": 0.038153677126931684,
+      "e": 0.5764177000545234,
+      "q": 0.20548924693309678,
+      "c": 0.1286662775345677
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 182385946097,
+      "assets_prior": 221746087640,
+      "revenue_t": 182633739498,
+      "assets_t": 263403616448,
+      "current_liab_t": 99802070717,
+      "average_assets": 242574852044.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 242574852044.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "855",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00407285",
+    "company_name": "(주)아이컴포넌트",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.3564925488897088,
+      "a": 0.0026668083990970537,
+      "p": 0.07000081155576321,
+      "r": 0.05675942581117845,
+      "e": 0.6760860061320011,
+      "q": 2.1225634932711723,
+      "c": 0.11327627357725877
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 27349339969,
+      "assets_prior": 57952692834,
+      "revenue_t": 37099175885,
+      "assets_t": 58107241562,
+      "current_liab_t": 12328524079,
+      "average_assets": 58029967198.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 58029967198.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "26211",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00410915",
+    "company_name": "(주)서울옥션",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.5394953350051261,
+      "a": 0.0816934265605811,
+      "p": -0.15674184255262846,
+      "r": -0.044956226756506075,
+      "e": 0.4598276366899823,
+      "q": 1.7878833434571848,
+      "c": 0.03552323806819711
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 44725602309,
+      "assets_prior": 185501395143,
+      "revenue_t": 20596348508,
+      "assets_t": 200655639744,
+      "current_liab_t": 49796743670,
+      "average_assets": 193078517443.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 193078517443.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "461",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": [
+      "assets_increase_while_revenue_decreases",
+      "assets_increase_while_operating_loss"
+    ]
+  },
+  {
+    "corp_code": "00432102",
+    "company_name": "한국투자금융지주(주)",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.3924212408489868,
+      "a": 0.12058729361082943,
+      "p": 0.795167872631996,
+      "r": 0.059790599760194185,
+      "e": 0.6184652457960108,
+      "q": null,
+      "c": 0.04012423880348254
+    },
+    "ratio_hold_reasons": {
+      "q": {
+        "type": "missing_required_input",
+        "inputs": [
+          "current_assets_t",
+          "current_liab_t"
+        ]
+      }
+    },
+    "current_t_missing_input_keys": [
+      "current_assets_t",
+      "current_liab_t"
+    ],
+    "denominators": {
+      "revenue_prior": 1284782371676,
+      "assets_prior": 9730677652580,
+      "revenue_t": 780606479162,
+      "assets_t": 10904073735704,
+      "current_liab_t": null,
+      "average_assets": 10317375694142.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 10317375694142.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": false,
+    "all_seven_and_positive_equity": false,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": false,
+    "industry_returned_code": "64992",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": [
+      "assets_increase_while_revenue_decreases"
+    ]
+  },
+  {
+    "corp_code": "00447487",
+    "company_name": "(주)제주반도체",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.0913514099453212,
+      "a": 0.1497256170915855,
+      "p": 0.06011557764968588,
+      "r": 0.09016521626019608,
+      "e": 0.8196776205113148,
+      "q": 4.865201898214509,
+      "c": -0.02525067919004187
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 145899793599,
+      "assets_prior": 195907390918,
+      "revenue_t": 159227945455,
+      "assets_t": 225239745916,
+      "current_liab_t": 37923054563,
+      "average_assets": 210573568417.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 210573568417.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "2611",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00456218",
+    "company_name": "(주)모두투어네트워크",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.44087571179671015,
+      "a": 0.0025259953936696,
+      "p": 0.014274592256822805,
+      "r": 0.04585408995980392,
+      "e": 0.30035809046423384,
+      "q": 1.1703033571548014,
+      "c": 0.0746008775593641
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 168619122952,
+      "assets_prior": 231198482176,
+      "revenue_t": 242959198806,
+      "assets_t": 231782488477,
+      "current_liab_t": 135178690929,
+      "average_assets": 231490485326.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 231490485326.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "75210",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00486370",
+    "company_name": "(주)성창오토텍",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.3305020607147804,
+      "a": 0.10479531730023806,
+      "p": 0.020894914907798674,
+      "r": 0.029080064083259607,
+      "e": 0.42742838121649224,
+      "q": 0.9753390194158182,
+      "c": null
+    },
+    "ratio_hold_reasons": {
+      "c": {
+        "type": "missing_required_input",
+        "inputs": [
+          "included_operating_interest_t"
+        ]
+      }
+    },
+    "current_t_missing_input_keys": [
+      "included_operating_interest_t"
+    ],
+    "denominators": {
+      "revenue_prior": 82631365886,
+      "assets_prior": 110409027589,
+      "revenue_t": 109941202591,
+      "assets_t": 121979376668,
+      "current_liab_t": 55921395473,
+      "average_assets": 116194202128.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 116194202128.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": false,
+    "all_seven_and_positive_equity": false,
+    "all_three_year_OCF_and_interest_basis_available": false,
+    "conditional_all_seven_plus_three_year_classification": false,
+    "industry_returned_code": "303",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00492894",
+    "company_name": "(주)젬백스&카엘",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.13173069818588956,
+      "a": 0.129525123942011,
+      "p": -0.5906102619478902,
+      "r": -0.552792377604078,
+      "e": 0.2471301213014812,
+      "q": 0.3188424646517452,
+      "c": -0.1715798245234507
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 72203073285,
+      "assets_prior": 143119519139,
+      "revenue_t": 62691712030,
+      "assets_t": 161657092594,
+      "current_liab_t": 70236751044,
+      "average_assets": 152388305866.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 152388305866.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "29271",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": [
+      "assets_increase_while_revenue_decreases",
+      "assets_increase_while_operating_loss"
+    ]
+  },
+  {
+    "corp_code": "00540571",
+    "company_name": "(주)엘디티",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.12346777452815494,
+      "a": -0.06394459897256655,
+      "p": -0.08332525752176304,
+      "r": -0.015090836255779892,
+      "e": 0.8699870245784362,
+      "q": 6.6132649382764965,
+      "c": null
+    },
+    "ratio_hold_reasons": {
+      "c": {
+        "type": "missing_required_input",
+        "inputs": [
+          "included_operating_interest_t"
+        ]
+      }
+    },
+    "current_t_missing_input_keys": [
+      "included_operating_interest_t"
+    ],
+    "denominators": {
+      "revenue_prior": 8926707509,
+      "assets_prior": 18425298867,
+      "revenue_t": 10028868219,
+      "assets_t": 17247100520,
+      "current_liab_t": 1835864449,
+      "average_assets": 17836199693.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 17836199693.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": false,
+    "all_seven_and_positive_equity": false,
+    "all_three_year_OCF_and_interest_basis_available": false,
+    "conditional_all_seven_plus_three_year_classification": false,
+    "industry_returned_code": "2611",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00543107",
+    "company_name": "(주)오킨스전자",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.15536955971657207,
+      "a": -0.047991426954367755,
+      "p": 0.028821444305744594,
+      "r": -0.06062772705590383,
+      "e": 0.33162099471066453,
+      "q": 0.7393947502408331,
+      "c": 0.13071506328634597
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 56220953660,
+      "assets_prior": 92240465515,
+      "revenue_t": 64955978477,
+      "assets_t": 87813713952,
+      "current_liab_t": 45653045708,
+      "average_assets": 90027089733.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 90027089733.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "262",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00573579",
+    "company_name": "평화산업(주)",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.03949135379661861,
+      "a": -0.07958084858560532,
+      "p": 0.023131034128844284,
+      "r": 0.015912207557251794,
+      "e": 0.19727003218066846,
+      "q": 0.9510215223914368,
+      "c": 0.007019938547207714
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 560456049696,
+      "assets_prior": 251354458799,
+      "revenue_t": 582589217842,
+      "assets_t": 231351457672,
+      "current_liab_t": 149974770484,
+      "average_assets": 241352958235.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 241352958235.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "303",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00642897",
+    "company_name": "브레인즈컴퍼니(주)",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.08296352041774768,
+      "a": 0.016796996715710888,
+      "p": 0.20229854963042332,
+      "r": 0.10047563019012114,
+      "e": 0.93505518152084,
+      "q": 17.22838499153121,
+      "c": 0.11189293657560734
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 20186111505,
+      "assets_prior": 53267722864,
+      "revenue_t": 21860822379,
+      "assets_t": 54162460630,
+      "current_liab_t": 2550054888,
+      "average_assets": 53715091747.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 53715091747.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "58221",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00763701",
+    "company_name": "(주)헥토파이낸셜",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.026836445603670933,
+      "a": 0.2013479947607726,
+      "p": 0.10976803839103218,
+      "r": 0.030904172388169355,
+      "e": 0.3405121921523689,
+      "q": 1.2607340542528067,
+      "c": 0.15738930114655042
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 140404119109,
+      "assets_prior": 367507737134,
+      "revenue_t": 144172066614,
+      "assets_t": 441504683065,
+      "current_liab_t": 287971265791,
+      "average_assets": 404506210099.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 404506210099.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": false,
+    "conditional_all_seven_plus_three_year_classification": false,
+    "industry_returned_code": "661",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00765569",
+    "company_name": "기가비스(주)",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.7141477051635504,
+      "a": 0.016875662880089903,
+      "p": -0.06837736456705555,
+      "r": 0.014980570680049586,
+      "e": 0.895618528337951,
+      "q": 46.56738523415952,
+      "c": 0.015717069698900236
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 91422516772,
+      "assets_prior": 225856375307,
+      "revenue_t": 26133336219,
+      "assets_t": 229667851356,
+      "current_liab_t": 3855833392,
+      "average_assets": 227762113331.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 227762113331.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "292",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": [
+      "assets_increase_while_revenue_decreases",
+      "assets_increase_while_operating_loss"
+    ]
+  },
+  {
+    "corp_code": "00803425",
+    "company_name": "코리아에프티(주)",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.10548907899226401,
+      "a": 0.13185581656235912,
+      "p": 0.0688958339202126,
+      "r": 0.08295700160989447,
+      "e": 0.4936607202040957,
+      "q": 1.7087206385359868,
+      "c": 0.08690358106290957
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 342745844294,
+      "assets_prior": 275279668105,
+      "revenue_t": 378901787737,
+      "assets_t": 311576893526,
+      "current_liab_t": 111032162634,
+      "average_assets": 293428280815.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 293428280815.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "303",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "00982023",
+    "company_name": "주식회사 실리콘투",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.9999167387020009,
+      "a": 1.1027185283860925,
+      "p": 0.19925344722095664,
+      "r": 0.3611459952665896,
+      "e": 0.5680105662564663,
+      "q": 1.7138736445282927,
+      "c": 0.19879203950646826
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 331539726901,
+      "assets_prior": 199415372697,
+      "revenue_t": 663051849374,
+      "assets_t": 419314399015,
+      "current_liab_t": 180133167345,
+      "average_assets": 309364885856.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 309364885856.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "46800",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "01090471",
+    "company_name": "(주)에스에프에이넥셀",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.6521708341719517,
+      "a": 0.23559954601747468,
+      "p": 0.11720887761344238,
+      "r": 0.08474087920028017,
+      "e": 0.6525779949970848,
+      "q": 2.476098711085444,
+      "c": 0.045741088484631966
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 307695245556,
+      "assets_prior": 593730268044,
+      "revenue_t": 508365110521,
+      "assets_t": 733612849652,
+      "current_liab_t": 211773689469,
+      "average_assets": 663671558848.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 663671558848.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "292",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "01168383",
+    "company_name": "일동제약(주)",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.019931586924136324,
+      "a": 0.0037860778082703384,
+      "p": 0.08152376786417047,
+      "r": 0.03333005466528488,
+      "e": 0.3160182248962722,
+      "q": 0.9214604394628052,
+      "c": 0.12016988036915291
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 599153465073,
+      "assets_prior": 569181858411,
+      "revenue_t": 611095544443,
+      "assets_t": 571336825214,
+      "current_liab_t": 251511267365,
+      "average_assets": 570259341812.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 570259341812.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "212",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "01203312",
+    "company_name": "주식회사 케이뱅크",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": null,
+      "a": 0.45568684614726407,
+      "p": null,
+      "r": 0.004868456290308771,
+      "e": 0.06400344619263602,
+      "q": null,
+      "c": 0.09016162211870558
+    },
+    "ratio_hold_reasons": {
+      "g": {
+        "type": "missing_required_input",
+        "inputs": [
+          "revenue_t",
+          "revenue_prior"
+        ]
+      },
+      "p": {
+        "type": "missing_required_input",
+        "inputs": [
+          "revenue_t"
+        ]
+      },
+      "q": {
+        "type": "missing_required_input",
+        "inputs": [
+          "current_assets_t",
+          "current_liab_t"
+        ]
+      }
+    },
+    "current_t_missing_input_keys": [
+      "revenue_t",
+      "revenue_prior",
+      "current_assets_t",
+      "current_liab_t"
+    ],
+    "denominators": {
+      "revenue_prior": null,
+      "assets_prior": 21421777000000,
+      "revenue_t": null,
+      "assets_t": 31183399000000,
+      "current_liab_t": null,
+      "average_assets": 26302588000000.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 26302588000000.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": false,
+    "all_seven_and_positive_equity": false,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": false,
+    "industry_returned_code": "64121",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "01207901",
+    "company_name": "(주)사이냅소프트",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.04159363564931251,
+      "a": 0.6979468665364095,
+      "p": 0.38288108962095957,
+      "r": 0.10823822011210854,
+      "e": 0.9190807216672757,
+      "q": 11.055255204094351,
+      "c": 0.11603547654418943
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 12723597799,
+      "assets_prior": 41025284909,
+      "revenue_t": 13252818490,
+      "assets_t": 69658753960,
+      "current_liab_t": 4275212170,
+      "average_assets": 55342019434.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 55342019434.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "58222",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "01217829",
+    "company_name": "주식회사엔에프씨",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.0616562226015025,
+      "a": -0.08683201459470535,
+      "p": -0.17621724157471452,
+      "r": -0.06793990705280849,
+      "e": 0.7501155648737805,
+      "q": 1.8559608517777835,
+      "c": 0.1137703469568741
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 42868677215,
+      "assets_prior": 80632075919,
+      "revenue_t": 40225556510,
+      "assets_t": 73630630326,
+      "current_liab_t": 14677384552,
+      "average_assets": 77131353122.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 77131353122.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "20423",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "01234507",
+    "company_name": "매일유업 주식회사",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.014095377241659657,
+      "a": 0.06060841392487015,
+      "p": 0.04752821396794966,
+      "r": 0.055714517841483485,
+      "e": 0.5860738625047102,
+      "q": 2.8825031965892136,
+      "c": 0.07794324781324924
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 1710510837251,
+      "assets_prior": 1004139418884,
+      "revenue_t": 1734621132778,
+      "assets_t": 1064998716422,
+      "current_liab_t": 220592633379,
+      "average_assets": 1034569067653.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 1034569067653.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "104",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "01251577",
+    "company_name": "주식회사 휴네시온",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.007905770886895702,
+      "a": 0.048574133925282315,
+      "p": 0.11073229190604437,
+      "r": 0.07607739920019857,
+      "e": 0.8641220236192183,
+      "q": 2.7375406330935492,
+      "c": 0.0655291390250369
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 35010963505,
+      "assets_prior": 49601115353,
+      "revenue_t": 35287752161,
+      "assets_t": 52010446573,
+      "current_liab_t": 6882248263,
+      "average_assets": 50805780963.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 50805780963.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "582",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "01275665",
+    "company_name": "(주)리메드",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.3730469096476752,
+      "a": 0.05538084915185504,
+      "p": 0.1305389225152067,
+      "r": 0.10865450310883595,
+      "e": 0.7391304587678761,
+      "q": 4.49500995096064,
+      "c": 0.05579287035142984
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 17970068414,
+      "assets_prior": 54387348138,
+      "revenue_t": 24673746902,
+      "assets_t": 57399365661,
+      "current_liab_t": 5780055020,
+      "average_assets": 55893356899.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 55893356899.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "27199",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "01326792",
+    "company_name": "(주)비투엔",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.2160670414777568,
+      "a": 0.8792020636558358,
+      "p": -0.10342173205828249,
+      "r": -0.1587021451934882,
+      "e": 0.6404953616366824,
+      "q": 1.9118306568924142,
+      "c": -0.02661801051229984
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 32029523451,
+      "assets_prior": 28607127883,
+      "revenue_t": 25108999079,
+      "assets_t": 53758573753,
+      "current_liab_t": 11328992525,
+      "average_assets": 41182850818.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 41182850818.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "582",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": [
+      "assets_increase_while_revenue_decreases",
+      "assets_increase_while_operating_loss"
+    ]
+  },
+  {
+    "corp_code": "01344336",
+    "company_name": "(주)신테카바이오",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.020409664038167907,
+      "a": -0.20369239451275445,
+      "p": -106.54057911192253,
+      "r": -0.18487734448223483,
+      "e": 0.5710195301629302,
+      "q": 0.7030261971741316,
+      "c": null
+    },
+    "ratio_hold_reasons": {
+      "c": {
+        "type": "missing_required_input",
+        "inputs": [
+          "included_operating_interest_t"
+        ]
+      }
+    },
+    "current_t_missing_input_keys": [
+      "included_operating_interest_t"
+    ],
+    "denominators": {
+      "revenue_prior": 123405804,
+      "assets_prior": 54857378999,
+      "revenue_t": 120887133,
+      "assets_t": 43683348114,
+      "current_liab_t": 16268727339,
+      "average_assets": 49270363556.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 49270363556.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": false,
+    "all_seven_and_positive_equity": false,
+    "all_three_year_OCF_and_interest_basis_available": false,
+    "conditional_all_seven_plus_three_year_classification": false,
+    "industry_returned_code": "582",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "01357765",
+    "company_name": "(주)큐라티스",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.6371110036188099,
+      "a": -0.30588875700296103,
+      "p": -52.7543722697901,
+      "r": -0.46143656948353057,
+      "e": 0.43897842267947834,
+      "q": 0.2861249587802765,
+      "c": -0.21576131927562586
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 1030058265,
+      "assets_prior": 67202316703,
+      "revenue_t": 373796810,
+      "assets_t": 46645883579,
+      "current_liab_t": 13819427976,
+      "average_assets": 56924100141.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 56924100141.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "70113",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "01414422",
+    "company_name": "(주)아이비김영",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": 0.1734464251564889,
+      "a": 0.2105692687032854,
+      "p": 0.20388982221904417,
+      "r": 0.14028525555024043,
+      "e": 0.6880202308560227,
+      "q": 1.128243244853582,
+      "c": 0.27318135897024404
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 73038290092,
+      "assets_prior": 90328442128,
+      "revenue_t": 85706520408,
+      "assets_t": 109348836130,
+      "current_liab_t": 27145119425,
+      "average_assets": 99838639129.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 99838639129.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "85503",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "01494118",
+    "company_name": "노을 주식회사",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.41420738067478147,
+      "a": -0.32400182225379814,
+      "p": -13.848093339222919,
+      "r": -0.4866241103764033,
+      "e": 0.5342880701412239,
+      "q": 3.3224480826747023,
+      "c": -0.4104285204279449
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 2733841254,
+      "assets_prior": 55728972607,
+      "revenue_t": 1601464029,
+      "assets_t": 37672683930,
+      "current_liab_t": 8483526645,
+      "average_assets": 46700828268.5
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 46700828268.5,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "27112",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  },
+  {
+    "corp_code": "01505186",
+    "company_name": "(주)하이딥",
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "ratios": {
+      "g": -0.4381688096582219,
+      "a": -0.29605244641533934,
+      "p": -1.5484826742797304,
+      "r": -0.42456765218676684,
+      "e": 0.4095609054323989,
+      "q": 1.039477478510088,
+      "c": -0.17413194743004862
+    },
+    "ratio_hold_reasons": {},
+    "current_t_missing_input_keys": [],
+    "denominators": {
+      "revenue_prior": 10483522724,
+      "assets_prior": 26088592388,
+      "revenue_t": 5889970051,
+      "assets_t": 18365000788,
+      "current_liab_t": 9534621592,
+      "average_assets": 22226796588.0
+    },
+    "invalid_denominators": [],
+    "equity_nonpositive_composite_hold": false,
+    "average_assets_computed": 22226796588.0,
+    "average_assets_matches_existing_verified_canonical": true,
+    "all_seven_raw_ratios_numeric_valid": true,
+    "all_seven_and_positive_equity": true,
+    "all_three_year_OCF_and_interest_basis_available": true,
+    "conditional_all_seven_plus_three_year_classification": true,
+    "industry_returned_code": "261",
+    "ksic_version": null,
+    "industry_effective_at_FY2024_verified": false,
+    "operational_score_approved": false,
+    "operational_holds": [
+      "aggregate_weights_unconfirmed",
+      "profitability_and_structure_inner_weights_unconfirmed",
+      "reference_policy_provisional",
+      "historical_ksic_version_unverified",
+      "three_year_classification_policy_unconfirmed"
+    ],
+    "warnings": []
+  }
+]

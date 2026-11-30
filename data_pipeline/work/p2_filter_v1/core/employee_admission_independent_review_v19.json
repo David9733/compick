@@ -1,0 +1,71 @@
+{
+  "passed": true,
+  "reviewed_code_sha256": {
+    "employee_admission_v19.py": "c11d3c634c7326b787942308a05e5b190731a90e73a5d3c9e711490fb501c76f",
+    "employee_header_grid_v19.py": "8c421111fd43f577c40db33857d074a7fba5bd68f27455ab13f07601f0b1c0c9"
+  },
+  "scope": {
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "company_codes": [
+      "00114765",
+      "00125725",
+      "00127200",
+      "00128032",
+      "00139083",
+      "00144252",
+      "00152686",
+      "00152729",
+      "00153861",
+      "00155212",
+      "00158963",
+      "00162911",
+      "00253985",
+      "00264671",
+      "00300405",
+      "00359580",
+      "00364467",
+      "00364847",
+      "00365758",
+      "00398808",
+      "00407285",
+      "00410915",
+      "00432102",
+      "00447487",
+      "00456218",
+      "00486370",
+      "00492894",
+      "00540571",
+      "00543107",
+      "00573579",
+      "00642897",
+      "00763701",
+      "00765569",
+      "00803425",
+      "00982023",
+      "01090471",
+      "01168383",
+      "01203312",
+      "01207901",
+      "01217829",
+      "01234507",
+      "01251577",
+      "01275665",
+      "01326792",
+      "01344336",
+      "01357765",
+      "01414422",
+      "01494118",
+      "01505186"
+    ]
+  },
+  "source_manifest": {
+    "file_count": 1080,
+    "sha256": "f42c64dd0331a9a270abded97afde3dcf627c8ddb0fce1b94e2f6ca97b8a0ac7"
+  },
+  "upstream_review": {
+    "path": "verification/independent_reviews/v19/admission_independent_review_final.json",
+    "sha256": "92d80b493d73ccf3f65c502179b196ad66d23e6ff40d167195a837637ffe15b3"
+  },
+  "authority": "Independent review binds only employee admission/quality logic and actual49 snapshot; never DB approval"
+}

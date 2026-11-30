@@ -1,0 +1,608 @@
+{
+ "version": "collect-targets-v1",
+ "fixed_on": "2026-10-26",
+ "fixed_before_collection": true,
+ "fiscal_year": 2024,
+ "history": "FY2021~FY2024 사업보고서(collection_v15 full_history), OFS만",
+ "sources": {
+  "../fin_v2/spec/persona2_fintech_list.json": "5821028430711037b4ee76949d1306b12152ad542ec96f496c764f1206aba29b",
+  "../fin_v2/spec/persona1_list.json": "801389b07226e95da35c72efd296edcb6ec9f41f70959631d483a31e59aee45d",
+  "p2_resolved.json": "b2650f6f37205a2390202fe00cbb12f2e6d3e8e2bb1ca4c9c337cbd6fe81ee96"
+ },
+ "cohorts": {
+  "p2_process": {
+   "purpose": "process_now",
+   "persona": "P2 핀테크·금융IT",
+   "model": "general(R6)",
+   "db": "일반기업 DB",
+   "raw_dir": "raw/p2_process",
+   "rule": "수집 즉시 일반 필터(R6 v30 계열, 새 universe 버전)로 처리. v29 금융사 분리 규칙 유지. 결제·송금 업종은 정산금 주의 표시 대상",
+   "companies": [
+    {
+     "name": "한패스",
+     "stock_code": "408470",
+     "corp_code": null,
+     "corp_code_source": "resolve_on_collection_day(corpCode.xml)",
+     "업종": "기타 금융업",
+     "분류": [
+      "결제·PG·VAN·송금"
+     ]
+    },
+    {
+     "name": "더즌",
+     "stock_code": "462860",
+     "corp_code": "01563667",
+     "corp_code_source": "public_dart_search",
+     "업종": "전기 통신업",
+     "분류": [
+      "금융 소프트웨어"
+     ]
+    },
+    {
+     "name": "뱅크웨어글로벌",
+     "stock_code": "199480",
+     "corp_code": "01138595",
+     "corp_code_source": "public_dart_search",
+     "업종": "소프트웨어 개발 및 공급업",
+     "분류": [
+      "금융 소프트웨어"
+     ]
+    },
+    {
+     "name": "NICE평가정보",
+     "stock_code": "030190",
+     "corp_code": "00158325",
+     "corp_code_source": "public_dart_search",
+     "업종": "기타 정보 서비스업",
+     "분류": [
+      "신용정보·평가"
+     ]
+    },
+    {
+     "name": "아이티센피엔에스",
+     "stock_code": "232830",
+     "corp_code": "01113499",
+     "corp_code_source": "public_dart_search",
+     "업종": "소프트웨어 개발 및 공급업",
+     "분류": [
+      "금융 소프트웨어",
+      "금융 인증"
+     ]
+    },
+    {
+     "name": "라피치",
+     "stock_code": "403360",
+     "corp_code": "01466832",
+     "corp_code_source": "public_dart_search",
+     "업종": "소프트웨어 개발 및 공급업",
+     "분류": [
+      "금융 인증"
+     ]
+    },
+    {
+     "name": "아이티아이즈",
+     "stock_code": "372800",
+     "corp_code": "01429840",
+     "corp_code_source": "public_dart_search",
+     "업종": "소프트웨어 개발 및 공급업",
+     "분류": [
+      "금융 소프트웨어"
+     ]
+    },
+    {
+     "name": "카카오페이",
+     "stock_code": "377300",
+     "corp_code": "01244601",
+     "corp_code_source": "public_dart_search",
+     "업종": "금융 지원 서비스업",
+     "분류": [
+      "결제·PG·VAN·송금"
+     ]
+    },
+    {
+     "name": "쿠콘",
+     "stock_code": "294570",
+     "corp_code": "01311055",
+     "corp_code_source": "public_dart_search",
+     "업종": "기타 정보 서비스업",
+     "분류": [
+      "결제·PG·VAN·송금"
+     ]
+    },
+    {
+     "name": "핑거",
+     "stock_code": "163730",
+     "corp_code": "01142075",
+     "corp_code_source": "public_dart_search",
+     "업종": "소프트웨어 개발 및 공급업",
+     "분류": [
+      "금융 소프트웨어"
+     ]
+    },
+    {
+     "name": "에프앤가이드",
+     "stock_code": "064850",
+     "corp_code": "00331016",
+     "corp_code_source": "public_dart_search",
+     "업종": "기타 정보 서비스업",
+     "분류": [
+      "금융 소프트웨어"
+     ]
+    },
+    {
+     "name": "아톤",
+     "stock_code": "158430",
+     "corp_code": "00595182",
+     "corp_code_source": "public_dart_search",
+     "업종": "소프트웨어 개발 및 공급업",
+     "분류": [
+      "금융 소프트웨어",
+      "금융 인증"
+     ]
+    },
+    {
+     "name": "헥토파이낸셜",
+     "stock_code": "234340",
+     "corp_code": "00763701",
+     "corp_code_source": "public_dart_search",
+     "업종": "금융 지원 서비스업",
+     "분류": [
+      "결제·PG·VAN·송금"
+     ]
+    },
+    {
+     "name": "웹케시",
+     "stock_code": "053580",
+     "corp_code": "00323868",
+     "corp_code_source": "public_dart_search",
+     "업종": "소프트웨어 개발 및 공급업",
+     "분류": [
+      "금융 소프트웨어"
+     ]
+    },
+    {
+     "name": "로지시스",
+     "stock_code": "067730",
+     "corp_code": "00238199",
+     "corp_code_source": "public_dart_search",
+     "업종": "컴퓨터 프로그래밍, 시스템 통합 및 관리업",
+     "분류": [
+      "결제·PG·VAN·송금"
+     ]
+    },
+    {
+     "name": "한국정보인증",
+     "stock_code": "053300",
+     "corp_code": "00306454",
+     "corp_code_source": "public_dart_search",
+     "업종": "소프트웨어 개발 및 공급업",
+     "분류": [
+      "금융 인증"
+     ]
+    },
+    {
+     "name": "머니무브",
+     "stock_code": "179720",
+     "corp_code": "00978075",
+     "corp_code_source": "public_dart_search",
+     "업종": "기타 금융업",
+     "분류": [
+      "신용정보·평가"
+     ]
+    },
+    {
+     "name": "나이스디앤비",
+     "stock_code": "130580",
+     "corp_code": "00606293",
+     "corp_code_source": "public_dart_search",
+     "업종": "기타 사업지원 서비스업",
+     "분류": [
+      "신용정보·평가"
+     ]
+    },
+    {
+     "name": "인지소프트",
+     "stock_code": "100030",
+     "corp_code": "00641171",
+     "corp_code_source": "public_dart_search",
+     "업종": "소프트웨어 개발 및 공급업",
+     "분류": [
+      "금융 소프트웨어"
+     ]
+    },
+    {
+     "name": "인포바인",
+     "stock_code": "115310",
+     "corp_code": "00491415",
+     "corp_code_source": "public_dart_search",
+     "업종": "전기 통신업",
+     "분류": [
+      "금융 인증"
+     ]
+    },
+    {
+     "name": "이크레더블",
+     "stock_code": "092130",
+     "corp_code": "00634728",
+     "corp_code_source": "public_dart_search",
+     "업종": "기타 정보 서비스업",
+     "분류": [
+      "금융 인증"
+     ]
+    },
+    {
+     "name": "갤럭시아머니트리",
+     "stock_code": "094480",
+     "corp_code": "00587457",
+     "corp_code_source": "public_dart_search",
+     "업종": "소프트웨어 개발 및 공급업",
+     "분류": [
+      "결제·PG·VAN·송금"
+     ]
+    },
+    {
+     "name": "NICE인프라",
+     "stock_code": "063570",
+     "corp_code": "00363769",
+     "corp_code_source": "public_dart_search",
+     "업종": "기타 사업지원 서비스업",
+     "분류": [
+      "결제·PG·VAN·송금"
+     ]
+    },
+    {
+     "name": "KG파이낸셜",
+     "stock_code": "046440",
+     "corp_code": "00405278",
+     "corp_code_source": "public_dart_search",
+     "업종": "소프트웨어 개발 및 공급업",
+     "분류": [
+      "결제·PG·VAN·송금"
+     ]
+    },
+    {
+     "name": "다날",
+     "stock_code": "064260",
+     "corp_code": "00389970",
+     "corp_code_source": "public_dart_search",
+     "업종": "소프트웨어 개발 및 공급업",
+     "분류": [
+      "결제·PG·VAN·송금"
+     ]
+    },
+    {
+     "name": "KG이니시스",
+     "stock_code": "035600",
+     "corp_code": "00264547",
+     "corp_code_source": "public_dart_search",
+     "업종": "소프트웨어 개발 및 공급업",
+     "분류": [
+      "결제·PG·VAN·송금"
+     ]
+    },
+    {
+     "name": "한국기업평가",
+     "stock_code": "034950",
+     "corp_code": "00156956",
+     "corp_code_source": "public_dart_search",
+     "업종": "기타 사업지원 서비스업",
+     "분류": [
+      "신용정보·평가"
+     ]
+    },
+    {
+     "name": "고려신용정보",
+     "stock_code": "049720",
+     "corp_code": "00336297",
+     "corp_code_source": "public_dart_search",
+     "업종": "기타 사업지원 서비스업",
+     "분류": [
+      "신용정보·평가"
+     ]
+    },
+    {
+     "name": "NHN KCP",
+     "stock_code": "060250",
+     "corp_code": null,
+     "corp_code_source": "resolve_on_collection_day(corpCode.xml)",
+     "업종": "금융 지원 서비스업",
+     "분류": [
+      "결제·PG·VAN·송금"
+     ]
+    },
+    {
+     "name": "이니텍",
+     "stock_code": "053350",
+     "corp_code": "00353610",
+     "corp_code_source": "public_dart_search",
+     "업종": "소프트웨어 개발 및 공급업",
+     "분류": [
+      "금융 인증"
+     ]
+    },
+    {
+     "name": "코나아이",
+     "stock_code": "052400",
+     "corp_code": "00349732",
+     "corp_code_source": "public_dart_search",
+     "업종": "소프트웨어 개발 및 공급업",
+     "분류": [
+      "결제·PG·VAN·송금"
+     ]
+    },
+    {
+     "name": "나이스정보통신",
+     "stock_code": "036800",
+     "corp_code": "00264945",
+     "corp_code_source": "public_dart_search",
+     "업종": "전기 통신업",
+     "분류": [
+      "결제·PG·VAN·송금"
+     ]
+    },
+    {
+     "name": "서울평가정보",
+     "stock_code": "036120",
+     "corp_code": "00260745",
+     "corp_code_source": "public_dart_search",
+     "업종": "기타 정보 서비스업",
+     "분류": [
+      "신용정보·평가"
+     ]
+    },
+    {
+     "name": "한국정보통신",
+     "stock_code": "025770",
+     "corp_code": "00159342",
+     "corp_code_source": "public_dart_search",
+     "업종": "전기 통신업",
+     "분류": [
+      "결제·PG·VAN·송금"
+     ]
+    }
+   ]
+  },
+  "p1_archive": {
+   "purpose": "archive_only",
+   "persona": "P1 저축은행·캐피탈",
+   "model": "finance(미정)",
+   "db": "금융권 DB(나중)",
+   "raw_dir": "raw/p1_archive",
+   "rule": "원본만 수집·해시 보존. 필터·계산·DB 적재 금지(P1 차례에 fin_v2 필터 계열로 처리). 3월 결산사 연도 정의 미정",
+   "companies": [
+    {
+     "name": "오릭스캐피탈코리아",
+     "corp_code": "00502410",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "알씨아이파이낸셜서비스코리아",
+     "corp_code": "00573551",
+     "업권": "자동차금융",
+     "market": "etc"
+    },
+    {
+     "name": "메이슨캐피탈",
+     "corp_code": "00136101",
+     "업권": "캐피탈·리스",
+     "market": "kosdaq"
+    },
+    {
+     "name": "미래에셋캐피탈",
+     "corp_code": "00251738",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "오케이캐피탈",
+     "corp_code": "00148434",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "아이비케이캐피탈",
+     "corp_code": "00275251",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "폭스바겐파이낸셜서비스코리아",
+     "corp_code": "00875167",
+     "업권": "자동차금융",
+     "market": "etc"
+    },
+    {
+     "name": "BNK캐피탈",
+     "corp_code": "00844936",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "DB캐피탈",
+     "corp_code": "00229058",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "아이엠캐피탈",
+     "corp_code": "00796471",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "메리츠캐피탈",
+     "corp_code": "00933504",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "현대캐피탈",
+     "corp_code": "00208514",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "롯데카드",
+     "corp_code": "00219051",
+     "업권": "카드",
+     "market": "etc"
+    },
+    {
+     "name": "애큐온캐피탈",
+     "corp_code": "00595012",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "산은캐피탈",
+     "corp_code": "00260356",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "엠지캐피탈",
+     "corp_code": "00248938",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "메르세데스벤츠파이낸셜서비스코리아",
+     "corp_code": "00455389",
+     "업권": "자동차금융",
+     "market": "etc"
+    },
+    {
+     "name": "엔에이치농협캐피탈",
+     "corp_code": "00673523",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "롯데캐피탈",
+     "corp_code": "00222295",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "비씨카드",
+     "corp_code": "00124656",
+     "업권": "카드",
+     "market": "etc"
+    },
+    {
+     "name": "신한캐피탈",
+     "corp_code": "00137456",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "키움캐피탈",
+     "corp_code": "01339389",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "롯데오토리스",
+     "corp_code": "00904663",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "대백저축은행",
+     "corp_code": "00110060",
+     "업권": "저축은행",
+     "market": "etc"
+    },
+    {
+     "name": "한국투자캐피탈",
+     "corp_code": "01064272",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "현대카드",
+     "corp_code": "00222374",
+     "업권": "카드",
+     "market": "etc"
+    },
+    {
+     "name": "현대커머셜",
+     "corp_code": "00603278",
+     "업권": "자동차금융",
+     "market": "etc"
+    },
+    {
+     "name": "제이비우리캐피탈",
+     "corp_code": "00234971",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "신한카드",
+     "corp_code": "00307897",
+     "업권": "카드",
+     "market": "etc"
+    },
+    {
+     "name": "푸른저축은행",
+     "corp_code": "00124805",
+     "업권": "저축은행",
+     "market": "kosdaq"
+    },
+    {
+     "name": "우리금융캐피탈",
+     "corp_code": "00209443",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "우리카드",
+     "corp_code": "00958822",
+     "업권": "카드",
+     "market": "etc"
+    },
+    {
+     "name": "하나카드",
+     "corp_code": "01042623",
+     "업권": "카드",
+     "market": "etc"
+    },
+    {
+     "name": "하나캐피탈",
+     "corp_code": "00152932",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "케이비국민카드",
+     "corp_code": "00857392",
+     "업권": "카드",
+     "market": "etc"
+    },
+    {
+     "name": "케이비캐피탈",
+     "corp_code": "00161408",
+     "업권": "캐피탈·리스",
+     "market": "etc"
+    },
+    {
+     "name": "한국캐피탈",
+     "corp_code": "00149594",
+     "업권": "캐피탈·리스",
+     "market": "kosdaq"
+    },
+    {
+     "name": "삼성카드",
+     "corp_code": "00126292",
+     "업권": "카드",
+     "market": "kospi"
+    }
+   ]
+  }
+ },
+ "not_in_this_collection": {
+  "저축은행중앙회 79곳": "이미 수집(fin_v2/data/fsb, 최신 결산 1기). 키 불필요. 3년치는 나중에 별도 수집"
+ },
+ "no_overlap_required": true
+}

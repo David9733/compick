@@ -1,0 +1,10 @@
+/* 2026-10-29 기업 비교 표 행 이름 용어 툴팁 (compare-glossary.js) */
+.cp-comparison-table th.cp-matrix-label .cg-term{display:inline;margin:0;padding:0;border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:help;word-break:keep-all;overflow-wrap:normal;-webkit-tap-highlight-color:transparent}
+.cp-comparison-table th.cp-matrix-label .cg-term-name{text-decoration:underline dotted #9aa0a8;text-decoration-thickness:1px;text-underline-offset:4px;word-break:keep-all}
+.cp-comparison-table th.cp-matrix-label .cg-term-icon{display:inline-block;margin-left:4px;font-size:12px;line-height:1;color:#8a9099;vertical-align:1px}
+.cp-comparison-table th.cp-matrix-label .cg-term:hover .cg-term-name,.cp-comparison-table th.cp-matrix-label .cg-term.is-open .cg-term-name{text-decoration-color:#60584c}
+.cp-comparison-table th.cp-matrix-label .cg-term:focus-visible{outline:2px solid #60584c;outline-offset:2px;border-radius:4px}
+.cg-tip{position:fixed;z-index:1000;box-sizing:border-box;width:max-content;max-width:min(300px,calc(100vw - 16px));padding:9px 12px;border-radius:10px;background:#2b2a27;color:#fff;font:400 13px/1.55 'IBM Plex Sans KR',sans-serif;text-align:left;white-space:normal;word-break:keep-all;overflow-wrap:normal;box-shadow:0 6px 18px rgba(0,0,0,.18);pointer-events:none}
+.cg-tip[hidden]{display:none}
+@media (prefers-reduced-motion:no-preference){.cg-tip:not([hidden]){animation:cg-tip-in .12s ease-out}}
+@keyframes cg-tip-in{from{opacity:0}to{opacity:1}}

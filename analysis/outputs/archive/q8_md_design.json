@@ -1,0 +1,657 @@
+{
+  "db_sha256": {
+    "compick_fsb_fisis_v1.duckdb": "2cb1fe7bbd992e84d9e8be0b254337e222111845027c669f1232d6e07f2278f0",
+    "compick_finance_fsb_3y.duckdb": "66405bcb4a14c8287d1d3caedb704c19ac3dfecb6fa519acaefb860683eef3a5"
+  },
+  "db_unchanged": true,
+  "rule": {
+    "min_cluster": 5,
+    "null_quantile": 0.95,
+    "min_jaccard": 0.6,
+    "clip": 3.0,
+    "starts": 50,
+    "null_runs": 200,
+    "null_starts": 10,
+    "boot_runs": 200,
+    "boot_starts": 10
+  },
+  "seed": 20261102,
+  "missing": {
+    "loan_yield": 0,
+    "log_assets": 0,
+    "log_cust_per_staff": 0,
+    "log_cust_per_branch": 0,
+    "log_loans": 1,
+    "staff_per_branch": 0,
+    "log_staff": 0,
+    "log_deposits": 0,
+    "log_customers": 0,
+    "log_branches": 0,
+    "overdraft_share": 0,
+    "ldr": 0
+  },
+  "small_loan_coverage": {
+    "banks_with_value": 46,
+    "banks_all_exempt": 33
+  },
+  "evaluation": {
+    "raw": {
+      "features": {
+        "log_assets": "총자산(로그)",
+        "log_deposits": "총수신(로그)",
+        "log_loans": "총여신(로그)",
+        "ldr": "예대율",
+        "log_branches": "점포수(로그)",
+        "log_staff": "임직원수(로그)",
+        "log_customers": "거래자수(로그)"
+      },
+      "n": 78,
+      "rows": [
+        {
+          "k": 2,
+          "silhouette": 0.433,
+          "null95": 0.309,
+          "sizes": [
+            48,
+            30
+          ],
+          "jaccard": [
+            0.973,
+            0.955
+          ],
+          "passes_all": true
+        },
+        {
+          "k": 3,
+          "silhouette": 0.436,
+          "null95": 0.181,
+          "sizes": [
+            11,
+            45,
+            22
+          ],
+          "jaccard": [
+            0.631,
+            0.901,
+            0.794
+          ],
+          "passes_all": true
+        },
+        {
+          "k": 4,
+          "silhouette": 0.433,
+          "null95": 0.174,
+          "sizes": [
+            21,
+            7,
+            9,
+            41
+          ],
+          "jaccard": [
+            0.833,
+            0.488,
+            0.83,
+            0.834
+          ],
+          "passes_all": false
+        },
+        {
+          "k": 5,
+          "silhouette": 0.372,
+          "null95": 0.171,
+          "sizes": [
+            7,
+            8,
+            36,
+            18,
+            9
+          ],
+          "jaccard": [
+            0.519,
+            0.57,
+            0.72,
+            0.556,
+            0.903
+          ],
+          "passes_all": false
+        },
+        {
+          "k": 6,
+          "silhouette": 0.393,
+          "null95": 0.168,
+          "sizes": [
+            39,
+            5,
+            9,
+            7,
+            17,
+            1
+          ],
+          "jaccard": [
+            0.658,
+            0.595,
+            0.941,
+            0.547,
+            0.691,
+            0.653
+          ],
+          "passes_all": false
+        },
+        {
+          "k": 7,
+          "silhouette": 0.315,
+          "null95": 0.165,
+          "sizes": [
+            7,
+            24,
+            14,
+            1,
+            9,
+            5,
+            18
+          ],
+          "jaccard": [
+            0.657,
+            0.653,
+            0.672,
+            0.684,
+            0.917,
+            0.75,
+            0.679
+          ],
+          "passes_all": false
+        }
+      ]
+    },
+    "ratio": {
+      "features": {
+        "log_assets": "총자산(로그)",
+        "ldr": "예대율",
+        "log_cust_per_branch": "점포당 거래자(로그)",
+        "staff_per_branch": "점포당 임직원",
+        "log_cust_per_staff": "임직원당 거래자(로그)",
+        "overdraft_share": "종합통장대출 비중",
+        "loan_yield": "대출 수익률"
+      },
+      "n": 79,
+      "rows": [
+        {
+          "k": 2,
+          "silhouette": 0.323,
+          "null95": 0.256,
+          "sizes": [
+            52,
+            27
+          ],
+          "jaccard": [
+            0.949,
+            0.906
+          ],
+          "passes_all": true
+        },
+        {
+          "k": 3,
+          "silhouette": 0.27,
+          "null95": 0.211,
+          "sizes": [
+            8,
+            26,
+            45
+          ],
+          "jaccard": [
+            0.39,
+            0.709,
+            0.762
+          ],
+          "passes_all": false
+        },
+        {
+          "k": 4,
+          "silhouette": 0.275,
+          "null95": 0.198,
+          "sizes": [
+            19,
+            8,
+            8,
+            44
+          ],
+          "jaccard": [
+            0.646,
+            0.729,
+            0.543,
+            0.753
+          ],
+          "passes_all": false
+        },
+        {
+          "k": 5,
+          "silhouette": 0.238,
+          "null95": 0.191,
+          "sizes": [
+            9,
+            33,
+            22,
+            8,
+            7
+          ],
+          "jaccard": [
+            0.82,
+            0.721,
+            0.65,
+            0.584,
+            0.59
+          ],
+          "passes_all": false
+        },
+        {
+          "k": 6,
+          "silhouette": 0.235,
+          "null95": 0.193,
+          "sizes": [
+            8,
+            10,
+            9,
+            21,
+            4,
+            27
+          ],
+          "jaccard": [
+            0.701,
+            0.405,
+            0.846,
+            0.698,
+            0.577,
+            0.678
+          ],
+          "passes_all": false
+        },
+        {
+          "k": 7,
+          "silhouette": 0.232,
+          "null95": 0.187,
+          "sizes": [
+            6,
+            19,
+            27,
+            4,
+            9,
+            6,
+            8
+          ],
+          "jaccard": [
+            0.463,
+            0.656,
+            0.658,
+            0.514,
+            0.817,
+            0.484,
+            0.543
+          ],
+          "passes_all": false
+        }
+      ]
+    },
+    "ratio_no_size": {
+      "features": {
+        "ldr": "예대율",
+        "log_cust_per_branch": "점포당 거래자(로그)",
+        "staff_per_branch": "점포당 임직원",
+        "log_cust_per_staff": "임직원당 거래자(로그)",
+        "overdraft_share": "종합통장대출 비중",
+        "loan_yield": "대출 수익률"
+      },
+      "n": 79,
+      "rows": [
+        {
+          "k": 2,
+          "silhouette": 0.317,
+          "null95": 0.286,
+          "sizes": [
+            29,
+            50
+          ],
+          "jaccard": [
+            0.912,
+            0.952
+          ],
+          "passes_all": true
+        },
+        {
+          "k": 3,
+          "silhouette": 0.303,
+          "null95": 0.229,
+          "sizes": [
+            50,
+            8,
+            21
+          ],
+          "jaccard": [
+            0.843,
+            0.52,
+            0.708
+          ],
+          "passes_all": false
+        },
+        {
+          "k": 4,
+          "silhouette": 0.272,
+          "null95": 0.216,
+          "sizes": [
+            21,
+            41,
+            8,
+            9
+          ],
+          "jaccard": [
+            0.7,
+            0.775,
+            0.754,
+            0.604
+          ],
+          "passes_all": true
+        },
+        {
+          "k": 5,
+          "silhouette": 0.224,
+          "null95": 0.218,
+          "sizes": [
+            10,
+            27,
+            25,
+            8,
+            9
+          ],
+          "jaccard": [
+            0.748,
+            0.613,
+            0.519,
+            0.624,
+            0.632
+          ],
+          "passes_all": false
+        },
+        {
+          "k": 6,
+          "silhouette": 0.234,
+          "null95": 0.216,
+          "sizes": [
+            27,
+            10,
+            10,
+            20,
+            4,
+            8
+          ],
+          "jaccard": [
+            0.63,
+            0.732,
+            0.397,
+            0.594,
+            0.569,
+            0.691
+          ],
+          "passes_all": false
+        },
+        {
+          "k": 7,
+          "silhouette": 0.218,
+          "null95": 0.211,
+          "sizes": [
+            8,
+            23,
+            4,
+            6,
+            4,
+            17,
+            17
+          ],
+          "jaccard": [
+            0.713,
+            0.484,
+            0.454,
+            0.803,
+            0.65,
+            0.454,
+            0.439
+          ],
+          "passes_all": false
+        }
+      ]
+    }
+  },
+  "chosen_k": 2,
+  "report_k": 2,
+  "profile": [
+    {
+      "cluster": 0,
+      "n": 52,
+      "jaccard": 0.949,
+      "same_all_years": 48,
+      "small_loan_known": 20,
+      "small_loan_all_exempt": 32,
+      "banks": [
+        "한국투자",
+        "OSB",
+        "모아",
+        "대신",
+        "푸른",
+        "한화",
+        "더케이",
+        "동원제일",
+        "유안타",
+        "금화",
+        "진주",
+        "남양",
+        "인성",
+        "조은",
+        "안양",
+        "스카이",
+        "흥국",
+        "인천",
+        "라인",
+        "대한",
+        "삼정",
+        "융창",
+        "오투",
+        "동양",
+        "엠에스",
+        "청주",
+        "CK",
+        "부림",
+        "드림",
+        "민국",
+        "한성",
+        "안국",
+        "유니온",
+        "우리",
+        "머스트삼일",
+        "삼호",
+        "조흥",
+        "DH",
+        "대백",
+        "영진",
+        "아산",
+        "대명",
+        "국제",
+        "솔브레인",
+        "평택",
+        "에스앤티",
+        "스타",
+        "라온",
+        "센트럴",
+        "오성",
+        "대아",
+        "대원"
+      ],
+      "medians": {
+        "sb_total_assets": 4220.5,
+        "sb_branches": 2.0,
+        "sb_staff_total": 34.5,
+        "sb_customers": 13919.5,
+        "cust_per_branch": 9088.93,
+        "cust_per_staff": 407.07,
+        "staff_per_branch": 20.08,
+        "sb_loan_deposit_ratio": 88.47,
+        "loan_yield": 6.77,
+        "overdraft_share": 27.14,
+        "general_loan_share": 62.73,
+        "small_loan_share": 0.32,
+        "sb_substandard_ratio": 9.87,
+        "sb_bis_ratio": 15.63,
+        "sb_roa": 0.09
+      },
+      "center_z": {
+        "log_assets": -0.24,
+        "ldr": -0.02,
+        "log_cust_per_branch": -0.38,
+        "staff_per_branch": -0.27,
+        "log_cust_per_staff": -0.25,
+        "overdraft_share": 0.37,
+        "loan_yield": -0.13
+      }
+    },
+    {
+      "cluster": 1,
+      "n": 27,
+      "jaccard": 0.906,
+      "same_all_years": 24,
+      "small_loan_known": 26,
+      "small_loan_all_exempt": 1,
+      "banks": [
+        "SBI",
+        "OK",
+        "웰컴",
+        "애큐온",
+        "다올",
+        "페퍼",
+        "신한",
+        "DB",
+        "하나",
+        "KB",
+        "JT친애",
+        "상상인",
+        "NH",
+        "예가람",
+        "키움",
+        "JT",
+        "바로",
+        "우리금융",
+        "BNK",
+        "키움YES",
+        "고려",
+        "IBK",
+        "상상인플러스",
+        "스마트",
+        "HB",
+        "참",
+        "세람"
+      ],
+      "medians": {
+        "sb_total_assets": 20759.33,
+        "sb_branches": 3.67,
+        "sb_staff_total": 160.67,
+        "sb_customers": 144064.0,
+        "cust_per_branch": 43702.56,
+        "cust_per_staff": 895.8,
+        "staff_per_branch": 53.56,
+        "sb_loan_deposit_ratio": 87.03,
+        "loan_yield": 8.52,
+        "overdraft_share": 14.15,
+        "general_loan_share": 78.45,
+        "small_loan_share": 0.73,
+        "sb_substandard_ratio": 8.94,
+        "sb_bis_ratio": 13.93,
+        "sb_roa": -0.64
+      },
+      "center_z": {
+        "log_assets": 0.78,
+        "ldr": -0.53,
+        "log_cust_per_branch": 0.91,
+        "staff_per_branch": 1.15,
+        "log_cust_per_staff": 0.84,
+        "overdraft_share": -0.57,
+        "loan_yield": 1.03
+      }
+    }
+  ],
+  "outside_variables": {
+    "small_loan_share": {
+      "n": 46,
+      "h": 2.8734451718494274,
+      "p": 0.09219078092190781,
+      "epsilon2": 0.06385433715220949
+    },
+    "general_loan_share": {
+      "n": 79,
+      "h": 13.087606837606838,
+      "p": 0.00019998000199980003,
+      "epsilon2": 0.16778983125136973
+    },
+    "other_loan_share": {
+      "n": 79,
+      "h": 0.9042735042735024,
+      "p": 0.34766523347665235,
+      "epsilon2": 0.011593250054788493
+    },
+    "securities_share": {
+      "n": 79,
+      "h": 0.061538461538461105,
+      "p": 0.7999200079992,
+      "epsilon2": 0.0007889546351084757
+    },
+    "sb_substandard_ratio": {
+      "n": 79,
+      "h": 2.75216346153846,
+      "p": 0.09459054094590541,
+      "epsilon2": 0.03528414694280076
+    },
+    "delinq": {
+      "n": 79,
+      "h": 5.100667735042737,
+      "p": 0.025997400259974,
+      "epsilon2": 0.06539317609029151
+    },
+    "sb_bis_ratio": {
+      "n": 79,
+      "h": 8.647462606837609,
+      "p": 0.0022997700229977,
+      "epsilon2": 0.11086490521586678
+    },
+    "sb_roa": {
+      "n": 79,
+      "h": 2.4198985042735037,
+      "p": 0.11968803119688032,
+      "epsilon2": 0.031024339798378254
+    },
+    "exp_ratio": {
+      "n": 79,
+      "h": 2.6166933760683775,
+      "p": 0.10218978102189781,
+      "epsilon2": 0.03354735097523561
+    }
+  },
+  "sensitivity_ari": {
+    "drop_log_assets": 0.9,
+    "drop_ldr": 0.851,
+    "drop_log_cust_per_branch": 0.949,
+    "drop_staff_per_branch": 0.757,
+    "drop_log_cust_per_staff": 0.851,
+    "drop_overdraft_share": 1.0,
+    "drop_loan_yield": 0.803,
+    "no_clip": -0.023,
+    "drop_samho": 1.0,
+    "drop_daea_daewon": 1.0,
+    "vs_no_size": {
+      "2": 0.9,
+      "3": 0.813,
+      "4": 0.583,
+      "5": 0.251,
+      "6": 0.252,
+      "7": 0.261
+    }
+  },
+  "all_three_years_same_cluster": {
+    "count": 72,
+    "n": 79
+  }
+}

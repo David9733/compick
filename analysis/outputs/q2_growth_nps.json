@@ -1,0 +1,621 @@
+{
+  "n_total": 34,
+  "n_valid": 32,
+  "excluded": [
+    {
+      "name": "코나아이",
+      "nps_display_note": "국민연금 자료가 회사 전체 인원과 맞지 않아 표시하지 않아요"
+    },
+    {
+      "name": "한패스",
+      "nps_display_note": "국민연금 자료가 회사 전체 인원과 맞지 않아 표시하지 않아요"
+    }
+  ],
+  "revenue_year": 2025,
+  "nps_period": [
+    {
+      "oldest_ym": "202510",
+      "latest_ym": "202609"
+    }
+  ],
+  "spearman_rho": 0.353372434017595,
+  "two_sided_permutation_p": 0.048589514104859,
+  "permutations": 100000,
+  "seed": 20261102,
+  "paired_bootstrap_percentile_95": [
+    -0.029142664489175,
+    0.661085183074311
+  ],
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 20261103,
+  "leave_one_out_range": [
+    0.288709677419355,
+    0.431451612903226
+  ],
+  "leave_one_out": [
+    {
+      "omitted": "한국기업평가",
+      "rho": 0.3375
+    },
+    {
+      "omitted": "NICE평가정보",
+      "rho": 0.362903225806452
+    },
+    {
+      "omitted": "한국정보통신",
+      "rho": 0.360887096774194
+    },
+    {
+      "omitted": "로지시스",
+      "rho": 0.364516129032258
+    },
+    {
+      "omitted": "서울평가정보",
+      "rho": 0.360887096774194
+    },
+    {
+      "omitted": "KG이니시스",
+      "rho": 0.379435483870968
+    },
+    {
+      "omitted": "나이스정보통신",
+      "rho": 0.291532258064516
+    },
+    {
+      "omitted": "한국정보인증",
+      "rho": 0.361693548387097
+    },
+    {
+      "omitted": "웹케시",
+      "rho": 0.402822580645161
+    },
+    {
+      "omitted": "에프앤가이드",
+      "rho": 0.350403225806452
+    },
+    {
+      "omitted": "고려신용정보",
+      "rho": 0.395161290322581
+    },
+    {
+      "omitted": "이니텍",
+      "rho": 0.288709677419355
+    },
+    {
+      "omitted": "NHN KCP",
+      "rho": 0.361290322580645
+    },
+    {
+      "omitted": "NICE인프라",
+      "rho": 0.343145161290323
+    },
+    {
+      "omitted": "다날",
+      "rho": 0.307661290322581
+    },
+    {
+      "omitted": "KG파이낸셜",
+      "rho": 0.358870967741936
+    },
+    {
+      "omitted": "인포바인",
+      "rho": 0.340322580645161
+    },
+    {
+      "omitted": "갤럭시아머니트리",
+      "rho": 0.402822580645161
+    },
+    {
+      "omitted": "아톤",
+      "rho": 0.316935483870968
+    },
+    {
+      "omitted": "나이스디앤비",
+      "rho": 0.395161290322581
+    },
+    {
+      "omitted": "이크레더블",
+      "rho": 0.350403225806452
+    },
+    {
+      "omitted": "인지소프트",
+      "rho": 0.31008064516129
+    },
+    {
+      "omitted": "헥토파이낸셜",
+      "rho": 0.339112903225806
+    },
+    {
+      "omitted": "머니무브",
+      "rho": 0.332661290322581
+    },
+    {
+      "omitted": "아이티센피엔에스",
+      "rho": 0.431451612903226
+    },
+    {
+      "omitted": "뱅크웨어글로벌",
+      "rho": 0.349596774193548
+    },
+    {
+      "omitted": "핑거",
+      "rho": 0.332258064516129
+    },
+    {
+      "omitted": "카카오페이",
+      "rho": 0.357661290322581
+    },
+    {
+      "omitted": "쿠콘",
+      "rho": 0.315322580645161
+    },
+    {
+      "omitted": "아이티아이즈",
+      "rho": 0.375403225806452
+    },
+    {
+      "omitted": "라피치",
+      "rho": 0.393145161290323
+    },
+    {
+      "omitted": "더즌",
+      "rho": 0.328225806451613
+    }
+  ],
+  "sign_counts": {
+    "revenue_positive_nps_positive": 18,
+    "revenue_positive_nps_nonpositive": 7,
+    "revenue_nonpositive_nps_positive": 2,
+    "revenue_nonpositive_nps_nonpositive": 5
+  },
+  "zero_counts": {
+    "revenue": 0,
+    "nps": 0
+  },
+  "db_unchanged": true,
+  "db_sha256": "30a2daa03835d76022d0c26c885c6103ba46da3fba8854a15c31a08d0c5c879e",
+  "rows": [
+    {
+      "corp_code": "00156956",
+      "name": "한국기업평가",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.013402153393839,
+      "revenue_status": "observed",
+      "net_growth": -0.058479532163743,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.046783625730994,
+      "loss_rate": 0.105263157894737
+    },
+    {
+      "corp_code": "00158325",
+      "name": "NICE평가정보",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.075284744117996,
+      "revenue_status": "observed",
+      "net_growth": -0.034031413612565,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.208115183246073,
+      "loss_rate": 0.242146596858639
+    },
+    {
+      "corp_code": "00159342",
+      "name": "한국정보통신",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.059697962099213,
+      "revenue_status": "observed",
+      "net_growth": 0.007094295004434,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.095772982559858,
+      "loss_rate": 0.088678687555424
+    },
+    {
+      "corp_code": "00238199",
+      "name": "로지시스",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.132620955475622,
+      "revenue_status": "observed",
+      "net_growth": -0.002219755826859,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.201997780244173,
+      "loss_rate": 0.204217536071032
+    },
+    {
+      "corp_code": "00260745",
+      "name": "서울평가정보",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.090812774647032,
+      "revenue_status": "observed",
+      "net_growth": 0.00594353640416,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.2555720653789,
+      "loss_rate": 0.24962852897474
+    },
+    {
+      "corp_code": "00264547",
+      "name": "KG이니시스",
+      "fiscal_year": 2025,
+      "revenue_growth": -0.057441758741579,
+      "revenue_status": "observed",
+      "net_growth": 0.027169811320755,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.285283018867924,
+      "loss_rate": 0.25811320754717
+    },
+    {
+      "corp_code": "00264945",
+      "name": "나이스정보통신",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.725764064004232,
+      "revenue_status": "observed",
+      "net_growth": 0.495888157894737,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.619243421052632,
+      "loss_rate": 0.123355263157895
+    },
+    {
+      "corp_code": "00306454",
+      "name": "한국정보인증",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.069162170710359,
+      "revenue_status": "observed",
+      "net_growth": -0.035273368606702,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.246913580246914,
+      "loss_rate": 0.282186948853616
+    },
+    {
+      "corp_code": "00323868",
+      "name": "웹케시",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.01017137537339,
+      "revenue_status": "observed",
+      "net_growth": 0.075400565504241,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.25636192271442,
+      "loss_rate": 0.180961357210179
+    },
+    {
+      "corp_code": "00331016",
+      "name": "에프앤가이드",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.107415419883067,
+      "revenue_status": "observed",
+      "net_growth": 0.025316455696203,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.246835443037975,
+      "loss_rate": 0.221518987341772
+    },
+    {
+      "corp_code": "00336297",
+      "name": "고려신용정보",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.038064488893936,
+      "revenue_status": "observed",
+      "net_growth": 0.07095693308367,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.380802207549029,
+      "loss_rate": 0.309845274465359
+    },
+    {
+      "corp_code": "00349732",
+      "name": "코나아이",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.303717213138993,
+      "revenue_status": "observed",
+      "net_growth": null,
+      "nps_display_note": "국민연금 자료가 회사 전체 인원과 맞지 않아 표시하지 않아요",
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": null,
+      "loss_rate": null
+    },
+    {
+      "corp_code": "00353610",
+      "name": "이니텍",
+      "fiscal_year": 2025,
+      "revenue_growth": -0.158838391111398,
+      "revenue_status": "observed",
+      "net_growth": -0.408163265306122,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.212244897959184,
+      "loss_rate": 0.620408163265306
+    },
+    {
+      "corp_code": "00357740",
+      "name": "NHN KCP",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.071109991731248,
+      "revenue_status": "observed",
+      "net_growth": 0.002244249111651,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.134654946699084,
+      "loss_rate": 0.132410697587432
+    },
+    {
+      "corp_code": "00363769",
+      "name": "NICE인프라",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.145457075352564,
+      "revenue_status": "observed",
+      "net_growth": 0.036015756893641,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.198086662915025,
+      "loss_rate": 0.162070906021384
+    },
+    {
+      "corp_code": "00389970",
+      "name": "다날",
+      "fiscal_year": 2025,
+      "revenue_growth": -0.0818897120425,
+      "revenue_status": "observed",
+      "net_growth": -0.101214574898785,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.246963562753036,
+      "loss_rate": 0.348178137651822
+    },
+    {
+      "corp_code": "00405278",
+      "name": "KG파이낸셜",
+      "fiscal_year": 2025,
+      "revenue_growth": -0.106926392852015,
+      "revenue_status": "observed",
+      "net_growth": 0.006749156355456,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.357705286839145,
+      "loss_rate": 0.35095613048369
+    },
+    {
+      "corp_code": "00491415",
+      "name": "인포바인",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.154660799573386,
+      "revenue_status": "observed",
+      "net_growth": 0.032727272727273,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.130909090909091,
+      "loss_rate": 0.098181818181818
+    },
+    {
+      "corp_code": "00587457",
+      "name": "갤럭시아머니트리",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.007436649621872,
+      "revenue_status": "observed",
+      "net_growth": 0.111719605695509,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.341730558598028,
+      "loss_rate": 0.230010952902519
+    },
+    {
+      "corp_code": "00595182",
+      "name": "아톤",
+      "fiscal_year": 2025,
+      "revenue_growth": -0.063932693732122,
+      "revenue_status": "observed",
+      "net_growth": -0.056603773584906,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.207547169811321,
+      "loss_rate": 0.264150943396226
+    },
+    {
+      "corp_code": "00606293",
+      "name": "나이스디앤비",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.048358938991484,
+      "revenue_status": "observed",
+      "net_growth": 0.070381231671554,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.409490802452679,
+      "loss_rate": 0.339109570781125
+    },
+    {
+      "corp_code": "00634728",
+      "name": "이크레더블",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.108252768216968,
+      "revenue_status": "observed",
+      "net_growth": 0.023464998044583,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.215877982010168,
+      "loss_rate": 0.192412983965585
+    },
+    {
+      "corp_code": "00641171",
+      "name": "인지소프트",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.001720721804281,
+      "revenue_status": "observed",
+      "net_growth": -0.161369193154034,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.0440097799511,
+      "loss_rate": 0.205378973105134
+    },
+    {
+      "corp_code": "00763701",
+      "name": "헥토파이낸셜",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.1423401027048,
+      "revenue_status": "observed",
+      "net_growth": 0.031710079275198,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.253680634201586,
+      "loss_rate": 0.221970554926387
+    },
+    {
+      "corp_code": "00978075",
+      "name": "머니무브",
+      "fiscal_year": 2025,
+      "revenue_growth": 1.859256730991214,
+      "revenue_status": "observed",
+      "net_growth": 0.035190615835777,
+      "nps_display_note": "가입자 28명 기준 — 인원이 적어 비교에는 쓰지 않아요",
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.281524926686217,
+      "loss_rate": 0.24633431085044
+    },
+    {
+      "corp_code": "01113499",
+      "name": "아이티센피엔에스",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.201136435498313,
+      "revenue_status": "observed",
+      "net_growth": -0.149321266968326,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.217194570135747,
+      "loss_rate": 0.366515837104072
+    },
+    {
+      "corp_code": "01138595",
+      "name": "뱅크웨어글로벌",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.26271946024819,
+      "revenue_status": "observed",
+      "net_growth": 0.018481848184818,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.208580858085809,
+      "loss_rate": 0.19009900990099
+    },
+    {
+      "corp_code": "01142075",
+      "name": "핑거",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.217317119537109,
+      "revenue_status": "observed",
+      "net_growth": 0.033566433566434,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.241678321678322,
+      "loss_rate": 0.208111888111888
+    },
+    {
+      "corp_code": "01244601",
+      "name": "카카오페이",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.107205973978442,
+      "revenue_status": "observed",
+      "net_growth": 0.003170200118883,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.256786209629483,
+      "loss_rate": 0.2536160095106
+    },
+    {
+      "corp_code": "01311055",
+      "name": "쿠콘",
+      "fiscal_year": 2025,
+      "revenue_growth": -0.048997468133424,
+      "revenue_status": "observed",
+      "net_growth": -0.115848753016895,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.086886564762671,
+      "loss_rate": 0.202735317779566
+    },
+    {
+      "corp_code": "01429840",
+      "name": "아이티아이즈",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.100646008204079,
+      "revenue_status": "observed",
+      "net_growth": -0.093167701863354,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.360248447204969,
+      "loss_rate": 0.453416149068323
+    },
+    {
+      "corp_code": "01445024",
+      "name": "한패스",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.202817432289863,
+      "revenue_status": "observed",
+      "net_growth": null,
+      "nps_display_note": "국민연금 자료가 회사 전체 인원과 맞지 않아 표시하지 않아요",
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": null,
+      "loss_rate": null
+    },
+    {
+      "corp_code": "01466832",
+      "name": "라피치",
+      "fiscal_year": 2025,
+      "revenue_growth": 0.014976688705257,
+      "revenue_status": "observed",
+      "net_growth": 0.155339805825243,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.54368932038835,
+      "loss_rate": 0.388349514563107
+    },
+    {
+      "corp_code": "01563667",
+      "name": "더즌",
+      "fiscal_year": 2025,
+      "revenue_growth": -0.043413206723172,
+      "revenue_status": "observed",
+      "net_growth": -0.033003300330033,
+      "nps_display_note": null,
+      "oldest_ym": "202510",
+      "latest_ym": "202609",
+      "acquisition_rate": 0.165016501650165,
+      "loss_rate": 0.198019801980198
+    }
+  ]
+}

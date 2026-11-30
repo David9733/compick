@@ -1,0 +1,208 @@
+{
+  "version": "R6-input-filter-v21",
+  "model": "R6-성장확장(4:1)",
+  "authority": {
+    "file_id": "1jUlN1e5m_P7MAojmHvuGqyIo6BF5Jtv3",
+    "modified_utc": "2026-10-26T00:56:24.699Z",
+    "source_snapshot": "r6_sources/authoritative_R6_20261026.md",
+    "source_sha256": "afe649f222590e7a40981f8a96dd3ae86a6f0dd7c69c9f75b86bb5af4e700c20"
+  },
+  "panel": {
+    "year": 2024,
+    "scope": "OFS",
+    "company_count": 49,
+    "universe_file": "expected_universe_v18.json",
+    "universe_sha256": "f3ba7127f716ff679cf2559bb436691ed13fabc44c305a2d86543f9c43ddbbab"
+  },
+  "inputs": [
+    {
+      "input": "revenue_t",
+      "canonical_section": "financial",
+      "canonical_field": "revenue_2024",
+      "label": "매출액t",
+      "period": 2024,
+      "unit": "KRW",
+      "metrics": [
+        "g",
+        "p"
+      ],
+      "required_for_current_t_raw_formulas": true,
+      "source": "today_document_sections3,7,8",
+      "notes": ""
+    },
+    {
+      "input": "revenue_prior",
+      "canonical_section": "financial",
+      "canonical_field": "revenue_2023",
+      "label": "매출액t-1",
+      "period": 2023,
+      "unit": "KRW",
+      "metrics": [
+        "g"
+      ],
+      "required_for_current_t_raw_formulas": true,
+      "source": "today_document_sections3,7,8",
+      "notes": ""
+    },
+    {
+      "input": "assets_t",
+      "canonical_section": "financial",
+      "canonical_field": "assets_2024",
+      "label": "총자산t",
+      "period": 2024,
+      "unit": "KRW",
+      "metrics": [
+        "a",
+        "r",
+        "e",
+        "c"
+      ],
+      "required_for_current_t_raw_formulas": true,
+      "source": "today_document_sections3,7,8",
+      "notes": ""
+    },
+    {
+      "input": "assets_prior",
+      "canonical_section": "financial",
+      "canonical_field": "assets_2023",
+      "label": "총자산t-1",
+      "period": 2023,
+      "unit": "KRW",
+      "metrics": [
+        "a",
+        "r",
+        "c"
+      ],
+      "required_for_current_t_raw_formulas": true,
+      "source": "today_document_sections3,7,8",
+      "notes": ""
+    },
+    {
+      "input": "op_income_t",
+      "canonical_section": "financial",
+      "canonical_field": "op_income_2024",
+      "label": "영업이익t",
+      "period": 2024,
+      "unit": "KRW",
+      "metrics": [
+        "p"
+      ],
+      "required_for_current_t_raw_formulas": true,
+      "source": "today_document_sections3,7,8",
+      "notes": ""
+    },
+    {
+      "input": "net_income_t",
+      "canonical_section": "financial",
+      "canonical_field": "net_income_2024",
+      "label": "당기순이익t",
+      "period": 2024,
+      "unit": "KRW",
+      "metrics": [
+        "r"
+      ],
+      "required_for_current_t_raw_formulas": true,
+      "source": "today_document_sections3,7,8",
+      "notes": ""
+    },
+    {
+      "input": "equity_t",
+      "canonical_section": "financial",
+      "canonical_field": "equity_2024",
+      "label": "자기자본t",
+      "period": 2024,
+      "unit": "KRW",
+      "metrics": [
+        "e"
+      ],
+      "required_for_current_t_raw_formulas": true,
+      "source": "today_document_sections3,7,8",
+      "notes": ""
+    },
+    {
+      "input": "current_assets_t",
+      "canonical_section": "financial",
+      "canonical_field": "current_assets_2024",
+      "label": "유동자산t",
+      "period": 2024,
+      "unit": "KRW",
+      "metrics": [
+        "q"
+      ],
+      "required_for_current_t_raw_formulas": true,
+      "source": "today_document_sections3,7,8",
+      "notes": ""
+    },
+    {
+      "input": "current_liab_t",
+      "canonical_section": "financial",
+      "canonical_field": "current_liab_2024",
+      "label": "유동부채t",
+      "period": 2024,
+      "unit": "KRW",
+      "metrics": [
+        "q"
+      ],
+      "required_for_current_t_raw_formulas": true,
+      "source": "today_document_sections3,7,8",
+      "notes": ""
+    },
+    {
+      "input": "ocf_t",
+      "canonical_section": "cash",
+      "canonical_field": "ocf_2024",
+      "label": "OCFt",
+      "period": 2024,
+      "unit": "KRW",
+      "metrics": [
+        "c"
+      ],
+      "required_for_current_t_raw_formulas": true,
+      "source": "today_document_sections3,7,8",
+      "notes": ""
+    },
+    {
+      "input": "included_operating_interest_t",
+      "canonical_section": "interest_adjustment",
+      "canonical_field": "operating_interest_adjustment_2024",
+      "label": "실제영업차감지급이자t 및 분류근거",
+      "period": 2024,
+      "unit": "KRW",
+      "metrics": [
+        "c"
+      ],
+      "required_for_current_t_raw_formulas": true,
+      "source": "today_document_sections3,7,8",
+      "notes": "Verified classification-derived0 is separate from raw interest blank; no missing=0"
+    }
+  ],
+  "metrics": [
+    "g",
+    "a",
+    "p",
+    "r",
+    "e",
+    "q",
+    "c"
+  ],
+  "growth_relative_score_weights": [
+    0.8,
+    0.2
+  ],
+  "relative_score_definition": "100*(strictly_lower+0.5*equal)/n; same valid7 cohort",
+  "aggregate_weights": null,
+  "profitability_inner_weights": null,
+  "structure_inner_weights": null,
+  "industry_reference_policy_status": "provisional, no operational score approval",
+  "historical_ksic_required_for_operational_reference": true,
+  "three_year_cash_classification_policy": "unconfirmed; report conditional view, never silently waive or enforce as finalized",
+  "original_legacy45_required_preserved": true,
+  "database_creation_policy": "legacy and R6 source-integrity and complete-data gates must both pass, no fabricated imputation",
+  "source_value_policy": [
+    "observed",
+    "explicit_zero",
+    "proof_derived_separate",
+    "unknown",
+    "conflict"
+  ]
+}

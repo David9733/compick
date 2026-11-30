@@ -1,0 +1,1363 @@
+{
+ "built_at": "2026-11-02T05:05:22+00:00",
+ "chunks": 2547,
+ "bytes": 3340530,
+ "builder": "work/rag_v1/build_chunks_v1.py",
+ "max_chars": 900,
+ "companies": {
+  "finance:fb002": {
+   "name": "DB",
+   "chunks": 0,
+   "sources": {}
+  },
+  "finance:fb019": {
+   "name": "푸른",
+   "chunks": 1,
+   "sources": {
+    "values": 1
+   }
+  },
+  "finance:fb027": {
+   "name": "다올",
+   "chunks": 9,
+   "sources": {
+    "homepage": 8,
+    "values": 1
+   }
+  },
+  "finance:fb036": {
+   "name": "우리",
+   "chunks": 4,
+   "sources": {
+    "homepage": 3,
+    "values": 1
+   }
+  },
+  "finance:fb041": {
+   "name": "대백",
+   "chunks": 5,
+   "sources": {
+    "homepage": 4,
+    "values": 1
+   }
+  },
+  "finance:fb049": {
+   "name": "모아",
+   "chunks": 1,
+   "sources": {
+    "values": 1
+   }
+  },
+  "finance:fb053": {
+   "name": "키움",
+   "chunks": 1,
+   "sources": {
+    "values": 1
+   }
+  },
+  "finance:fb054": {
+   "name": "삼정",
+   "chunks": 6,
+   "sources": {
+    "homepage": 5,
+    "values": 1
+   }
+  },
+  "finance:fb058": {
+   "name": "페퍼",
+   "chunks": 12,
+   "sources": {
+    "homepage": 11,
+    "values": 1
+   }
+  },
+  "finance:fb059": {
+   "name": "안양",
+   "chunks": 6,
+   "sources": {
+    "homepage": 5,
+    "values": 1
+   }
+  },
+  "finance:fb062": {
+   "name": "세람",
+   "chunks": 0,
+   "sources": {}
+  },
+  "finance:fb066": {
+   "name": "상상인",
+   "chunks": 1,
+   "sources": {
+    "homepage": 1
+   }
+  },
+  "finance:fb073": {
+   "name": "한국투자",
+   "chunks": 1,
+   "sources": {
+    "homepage": 1
+   }
+  },
+  "finance:fb081": {
+   "name": "오투",
+   "chunks": 8,
+   "sources": {
+    "homepage": 7,
+    "values": 1
+   }
+  },
+  "finance:fb083": {
+   "name": "상상인플러스",
+   "chunks": 1,
+   "sources": {
+    "homepage": 1
+   }
+  },
+  "finance:fb084": {
+   "name": "아산",
+   "chunks": 7,
+   "sources": {
+    "homepage": 6,
+    "values": 1
+   }
+  },
+  "finance:fb090": {
+   "name": "동원제일",
+   "chunks": 0,
+   "sources": {}
+  },
+  "finance:fb091": {
+   "name": "조흥",
+   "chunks": 8,
+   "sources": {
+    "homepage": 8
+   }
+  },
+  "finance:fb101": {
+   "name": "라온",
+   "chunks": 7,
+   "sources": {
+    "homepage": 6,
+    "values": 1
+   }
+  },
+  "finance:fb103": {
+   "name": "드림",
+   "chunks": 5,
+   "sources": {
+    "homepage": 4,
+    "values": 1
+   }
+  },
+  "finance:fb104": {
+   "name": "대아",
+   "chunks": 0,
+   "sources": {}
+  },
+  "finance:fb105": {
+   "name": "대원",
+   "chunks": 0,
+   "sources": {}
+  },
+  "finance:fb107": {
+   "name": "참",
+   "chunks": 4,
+   "sources": {
+    "homepage": 3,
+    "values": 1
+   }
+  },
+  "finance:fb114": {
+   "name": "대명",
+   "chunks": 7,
+   "sources": {
+    "homepage": 6,
+    "values": 1
+   }
+  },
+  "finance:fb115": {
+   "name": "청주",
+   "chunks": 6,
+   "sources": {
+    "homepage": 5,
+    "values": 1
+   }
+  },
+  "finance:fb117": {
+   "name": "우리금융",
+   "chunks": 6,
+   "sources": {
+    "homepage": 5,
+    "values": 1
+   }
+  },
+  "finance:fb118": {
+   "name": "한성",
+   "chunks": 1,
+   "sources": {
+    "homepage": 1
+   }
+  },
+  "finance:fb119": {
+   "name": "CK",
+   "chunks": 7,
+   "sources": {
+    "homepage": 6,
+    "values": 1
+   }
+  },
+  "finance:fb120": {
+   "name": "대한",
+   "chunks": 4,
+   "sources": {
+    "homepage": 3,
+    "values": 1
+   }
+  },
+  "finance:fb121": {
+   "name": "동양",
+   "chunks": 5,
+   "sources": {
+    "homepage": 4,
+    "values": 1
+   }
+  },
+  "finance:fb122": {
+   "name": "라인",
+   "chunks": 6,
+   "sources": {
+    "homepage": 5,
+    "values": 1
+   }
+  },
+  "finance:fb123": {
+   "name": "센트럴",
+   "chunks": 7,
+   "sources": {
+    "homepage": 6,
+    "values": 1
+   }
+  },
+  "finance:fb124": {
+   "name": "스마트",
+   "chunks": 1,
+   "sources": {
+    "values": 1
+   }
+  },
+  "finance:fb127": {
+   "name": "머스트삼일",
+   "chunks": 2,
+   "sources": {
+    "homepage": 2
+   }
+  },
+  "finance:fb128": {
+   "name": "오성",
+   "chunks": 6,
+   "sources": {
+    "homepage": 5,
+    "values": 1
+   }
+  },
+  "finance:fb129": {
+   "name": "유니온",
+   "chunks": 1,
+   "sources": {
+    "homepage": 1
+   }
+  },
+  "finance:fb130": {
+   "name": "엠에스",
+   "chunks": 7,
+   "sources": {
+    "homepage": 6,
+    "values": 1
+   }
+  },
+  "finance:fb134": {
+   "name": "고려",
+   "chunks": 1,
+   "sources": {
+    "values": 1
+   }
+  },
+  "finance:fb135": {
+   "name": "국제",
+   "chunks": 5,
+   "sources": {
+    "homepage": 4,
+    "values": 1
+   }
+  },
+  "finance:fb140": {
+   "name": "DH",
+   "chunks": 6,
+   "sources": {
+    "homepage": 5,
+    "values": 1
+   }
+  },
+  "finance:fb141": {
+   "name": "흥국",
+   "chunks": 1,
+   "sources": {
+    "values": 1
+   }
+  },
+  "finance:fb142": {
+   "name": "더케이",
+   "chunks": 5,
+   "sources": {
+    "homepage": 4,
+    "values": 1
+   }
+  },
+  "finance:fb143": {
+   "name": "민국",
+   "chunks": 5,
+   "sources": {
+    "homepage": 4,
+    "values": 1
+   }
+  },
+  "finance:fb144": {
+   "name": "HB",
+   "chunks": 3,
+   "sources": {
+    "homepage": 2,
+    "values": 1
+   }
+  },
+  "finance:fb145": {
+   "name": "키움YES",
+   "chunks": 4,
+   "sources": {
+    "homepage": 3,
+    "values": 1
+   }
+  },
+  "finance:fb146": {
+   "name": "NH",
+   "chunks": 1,
+   "sources": {
+    "homepage": 1
+   }
+  },
+  "finance:fb149": {
+   "name": "스카이",
+   "chunks": 6,
+   "sources": {
+    "homepage": 5,
+    "values": 1
+   }
+  },
+  "finance:fb150": {
+   "name": "조은",
+   "chunks": 3,
+   "sources": {
+    "homepage": 2,
+    "values": 1
+   }
+  },
+  "finance:fb151": {
+   "name": "바로",
+   "chunks": 5,
+   "sources": {
+    "homepage": 4,
+    "values": 1
+   }
+  },
+  "finance:fb156": {
+   "name": "OSB",
+   "chunks": 6,
+   "sources": {
+    "homepage": 5,
+    "values": 1
+   }
+  },
+  "finance:fb157": {
+   "name": "애큐온",
+   "chunks": 1,
+   "sources": {
+    "values": 1
+   }
+  },
+  "finance:fb158": {
+   "name": "유안타",
+   "chunks": 5,
+   "sources": {
+    "homepage": 4,
+    "values": 1
+   }
+  },
+  "finance:fb159": {
+   "name": "SBI",
+   "chunks": 1,
+   "sources": {
+    "values": 1
+   }
+  },
+  "finance:fb161": {
+   "name": "에스앤티",
+   "chunks": 1,
+   "sources": {
+    "values": 1
+   }
+  },
+  "finance:fb162": {
+   "name": "솔브레인",
+   "chunks": 0,
+   "sources": {}
+  },
+  "finance:fb164": {
+   "name": "진주",
+   "chunks": 7,
+   "sources": {
+    "homepage": 6,
+    "values": 1
+   }
+  },
+  "finance:fb166": {
+   "name": "금화",
+   "chunks": 1,
+   "sources": {
+    "values": 1
+   }
+  },
+  "finance:fb167": {
+   "name": "남양",
+   "chunks": 6,
+   "sources": {
+    "homepage": 5,
+    "values": 1
+   }
+  },
+  "finance:fb168": {
+   "name": "부림",
+   "chunks": 4,
+   "sources": {
+    "homepage": 3,
+    "values": 1
+   }
+  },
+  "finance:fb169": {
+   "name": "한화",
+   "chunks": 5,
+   "sources": {
+    "homepage": 4,
+    "values": 1
+   }
+  },
+  "finance:fb171": {
+   "name": "안국",
+   "chunks": 6,
+   "sources": {
+    "homepage": 5,
+    "values": 1
+   }
+  },
+  "finance:fb173": {
+   "name": "영진",
+   "chunks": 4,
+   "sources": {
+    "homepage": 3,
+    "values": 1
+   }
+  },
+  "finance:fb174": {
+   "name": "융창",
+   "chunks": 5,
+   "sources": {
+    "homepage": 4,
+    "values": 1
+   }
+  },
+  "finance:fb175": {
+   "name": "인성",
+   "chunks": 7,
+   "sources": {
+    "homepage": 6,
+    "values": 1
+   }
+  },
+  "finance:fb176": {
+   "name": "인천",
+   "chunks": 1,
+   "sources": {
+    "homepage": 1
+   }
+  },
+  "finance:fb177": {
+   "name": "평택",
+   "chunks": 7,
+   "sources": {
+    "homepage": 6,
+    "values": 1
+   }
+  },
+  "finance:fb183": {
+   "name": "스타",
+   "chunks": 6,
+   "sources": {
+    "homepage": 5,
+    "values": 1
+   }
+  },
+  "finance:fb195": {
+   "name": "예가람",
+   "chunks": 7,
+   "sources": {
+    "homepage": 6,
+    "values": 1
+   }
+  },
+  "finance:fb197": {
+   "name": "JT",
+   "chunks": 0,
+   "sources": {}
+  },
+  "finance:fb199": {
+   "name": "삼호",
+   "chunks": 6,
+   "sources": {
+    "homepage": 5,
+    "values": 1
+   }
+  },
+  "finance:fb216": {
+   "name": "대신",
+   "chunks": 0,
+   "sources": {}
+  },
+  "finance:fb217": {
+   "name": "IBK",
+   "chunks": 2,
+   "sources": {
+    "homepage": 2
+   }
+  },
+  "finance:fb218": {
+   "name": "신한",
+   "chunks": 1,
+   "sources": {
+    "homepage": 1
+   }
+  },
+  "finance:fb219": {
+   "name": "BNK",
+   "chunks": 1,
+   "sources": {
+    "values": 1
+   }
+  },
+  "finance:fb222": {
+   "name": "KB",
+   "chunks": 0,
+   "sources": {}
+  },
+  "finance:fb225": {
+   "name": "하나",
+   "chunks": 1,
+   "sources": {
+    "values": 1
+   }
+  },
+  "finance:fb227": {
+   "name": "JT친애",
+   "chunks": 0,
+   "sources": {}
+  },
+  "finance:fb231": {
+   "name": "OK",
+   "chunks": 0,
+   "sources": {}
+  },
+  "finance:fb232": {
+   "name": "웰컴",
+   "chunks": 1,
+   "sources": {
+    "values": 1
+   }
+  },
+  "general:00156956": {
+   "name": "한국기업평가",
+   "chunks": 55,
+   "sources": {
+    "dart_2024": 18,
+    "dart_2025": 36,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00156956",
+     "year": 2025,
+     "rcept_no": "20260326001257",
+     "report_nm": "[기재정정]사업보고서 (2025.12)"
+    },
+    {
+     "code": "00156956",
+     "year": 2024,
+     "rcept_no": "20250318000477",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00158325": {
+   "name": "NICE평가정보",
+   "chunks": 80,
+   "sources": {
+    "dart_2024": 26,
+    "dart_2025": 53,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00158325",
+     "year": 2025,
+     "rcept_no": "20260313001207",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00158325",
+     "year": 2024,
+     "rcept_no": "20250314001653",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00159342": {
+   "name": "한국정보통신",
+   "chunks": 41,
+   "sources": {
+    "dart_2024": 9,
+    "dart_2025": 31,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00159342",
+     "year": 2025,
+     "rcept_no": "20260312001132",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00159342",
+     "year": 2024,
+     "rcept_no": "20250313000436",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00238199": {
+   "name": "로지시스",
+   "chunks": 19,
+   "sources": {
+    "dart_2024": 3,
+    "dart_2025": 16
+   },
+   "filings": [
+    {
+     "code": "00238199",
+     "year": 2025,
+     "rcept_no": "20260318001482",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00238199",
+     "year": 2024,
+     "rcept_no": "20250318001270",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00260745": {
+   "name": "서울평가정보",
+   "chunks": 45,
+   "sources": {
+    "dart_2024": 12,
+    "dart_2025": 29,
+    "homepage": 3,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00260745",
+     "year": 2025,
+     "rcept_no": "20260323000571",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00260745",
+     "year": 2024,
+     "rcept_no": "20250328002317",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00264547": {
+   "name": "KG이니시스",
+   "chunks": 72,
+   "sources": {
+    "dart_2024": 23,
+    "dart_2025": 48,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00264547",
+     "year": 2025,
+     "rcept_no": "20260318000474",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00264547",
+     "year": 2024,
+     "rcept_no": "20250424000545",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00264945": {
+   "name": "나이스정보통신",
+   "chunks": 36,
+   "sources": {
+    "dart_2024": 7,
+    "dart_2025": 20,
+    "homepage": 9
+   },
+   "filings": [
+    {
+     "code": "00264945",
+     "year": 2025,
+     "rcept_no": "20260316001148",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00264945",
+     "year": 2024,
+     "rcept_no": "20250317000835",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00306454": {
+   "name": "한국정보인증",
+   "chunks": 201,
+   "sources": {
+    "dart_2024": 51,
+    "dart_2025": 149,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00306454",
+     "year": 2025,
+     "rcept_no": "20260318001623",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00306454",
+     "year": 2024,
+     "rcept_no": "20250317000907",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00323868": {
+   "name": "웹케시",
+   "chunks": 47,
+   "sources": {
+    "dart_2024": 13,
+    "dart_2025": 27,
+    "homepage": 6,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00323868",
+     "year": 2025,
+     "rcept_no": "20260313001112",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00323868",
+     "year": 2024,
+     "rcept_no": "20250314001644",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00331016": {
+   "name": "에프앤가이드",
+   "chunks": 57,
+   "sources": {
+    "dart_2024": 19,
+    "dart_2025": 37,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00331016",
+     "year": 2025,
+     "rcept_no": "20260309001578",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00331016",
+     "year": 2024,
+     "rcept_no": "20250811000299",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00336297": {
+   "name": "고려신용정보",
+   "chunks": 39,
+   "sources": {
+    "dart_2024": 8,
+    "dart_2025": 30,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00336297",
+     "year": 2025,
+     "rcept_no": "20260317000717",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00336297",
+     "year": 2024,
+     "rcept_no": "20250317000548",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00349732": {
+   "name": "코나아이",
+   "chunks": 131,
+   "sources": {
+    "dart_2024": 48,
+    "dart_2025": 82,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00349732",
+     "year": 2025,
+     "rcept_no": "20260311003779",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00349732",
+     "year": 2024,
+     "rcept_no": "20250314001257",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00353610": {
+   "name": "이니텍",
+   "chunks": 52,
+   "sources": {
+    "dart_2024": 23,
+    "dart_2025": 28,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00353610",
+     "year": 2025,
+     "rcept_no": "20260320001193",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00353610",
+     "year": 2024,
+     "rcept_no": "20250814001951",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00357740": {
+   "name": "NHN KCP",
+   "chunks": 40,
+   "sources": {
+    "dart_2024": 12,
+    "dart_2025": 28
+   },
+   "filings": [
+    {
+     "code": "00357740",
+     "year": 2025,
+     "rcept_no": "20260318000635",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00357740",
+     "year": 2024,
+     "rcept_no": "20250327000536",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00363769": {
+   "name": "NICE인프라",
+   "chunks": 79,
+   "sources": {
+    "dart_2024": 32,
+    "dart_2025": 46,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00363769",
+     "year": 2025,
+     "rcept_no": "20260323001581",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00363769",
+     "year": 2024,
+     "rcept_no": "20250317000969",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00389970": {
+   "name": "다날",
+   "chunks": 149,
+   "sources": {
+    "dart_2024": 43,
+    "dart_2025": 96,
+    "homepage": 9,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00389970",
+     "year": 2025,
+     "rcept_no": "20260319000938",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00389970",
+     "year": 2024,
+     "rcept_no": "20250327001265",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00405278": {
+   "name": "KG파이낸셜",
+   "chunks": 38,
+   "sources": {
+    "dart_2024": 9,
+    "dart_2025": 23,
+    "homepage": 5,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00405278",
+     "year": 2025,
+     "rcept_no": "20260313001362",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00405278",
+     "year": 2024,
+     "rcept_no": "20250502000280",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00491415": {
+   "name": "인포바인",
+   "chunks": 38,
+   "sources": {
+    "dart_2024": 5,
+    "dart_2025": 32,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00491415",
+     "year": 2025,
+     "rcept_no": "20260319000903",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00491415",
+     "year": 2024,
+     "rcept_no": "20250328001580",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00587457": {
+   "name": "갤럭시아머니트리",
+   "chunks": 86,
+   "sources": {
+    "dart_2024": 31,
+    "dart_2025": 51,
+    "homepage": 3,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00587457",
+     "year": 2025,
+     "rcept_no": "20260323001081",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00587457",
+     "year": 2024,
+     "rcept_no": "20250321001956",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00595182": {
+   "name": "아톤",
+   "chunks": 56,
+   "sources": {
+    "dart_2024": 14,
+    "dart_2025": 40,
+    "homepage": 2
+   },
+   "filings": [
+    {
+     "code": "00595182",
+     "year": 2025,
+     "rcept_no": "20260320001370",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00595182",
+     "year": 2024,
+     "rcept_no": "20250513000802",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00606293": {
+   "name": "나이스디앤비",
+   "chunks": 71,
+   "sources": {
+    "dart_2024": 31,
+    "dart_2025": 33,
+    "homepage": 6,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00606293",
+     "year": 2025,
+     "rcept_no": "20260317000091",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00606293",
+     "year": 2024,
+     "rcept_no": "20250313000602",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00634728": {
+   "name": "이크레더블",
+   "chunks": 45,
+   "sources": {
+    "dart_2024": 16,
+    "dart_2025": 28,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00634728",
+     "year": 2025,
+     "rcept_no": "20260318000576",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00634728",
+     "year": 2024,
+     "rcept_no": "20250318000642",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00641171": {
+   "name": "인지소프트",
+   "chunks": 29,
+   "sources": {
+    "dart_2024": 5,
+    "dart_2025": 24
+   },
+   "filings": [
+    {
+     "code": "00641171",
+     "year": 2025,
+     "rcept_no": "20260814001568",
+     "report_nm": "[기재정정]사업보고서 (2025.12)"
+    },
+    {
+     "code": "00641171",
+     "year": 2024,
+     "rcept_no": "20250320000982",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00763701": {
+   "name": "헥토파이낸셜",
+   "chunks": 60,
+   "sources": {
+    "dart_2024": 17,
+    "dart_2025": 42,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "00763701",
+     "year": 2025,
+     "rcept_no": "20260319001380",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00763701",
+     "year": 2024,
+     "rcept_no": "20250616000276",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:00978075": {
+   "name": "머니무브",
+   "chunks": 42,
+   "sources": {
+    "dart_2024": 26,
+    "dart_2025": 16
+   },
+   "filings": [
+    {
+     "code": "00978075",
+     "year": 2025,
+     "rcept_no": "20260323000299",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "00978075",
+     "year": 2024,
+     "rcept_no": "20250318000656",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:01113499": {
+   "name": "아이티센피엔에스",
+   "chunks": 46,
+   "sources": {
+    "dart_2024": 12,
+    "dart_2025": 34
+   },
+   "filings": [
+    {
+     "code": "01113499",
+     "year": 2025,
+     "rcept_no": "20260318001634",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "01113499",
+     "year": 2024,
+     "rcept_no": "20250317000980",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:01138595": {
+   "name": "뱅크웨어글로벌",
+   "chunks": 69,
+   "sources": {
+    "dart_2024": 29,
+    "dart_2025": 39,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "01138595",
+     "year": 2025,
+     "rcept_no": "20260828001550",
+     "report_nm": "[기재정정]사업보고서 (2025.12)"
+    },
+    {
+     "code": "01138595",
+     "year": 2024,
+     "rcept_no": "20250331002789",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:01142075": {
+   "name": "핑거",
+   "chunks": 85,
+   "sources": {
+    "dart_2024": 20,
+    "dart_2025": 64,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "01142075",
+     "year": 2025,
+     "rcept_no": "20260323001250",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "01142075",
+     "year": 2024,
+     "rcept_no": "20250317000742",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:01244601": {
+   "name": "카카오페이",
+   "chunks": 120,
+   "sources": {
+    "dart_2024": 45,
+    "dart_2025": 74,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "01244601",
+     "year": 2025,
+     "rcept_no": "20260312001366",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "01244601",
+     "year": 2024,
+     "rcept_no": "20250313001156",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:01311055": {
+   "name": "쿠콘",
+   "chunks": 87,
+   "sources": {
+    "dart_2024": 40,
+    "dart_2025": 35,
+    "homepage": 11,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "01311055",
+     "year": 2025,
+     "rcept_no": "20260319001041",
+     "report_nm": "[기재정정]사업보고서 (2025.12)"
+    },
+    {
+     "code": "01311055",
+     "year": 2024,
+     "rcept_no": "20250314001584",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:01429840": {
+   "name": "아이티아이즈",
+   "chunks": 41,
+   "sources": {
+    "dart_2024": 7,
+    "dart_2025": 31,
+    "homepage": 3
+   },
+   "filings": [
+    {
+     "code": "01429840",
+     "year": 2025,
+     "rcept_no": "20260319000846",
+     "report_nm": "[첨부추가]사업보고서 (2025.12)"
+    },
+    {
+     "code": "01429840",
+     "year": 2024,
+     "rcept_no": "20250813001229",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:01445024": {
+   "name": "한패스",
+   "chunks": 88,
+   "sources": {
+    "dart_2025": 65,
+    "homepage": 23
+   },
+   "filings": [
+    {
+     "code": "01445024",
+     "year": 2025,
+     "rcept_no": "20260327001386",
+     "report_nm": "사업보고서 (2025.12)"
+    }
+   ]
+  },
+  "general:01466832": {
+   "name": "라피치",
+   "chunks": 32,
+   "sources": {
+    "dart_2024": 6,
+    "dart_2025": 18,
+    "homepage": 8
+   },
+   "filings": [
+    {
+     "code": "01466832",
+     "year": 2025,
+     "rcept_no": "20260311003697",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "01466832",
+     "year": 2024,
+     "rcept_no": "20250318000867",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  },
+  "general:01563667": {
+   "name": "더즌",
+   "chunks": 81,
+   "sources": {
+    "dart_2024": 36,
+    "dart_2025": 44,
+    "values": 1
+   },
+   "filings": [
+    {
+     "code": "01563667",
+     "year": 2025,
+     "rcept_no": "20260320000486",
+     "report_nm": "사업보고서 (2025.12)"
+    },
+    {
+     "code": "01563667",
+     "year": 2024,
+     "rcept_no": "20250328001780",
+     "report_nm": "사업보고서 (2024.12)"
+    }
+   ]
+  }
+ },
+ "problems": [],
+ "sha256": "105d39d6c84ee35348c336b2dc8eb9dec63330be1f25144b105002a6b2771242"
+}

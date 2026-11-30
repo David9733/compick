@@ -1,0 +1,801 @@
+{
+ "model_id": "SB_PAY_NPS_ESTIMATE_V1_20261101",
+ "rule": "pay-midrank-v1 (은행 79곳 안 백분위)",
+ "basis": "국민연금 고지금액 기반 추정 연봉 (기준소득월액 상한으로 고연봉 과소 추정, 공시 평균급여 아님)",
+ "source_sha256": {
+  "combined/bank_employment_inputs.json": "a63edb56c716261f5f5f6600c641cc89cee5a91393aab65e0067e55561b56099",
+  "fisis-staff/se001_staff.json": "3b57f36212996b819d8afc0ece630f53a286fed35db71a883b6edc089b38827d"
+ },
+ "rows": [
+  {
+   "bank_code": "0010370",
+   "bank": "에스비아이저축은행",
+   "est_annual_pay_manwon": 7042,
+   "nps_ym": "202609",
+   "nps_members": 608,
+   "nps_workplace": "(주)SBI 저축은행",
+   "pay_score": 93.0379746835443,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0013351",
+   "bank": "오케이저축은행",
+   "est_annual_pay_manwon": 6026,
+   "nps_ym": "202609",
+   "nps_members": 880,
+   "nps_workplace": "주식회사 오케이저축은행",
+   "pay_score": 47.46835443037975,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010537",
+   "bank": "한국투자저축은행",
+   "est_annual_pay_manwon": 6966,
+   "nps_ym": "202609",
+   "nps_members": 360,
+   "nps_workplace": "(주)한국투자저축은행",
+   "pay_score": 90.50632911392405,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0013350",
+   "bank": "웰컴저축은행",
+   "est_annual_pay_manwon": 6435,
+   "nps_ym": "202609",
+   "nps_members": 600,
+   "nps_workplace": "웰컴저축은행 주식회사",
+   "pay_score": 72.78481012658227,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010345",
+   "bank": "애큐온저축은행",
+   "est_annual_pay_manwon": 8025,
+   "nps_ym": "202609",
+   "nps_members": 357,
+   "nps_workplace": "주식회사 애큐온저축은행",
+   "pay_score": 99.36708860759494,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010388",
+   "bank": "다올저축은행",
+   "est_annual_pay_manwon": 6746,
+   "nps_ym": "202609",
+   "nps_members": 277,
+   "nps_workplace": "(주)다올저축은행",
+   "pay_score": 84.17721518987342,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010349",
+   "bank": "디비저축은행",
+   "est_annual_pay_manwon": 7123,
+   "nps_ym": "202609",
+   "nps_members": 154,
+   "nps_workplace": "(주)디비저축은행",
+   "pay_score": 95.56962025316456,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0013313",
+   "bank": "신한저축은행",
+   "est_annual_pay_manwon": 7001,
+   "nps_ym": "202609",
+   "nps_members": 199,
+   "nps_workplace": "(주)신한저축은행",
+   "pay_score": 91.77215189873418,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0013166",
+   "bank": "하나저축은행",
+   "est_annual_pay_manwon": 6255,
+   "nps_ym": "202609",
+   "nps_members": 126,
+   "nps_workplace": "주식회사하나저축은행",
+   "pay_score": 63.924050632911396,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0013308",
+   "bank": "제이티친애저축은행",
+   "est_annual_pay_manwon": 5816,
+   "nps_ym": "202609",
+   "nps_members": 315,
+   "nps_workplace": "제이티친애저축은행 주식회사",
+   "pay_score": 34.81012658227848,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0011551",
+   "bank": "예가람저축은행",
+   "est_annual_pay_manwon": 5798,
+   "nps_ym": "202609",
+   "nps_members": 158,
+   "nps_workplace": "(주)예가람저축은행",
+   "pay_score": 33.54430379746835,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010471",
+   "bank": "페퍼저축은행",
+   "est_annual_pay_manwon": 6617,
+   "nps_ym": "202609",
+   "nps_members": 270,
+   "nps_workplace": "(주)페퍼저축은행",
+   "pay_score": 77.84810126582279,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0012840",
+   "bank": "대신저축은행",
+   "est_annual_pay_manwon": 7197,
+   "nps_ym": "202609",
+   "nps_members": 162,
+   "nps_workplace": "주식회사 대신저축은행",
+   "pay_score": 98.10126582278481,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0013127",
+   "bank": "케이비저축은행",
+   "est_annual_pay_manwon": 6912,
+   "nps_ym": "202609",
+   "nps_members": 158,
+   "nps_workplace": "주식회사케이비저축은행",
+   "pay_score": 89.24050632911393,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0011767",
+   "bank": "제이티저축은행",
+   "est_annual_pay_manwon": 6446,
+   "nps_ym": "202609",
+   "nps_members": 177,
+   "nps_workplace": "제이티저축은행(주)",
+   "pay_score": 74.0506329113924,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010346",
+   "bank": "오에스비저축은행",
+   "est_annual_pay_manwon": 5732,
+   "nps_ym": "202609",
+   "nps_members": 228,
+   "nps_workplace": "(주)오에스비저축은행",
+   "pay_score": 31.0126582278481,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010430",
+   "bank": "모아저축은행",
+   "est_annual_pay_manwon": 6132,
+   "nps_ym": "202609",
+   "nps_members": 186,
+   "nps_workplace": "(주)모아저축은행",
+   "pay_score": 54.43037974683544,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010488",
+   "bank": "우리금융저축은행",
+   "est_annual_pay_manwon": 6196,
+   "nps_ym": "202609",
+   "nps_members": 133,
+   "nps_workplace": "주식회사 우리금융저축은행",
+   "pay_score": 57.59493670886076,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010390",
+   "bank": "고려저축은행",
+   "est_annual_pay_manwon": 5487,
+   "nps_ym": "202609",
+   "nps_members": 164,
+   "nps_workplace": "(주)고려저축은행",
+   "pay_score": 19.620253164556964,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0012711",
+   "bank": "엔에이치저축은행",
+   "est_annual_pay_manwon": 6880,
+   "nps_ym": "202609",
+   "nps_members": 134,
+   "nps_workplace": "NH저축은행(주)",
+   "pay_score": 86.70886075949367,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010473",
+   "bank": "상상인저축은행",
+   "est_annual_pay_manwon": 5932,
+   "nps_ym": "202609",
+   "nps_members": 134,
+   "nps_workplace": "(주)상상인저축은행",
+   "pay_score": 42.40506329113924,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010378",
+   "bank": "바로저축은행",
+   "est_annual_pay_manwon": 6273,
+   "nps_ym": "202609",
+   "nps_members": 74,
+   "nps_workplace": "(주)바로저축은행",
+   "pay_score": 66.45569620253164,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010456",
+   "bank": "키움저축은행",
+   "est_annual_pay_manwon": 6383,
+   "nps_ym": "202609",
+   "nps_members": 154,
+   "nps_workplace": "(주)키움저축은행",
+   "pay_score": 71.51898734177215,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0013002",
+   "bank": "비엔케이저축은행",
+   "est_annual_pay_manwon": 6693,
+   "nps_ym": "202609",
+   "nps_members": 125,
+   "nps_workplace": "주식회사 비엔케이저축은행",
+   "pay_score": 82.27848101265823,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010359",
+   "bank": "키움예스저축은행",
+   "est_annual_pay_manwon": 6681,
+   "nps_ym": "202609",
+   "nps_members": 127,
+   "nps_workplace": "주식회사 키움예스저축은행",
+   "pay_score": 80.37974683544304,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010356",
+   "bank": "푸른저축은행",
+   "est_annual_pay_manwon": 6605,
+   "nps_ym": "202609",
+   "nps_members": 105,
+   "nps_workplace": "(주)푸른저축은행",
+   "pay_score": 76.58227848101266,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0012889",
+   "bank": "아이비케이저축은행",
+   "est_annual_pay_manwon": 6810,
+   "nps_ym": "202609",
+   "nps_members": 130,
+   "nps_workplace": "(주)IBK저축은행",
+   "pay_score": 85.44303797468355,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010477",
+   "bank": "한화저축은행",
+   "est_annual_pay_manwon": 7107,
+   "nps_ym": "202609",
+   "nps_members": 97,
+   "nps_workplace": "(주)한화저축은행",
+   "pay_score": 94.30379746835443,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010358",
+   "bank": "HB저축은행",
+   "est_annual_pay_manwon": 6199,
+   "nps_ym": "202609",
+   "nps_members": 82,
+   "nps_workplace": "(주)HB저축은행",
+   "pay_score": 58.860759493670884,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010508",
+   "bank": "상상인플러스저축은행",
+   "est_annual_pay_manwon": 5942,
+   "nps_ym": "202609",
+   "nps_members": 81,
+   "nps_workplace": "주식회사상상인플러스저축은행",
+   "pay_score": 43.67088607594937,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010534",
+   "bank": "스마트저축은행",
+   "est_annual_pay_manwon": 6106,
+   "nps_ym": "202609",
+   "nps_members": 147,
+   "nps_workplace": "(주)스마트저축은행",
+   "pay_score": 52.53164556962025,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010363",
+   "bank": "더케이저축은행",
+   "est_annual_pay_manwon": 6911,
+   "nps_ym": "202609",
+   "nps_members": 68,
+   "nps_workplace": "더케이저축은행(주)",
+   "pay_score": 87.9746835443038,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010560",
+   "bank": "참저축은행",
+   "est_annual_pay_manwon": 5114,
+   "nps_ym": "202609",
+   "nps_members": 46,
+   "nps_workplace": "(주)참저축은행",
+   "pay_score": 12.025316455696203,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010389",
+   "bank": "유안타저축은행",
+   "est_annual_pay_manwon": 6627,
+   "nps_ym": "202609",
+   "nps_members": 60,
+   "nps_workplace": "유안타저축은행(주)",
+   "pay_score": 79.11392405063292,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010468",
+   "bank": "세람상호저축은행",
+   "est_annual_pay_manwon": 6087,
+   "nps_ym": "202609",
+   "nps_members": 91,
+   "nps_workplace": "주식회사 세람저축은행",
+   "pay_score": 50.0,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010366",
+   "bank": "조은저축은행",
+   "est_annual_pay_manwon": 6132,
+   "nps_ym": "202609",
+   "nps_members": 48,
+   "nps_workplace": "주식회사 조은저축은행",
+   "pay_score": 54.43037974683544,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010576",
+   "bank": "진주저축은행",
+   "est_annual_pay_manwon": 5493,
+   "nps_ym": "202609",
+   "nps_members": 64,
+   "nps_workplace": "(주)진주저축은행",
+   "pay_score": 22.151898734177216,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010421",
+   "bank": "금화저축은행",
+   "est_annual_pay_manwon": 7173,
+   "nps_ym": "202609",
+   "nps_members": 31,
+   "nps_workplace": "(주)금화저축은행",
+   "pay_score": 96.83544303797468,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010574",
+   "bank": "동원제일저축은행",
+   "est_annual_pay_manwon": 5502,
+   "nps_ym": "202609",
+   "nps_members": 59,
+   "nps_workplace": "(주)동원제일저축은행",
+   "pay_score": 23.417721518987342,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010463",
+   "bank": "안양저축은행",
+   "est_annual_pay_manwon": 6229,
+   "nps_ym": "202609",
+   "nps_members": 37,
+   "nps_workplace": "(주)안양저축은행",
+   "pay_score": 60.12658227848101,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010449",
+   "bank": "남양저축은행",
+   "est_annual_pay_manwon": 5987,
+   "nps_ym": "202609",
+   "nps_members": 19,
+   "nps_workplace": "(주)남양저축은행",
+   "pay_score": 46.20253164556962,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010416",
+   "bank": "흥국저축은행",
+   "est_annual_pay_manwon": 6283,
+   "nps_ym": "202609",
+   "nps_members": 36,
+   "nps_workplace": "(주)흥국저축은행",
+   "pay_score": 67.72151898734177,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010419",
+   "bank": "인성저축은행",
+   "est_annual_pay_manwon": 5911,
+   "nps_ym": "202609",
+   "nps_members": 34,
+   "nps_workplace": "(주)인성저축은행",
+   "pay_score": 39.87341772151899,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010350",
+   "bank": "스카이저축은행",
+   "est_annual_pay_manwon": 6318,
+   "nps_ym": "202609",
+   "nps_members": 30,
+   "nps_workplace": "(주)스카이저축은행",
+   "pay_score": 70.25316455696202,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010426",
+   "bank": "인천저축은행",
+   "est_annual_pay_manwon": 6239,
+   "nps_ym": "202609",
+   "nps_members": 29,
+   "nps_workplace": "(주)인천저축은행",
+   "pay_score": 62.65822784810127,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010526",
+   "bank": "대한저축은행",
+   "est_annual_pay_manwon": 4955,
+   "nps_ym": "202609",
+   "nps_members": 35,
+   "nps_workplace": "(주)대한저축은행",
+   "pay_score": 9.49367088607595,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010528",
+   "bank": "더블저축은행",
+   "est_annual_pay_manwon": 5062,
+   "nps_ym": "202609",
+   "nps_members": 43,
+   "nps_workplace": "(주)더블저축은행",
+   "pay_score": 10.759493670886076,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010467",
+   "bank": "융창저축은행",
+   "est_annual_pay_manwon": 5443,
+   "nps_ym": "202609",
+   "nps_members": 39,
+   "nps_workplace": "(주)융창저축은행",
+   "pay_score": 18.354430379746834,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010457",
+   "bank": "삼정저축은행",
+   "est_annual_pay_manwon": 6150,
+   "nps_ym": "202609",
+   "nps_members": 19,
+   "nps_workplace": "(주)삼정저축은행",
+   "pay_score": 56.32911392405063,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010510",
+   "bank": "오투저축은행",
+   "est_annual_pay_manwon": 5904,
+   "nps_ym": "202609",
+   "nps_members": 27,
+   "nps_workplace": "(주)오투저축은행",
+   "pay_score": 38.607594936708864,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010489",
+   "bank": "청주저축은행",
+   "est_annual_pay_manwon": 5200,
+   "nps_ym": "202609",
+   "nps_members": 36,
+   "nps_workplace": "(주)청주저축은행",
+   "pay_score": 14.556962025316455,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010453",
+   "bank": "부림저축은행",
+   "est_annual_pay_manwon": 6232,
+   "nps_ym": "202609",
+   "nps_members": 34,
+   "nps_workplace": "주식회사 부림상호저축은행",
+   "pay_score": 61.392405063291136,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010439",
+   "bank": "엠에스상호저축은행",
+   "est_annual_pay_manwon": 5927,
+   "nps_ym": "202609",
+   "nps_members": 45,
+   "nps_workplace": "(주)엠에스상호저축은행",
+   "pay_score": 41.139240506329116,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010478",
+   "bank": "CK저축은행",
+   "est_annual_pay_manwon": 4178,
+   "nps_ym": "202609",
+   "nps_members": 18,
+   "nps_workplace": "(주)씨케이저축은행",
+   "pay_score": 3.1645569620253164,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010354",
+   "bank": "민국저축은행",
+   "est_annual_pay_manwon": 5743,
+   "nps_ym": "202609",
+   "nps_members": 28,
+   "nps_workplace": "(주)민국저축은행",
+   "pay_score": 32.278481012658226,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010527",
+   "bank": "동양저축은행",
+   "est_annual_pay_manwon": 4586,
+   "nps_ym": "202609",
+   "nps_members": 38,
+   "nps_workplace": "(주)동양저축은행",
+   "pay_score": 4.430379746835443,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010438",
+   "bank": "유니온상호저축은행",
+   "est_annual_pay_manwon": 5316,
+   "nps_ym": "202609",
+   "nps_members": 31,
+   "nps_workplace": "(주)유니온저축은행",
+   "pay_score": 15.822784810126583,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010492",
+   "bank": "한성저축은행",
+   "est_annual_pay_manwon": 5672,
+   "nps_ym": "202609",
+   "nps_members": 47,
+   "nps_workplace": "(주)한성저축은행",
+   "pay_score": 28.481012658227847,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010556",
+   "bank": "머스트삼일저축은행",
+   "est_annual_pay_manwon": 4908,
+   "nps_ym": "202609",
+   "nps_members": 10,
+   "nps_workplace": "(주)머스트삼일저축은행",
+   "pay_score": 6.962025316455696,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010551",
+   "bank": "드림저축은행",
+   "est_annual_pay_manwon": 5962,
+   "nps_ym": "202609",
+   "nps_members": 28,
+   "nps_workplace": "(주)드림저축은행",
+   "pay_score": 44.936708860759495,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010418",
+   "bank": "우리저축은행",
+   "est_annual_pay_manwon": 4871,
+   "nps_ym": "202609",
+   "nps_members": 16,
+   "nps_workplace": "(주)우리저축은행",
+   "pay_score": 5.69620253164557,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010437",
+   "bank": "대백저축은행",
+   "est_annual_pay_manwon": 5561,
+   "nps_ym": "202609",
+   "nps_members": 11,
+   "nps_workplace": "(주)대백저축은행",
+   "pay_score": 24.68354430379747,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010404",
+   "bank": "디에이치저축은행",
+   "est_annual_pay_manwon": 6105,
+   "nps_ym": "202609",
+   "nps_members": 22,
+   "nps_workplace": "(주)DH저축은행",
+   "pay_score": 51.265822784810126,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010575",
+   "bank": "조흥저축은행",
+   "est_annual_pay_manwon": 5832,
+   "nps_ym": "202609",
+   "nps_members": 21,
+   "nps_workplace": "주식회사조흥상호저축은행",
+   "pay_score": 36.075949367088604,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0012120",
+   "bank": "삼호저축은행",
+   "est_annual_pay_manwon": 4913,
+   "nps_ym": "202609",
+   "nps_members": 57,
+   "nps_workplace": "(주)삼호저축은행",
+   "pay_score": 8.227848101265822,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010448",
+   "bank": "안국저축은행",
+   "est_annual_pay_manwon": 5724,
+   "nps_ym": "202609",
+   "nps_members": 20,
+   "nps_workplace": "주식회사안국저축은행",
+   "pay_score": 29.746835443037973,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010509",
+   "bank": "아산저축은행",
+   "est_annual_pay_manwon": 6307,
+   "nps_ym": "202609",
+   "nps_members": 18,
+   "nps_workplace": "(주)아산저축은행",
+   "pay_score": 68.9873417721519,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010464",
+   "bank": "영진저축은행",
+   "est_annual_pay_manwon": 6582,
+   "nps_ym": "202609",
+   "nps_members": 18,
+   "nps_workplace": "합자회사영진저축은행",
+   "pay_score": 75.31645569620254,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010485",
+   "bank": "대명상호저축은행",
+   "est_annual_pay_manwon": 5140,
+   "nps_ym": "202609",
+   "nps_members": 23,
+   "nps_workplace": "대명상호저축은행",
+   "pay_score": 13.291139240506329,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010391",
+   "bank": "국제저축은행",
+   "est_annual_pay_manwon": 6259,
+   "nps_ym": "202609",
+   "nps_members": 15,
+   "nps_workplace": "(주)국제저축은행",
+   "pay_score": 65.18987341772151,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010460",
+   "bank": "평택저축은행",
+   "est_annual_pay_manwon": 5342,
+   "nps_ym": "202609",
+   "nps_members": 16,
+   "nps_workplace": "(주)평택저축은행",
+   "pay_score": 17.088607594936708,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010572",
+   "bank": "솔브레인저축은행",
+   "est_annual_pay_manwon": 6068,
+   "nps_ym": "202609",
+   "nps_members": 18,
+   "nps_workplace": "주식회사 솔브레인저축은행",
+   "pay_score": 48.734177215189874,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010569",
+   "bank": "에스앤티저축은행",
+   "est_annual_pay_manwon": 6693,
+   "nps_ym": "202609",
+   "nps_members": 10,
+   "nps_workplace": "(주)에스앤티저축은행",
+   "pay_score": 82.27848101265823,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010521",
+   "bank": "스타저축은행",
+   "est_annual_pay_manwon": 5859,
+   "nps_ym": "202609",
+   "nps_members": 22,
+   "nps_workplace": "(주)스타상호저축은행",
+   "pay_score": 37.34177215189873,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010550",
+   "bank": "라온저축은행",
+   "est_annual_pay_manwon": 5656,
+   "nps_ym": "202609",
+   "nps_members": 23,
+   "nps_workplace": "(주)라온저축은행",
+   "pay_score": 27.21518987341772,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010533",
+   "bank": "센트럴저축은행",
+   "est_annual_pay_manwon": 5584,
+   "nps_ym": "202609",
+   "nps_members": 16,
+   "nps_workplace": "(주)센트럴저축은행",
+   "pay_score": 25.949367088607595,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010562",
+   "bank": "오성저축은행",
+   "est_annual_pay_manwon": 5489,
+   "nps_ym": "202609",
+   "nps_members": 15,
+   "nps_workplace": "(주)오성저축은행",
+   "pay_score": 20.88607594936709,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010553",
+   "bank": "대아상호저축은행",
+   "est_annual_pay_manwon": 3085,
+   "nps_ym": "202609",
+   "nps_members": 5,
+   "nps_workplace": "(주)대아상호저축은행",
+   "pay_score": 0.6329113924050633,
+   "ref_n": 79
+  },
+  {
+   "bank_code": "0010568",
+   "bank": "대원상호저축은행",
+   "est_annual_pay_manwon": 3373,
+   "nps_ym": "202609",
+   "nps_members": 6,
+   "nps_workplace": "대원상호저축은행(주)",
+   "pay_score": 1.8987341772151898,
+   "ref_n": 79
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+# Vercel 서버 함수(api/index.py) 의존성. DuckDB·Streamlit 없이 Supabase(Postgres)에서 읽는다.
+# 로컬 Streamlit 실행은 requirements-local.txt 를 쓴다.
+psycopg[binary]>=3.2,<4
+pydantic==2.14.2
+anthropic==2.3.0
+google-genai==1.47.0
+certifi>=2024.2.2

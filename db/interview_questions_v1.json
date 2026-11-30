@@ -1,0 +1,367 @@
+{
+ "checked_at": "2026-10-30",
+ "method": "공개 웹페이지(블로그·채용 정보 사이트 공개 화면)에서 해당 회사 면접에 나왔다고 적힌 질문만 우리 말로 줄임. 로그인 필요한 후기 사이트는 수집하지 않음. 모든 출처 원문 대조 확인(2026-10-30).",
+ "general": {
+  "00363769": {
+   "name": "NICE인프라 (구 한국전자금융)",
+   "questions": [
+    {
+     "q": "자기소개를 해보라는 질문",
+     "type": "인성",
+     "year": null,
+     "source_title": "인크루트 면접후기 - 한국전자금융(주)(현 NICE인프라 표기)",
+     "source_url": "https://people.incruit.com/community/bbsintvview.asp?bdno=103&cmmno=19269"
+    },
+    {
+     "q": "제출한 자기소개서 내용에 대한 질문",
+     "type": "인성",
+     "year": null,
+     "source_title": "인크루트 면접후기 - 한국전자금융(주)(현 NICE인프라 표기)",
+     "source_url": "https://people.incruit.com/community/bbsintvview.asp?bdno=103&cmmno=19269"
+    },
+    {
+     "q": "NICE 기업 정보를 알고 있는지 묻는 질문",
+     "type": "직무",
+     "year": null,
+     "source_title": "인크루트 면접후기 - 한국전자금융(주)(현 NICE인프라 표기)",
+     "source_url": "https://people.incruit.com/community/bbsintvview.asp?bdno=103&cmmno=19269"
+    },
+    {
+     "q": "본인의 장단점과 이를 회사에서 어떻게 활용할지",
+     "type": "인성",
+     "year": null,
+     "source_title": "인크루트 면접후기 - 한국전자금융(주)(현 NICE인프라 표기)",
+     "source_url": "https://people.incruit.com/community/bbsintvview.asp?bdno=103&cmmno=19269"
+    },
+    {
+     "q": "거주지와 출퇴근 소요 시간",
+     "type": "기타",
+     "year": null,
+     "source_title": "인크루트 면접후기 - 한국전자금융(주)(현 NICE인프라 표기)",
+     "source_url": "https://people.incruit.com/community/bbsintvview.asp?bdno=103&cmmno=19269"
+    },
+    {
+     "q": "지원 직무의 기본 정보와 필요한 역량",
+     "type": "직무",
+     "year": null,
+     "source_title": "인크루트 면접후기 - 한국전자금융(주)(현 NICE인프라 표기)",
+     "source_url": "https://people.incruit.com/community/bbsintvview.asp?bdno=103&cmmno=19269"
+    },
+    {
+     "q": "직무 관련 자격증에 대한 심화 질문",
+     "type": "직무",
+     "year": null,
+     "source_title": "인크루트 면접후기 - 한국전자금융(주)(현 NICE인프라 표기)",
+     "source_url": "https://people.incruit.com/community/bbsintvview.asp?bdno=103&cmmno=19269"
+    },
+    {
+     "q": "지원자의 장단점과 기업 활용 방안은?",
+     "type": "인성",
+     "year": null,
+     "source_title": "한국전자금융(주) 한국전자금융 면접 후기 (인크루트)",
+     "source_url": "https://people.incruit.com/community/bbsintvview.asp?bdno=103&cmmno=19269"
+    },
+    {
+     "q": "지원 직무의 기본 정보와 필요 역량은?",
+     "type": "직무",
+     "year": null,
+     "source_title": "한국전자금융(주) 한국전자금융 면접 후기 (인크루트)",
+     "source_url": "https://people.incruit.com/community/bbsintvview.asp?bdno=103&cmmno=19269"
+    },
+    {
+     "q": "직무 관련 자격증은 무엇이 있나?",
+     "type": "직무",
+     "year": null,
+     "source_title": "한국전자금융(주) 한국전자금융 면접 후기 (인크루트)",
+     "source_url": "https://people.incruit.com/community/bbsintvview.asp?bdno=103&cmmno=19269"
+    },
+    {
+     "q": "출퇴근 시 얼마나 걸리는가?",
+     "type": "기타",
+     "year": null,
+     "source_title": "한국전자금융(주) 한국전자금융 면접 후기 (인크루트)",
+     "source_url": "https://people.incruit.com/community/bbsintvview.asp?bdno=103&cmmno=19269"
+    }
+   ]
+  },
+  "01244601": {
+   "name": "카카오페이",
+   "questions": [
+    {
+     "q": "자기소개와 지원동기를 말해 보세요.",
+     "type": "인성",
+     "year": 2025,
+     "source_title": "링커리어 카카오페이 면접 후기 (어시스턴트 인턴)",
+     "source_url": "https://community.linkareer.com/pass-review/4858628"
+    },
+    {
+     "q": "카카오페이의 서비스 중 좋다고 생각하는 것은 무엇인가요?",
+     "type": "직무",
+     "year": 2025,
+     "source_title": "링커리어 카카오페이 면접 후기 (어시스턴트 인턴)",
+     "source_url": "https://community.linkareer.com/pass-review/4858628"
+    },
+    {
+     "q": "카카오페이 서비스 중 가장 자주 쓰는 것은 무엇인가요?",
+     "type": "직무",
+     "year": 2024,
+     "source_title": "링커리어 카카오페이 PR 인턴 후기 (어시스턴트 인턴)",
+     "source_url": "https://community.linkareer.com/pass-review/3320624"
+    },
+    {
+     "q": "자기소개서 내용을 바탕으로 한 질문",
+     "type": "인성",
+     "year": 2023,
+     "source_title": "링커리어 합격 후기 (어시스턴트 인턴)",
+     "source_url": "https://community.linkareer.com/pass-review/2911127"
+    },
+    {
+     "q": "카카오페이 조직문화와 맞는 사람인지 묻는 질문",
+     "type": "인성",
+     "year": 2023,
+     "source_title": "링커리어 합격 후기 (어시스턴트 인턴)",
+     "source_url": "https://community.linkareer.com/pass-review/2911127"
+    },
+    {
+     "q": "카카오페이가 추구하는 가치는 무엇이라고 보나요?",
+     "type": "직무",
+     "year": 2025,
+     "source_title": "링커리어 면접 후기 (어시스턴트 인턴)",
+     "source_url": "https://community.linkareer.com/pass-review/4858628"
+    },
+    {
+     "q": "업무가 한꺼번에 몰리면 어떻게 대처하나요?",
+     "type": "인성",
+     "year": 2024,
+     "source_title": "링커리어 합격 후기 (어시스턴트 인턴)",
+     "source_url": "https://community.linkareer.com/pass-review/3320624"
+    },
+    {
+     "q": "자기소개를 해보세요",
+     "type": "인성",
+     "year": 2023,
+     "source_title": "[인턴] 카카오페이 인턴 면접 후기",
+     "source_url": "https://community.linkareer.com/pass-review/1673256"
+    },
+    {
+     "q": "지원 이유는?",
+     "type": "인성",
+     "year": 2023,
+     "source_title": "[인턴] 카카오페이 인턴 면접 후기",
+     "source_url": "https://community.linkareer.com/pass-review/1673256"
+    },
+    {
+     "q": "친구들이 나를 뭐라고 이야기할 것 같은가?",
+     "type": "인성",
+     "year": 2023,
+     "source_title": "[인턴] 카카오페이 인턴 면접 후기",
+     "source_url": "https://community.linkareer.com/pass-review/1673256"
+    },
+    {
+     "q": "카카오페이가 추구하는 가치는 무엇인가?",
+     "type": "기타",
+     "year": 2025,
+     "source_title": "[카카오페이] 어시스턴트 서류/면접 후기",
+     "source_url": "https://community.linkareer.com/pass-review/4858628"
+    },
+    {
+     "q": "카카오페이 중 좋은 서비스는 무엇이라고 생각하나?",
+     "type": "기타",
+     "year": 2025,
+     "source_title": "[카카오페이] 어시스턴트 서류/면접 후기",
+     "source_url": "https://community.linkareer.com/pass-review/4858628"
+    },
+    {
+     "q": "소개해 주고 싶은 요즘 트렌드는?",
+     "type": "인성",
+     "year": 2025,
+     "source_title": "[카카오페이] 어시스턴트 서류/면접 후기",
+     "source_url": "https://community.linkareer.com/pass-review/4858628"
+    },
+    {
+     "q": "업무 스타일은 어떻게 되는가?",
+     "type": "인성",
+     "year": 2025,
+     "source_title": "[카카오페이] 어시스턴트 서류/면접 후기",
+     "source_url": "https://community.linkareer.com/pass-review/4858628"
+    },
+    {
+     "q": "리더인가 서포터인가, 왜 그렇게 생각하나?",
+     "type": "인성",
+     "year": 2025,
+     "source_title": "[카카오페이] 어시스턴트 서류/면접 후기",
+     "source_url": "https://community.linkareer.com/pass-review/4858628"
+    },
+    {
+     "q": "전공과 다른 직무인데 왜 지원했나?",
+     "type": "인성",
+     "year": 2025,
+     "source_title": "[카카오페이] 어시스턴트 서류/면접 후기",
+     "source_url": "https://community.linkareer.com/pass-review/4858628"
+    },
+    {
+     "q": "타 지원자와 차별화된 점은?",
+     "type": "인성",
+     "year": 2025,
+     "source_title": "[카카오페이] 어시스턴트 서류/면접 후기",
+     "source_url": "https://community.linkareer.com/pass-review/4858628"
+    }
+   ]
+  },
+  "00156956": {
+   "name": "한국기업평가",
+   "questions": [
+    {
+     "q": "한국기업평가에 대해 아는 것과 IT 관련 업무를 알고 있나요?",
+     "type": "직무",
+     "year": 2020,
+     "source_title": "[면접 후기] 2020 상반기 한국기업평가 면접 후기",
+     "source_url": "https://misconstructed.tistory.com/3"
+    },
+    {
+     "q": "IT 직무인데 IT 중심이 아닌 회사에 지원한 이유는?",
+     "type": "인성",
+     "year": 2020,
+     "source_title": "[면접 후기] 2020 상반기 한국기업평가 면접 후기",
+     "source_url": "https://misconstructed.tistory.com/3"
+    },
+    {
+     "q": "대회 수상 프로젝트를 설명해 보세요.",
+     "type": "직무",
+     "year": 2020,
+     "source_title": "[면접 후기] 2020 상반기 한국기업평가 면접 후기",
+     "source_url": "https://misconstructed.tistory.com/3"
+    },
+    {
+     "q": "오픈소스나 클라우드 기술 사용 경험이 있나요?",
+     "type": "직무",
+     "year": 2020,
+     "source_title": "[면접 후기] 2020 상반기 한국기업평가 면접 후기",
+     "source_url": "https://misconstructed.tistory.com/3"
+    },
+    {
+     "q": "워라밸이 본인에게 얼마나 중요한가요?",
+     "type": "인성",
+     "year": 2020,
+     "source_title": "[면접 후기] 2020 상반기 한국기업평가 면접 후기",
+     "source_url": "https://misconstructed.tistory.com/3"
+    },
+    {
+     "q": "IT 업무에 가장 중요한 성격적 특성은 무엇이라 보나요?",
+     "type": "인성",
+     "year": 2020,
+     "source_title": "[면접 후기] 2020 상반기 한국기업평가 면접 후기",
+     "source_url": "https://misconstructed.tistory.com/3"
+    },
+    {
+     "q": "환율 상승 또는 하락 전망을 주제로 팀 토론을 해 보세요.",
+     "type": "PT·토론",
+     "year": 2021,
+     "source_title": "코멘토 한국기업평가 신용평가 부문 Q&A",
+     "source_url": "https://comento.kr/job-questions/한국기업평가/신용평가/한국기업평가_신용평가_부문-333392"
+    },
+    {
+     "q": "정치·사회 이슈를 두고 즉석 찬반토론을 해 보세요.",
+     "type": "PT·토론",
+     "year": null,
+     "source_title": "인크루트 한국기업평가 면접기출질문",
+     "source_url": "https://www.incruit.com/company/493828/referenceroom"
+    },
+    {
+     "q": "자기소개서에 쓴 내용에 대해 질문받았어요.",
+     "type": "인성",
+     "year": null,
+     "source_title": "인크루트 한국기업평가 면접기출질문",
+     "source_url": "https://www.incruit.com/company/493828/referenceroom"
+    },
+    {
+     "q": "학점에 대한 질문",
+     "type": "인성",
+     "year": null,
+     "source_title": "인크루트 한국기업평가 면접기출질문",
+     "source_url": "https://www.incruit.com/company/493828/referenceroom"
+    },
+    {
+     "q": "학창시절 가장 열정적으로 임한 경험은 무엇인가요?",
+     "type": "인성",
+     "year": null,
+     "source_title": "인크루트 한국기업평가 면접기출질문",
+     "source_url": "https://www.incruit.com/company/493828/referenceroom"
+    }
+   ]
+  },
+  "00158325": {
+   "name": "NICE평가정보",
+   "questions": [
+    {
+     "q": "회사를 선택한 이유는?",
+     "type": "인성",
+     "year": 2024,
+     "source_title": "2024년 상반기 나이스평가정보(주) 면접후기 - 사람인 (조사원·마케팅)",
+     "source_url": "https://m.saramin.co.kr/amp/interview-review?idx=35575"
+    },
+    {
+     "q": "자신의 강점은?",
+     "type": "인성",
+     "year": 2024,
+     "source_title": "2024년 상반기 나이스평가정보(주) 면접후기 - 사람인 (조사원·마케팅)",
+     "source_url": "https://m.saramin.co.kr/amp/interview-review?idx=35575"
+    },
+    {
+     "q": "자신의 단점은?",
+     "type": "인성",
+     "year": 2024,
+     "source_title": "2024년 상반기 나이스평가정보(주) 면접후기 - 사람인 (조사원·마케팅)",
+     "source_url": "https://m.saramin.co.kr/amp/interview-review?idx=35575"
+    }
+   ]
+  },
+  "00634728": {
+   "name": "이크레더블",
+   "questions": [
+    {
+     "q": "당신이 기획자라면 어떤 서비스를 해보고 싶은가요?",
+     "type": "인성",
+     "year": 2012,
+     "source_title": "(주)이크레더블 인적성·면접후기 - 잡코리아",
+     "source_url": "https://m.jobkorea.co.kr/company/1752512/Review?Crr_Year=9999&Half_Year_Type_Code=0&Ctgr_Code=5&schTerm=0"
+    }
+   ]
+  }
+ },
+ "finance": {
+  "fb169": {
+   "name": "한화저축은행",
+   "questions": [
+    {
+     "q": "저축은행(시중은행 아닌)을 선택해 지원한 이유는?",
+     "type": "인성",
+     "year": null,
+     "source_title": "인크루트 한화저축은행 면접후기",
+     "source_url": "https://people.incruit.com/community/bbsintvview.asp?bdno=103&cmmno=19690"
+    },
+    {
+     "q": "금융업을 선택한 이유는? (1분 자기소개 후)",
+     "type": "인성",
+     "year": null,
+     "source_title": "인크루트 한화저축은행 면접후기",
+     "source_url": "https://people.incruit.com/community/bbsintvview.asp?bdno=103&cmmno=19690"
+    },
+    {
+     "q": "현재 금융권 이슈에 대한 의견·해결 방안은?",
+     "type": "직무",
+     "year": null,
+     "source_title": "인크루트 한화저축은행 면접후기",
+     "source_url": "https://people.incruit.com/community/bbsintvview.asp?bdno=103&cmmno=19690"
+    },
+    {
+     "q": "성격의 장단점은? (2차 인성면접)",
+     "type": "인성",
+     "year": null,
+     "source_title": "인크루트 한화저축은행 면접후기",
+     "source_url": "https://people.incruit.com/community/bbsintvview.asp?bdno=103&cmmno=19690"
+    }
+   ]
+  }
+ }
+}

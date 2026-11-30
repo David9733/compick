@@ -1,0 +1,86 @@
+.financial-preview{font-family:'IBM Plex Sans KR',sans-serif;color:#24272b}
+.fr-toolbar{display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:44px}
+.fr-toolbar-title{font-size:15px;font-weight:600}
+.fr-toolbar-actions{display:flex;gap:12px}
+.fr-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:148px;padding:10px 20px;border:1px solid #e5e7eb;border-radius:12px;background:#fff;font:500 14px/22px 'IBM Plex Sans KR',sans-serif;color:#24272b;cursor:pointer}
+.fr-button-primary{background:#ffbc00;border-color:#ffbc00}
+.fr-button:focus-visible{outline:2px solid #9b7200;outline-offset:3px}
+.fr-paper{padding:26px 30px 16px;background:white;border:1px solid #e5e7eb;border-radius:20px;box-shadow:0 6px 30px #24272b04}
+.fr-header{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.fr-paper h1,.fr-paper h2,.fr-paper h3,.fr-paper p{margin:0}
+.fr-header h1{font-size:28px;line-height:1.5;letter-spacing:-.7px}
+.fr-identity{min-width:0}
+.fr-name-row{display:flex;align-items:center;gap:12px;min-width:0}
+.fr-name-row h1{min-width:0;overflow-wrap:anywhere}
+.fr-company-logo{display:block;width:48px;height:48px;flex:0 0 48px;object-fit:contain;border-radius:10px;background:#fff}
+.fr-eyebrow{font:600 11px/18px Inter,sans-serif;color:#777d86;letter-spacing:1.3px;margin-bottom:4px!important}
+.fr-meta{font-size:13px;line-height:22px;color:#747b85;margin-top:4px!important}
+.fr-identity:has(.fr-company-logo)>.fr-meta{margin-left:60px!important}
+.fr-match{display:flex;align-items:baseline;justify-content:flex-end;gap:9px;white-space:nowrap}
+.fr-match>span:first-child{font-size:14px;color:#747b85;margin-right:8px}
+.fr-match strong{font-family:Inter,sans-serif;font-size:40px;font-weight:700;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.fr-match-unit{font-size:14px;color:#747b85}
+.fr-data-notice{display:flex;align-items:center;gap:12px;border-radius:9px;background:#fff7dc;padding:9px 12px;margin:16px 0 20px;font-size:12px;line-height:19px;color:#6e5a20}
+.fr-example-badge{font-weight:600;white-space:nowrap}
+.fr-section{margin-top:18px}
+.fr-section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:10px}
+.fr-paper h2{font-size:17px;font-weight:600;line-height:26px}
+.fr-section-meta{font-size:12px;color:#747b85;white-space:nowrap}
+.fr-trend-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.fr-chart-card,.fr-pie-card,.fr-score-card,.fr-source-card{border:1px solid #e5e7eb;border-radius:14px;padding:14px 16px;min-width:0}
+.fr-chart-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
+.fr-paper h3{font-size:15px;font-weight:600;line-height:24px}
+.fr-mini-badge{font-size:10px;color:#8c7845;background:#fff7dc;border-radius:4px;padding:1px 5px}
+.fr-chart-card svg{display:block;width:100%;height:168px;overflow:visible}
+.fr-axis-label{font:11px 'IBM Plex Sans KR',sans-serif;fill:#8b9199}
+.fr-bar-value{font:600 13px Inter,sans-serif;fill:#343b46}
+.fr-year-label{font:12px Inter,sans-serif;fill:#6b7280}
+.fr-pie-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fr-pie-body{display:flex;align-items:center;gap:22px;margin:2px 0}
+.fr-pie-body>svg{width:126px;height:126px;flex:0 0 126px}
+.fr-pie-legend{display:flex;flex-direction:column;gap:14px;flex:1;min-width:0}
+.fr-legend-row{display:grid;grid-template-columns:9px 1fr auto auto;align-items:center;gap:10px;font-size:13px}
+.fr-dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+.fr-legend-row strong{font:600 16px Inter,sans-serif;font-variant-numeric:tabular-nums}
+.fr-legend-amount{font-size:12px;color:#858b94;text-align:right;min-width:65px}
+.fr-formula{font-size:11px;line-height:18px;color:#7c838d;overflow-wrap:anywhere}
+.fr-bottom-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-top:18px}
+.fr-score-table{border-collapse:collapse;width:100%;margin:10px 0 8px;font-size:12px;line-height:20px;font-variant-numeric:tabular-nums;table-layout:fixed}
+.fr-score-table th,.fr-score-table td{padding:7px 8px;border-bottom:1px solid #eceef1;text-align:right;vertical-align:middle}
+.fr-score-table th:first-child{text-align:left;width:44%}
+.fr-score-table thead{background:#f6f7f9;color:#7c838d;font-size:11px}
+.fr-score-table thead th{font-weight:400}
+.fr-score-table tbody th{font-weight:500}
+.fr-score-table tfoot{background:#fff7dc;font-weight:600}
+.fr-score-table tfoot th,.fr-score-table tfoot td{border-bottom:0}
+.fr-score-table tfoot td{white-space:nowrap}
+.fr-score-breakdown{margin:14px 0 16px;padding:12px 14px;border-radius:10px;background:#fff9e8}
+.fr-breakdown-heading{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:500;color:#746957;margin-bottom:9px}
+.fr-breakdown-total{font:700 21px Inter,'IBM Plex Sans KR',sans-serif;color:#545045;font-variant-numeric:tabular-nums}
+.fr-contribution-stack{display:flex;gap:0;height:14px;width:100%;background:#eee9df;border-radius:4px;overflow:hidden;margin-bottom:7px}
+.fr-contribution-segment{height:100%;flex-shrink:0;border-right:1px solid #fff9}
+.fr-criterion-name{display:flex;align-items:center;gap:7px}
+.fr-criterion-name .fr-dot{flex:0 0 8px}
+.fr-weight-track{display:block;width:48px;height:4px;background:#eee9df;border-radius:2px;margin:4px 0 0 auto;overflow:hidden}
+.fr-weight-track>span{display:block;height:100%;border-radius:2px}
+.fr-contribution-value{font-weight:600;color:#60584c}
+.fr-largest-contribution{background:#fff9e8}
+.fr-chart-card svg[data-motion="pending"] .fr-animated-bar,.fr-pie-card svg[data-motion="pending"] .fr-pie-slices{visibility:hidden}
+.fr-score-table tfoot{background:#fff1c6;color:#545045}
+.fr-source-card>p:not(.fr-formula){font-size:12px;line-height:20px;color:#747b85}
+.fr-financial-scores{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.fr-financial-scores>div{display:flex;flex-direction:column;gap:4px;padding:8px 10px;background:#f6f7f9;border-radius:8px}
+.fr-financial-scores span{font-size:11px;color:#7c838d}
+.fr-financial-scores strong{font-size:18px;font-weight:600}
+.fr-source-status{font-size:12px;font-weight:500;border-top:1px solid #eceef1;margin-top:12px;padding:10px 0 5px}
+.fr-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;border-top:1px solid #eceef1;padding-top:10px;font-size:10px;line-height:16px;color:#858b94}
+@media(max-width:700px){
+ .fr-toolbar{align-items:flex-start;flex-direction:column;gap:10px}.fr-toolbar-title{font-size:13px}.fr-toolbar-actions{width:100%;gap:8px}.fr-button{flex:1;min-width:0;padding:8px;font-size:12px;min-height:40px}
+ .fr-paper{padding:18px 16px 12px;border-radius:14px}.fr-header{align-items:flex-start;flex-direction:column;gap:14px}.fr-header h1{font-size:23px}.fr-match{justify-content:flex-start}.fr-match strong{font-size:32px}.fr-match>span:first-child{font-size:12px}
+ .fr-company-logo{width:40px;height:40px;flex-basis:40px}.fr-name-row{gap:10px}.fr-name-row h1{font-size:21px}
+ .fr-identity:has(.fr-company-logo)>.fr-meta{margin-left:50px!important}
+ .fr-data-notice{align-items:flex-start;flex-direction:column;gap:3px;margin:14px 0 18px;font-size:11px}.fr-section-heading{flex-wrap:wrap;gap:2px}.fr-paper h2{font-size:16px}.fr-section-meta{font-size:11px}
+ .fr-trend-grid,.fr-pie-grid,.fr-bottom-grid{grid-template-columns:1fr;gap:12px}.fr-chart-card svg{height:165px}.fr-pie-body{gap:10px}.fr-pie-body>svg{width:100px;height:110px;flex-basis:100px}.fr-legend-row{grid-template-columns:8px 1fr auto;gap:7px;font-size:12px}.fr-legend-amount{grid-column:2/4;text-align:left;margin-top:-8px;min-width:0}.fr-legend-row strong{font-size:14px}
+ .fr-score-table{font-size:11px}.fr-score-table th,.fr-score-table td{padding:7px 4px}.fr-score-table th:first-child{width:42%}.fr-footer{align-items:flex-start;flex-direction:column;gap:2px}
+}
+@media print{.fr-paper{box-shadow:none;border:0;border-radius:0}.fr-toolbar{display:none!important}}

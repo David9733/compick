@@ -1,0 +1,129 @@
+/* 2026-10-28 피드백 반영 v1 — 기준별 점수 칩, 비교 결론 */
+.fb-persona{margin:4px 0 12px;padding:10px 12px;border-radius:10px;background:#fff7d6;color:#3d3420;font:600 14px/1.5 'IBM Plex Sans KR',sans-serif}
+.fb-criterion-name{display:inline-flex!important;align-items:center;gap:6px;width:auto!important;white-space:nowrap!important;color:#22252a}
+.fb-criterion-name svg{flex:0 0 auto;color:#b88700}
+.fb-criterion [data-name="Criterion value"]>.text:last-child{font-size:12px!important;font-weight:500!important;color:#6b6f76!important;white-space:nowrap}
+.fb-criterion-meaning{margin:4px 0 0;font:400 11.5px/1.45 'IBM Plex Sans KR',sans-serif;color:#7a7e85}
+.fb-criterion{height:auto!important;min-height:0!important}
+.fb-source{display:block;margin-top:4px;font:400 10.5px/1.45 'IBM Plex Sans KR',sans-serif;color:#8a8e95}
+.fb-chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:8px 0 4px}
+.fb-chip{min-width:0;padding:8px 10px;border:1px solid #ece9e1;border-radius:10px;background:#fcfbf8}
+.fb-chip-top{display:flex;align-items:center;gap:5px;color:#6b6f76;font:500 11px/1.3 'IBM Plex Sans KR',sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fb-chip-top svg{flex:0 0 auto;color:#b88700}
+.fb-chip-name{overflow:hidden;text-overflow:ellipsis}
+.fb-chip-value{display:block;margin:2px 0 5px;font:700 20px/1.2 'IBM Plex Sans KR',sans-serif;color:#1f2226}
+.fb-chip-track{height:5px;border-radius:3px;background:#eeece6;overflow:hidden}
+.fb-chip-bar{height:100%;border-radius:3px;background:#f2b400}
+.fb-chip.is-missing .fb-chip-value{font-size:14px;color:#9a9ea5}
+.fb-chip.is-off{opacity:.45}
+.fb-contribution-group{width:100%;min-width:0;margin:10px 0 5px}
+.fb-contribution-heading{margin:0 0 5px!important;font:500 11.5px/1.5 'IBM Plex Sans KR',sans-serif!important;color:#656a70}
+.fb-contribution-group .fb-chip-value{font-size:20px;margin:4px 0 6px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.fb-contribution-group .fb-chip.is-missing .fb-chip-value{font-size:12px;white-space:normal;word-break:keep-all;color:#666d73}
+.fb-contribution-group .fb-chip.is-off{opacity:1;background:#f4f3ef}
+.fb-contribution-group .fb-chip.is-missing .fb-chip-track{background:transparent}
+.fb-contribution-basis{margin-top:7px;font:400 11.5px/1.6 'IBM Plex Sans KR',sans-serif;color:#626970;word-break:keep-all}
+.fb-contribution-basis summary{width:fit-content;cursor:pointer;color:#5a6470;font-weight:600;min-height:26px}
+.fb-contribution-basis summary:focus-visible{outline:2px solid #856000;outline-offset:2px;border-radius:4px}
+.fb-contribution-rows{display:flex;flex-direction:column;gap:6px;padding:9px 10px;border:1px solid #e6e4da;border-radius:8px;background:#fafaf5}
+.fb-contribution-row{display:grid;grid-template-columns:48px minmax(0,1fr);align-items:baseline;gap:7px;font-variant-numeric:tabular-nums}
+.fb-contribution-row strong{color:#444e58;font-weight:600}
+.fb-contribution-method,.fb-contribution-rounding{margin:6px 0 0!important;font:400 10.5px/1.6 'IBM Plex Sans KR',sans-serif!important;color:#697078;word-break:keep-all;overflow-wrap:normal}
+.fb-total-block{display:flex;flex:0 0 auto;flex-direction:column;align-items:flex-end;gap:2px;margin-left:auto}
+.fb-total-label{display:block;font:500 11px/1.3 'IBM Plex Sans KR',sans-serif;color:#6b6557}
+.fb-total-block .fb-result-total,.fb-total-block .fb-compare-total{font-size:28px;line-height:1.15;font-variant-numeric:tabular-nums}
+.fb-compare-top>.fb-total-block{max-width:48%}
+.fb-result{display:block!important;padding:12px 0!important;border-bottom:1px solid #f0eee8}
+.fb-result-head{display:flex;align-items:center;gap:10px}
+.fb-result-head button{flex:1 1 auto;text-align:left;font-weight:600}
+.fb-result-total{font:700 22px/1.2 'IBM Plex Sans KR',sans-serif;white-space:nowrap}
+.fb-result-note{display:block}
+.fb-compare{margin:16px 0;padding:18px 20px;border:1px solid #f0d27a;border-radius:16px;background:#fffbea;font-family:'IBM Plex Sans KR',sans-serif}
+.fb-verdict{margin:0 0 14px;font:700 17px/1.55 'IBM Plex Sans KR',sans-serif;color:#2a2416}
+.fb-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fb-compare-card{padding:12px 14px;border-radius:12px;background:#fff;border:1px solid #eee7d2;min-width:0}
+.fb-compare-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.fb-compare-top strong{font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fb-compare-total{font:700 20px/1.2 'IBM Plex Sans KR',sans-serif;white-space:nowrap}
+.fb-hint{margin:10px 0 0;font:400 12.5px/1.5 'IBM Plex Sans KR',sans-serif;color:#6b6450}
+.cp-more-button{display:block;width:100%;margin:10px 0 4px;padding:12px;border:1px dashed #d9d4c6;border-radius:12px;background:#fff;font:600 14px 'IBM Plex Sans KR',sans-serif;color:#3d3a33;cursor:pointer}
+.cp-more-button:hover{background:#fff7d6}
+@media(max-width:700px){.fb-chips{grid-template-columns:repeat(2,minmax(0,1fr))}.fb-compare-grid{grid-template-columns:1fr}.fb-verdict{font-size:15px}}
+
+/* 카드가 내용만큼 늘어나게 (정사각형 고정 해제) */
+.fb-scorecard .cp-scorecard-grid{align-items:start!important}
+.fb-scorecard .cp-scorecard-grid.cp-scorecard-with-residence>[data-name="Scored criteria"],.fb-scorecard .cp-scorecard-grid.cp-scorecard-with-residence>.cp-score-results,.fb-scorecard .cp-scorecard-grid>.cp-score-results{height:auto!important;aspect-ratio:auto!important;max-height:none!important}
+.fb-scorecard [data-name="Personal scorecard layout"],.fb-scorecard [data-name="Scorecard detail"],.fb-scorecard [data-name="Main content"]{height:auto!important;min-height:0!important}
+.fb-scorecard .cp-score-results .fb-result-head button{text-align:left!important;justify-content:flex-start!important;padding-left:0!important;background:none!important;border:0!important}
+/* v2: 페이지가 위아래로 움직이지 않게 */
+html,body{overscroll-behavior:none}
+.content-scroll{overflow-y:auto!important}
+/* v2: 한 화면에 맞추기 위한 압축 */
+.fb-scorecard .fb-criterion-meaning{margin-top:2px;font-size:11px;line-height:1.3}
+.fb-scorecard .fb-persona{margin:2px 0 8px;padding:7px 10px;font-size:13px}
+.fb-scorecard .fb-source{display:none}
+.fb-chips{gap:6px;margin:6px 0 2px}.fb-chip{padding:6px 8px}.fb-chip-value{font-size:17px;margin:1px 0 4px}
+.fb-result{padding:8px 0!important}
+.fb-compare{margin:10px 0;padding:14px 16px}.fb-verdict{margin:0 0 10px;font-size:16px}.fb-hint{margin-top:8px}
+.fb-row-hint{display:block;margin-top:2px;font:400 12px/1.35 'IBM Plex Sans KR',sans-serif;color:#6b6f76}
+.fb-better{background:#fff3c4!important}
+.fb-better-tag{display:inline-block;margin-right:8px;padding:1px 7px;border-radius:999px;background:#2a2416;color:#fff;font:600 11px/1.6 'IBM Plex Sans KR',sans-serif;vertical-align:middle}
+.fb-warn{margin:0 0 10px;padding:8px 10px;border-radius:8px;background:#fff;border:1px solid #f0d27a;font:500 13px/1.5 'IBM Plex Sans KR',sans-serif;color:#5a4a1a}
+/* v2: 패널 리뷰 반영 */
+.fb-mini{display:flex;gap:10px;margin-top:6px;flex-wrap:nowrap}
+.fb-mini-item{display:inline-flex;align-items:center;gap:4px;font:500 11.5px/1 'IBM Plex Sans KR',sans-serif;color:#5d6168;white-space:nowrap}
+.fb-mini-item em{font-style:normal}
+.fb-mini-bar{display:inline-block;width:34px;height:5px;border-radius:3px;background:#eeece6;overflow:hidden}
+.fb-mini-bar b{display:block;height:100%;background:#f2b400;border-radius:3px}
+.fb-mini-item strong{font-weight:700;color:#24272b;min-width:16px}
+.fb-mini-item.is-missing strong{color:#9a9ea5}.fb-mini-item.is-off{opacity:.45}
+.fb-banner{margin:4px 0 6px;padding:8px 10px;border-radius:8px;background:#f3f6fb;color:#2f3b52;font:500 13px/1.5 'IBM Plex Sans KR',sans-serif}
+.fb-action-card{display:flex;flex-direction:column;gap:10px;color:#fff;font-family:'IBM Plex Sans KR',sans-serif}
+.fb-action-card strong{font-size:22px;line-height:1.35}
+.fb-action-card p{margin:0;font-size:14px;line-height:1.55;color:#d9dbe0}
+.fb-action-card button{width:100%;min-height:42px;border-radius:999px}
+/* 작은 회색 글씨 키우고 진하게 */
+.fb-criterion-meaning,.fb-result-note,.fb-chip-top,.cp-muted{font-size:12.5px!important;color:#5d6168!important}
+.fb-action-card,.fb-verdict,.fb-persona,.fb-banner,.fb-warn,.fb-hint,.fb-row-hint,.fb-criterion-meaning{word-break:keep-all;overflow-wrap:anywhere}
+.cp-explorer .cp-company-scroll{height:auto!important;max-height:none!important;overflow:visible!important}
+.cp-pager{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:8px 0 0}
+.cp-pager button{min-width:36px;min-height:36px;padding:0 10px;border:1px solid #e3e0d6;border-radius:999px;background:#fff;font:600 13px 'IBM Plex Sans KR',sans-serif;color:#3d3a33;cursor:pointer}
+.cp-pager button.is-current{background:#2a2d33;border-color:#2a2d33;color:#fff}
+.cp-pager button:disabled{opacity:.4;cursor:default}
+/* 콕이 배치 */
+.fb-kokki{image-rendering:pixelated;user-select:none;pointer-events:none;flex:0 0 auto}
+.fb-persona{display:flex;align-items:center;gap:8px}
+.fb-kokki-inline{width:30px;height:auto}
+.fb-verdict-row{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.fb-verdict-row .fb-verdict{margin:0}
+.fb-kokki-verdict{width:56px;height:auto}
+.fb-banner{display:flex;align-items:center;gap:8px}
+.fb-kokki-icon{width:24px;height:auto;vertical-align:middle;margin-right:6px}
+.fb-action-card{position:relative}
+.fb-action-head{display:flex;align-items:flex-start;gap:10px}
+.fb-kokki-point{position:static;width:56px;height:auto;margin-top:-4px}
+.fb-action-head strong{flex:1 1 auto;min-width:0}
+.fb-kokki-title{position:absolute;right:0;bottom:4px;width:64px;height:auto}
+.fb-kokki-empty{display:block;width:72px;margin:0 auto 8px}
+@media(max-width:700px){.fb-kokki-title{width:44px}.fb-kokki-point{width:44px}.fb-kokki-verdict{width:40px}}
+/* 2026-10-30 칩: 작은 이름 + 큰 실제 값 + 작은 기여 점수. 막대는 칩 아래에 맞춘다 */
+.fb-chips .fb-chip{display:flex;flex-direction:column}
+.fb-chip .fb-chip-fact-label{display:block;margin-top:3px;color:#6b625a;font-size:11.5px;font-weight:500;line-height:1.3}
+.fb-chip .fb-chip-fact{display:block;font-size:17px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fb-chip .fb-chip-fact.is-long{font-size:14.5px}
+.fb-chip .fb-chip-fact.is-none{font-size:13.5px;color:#8c8178}
+.fb-chip .fb-chip-points{display:block;margin:1px 0 6px;color:#6b625a;font-size:11.5px!important;font-weight:500;line-height:1.3}
+.fb-chip .fb-chip-points::before{content:'기여 '}
+.fb-chip .fb-chip-track{margin-top:auto}
+/* 2026-10-30 비교 카드 정리: 로고+이름, 칩 머리 한 줄(아이콘 · 기준 · 지표), 제목 줄 없앰 */
+.fb-compare-id{display:flex;align-items:center;gap:10px;min-width:0}
+.fb-compare-id strong{font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fb-compare-logo{width:40px;height:40px;object-fit:contain;border:1px solid #eee7d2;border-radius:10px;background:#fff;padding:4px;flex:0 0 auto}
+.fb-compare-card .fb-contribution-heading{display:none}
+.fb-chip .fb-chip-top{display:flex;align-items:center;gap:5px;min-width:0;white-space:nowrap}
+.fb-chip .fb-chip-top .fb-chip-fact-label{margin:0;overflow:hidden;text-overflow:ellipsis}
+.fb-chip .fb-chip-top .fb-chip-fact-label::before{content:'· ';color:#c9bfa8}
+.fb-chip .fb-chip-fact{margin-top:4px}
+.fb-compare-top{align-items:center;flex-wrap:nowrap}
+.fb-compare-top>.fb-total-block{flex-direction:row;align-items:baseline;gap:6px}
+.fb-chip .fb-chip-fact.is-none{white-space:normal;word-break:keep-all;overflow:visible}

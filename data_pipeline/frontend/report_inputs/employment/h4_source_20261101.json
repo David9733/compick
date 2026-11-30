@@ -1,0 +1,5356 @@
+[
+  {
+    "bank": "CK저축은행",
+    "bank_code": "0010478",
+    "R": 0.6666666666666666,
+    "A": 0.9,
+    "B": 0.7711054127039704,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.9,
+    "candidate_score": 69.39948714335733,
+    "old_h3_score": 82.10526315789474,
+    "current_regular": 10.0,
+    "previous_regular": 10.0,
+    "current_staff": 15.0,
+    "previous_staff": 12.0,
+    "exit_rate": 0.1875,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 4,
+    "exit_count": 3,
+    "raw_exit_text": "18.75%(3명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 69.39948714335733,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 82.10526315789474,
+      "exit_decay_additive": 69.39948714335732,
+      "geometric_clipped": 79.81496124584234,
+      "multiplicative_worst_loss": 69.39948714335733,
+      "H4": 69.39948714335733
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 69,
+    "candidate_rank_same75": 53,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 70.94169796876527,
+        "delta": 1.5422108254079347,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 67.8572763179494,
+        "delta": -1.5422108254079347,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 61.33721640437898,
+        "delta": -8.062270738978356,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 62.80930959808407,
+        "delta": -6.590177545273264,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "HB저축은행",
+    "bank_code": "0010358",
+    "R": 0.972972972972973,
+    "A": 0.9918918918918919,
+    "B": 1.0,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.9918918918918919,
+    "candidate_score": 99.1891891891892,
+    "old_h3_score": 99.1891891891892,
+    "current_regular": 72.0,
+    "previous_regular": 61.0,
+    "current_staff": 74.0,
+    "previous_staff": 64.0,
+    "exit_rate": 0.0,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 0,
+    "exit_count": 0,
+    "raw_exit_text": "0%(0명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [
+      "입퇴사 모두 0: 관측범위·분모 검수 필요"
+    ],
+    "conditional_score": null,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 99.1891891891892,
+      "exit_decay_additive": 99.1891891891892,
+      "geometric_clipped": 99.18139970455374,
+      "multiplicative_worst_loss": 99.1891891891892,
+      "H4": 99.1891891891892
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님"
+  },
+  {
+    "bank": "고려저축은행",
+    "bank_code": "0010390",
+    "R": 0.9559748427672956,
+    "A": 0.9867924528301887,
+    "B": 0.899503001098596,
+    "T": 0.99375,
+    "P": 1.0,
+    "stock_support": 0.9806250000000001,
+    "candidate_score": 88.20751304523108,
+    "old_h3_score": 95.00537869067402,
+    "current_regular": 152.0,
+    "previous_regular": 150.0,
+    "current_staff": 159.0,
+    "previous_staff": 160.0,
+    "exit_rate": 0.0764,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 16,
+    "exit_count": 12,
+    "raw_exit_text": "7.64%(12명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 88.20751304523108,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 95.00537869067402,
+      "exit_decay_additive": 88.64983940308261,
+      "geometric_clipped": 94.69593348277789,
+      "multiplicative_worst_loss": 88.20751304523108,
+      "H4": 88.20751304523108
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 2,
+    "candidate_rank_same75": 2,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 88.37616985793706,
+        "delta": 0.16865681270597577,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 88.03885623252508,
+        "delta": -0.1686568127060042,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 86.88921512794064,
+        "delta": -1.3182979172904368,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 87.05641695307459,
+        "delta": -1.151096092156493,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "국제저축은행",
+    "bank_code": "0010391",
+    "R": 0.9333333333333333,
+    "A": 0.98,
+    "B": 0.8408964152537145,
+    "T": 1.0,
+    "P": 1.0,
+    "stock_support": 0.98,
+    "candidate_score": 82.40784869486401,
+    "old_h3_score": 92.44444444444444,
+    "current_regular": 14.0,
+    "previous_regular": 14.0,
+    "current_staff": 15.0,
+    "previous_staff": 15.0,
+    "exit_rate": 0.125,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 1,
+    "exit_count": 2,
+    "raw_exit_text": "12.5%(2명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 82.40784869486401,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 92.44444444444444,
+      "exit_decay_additive": 82.40784869486401,
+      "geometric_clipped": 91.62522613287992,
+      "multiplicative_worst_loss": 82.40784869486401,
+      "H4": 82.40784869486401
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 14,
+    "candidate_rank_same75": 12,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 84.08964152537145,
+        "delta": 1.6817928305074332,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 78.48366542368002,
+        "delta": -3.924183271183992,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 70.02199440657843,
+        "delta": -12.385854288285586,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 71.55532275124803,
+        "delta": -10.852525943615987,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "금화저축은행",
+    "bank_code": "0010421",
+    "R": 1.0,
+    "A": 1.0,
+    "B": 0.7516849374691444,
+    "T": 0.9375,
+    "P": 0.9375,
+    "stock_support": 0.9375,
+    "candidate_score": 70.4704628877323,
+    "old_h3_score": 90.21280786134838,
+    "current_regular": 30.0,
+    "previous_regular": 32.0,
+    "current_staff": 30.0,
+    "previous_staff": 32.0,
+    "exit_rate": 0.2059,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 5,
+    "exit_count": 7,
+    "raw_exit_text": "20.59%(7명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 70.4704628877323,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 90.21280786134838,
+      "exit_decay_additive": 74.22888757507802,
+      "geometric_clipped": 87.96944525901516,
+      "multiplicative_worst_loss": 70.4704628877323,
+      "H4": 70.4704628877323
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 31,
+    "candidate_rank_same75": 47,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 70.4704628877323,
+        "delta": 0.0,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 68.12144745814122,
+        "delta": -2.349015429591077,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 65.23332157185155,
+        "delta": -5.2371413158807485,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "남양저축은행",
+    "bank_code": "0010449",
+    "R": 0.75,
+    "A": 0.925,
+    "B": 0.7348898852047243,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.925,
+    "candidate_score": 67.977314381437,
+    "old_h3_score": 83.40983472426771,
+    "current_regular": 18.0,
+    "previous_regular": 12.0,
+    "current_staff": 24.0,
+    "previous_staff": 20.0,
+    "exit_rate": 0.22219999999999998,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 8,
+    "exit_count": 4,
+    "raw_exit_text": "22.22%\n(4명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 67.977314381437,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 83.40983472426771,
+      "exit_decay_additive": 67.977314381437,
+      "geometric_clipped": 80.90071285817204,
+      "multiplicative_worst_loss": 67.977314381437,
+      "H4": 67.977314381437
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 66,
+    "candidate_rank_same75": 55,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 68.8959267379429,
+        "delta": 0.9186123565059034,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 67.0587020249311,
+        "delta": -0.9186123565059034,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 63.201486828284104,
+        "delta": -4.775827553152894,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 64.0958474909485,
+        "delta": -3.881466890488497,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "다올저축은행",
+    "bank_code": "0010388",
+    "R": 0.9575971731448764,
+    "A": 0.9872791519434629,
+    "B": 0.8356669589218535,
+    "T": 0.9792387543252595,
+    "P": 0.9792387543252595,
+    "stock_support": 0.9667820069204153,
+    "candidate_score": 80.79077796635498,
+    "old_h3_score": 92.58006522551726,
+    "current_regular": 271.0,
+    "previous_regular": 277.0,
+    "current_staff": 283.0,
+    "previous_staff": 289.0,
+    "exit_rate": 0.1295,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 37,
+    "exit_count": 36,
+    "raw_exit_text": "12.95%\n(36명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 80.79077796635498,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 92.58006522551726,
+      "exit_decay_additive": 82.15666691042522,
+      "geometric_clipped": 91.71005689757958,
+      "multiplicative_worst_loss": 80.79077796635497,
+      "H4": 80.79077796635498
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 13,
+    "candidate_rank_same75": 15,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 80.87752540153717,
+        "delta": 0.08674743518218975,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 80.70403053117278,
+        "delta": -0.08674743518220396,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 80.11638903065757,
+        "delta": -0.674388935697408,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 80.20272134642337,
+        "delta": -0.5880566199316064,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "대명상호저축은행",
+    "bank_code": "0010485",
+    "R": 1.0,
+    "A": 1.0,
+    "B": 0.7659913470050881,
+    "T": 0.9230769230769231,
+    "P": 0.9230769230769231,
+    "stock_support": 0.9230769230769231,
+    "candidate_score": 70.70689356970044,
+    "old_h3_score": 90.39729288576056,
+    "current_regular": 24.0,
+    "previous_regular": 26.0,
+    "current_staff": 24.0,
+    "previous_staff": 26.0,
+    "exit_rate": 0.1923,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 2,
+    "exit_count": 5,
+    "raw_exit_text": "19.23%\n(5명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 70.70689356970044,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 90.39729288576056,
+      "exit_decay_additive": 75.42068647434715,
+      "geometric_clipped": 88.44486435120886,
+      "multiplicative_worst_loss": 70.70689356970044,
+      "H4": 70.70689356970044
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 28,
+    "candidate_rank_same75": 46,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 70.70689356970044,
+        "delta": 0.0,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 67.76077300429625,
+        "delta": -2.946120565404186,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 64.24246523961402,
+        "delta": -6.46442833008642,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "대백저축은행",
+    "bank_code": "0010437",
+    "R": 0.9230769230769231,
+    "A": 0.9769230769230769,
+    "B": 1.0,
+    "T": 1.0,
+    "P": 1.0,
+    "stock_support": 0.9769230769230769,
+    "candidate_score": 97.6923076923077,
+    "old_h3_score": 97.6923076923077,
+    "current_regular": 12.0,
+    "previous_regular": 12.0,
+    "current_staff": 13.0,
+    "previous_staff": 13.0,
+    "exit_rate": 0.0,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 0,
+    "exit_count": 0,
+    "raw_exit_text": "0%\n(0명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [
+      "입퇴사 모두 0: 관측범위·분모 검수 필요"
+    ],
+    "conditional_score": null,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 97.6923076923077,
+      "exit_decay_additive": 97.69230769230771,
+      "geometric_clipped": 97.6273201370629,
+      "multiplicative_worst_loss": 97.6923076923077,
+      "H4": 97.6923076923077
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님"
+  },
+  {
+    "bank": "대신저축은행",
+    "bank_code": "0012840",
+    "R": 0.7378048780487805,
+    "A": 0.9213414634146342,
+    "B": 0.80843293363937,
+    "T": 1,
+    "P": 0.9813664596273292,
+    "stock_support": 0.9213414634146342,
+    "candidate_score": 74.4842782151883,
+    "old_h3_score": 85.48424171167323,
+    "current_regular": 121.0,
+    "previous_regular": 124.0,
+    "current_staff": 164.0,
+    "previous_staff": 161.0,
+    "exit_rate": 0.1534,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 23,
+    "exit_count": 25,
+    "raw_exit_text": "15.34%\n(25명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 74.4842782151883,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 85.48424171167323,
+      "exit_decay_additive": 74.4842782151883,
+      "geometric_clipped": 83.98884109168971,
+      "multiplicative_worst_loss": 73.09637240993634,
+      "H4": 74.4842782151883
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 59,
+    "candidate_rank_same75": 37,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 74.632162288415,
+        "delta": 0.14788407322670594,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 74.33639414196158,
+        "delta": -0.14788407322672015,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 73.80700492927251,
+        "delta": -0.6772732859157884,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 73.95452059535366,
+        "delta": -0.5297576198346405,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "대아상호저축은행",
+    "bank_code": "0010553",
+    "R": 0.8333333333333334,
+    "A": 0.95,
+    "B": 0.7936638500793799,
+    "T": 1.0,
+    "P": 0.8333333333333334,
+    "stock_support": 0.8333333333333334,
+    "candidate_score": 66.13865417328167,
+    "old_h3_score": 87.85591840233135,
+    "current_regular": 5.0,
+    "previous_regular": 6.0,
+    "current_staff": 6.0,
+    "previous_staff": 6.0,
+    "exit_rate": 0.16670000000000001,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "regular_count_ceiling",
+    "hire_count": 0,
+    "exit_count": 1,
+    "raw_exit_text": "16.67%\n(1명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 66.13865417328167,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 87.85591840233135,
+      "exit_decay_additive": 75.39806575754109,
+      "geometric_clipped": 86.42637886528581,
+      "multiplicative_worst_loss": 62.83172146461758,
+      "H4": 66.13865417328167
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 48,
+    "candidate_rank_same75": 61,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 79.36638500793799,
+        "delta": 13.227730834656327,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 52.91092333862533,
+        "delta": -13.227730834656334,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 41.995427684171304,
+        "delta": -24.14322648911036,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 52.494284605214126,
+        "delta": -13.644369568067539,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "대원상호저축은행",
+    "bank_code": "0010568",
+    "R": 1.0,
+    "A": 1.0,
+    "B": 0.6729634236899158,
+    "T": 1.0,
+    "P": 1.0,
+    "stock_support": 1.0,
+    "candidate_score": 67.29634236899157,
+    "old_h3_score": 88.88932099245547,
+    "current_regular": 7.0,
+    "previous_regular": 7.0,
+    "current_staff": 7.0,
+    "previous_staff": 7.0,
+    "exit_rate": 0.2857,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 1,
+    "exit_count": 2,
+    "raw_exit_text": "28.57%\n(2명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 67.29634236899157,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 88.88932099245547,
+      "exit_decay_additive": 67.29634236899157,
+      "geometric_clipped": 84.51627062288065,
+      "multiplicative_worst_loss": 67.29634236899157,
+      "H4": 67.29634236899157
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 42,
+    "candidate_rank_same75": 58,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 67.29634236899157,
+        "delta": 0.0,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 57.68257917342135,
+        "delta": -9.613763195570222,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 47.319059121667365,
+        "delta": -19.97728324732421,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "대한저축은행",
+    "bank_code": "0010526",
+    "R": 0.5588235294117647,
+    "A": 0.8676470588235294,
+    "B": 0.7711054127039704,
+    "T": 1.0,
+    "P": 0.8823529411764706,
+    "stock_support": 0.8676470588235294,
+    "candidate_score": 66.90473433755037,
+    "old_h3_score": 78.86996904024768,
+    "current_regular": 19.0,
+    "previous_regular": 23.0,
+    "current_staff": 34.0,
+    "previous_staff": 34.0,
+    "exit_rate": 0.1875,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 9,
+    "exit_count": 6,
+    "raw_exit_text": "18.75%\n(6명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 66.90473433755037,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 78.86996904024768,
+      "exit_decay_additive": 66.90473433755037,
+      "geometric_clipped": 75.69968808035581,
+      "multiplicative_worst_loss": 59.03358912136797,
+      "H4": 66.90473433755037
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 71,
+    "candidate_rank_same75": 60,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 67.58512146640682,
+        "delta": 0.6803871288564523,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 65.77075578945629,
+        "delta": -1.1339785480940776,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 62.05432383954111,
+        "delta": -4.8504104980092535,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 62.7075272483784,
+        "delta": -4.197207089171968,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "더블저축은행",
+    "bank_code": "0010528",
+    "R": 0.85,
+    "A": 0.955,
+    "B": 0.8371743413138901,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.955,
+    "candidate_score": 79.9501495954765,
+    "old_h3_score": 89.81838326537847,
+    "current_regular": 34.0,
+    "previous_regular": 32.0,
+    "current_staff": 40.0,
+    "previous_staff": 39.0,
+    "exit_rate": 0.1282,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 10,
+    "exit_count": 5,
+    "raw_exit_text": "12.82%\n(5명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 79.9501495954765,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 89.81838326537847,
+      "exit_decay_additive": 79.95014959547652,
+      "geometric_clipped": 88.92709596163513,
+      "multiplicative_worst_loss": 79.9501495954765,
+      "H4": 79.9501495954765
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 33,
+    "candidate_rank_same75": 19,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 80.57803035146193,
+        "delta": 0.62788075598543,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 79.32226883949109,
+        "delta": -0.6278807559854158,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 77.06493319883914,
+        "delta": -2.885216396637361,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 77.68642459560398,
+        "delta": -2.2637249998725224,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "더케이저축은행",
+    "bank_code": "0010363",
+    "R": 1.0,
+    "A": 1.0,
+    "B": 0.8572571873158744,
+    "T": 0.9264705882352942,
+    "P": 0.9264705882352942,
+    "stock_support": 0.9264705882352942,
+    "candidate_score": 79.42235706014719,
+    "old_h3_score": 93.52986176920592,
+    "current_regular": 63.0,
+    "previous_regular": 68.0,
+    "current_staff": 63.0,
+    "previous_staff": 68.0,
+    "exit_rate": 0.11109999999999999,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 4,
+    "exit_count": 8,
+    "raw_exit_text": "11.11%\n(8명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 79.42235706014719,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 93.52986176920592,
+      "exit_decay_additive": 84.46504639729939,
+      "geometric_clipped": 92.85232448847572,
+      "multiplicative_worst_loss": 79.42235706014719,
+      "H4": 79.42235706014719
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 7,
+    "candidate_rank_same75": 21,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 79.42235706014719,
+        "delta": 0.0,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 78.16168472585913,
+        "delta": -1.26067233428806,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 76.58436016861583,
+        "delta": -2.837996891531361,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "동양저축은행",
+    "bank_code": "0010527",
+    "R": 1.0,
+    "A": 1.0,
+    "B": 0.6803740397933371,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 1.0,
+    "candidate_score": 68.0374039793337,
+    "old_h3_score": 89.12975426514322,
+    "current_regular": 37.0,
+    "previous_regular": 35.0,
+    "current_staff": 37.0,
+    "previous_staff": 35.0,
+    "exit_rate": 0.2778,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 12,
+    "exit_count": 10,
+    "raw_exit_text": "27.78%\n(10명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 68.0374039793337,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 89.12975426514322,
+      "exit_decay_additive": 68.0374039793337,
+      "geometric_clipped": 84.98235110892142,
+      "multiplicative_worst_loss": 68.0374039793337,
+      "H4": 68.0374039793337
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 39,
+    "candidate_rank_same75": 54,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 68.0374039793337,
+        "delta": 0.0,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 67.48574935247424,
+        "delta": -0.5516546268594595,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 65.39522229172616,
+        "delta": -2.642181687607547,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "동원제일저축은행",
+    "bank_code": "0010574",
+    "R": 0.625,
+    "A": 0.8875,
+    "B": 0.49373198019216213,
+    "T": 0.9491525423728814,
+    "P": 0.847457627118644,
+    "stock_support": 0.8423728813559321,
+    "candidate_score": 41.59064307720416,
+    "old_h3_score": 70.86538137558696,
+    "current_regular": 35.0,
+    "previous_regular": 44.0,
+    "current_staff": 56.0,
+    "previous_staff": 59.0,
+    "exit_rate": 0.5091,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 29,
+    "exit_count": 28,
+    "raw_exit_text": "50.91%\n(28명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 41.59064307720416,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 70.86538137558696,
+      "exit_decay_additive": 43.3166129232149,
+      "geometric_clipped": 60.21819370215157,
+      "multiplicative_worst_loss": 37.13450274750372,
+      "H4": 41.59064307720416
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 75,
+    "candidate_rank_same75": 74,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 41.84169323662391,
+        "delta": 0.25105015941974784,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 41.00485937189143,
+        "delta": -0.5857837053127355,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 39.80739895201722,
+        "delta": -1.7832441251869398,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 40.052619068764756,
+        "delta": -1.5380240084394075,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "드림저축은행",
+    "bank_code": "0010551",
+    "R": 1.0,
+    "A": 1.0,
+    "B": 0.7806782601184749,
+    "T": 1.0,
+    "P": 1.0,
+    "stock_support": 1.0,
+    "candidate_score": 78.06782601184749,
+    "old_h3_score": 92.42321398269134,
+    "current_regular": 24.0,
+    "previous_regular": 24.0,
+    "current_staff": 24.0,
+    "previous_staff": 24.0,
+    "exit_rate": 0.17859999999999998,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 5,
+    "exit_count": 5,
+    "raw_exit_text": "17.86%\n(5명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 78.06782601184749,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 92.42321398269134,
+      "exit_decay_additive": 78.06782601184749,
+      "geometric_clipped": 90.6311204829776,
+      "multiplicative_worst_loss": 78.06782601184749,
+      "H4": 78.06782601184749
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 15,
+    "candidate_rank_same75": 27,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 78.06782601184749,
+        "delta": 0.0,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 74.81499992802051,
+        "delta": -3.2528260838269745,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 70.61595663534132,
+        "delta": -7.451869376506167,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "디비저축은행",
+    "bank_code": "0010349",
+    "R": 1.0,
+    "A": 1.0,
+    "B": 0.8427636532553856,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 1.0,
+    "candidate_score": 84.27636532553856,
+    "old_h3_score": 94.50774434751648,
+    "current_regular": 150.0,
+    "previous_regular": 143.0,
+    "current_staff": 150.0,
+    "previous_staff": 144.0,
+    "exit_rate": 0.1234,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 19,
+    "exit_count": 19,
+    "raw_exit_text": "12.34%\n(19명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 84.27636532553856,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 94.50774434751648,
+      "exit_decay_additive": 84.27636532553856,
+      "geometric_clipped": 93.6269192059634,
+      "multiplicative_worst_loss": 84.27636532553856,
+      "H4": 84.27636532553856
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 3,
+    "candidate_rank_same75": 7,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 84.27636532553856,
+        "delta": 0.0,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 84.10781259488749,
+        "delta": -0.16855273065107212,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 83.4689258973227,
+        "delta": -0.8074394282158579,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "디에이치저축은행",
+    "bank_code": "0010404",
+    "R": 0.8095238095238095,
+    "A": 0.9428571428571428,
+    "B": 0.9296760532124121,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.9428571428571428,
+    "candidate_score": 87.655170731456,
+    "old_h3_score": 91.78713932846557,
+    "current_regular": 17.0,
+    "previous_regular": 13.0,
+    "current_staff": 21.0,
+    "previous_staff": 16.0,
+    "exit_rate": 0.0526,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 4,
+    "exit_count": 1,
+    "raw_exit_text": "5.26%\n(1명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 87.655170731456,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 91.78713932846557,
+      "exit_decay_additive": 87.655170731456,
+      "geometric_clipped": 91.35568496208231,
+      "multiplicative_worst_loss": 87.655170731456,
+      "H4": 87.655170731456
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 18,
+    "candidate_rank_same75": 3,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 88.9832793789023,
+        "delta": 1.3281086474462995,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 86.3270620840097,
+        "delta": -1.3281086474462995,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 80.13656976863625,
+        "delta": -7.518600962819747,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 81.41534481813575,
+        "delta": -6.239825913320246,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "라온저축은행",
+    "bank_code": "0010550",
+    "R": 0.8846153846153846,
+    "A": 0.9653846153846154,
+    "B": 0.5577923293662866,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.9653846153846154,
+    "candidate_score": 53.84841333497614,
+    "old_h3_score": 81.72247392323389,
+    "current_regular": 23.0,
+    "previous_regular": 19.0,
+    "current_staff": 26.0,
+    "previous_staff": 20.0,
+    "exit_rate": 0.4211,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 12,
+    "exit_count": 8,
+    "raw_exit_text": "42.11%\n(8명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 53.84841333497614,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 81.72247392323389,
+      "exit_decay_additive": 53.84841333497613,
+      "geometric_clipped": 73.33784110522689,
+      "multiplicative_worst_loss": 53.84841333497613,
+      "H4": 53.84841333497614
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 70,
+    "candidate_rank_same75": 72,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 54.49201986886031,
+        "delta": 0.6436065338841743,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 53.204806801091955,
+        "delta": -0.6436065338841814,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 50.17028544788138,
+        "delta": -3.678127887094753,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 50.79481182275127,
+        "delta": -3.0536015122248656,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "머스트삼일저축은행",
+    "bank_code": "0010556",
+    "R": 0.9,
+    "A": 0.97,
+    "B": 0.6597539553864471,
+    "T": 1.0,
+    "P": 1.0,
+    "stock_support": 0.97,
+    "candidate_score": 63.996133672485364,
+    "old_h3_score": 85.46153846153845,
+    "current_regular": 9.0,
+    "previous_regular": 9.0,
+    "current_staff": 10.0,
+    "previous_staff": 10.0,
+    "exit_rate": 0.3,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 2,
+    "exit_count": 3,
+    "raw_exit_text": "30%\n(3명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 63.996133672485364,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 85.46153846153845,
+      "exit_decay_additive": 63.996133672485364,
+      "geometric_clipped": 81.0628321335801,
+      "multiplicative_worst_loss": 63.99613367248537,
+      "H4": 63.996133672485364
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 60,
+    "candidate_rank_same75": 65,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 65.9753955386447,
+        "delta": 1.9792618661593409,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 59.37785598478023,
+        "delta": -4.618277687705131,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 49.96837844237101,
+        "delta": -14.027755230114352,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 51.69142597486657,
+        "delta": -12.304707697618795,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "모아저축은행",
+    "bank_code": "0010430",
+    "R": 0.9137055837563451,
+    "A": 0.9741116751269036,
+    "B": 0.7378502757191655,
+    "T": 0.9752475247524752,
+    "P": 0.9900990099009901,
+    "stock_support": 0.95,
+    "candidate_score": 70.09577619332072,
+    "old_h3_score": 87.92325324927188,
+    "current_regular": 180.0,
+    "previous_regular": 182.0,
+    "current_staff": 197.0,
+    "previous_staff": 202.0,
+    "exit_rate": 0.2193,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 39,
+    "exit_count": 41,
+    "raw_exit_text": "21.93%\n(41명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 70.09577619332072,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 87.92325324927188,
+      "exit_decay_additive": 71.50958439364202,
+      "geometric_clipped": 85.5671258840209,
+      "multiplicative_worst_loss": 70.09577619332072,
+      "H4": 70.09577619332072
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 47,
+    "candidate_rank_same75": 49,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 70.20535791743742,
+        "delta": 0.1095817241167083,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 69.98619446920401,
+        "delta": -0.1095817241167083,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 69.25359260906947,
+        "delta": -0.8421835842512451,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 69.36242486565786,
+        "delta": -0.7333513276628594,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "민국저축은행",
+    "bank_code": "0010354",
+    "R": 0.9,
+    "A": 0.97,
+    "B": 0.7647181389413839,
+    "T": 0.9375,
+    "P": 0.875,
+    "stock_support": 0.875,
+    "candidate_score": 66.91283715737109,
+    "old_h3_score": 87.64359028068705,
+    "current_regular": 27.0,
+    "previous_regular": 31.0,
+    "current_staff": 30.0,
+    "previous_staff": 32.0,
+    "exit_rate": 0.1935,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "regular_count_ceiling",
+    "hire_count": 3,
+    "exit_count": 6,
+    "raw_exit_text": "19.35%\n(6명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 66.91283715737109,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 87.64359028068705,
+      "exit_decay_additive": 73.2217618036375,
+      "geometric_clipped": 85.8952590834507,
+      "multiplicative_worst_loss": 64.90545204264996,
+      "H4": 66.91283715737109
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 49,
+    "candidate_rank_same75": 59,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 69.3025813415629,
+        "delta": 2.3897441841918123,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 64.52309297317926,
+        "delta": -2.3897441841918265,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 61.78752551193555,
+        "delta": -5.125311645435538,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 64.07595238274797,
+        "delta": -2.8368847746231154,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "바로저축은행",
+    "bank_code": "0010378",
+    "R": 0.7878787878787878,
+    "A": 0.9363636363636364,
+    "B": 0.6543797457349756,
+    "T": 0.8354430379746836,
+    "P": 0.9240506329113924,
+    "stock_support": 0.7822784810126583,
+    "candidate_score": 51.190719349900625,
+    "old_h3_score": 78.63299528183633,
+    "current_regular": 52.0,
+    "previous_regular": 58.0,
+    "current_staff": 66.0,
+    "previous_staff": 79.0,
+    "exit_rate": 0.3059,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 17,
+    "exit_count": 26,
+    "raw_exit_text": "30.59%\n(26명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 51.190719349900625,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 78.63299528183633,
+      "exit_decay_additive": 59.12008496853041,
+      "geometric_clipped": 74.82249975013752,
+      "multiplicative_worst_loss": 51.190719349900625,
+      "H4": 51.190719349900625
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 72,
+    "candidate_rank_same75": 73,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 51.439217987521495,
+        "delta": 0.24849863762086954,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 50.94222071227974,
+        "delta": -0.24849863762088376,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 49.48633879472032,
+        "delta": -1.7043805551803075,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 49.730514808510065,
+        "delta": -1.46020454139056,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "부림저축은행",
+    "bank_code": "0010453",
+    "R": 0.90625,
+    "A": 0.971875,
+    "B": 0.8620240348281091,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.971875,
+    "candidate_score": 83.77796088485685,
+    "old_h3_score": 92.35053856923494,
+    "current_regular": 29.0,
+    "previous_regular": 27.0,
+    "current_staff": 32.0,
+    "previous_staff": 30.0,
+    "exit_rate": 0.10710000000000001,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 9,
+    "exit_count": 3,
+    "raw_exit_text": "10.71%\n(3명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 83.77796088485685,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 92.35053856923494,
+      "exit_decay_additive": 83.77796088485685,
+      "geometric_clipped": 91.74360836530313,
+      "multiplicative_worst_loss": 83.77796088485685,
+      "H4": 83.77796088485685
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 16,
+    "candidate_rank_same75": 8,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 84.5861084175082,
+        "delta": 0.808147532651347,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 82.9698133522055,
+        "delta": -0.808147532651347,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 79.92000645787249,
+        "delta": -3.8579544269843637,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 80.71655137273501,
+        "delta": -3.061409512121841,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "비엔케이저축은행",
+    "bank_code": "0013002",
+    "R": 0.9067796610169492,
+    "A": 0.9720338983050848,
+    "B": 0.8572571873158744,
+    "T": 0.9672131147540983,
+    "P": 0.9754098360655737,
+    "stock_support": 0.9401639344262295,
+    "candidate_score": 80.59622900420555,
+    "old_h3_score": 91.54810213009048,
+    "current_regular": 107.0,
+    "previous_regular": 110.0,
+    "current_staff": 118.0,
+    "previous_staff": 122.0,
+    "exit_rate": 0.11109999999999999,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 11,
+    "exit_count": 14,
+    "raw_exit_text": "11.11%\n(14명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 80.59622900420555,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 91.54810213009048,
+      "exit_decay_additive": 82.76616870313516,
+      "geometric_clipped": 90.94554284090128,
+      "multiplicative_worst_loss": 80.59622900420557,
+      "H4": 80.59622900420555
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 20,
+    "candidate_rank_same75": 16,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 80.80702995190619,
+        "delta": 0.2108009477006334,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 80.38542805650494,
+        "delta": -0.2108009477006192,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 78.99086161030515,
+        "delta": -1.6053673939004085,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 79.19928077022679,
+        "delta": -1.3969482339787618,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "삼정저축은행",
+    "bank_code": "0010457",
+    "R": 0.75,
+    "A": 0.925,
+    "B": 0.8277115533109416,
+    "T": 0.9090909090909091,
+    "P": 0.9090909090909091,
+    "stock_support": 0.8409090909090909,
+    "candidate_score": 69.60301698296556,
+    "old_h3_score": 84.68041022687274,
+    "current_regular": 15.0,
+    "previous_regular": 17.0,
+    "current_staff": 20.0,
+    "previous_staff": 22.0,
+    "exit_rate": 0.1364,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 1,
+    "exit_count": 3,
+    "raw_exit_text": "13.64%\n(3명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 69.60301698296556,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 84.68041022687274,
+      "exit_decay_additive": 75.05838858433312,
+      "geometric_clipped": 83.63655941896873,
+      "multiplicative_worst_loss": 69.60301698296554,
+      "H4": 69.60301698296556
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 62,
+    "candidate_rank_same75": 52,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 70.7317145556623,
+        "delta": 1.128697572696737,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 68.4743194102688,
+        "delta": -1.1286975726967512,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 61.819860654638696,
+        "delta": -7.783156328326861,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 62.8796296944325,
+        "delta": -6.723387288533054,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "삼호저축은행",
+    "bank_code": "0012120",
+    "R": 0.7333333333333333,
+    "A": 0.9199999999999999,
+    "B": 0.7371346086455506,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.9199999999999999,
+    "candidate_score": 67.81638399539065,
+    "old_h3_score": 82.98360655737704,
+    "current_regular": 44.0,
+    "previous_regular": 39.0,
+    "current_staff": 60.0,
+    "previous_staff": 55.0,
+    "exit_rate": 0.22,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 17,
+    "exit_count": 11,
+    "raw_exit_text": "22%\n(11명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 67.81638399539065,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 82.98360655737704,
+      "exit_decay_additive": 67.81638399539065,
+      "geometric_clipped": 80.4706907324705,
+      "multiplicative_worst_loss": 67.81638399539065,
+      "H4": 67.81638399539065
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 67,
+    "candidate_rank_same75": 56,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 68.18495129971343,
+        "delta": 0.36856730432278084,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 67.44781669106789,
+        "delta": -0.36856730432276663,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 66.03094785786261,
+        "delta": -1.7854361375280376,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 66.3964328091054,
+        "delta": -1.419951186285246,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "상상인저축은행",
+    "bank_code": "0010473",
+    "R": 0.7906976744186046,
+    "A": 0.9372093023255814,
+    "B": 0.8463932341046676,
+    "T": 0.9847328244274809,
+    "P": 1.0,
+    "stock_support": 0.9229007633587786,
+    "candidate_score": 78.11369618569032,
+    "old_h3_score": 88.04648915795502,
+    "current_regular": 102.0,
+    "previous_regular": 99.0,
+    "current_staff": 129.0,
+    "previous_staff": 131.0,
+    "exit_rate": 0.12029999999999999,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 16,
+    "exit_count": 16,
+    "raw_exit_text": "12.03%\n(16명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 78.11369618569032,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 88.04648915795502,
+      "exit_decay_additive": 79.06632056066343,
+      "geometric_clipped": 87.14332313383711,
+      "multiplicative_worst_loss": 78.11369618569032,
+      "H4": 78.11369618569032
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 45,
+    "candidate_rank_same75": 25,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 78.30752669731733,
+        "delta": 0.19383051162701292,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 77.91986567406329,
+        "delta": -0.19383051162702714,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 76.65212385963176,
+        "delta": -1.4615723260585582,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 76.84391399439313,
+        "delta": -1.2697821912971818,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "상상인플러스저축은행",
+    "bank_code": "0010508",
+    "R": 0.8441558441558441,
+    "A": 0.9532467532467532,
+    "B": 0.7829542962565428,
+    "T": 0.9625,
+    "P": 1.0,
+    "stock_support": 0.9175,
+    "candidate_score": 71.8360566815378,
+    "old_h3_score": 87.07361285123716,
+    "current_regular": 65.0,
+    "previous_regular": 63.0,
+    "current_staff": 77.0,
+    "previous_staff": 80.0,
+    "exit_rate": 0.1765,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 8,
+    "exit_count": 15,
+    "raw_exit_text": "17.65%\n(15명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 71.8360566815378,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 87.07361285123716,
+      "exit_decay_additive": 74.0476483625222,
+      "geometric_clipped": 85.59309663895701,
+      "multiplicative_worst_loss": 71.8360566815378,
+      "H4": 71.8360566815378
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 52,
+    "candidate_rank_same75": 43,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 72.129664542634,
+        "delta": 0.2936078610962056,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 71.5424488204416,
+        "delta": -0.2936078610961914,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 69.64007671227901,
+        "delta": -2.1959799692587865,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 69.92864056605917,
+        "delta": -1.9074161154786253,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "세람상호저축은행",
+    "bank_code": "0010468",
+    "R": 0.963855421686747,
+    "A": 0.9891566265060241,
+    "B": 0.8328912261186362,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.9891566265060241,
+    "candidate_score": 82.38598754739763,
+    "old_h3_score": 93.08917621187108,
+    "current_regular": 80.0,
+    "previous_regular": 74.0,
+    "current_staff": 83.0,
+    "previous_staff": 82.0,
+    "exit_rate": 0.1319,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 12,
+    "exit_count": 12,
+    "raw_exit_text": "13.19%\n(12명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 82.38598754739763,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 93.08917621187108,
+      "exit_decay_additive": 82.38598754739763,
+      "geometric_clipped": 92.14853742000808,
+      "multiplicative_worst_loss": 82.38598754739763,
+      "H4": 82.38598754739763
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 10,
+    "candidate_rank_same75": 13,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 82.6870325688863,
+        "delta": 0.30104502148866175,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 82.08494252590896,
+        "delta": -0.30104502148867596,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 80.99404592074399,
+        "delta": -1.3919416266536473,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 81.2936539821031,
+        "delta": -1.0923335652945383,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "센트럴저축은행",
+    "bank_code": "0010533",
+    "R": 0.9375,
+    "A": 0.98125,
+    "B": 0.6909245117543749,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.98125,
+    "candidate_score": 67.79696771589803,
+    "old_h3_score": 87.5976454566985,
+    "current_regular": 15.0,
+    "previous_regular": 14.0,
+    "current_staff": 16.0,
+    "previous_staff": 14.0,
+    "exit_rate": 0.2667,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 5,
+    "exit_count": 4,
+    "raw_exit_text": "26.67%\n(4명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 67.79696771589803,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 87.5976454566985,
+      "exit_decay_additive": 67.79696771589803,
+      "geometric_clipped": 83.99089815758634,
+      "multiplicative_worst_loss": 67.79696771589803,
+      "H4": 67.79696771589803
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 50,
+    "candidate_rank_same75": 57,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 69.09245117543749,
+        "delta": 1.2954834595394544,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 66.50148425635858,
+        "delta": -1.2954834595394544,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 61.32709469056046,
+        "delta": -6.469873025337577,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 62.5786680515923,
+        "delta": -5.218299664305732,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "솔브레인저축은행",
+    "bank_code": "0010572",
+    "R": 1.0,
+    "A": 1.0,
+    "B": 0.8034053646700935,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 1.0,
+    "candidate_score": 80.34053646700934,
+    "old_h3_score": 93.18162190171863,
+    "current_regular": 16.0,
+    "previous_regular": 15.0,
+    "current_staff": 16.0,
+    "previous_staff": 15.0,
+    "exit_rate": 0.15789999999999998,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 2,
+    "exit_count": 3,
+    "raw_exit_text": "15.79%\n(3명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 80.34053646700934,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 93.18162190171863,
+      "exit_decay_additive": 80.34053646700934,
+      "geometric_clipped": 91.76600677810929,
+      "multiplicative_worst_loss": 80.34053646700934,
+      "H4": 80.34053646700934
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 9,
+    "candidate_rank_same75": 17,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 80.34053646700934,
+        "delta": 0.0,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 78.83415140825292,
+        "delta": -1.5063850587564218,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 73.24827383980393,
+        "delta": -7.092262627205415,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "스마트저축은행",
+    "bank_code": "0010534",
+    "R": 0.8402777777777778,
+    "A": 0.9520833333333334,
+    "B": 0.884663067173304,
+    "T": 0.9863013698630136,
+    "P": 1.0,
+    "stock_support": 0.939041095890411,
+    "candidate_score": 83.07349760921916,
+    "old_h3_score": 90.87335374786667,
+    "current_regular": 121.0,
+    "previous_regular": 114.0,
+    "current_staff": 144.0,
+    "previous_staff": 146.0,
+    "exit_rate": 0.08839999999999999,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 14,
+    "exit_count": 13,
+    "raw_exit_text": "8.84%\n(13명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 83.07349760921916,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 90.87335374786667,
+      "exit_decay_additive": 83.9849227440638,
+      "geometric_clipped": 90.37138724876858,
+      "multiplicative_worst_loss": 83.07349760921916,
+      "H4": 83.07349760921916
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 26,
+    "candidate_rank_same75": 10,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 83.25527769151503,
+        "delta": 0.18178008229587306,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 82.89171752692327,
+        "delta": -0.18178008229588727,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 81.68822654596758,
+        "delta": -1.3852710632515794,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 81.86828876465817,
+        "delta": -1.2052088445609854,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "스카이저축은행",
+    "bank_code": "0010350",
+    "R": 0.9615384615384616,
+    "A": 0.9884615384615385,
+    "B": 0.6597539553864471,
+    "T": 0.896551724137931,
+    "P": 0.896551724137931,
+    "stock_support": 0.8862068965517242,
+    "candidate_score": 58.467850529074795,
+    "old_h3_score": 85.23872679045093,
+    "current_regular": 25.0,
+    "previous_regular": 28.0,
+    "current_staff": 26.0,
+    "previous_staff": 29.0,
+    "exit_rate": 0.3,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 8,
+    "exit_count": 9,
+    "raw_exit_text": "30%\n(9명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 58.467850529074795,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 85.23872679045093,
+      "exit_decay_additive": 63.8491327911791,
+      "geometric_clipped": 80.90103695172309,
+      "multiplicative_worst_loss": 58.4678505290748,
+      "H4": 58.467850529074795
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 61,
+    "candidate_rank_same75": 69,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 59.150354620853875,
+        "delta": 0.6825040917790801,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 56.875340981590256,
+        "delta": -1.5925095474845392,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 53.5698300534619,
+        "delta": -4.8980204756128956,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 54.22047576261326,
+        "delta": -4.247374766461533,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "스타저축은행",
+    "bank_code": "0010521",
+    "R": 0.8260869565217391,
+    "A": 0.9478260869565217,
+    "B": 0.881602365474992,
+    "T": 0.9583333333333334,
+    "P": 1.0,
+    "stock_support": 0.9083333333333333,
+    "candidate_score": 80.07888153064512,
+    "old_h3_score": 89.78299064327952,
+    "current_regular": 19.0,
+    "previous_regular": 18.0,
+    "current_staff": 23.0,
+    "previous_staff": 24.0,
+    "exit_rate": 0.0909,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 2,
+    "exit_count": 2,
+    "raw_exit_text": "9.09%\n(2명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 80.07888153064512,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 89.78299064327952,
+      "exit_decay_additive": 82.82590339408169,
+      "geometric_clipped": 89.2723314912047,
+      "multiplicative_worst_loss": 80.0788815306451,
+      "H4": 80.07888153064512
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 34,
+    "candidate_rank_same75": 18,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 81.18088448748887,
+        "delta": 1.102002956843748,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 78.97687857380137,
+        "delta": -1.102002956843748,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 72.1172249868428,
+        "delta": -7.96165654380232,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 73.1573772703069,
+        "delta": -6.921504260338224,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "신한저축은행",
+    "bank_code": "0013313",
+    "R": 0.8282828282828283,
+    "A": 0.9484848484848485,
+    "B": 0.7269862586601553,
+    "T": 0.4925373134328358,
+    "P": 0.572139303482587,
+    "stock_support": 0.4671641791044776,
+    "candidate_score": 33.96219387472069,
+    "old_h3_score": 75.34963762120661,
+    "current_regular": 164.0,
+    "previous_regular": 336.0,
+    "current_staff": 198.0,
+    "previous_staff": 402.0,
+    "exit_rate": 0.23,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 34,
+    "exit_count": 49,
+    "raw_exit_text": "23%\n(49명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [
+      "직원 이력 급증·반전: 원공시 확인 필요"
+    ],
+    "conditional_score": null,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 75.34963762120661,
+      "exit_decay_additive": 61.57517714124256,
+      "geometric_clipped": 71.97584750893407,
+      "multiplicative_worst_loss": 33.96219387472068,
+      "H4": 33.96219387472069
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님"
+  },
+  {
+    "bank": "아산저축은행",
+    "bank_code": "0010509",
+    "R": 1.0,
+    "A": 1.0,
+    "B": 0.9217197057406573,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 1.0,
+    "candidate_score": 92.17197057406572,
+    "old_h3_score": 97.2232716282584,
+    "current_regular": 15.0,
+    "previous_regular": 14.0,
+    "current_staff": 15.0,
+    "previous_staff": 14.0,
+    "exit_rate": 0.0588,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 3,
+    "exit_count": 1,
+    "raw_exit_text": "5.88%\n(1명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 92.17197057406572,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 97.2232716282584,
+      "exit_decay_additive": 92.17197057406572,
+      "geometric_clipped": 97.01546268507923,
+      "multiplicative_worst_loss": 92.17197057406572,
+      "H4": 92.17197057406572
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 1,
+    "candidate_rank_same75": 1,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 92.17197057406572,
+        "delta": 0.0,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 90.32853116258441,
+        "delta": -1.843439411481313,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 83.48233493076779,
+        "delta": -8.689635643297933,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "아이비케이저축은행",
+    "bank_code": "0012889",
+    "R": 1.0,
+    "A": 1.0,
+    "B": 0.8470975370760704,
+    "T": 0.9066666666666666,
+    "P": 0.96,
+    "stock_support": 0.9066666666666666,
+    "candidate_score": 76.80351002823038,
+    "old_h3_score": 92.78815158822303,
+    "current_regular": 136.0,
+    "previous_regular": 142.0,
+    "current_staff": 136.0,
+    "previous_staff": 150.0,
+    "exit_rate": 0.1197,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 7,
+    "exit_count": 17,
+    "raw_exit_text": "11.97%\n(17명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 76.80351002823038,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 92.78815158822303,
+      "exit_decay_additive": 83.12850497173172,
+      "geometric_clipped": 92.00361263579046,
+      "multiplicative_worst_loss": 76.80351002823038,
+      "H4": 76.80351002823038
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 11,
+    "candidate_rank_same75": 31,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 76.80351002823038,
+        "delta": 0.0,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 76.63409052081516,
+        "delta": -0.1694195074152134,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 75.53742833073922,
+        "delta": -1.2660816974911597,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "안국저축은행",
+    "bank_code": "0010448",
+    "R": 0.8695652173913043,
+    "A": 0.9608695652173913,
+    "B": 0.729712463329906,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.9608695652173913,
+    "candidate_score": 70.11584973735184,
+    "old_h3_score": 86.82679193280407,
+    "current_regular": 20.0,
+    "previous_regular": 20.0,
+    "current_staff": 23.0,
+    "previous_staff": 21.0,
+    "exit_rate": 0.2273,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 3,
+    "exit_count": 5,
+    "raw_exit_text": "22.73%\n(5명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 70.11584973735184,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 86.82679193280407,
+      "exit_decay_additive": 70.11584973735184,
+      "geometric_clipped": 84.29389152689855,
+      "multiplicative_worst_loss": 70.11584973735184,
+      "H4": 70.11584973735184
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 55,
+    "candidate_rank_same75": 48,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 71.06764860256476,
+        "delta": 0.9517988652129219,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 69.16405087213892,
+        "delta": -0.9517988652129219,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 65.05683655358577,
+        "delta": -5.059013183766069,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 66.4466871526851,
+        "delta": -3.6691625846667364,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "안양저축은행",
+    "bank_code": "0010463",
+    "R": 1.0,
+    "A": 1.0,
+    "B": 0.6468037731700345,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 1.0,
+    "candidate_score": 64.68037731700345,
+    "old_h3_score": 88.0430647492962,
+    "current_regular": 40.0,
+    "previous_regular": 39.0,
+    "current_staff": 40.0,
+    "previous_staff": 39.0,
+    "exit_rate": 0.3143,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 13,
+    "exit_count": 11,
+    "raw_exit_text": "31.43%\n(11명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 64.68037731700345,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 88.0430647492962,
+      "exit_decay_additive": 64.68037731700345,
+      "geometric_clipped": 82.80700453464065,
+      "multiplicative_worst_loss": 64.68037731700345,
+      "H4": 64.68037731700345
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 46,
+    "candidate_rank_same75": 64,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 64.68037731700345,
+        "delta": 0.0,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 64.19527448712591,
+        "delta": -0.4851028298775333,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 62.421630568146526,
+        "delta": -2.2587467488569217,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "애큐온저축은행",
+    "bank_code": "0010345",
+    "R": 0.9805555555555555,
+    "A": 0.9941666666666666,
+    "B": 0.858327424550095,
+    "T": 0.975609756097561,
+    "P": 0.9701897018970189,
+    "stock_support": 0.9699186991869918,
+    "candidate_score": 83.25078190961491,
+    "old_h3_score": 93.9657920714498,
+    "current_regular": 353.0,
+    "previous_regular": 364.0,
+    "current_staff": 360.0,
+    "previous_staff": 369.0,
+    "exit_rate": 0.11019999999999999,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 33,
+    "exit_count": 40,
+    "raw_exit_text": "11.02%\n(40명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 83.25078190961491,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 93.9657920714498,
+      "exit_decay_additive": 84.9133551526967,
+      "geometric_clipped": 93.31320129370438,
+      "multiplicative_worst_loss": 82.7882775656726,
+      "H4": 83.25078190961491
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 5,
+    "candidate_rank_same75": 9,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 83.320564627058,
+        "delta": 0.06978271744308984,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 83.04143375728563,
+        "delta": -0.20934815232928372,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 82.70686740623532,
+        "delta": -0.5439145033795967,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 82.77638844916575,
+        "delta": -0.4743934604491642,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "에스비아이저축은행",
+    "bank_code": "0010370",
+    "R": 0.9278688524590164,
+    "A": 0.9783606557377049,
+    "B": 0.805077737358195,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.9783606557377049,
+    "candidate_score": 78.76563830415914,
+    "old_h3_score": 91.073699610436,
+    "current_regular": 566.0,
+    "previous_regular": 548.0,
+    "current_staff": 610.0,
+    "previous_staff": 604.0,
+    "exit_rate": 0.1564,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 100,
+    "exit_count": 94,
+    "raw_exit_text": "15.64%\n(94명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 78.76563830415914,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 91.073699610436,
+      "exit_decay_additive": 78.76563830415914,
+      "geometric_clipped": 89.80784273826826,
+      "multiplicative_worst_loss": 78.76563830415915,
+      "H4": 78.76563830415914
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 25,
+    "candidate_rank_same75": 23,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 78.80523229124233,
+        "delta": 0.03959398708319384,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 78.72604431707596,
+        "delta": -0.03959398708317963,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 78.58220946557456,
+        "delta": -0.18342883858457526,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 78.62177754687647,
+        "delta": -0.1438607572826669,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "에스앤티저축은행",
+    "bank_code": "0010569",
+    "R": 0.8888888888888888,
+    "A": 0.9666666666666667,
+    "B": 0.685201397984,
+    "T": 0.9,
+    "P": 1.0,
+    "stock_support": 0.87,
+    "candidate_score": 59.61252162460801,
+    "old_h3_score": 83.95322280715538,
+    "current_regular": 8.0,
+    "previous_regular": 8.0,
+    "current_staff": 9.0,
+    "previous_staff": 10.0,
+    "exit_rate": 0.2727,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 2,
+    "exit_count": 3,
+    "raw_exit_text": "27.27%\n(3명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 59.61252162460801,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 83.95322280715538,
+      "exit_decay_additive": 64.86573234248534,
+      "geometric_clipped": 80.60454651116405,
+      "multiplicative_worst_loss": 59.612521624608,
+      "H4": 59.61252162460801
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 65,
+    "candidate_rank_same75": 68,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 61.66812581856001,
+        "delta": 2.055604193952,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 57.556917430656014,
+        "delta": -2.055604193951993,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 45.93068964994225,
+        "delta": -13.681831974665755,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 47.72019703890104,
+        "delta": -11.892324585706966,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "엔에이치저축은행",
+    "bank_code": "0012711",
+    "R": 0.916083916083916,
+    "A": 0.9748251748251748,
+    "B": 0.8167689911100228,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.9748251748251748,
+    "candidate_score": 79.62069745506096,
+    "old_h3_score": 91.11253493452446,
+    "current_regular": 131.0,
+    "previous_regular": 128.0,
+    "current_staff": 143.0,
+    "previous_staff": 137.0,
+    "exit_rate": 0.146,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 16,
+    "exit_count": 20,
+    "raw_exit_text": "14.6%\n(20명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 79.62069745506096,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 91.11253493452446,
+      "exit_decay_additive": 79.62069745506096,
+      "geometric_clipped": 90.01388635607995,
+      "multiplicative_worst_loss": 79.62069745506096,
+      "H4": 79.62069745506096
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 24,
+    "candidate_rank_same75": 20,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 79.79204759305607,
+        "delta": 0.17135013799510546,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 79.44934731706584,
+        "delta": -0.17135013799511967,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 78.80474871307757,
+        "delta": -0.8159487419833908,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 78.97556825508569,
+        "delta": -0.6451291999752726,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "엠에스상호저축은행",
+    "bank_code": "0010439",
+    "R": 0.7608695652173914,
+    "A": 0.9282608695652174,
+    "B": 0.8241620849532405,
+    "T": 1,
+    "P": 0.9318181818181819,
+    "stock_support": 0.9282608695652174,
+    "candidate_score": 76.50374136413777,
+    "old_h3_score": 86.7049812083866,
+    "current_regular": 35.0,
+    "previous_regular": 38.0,
+    "current_staff": 46.0,
+    "previous_staff": 44.0,
+    "exit_rate": 0.13949999999999999,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 8,
+    "exit_count": 6,
+    "raw_exit_text": "13.95%\n(6명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 76.50374136413777,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 86.7049812083866,
+      "exit_decay_additive": 76.50374136413777,
+      "geometric_clipped": 85.46110445859414,
+      "multiplicative_worst_loss": 71.28757718021927,
+      "H4": 76.50374136413777
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 56,
+    "candidate_rank_same75": 32,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 77.0412383760638,
+        "delta": 0.5374970119260354,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 74.92382590484004,
+        "delta": -1.5799154592977231,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 72.6000240270712,
+        "delta": -3.903717337066567,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 74.415024627748,
+        "delta": -2.0887167363897703,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "영진저축은행",
+    "bank_code": "0010464",
+    "R": 0.95,
+    "A": 0.985,
+    "B": 1.0,
+    "T": 1.0,
+    "P": 1.0,
+    "stock_support": 0.985,
+    "candidate_score": 98.5,
+    "old_h3_score": 98.5,
+    "current_regular": 19.0,
+    "previous_regular": 19.0,
+    "current_staff": 20.0,
+    "previous_staff": 20.0,
+    "exit_rate": 0.0,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 0,
+    "exit_count": 0,
+    "raw_exit_text": "0%\n(0명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [
+      "입퇴사 모두 0: 관측범위·분모 검수 필요"
+    ],
+    "conditional_score": null,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 98.5,
+      "exit_decay_additive": 98.49999999999999,
+      "geometric_clipped": 98.4729801817575,
+      "multiplicative_worst_loss": 98.5,
+      "H4": 98.5
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님"
+  },
+  {
+    "bank": "예가람저축은행",
+    "bank_code": "0011551",
+    "R": 0.9112426035502958,
+    "A": 0.9733727810650887,
+    "B": 0.794875050230626,
+    "T": 1,
+    "P": 0.9693251533742331,
+    "stock_support": 0.9693251533742331,
+    "candidate_score": 77.04923799781527,
+    "old_h3_score": 90.23364049497833,
+    "current_regular": 154.0,
+    "previous_regular": 159.0,
+    "current_staff": 169.0,
+    "previous_staff": 163.0,
+    "exit_rate": 0.1656,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "regular_count_ceiling",
+    "hire_count": 23,
+    "exit_count": 27,
+    "raw_exit_text": "16.56%\n(27명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 77.04923799781527,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 90.23364049497833,
+      "exit_decay_additive": 77.37097382422365,
+      "geometric_clipped": 88.83361845767094,
+      "multiplicative_worst_loss": 74.99763106887937,
+      "H4": 77.04923799781527
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 30,
+    "candidate_rank_same75": 30,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 77.51207590414624,
+        "delta": 0.4628379063309751,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 76.56158459276581,
+        "delta": -0.487653405049457,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 75.91319913634594,
+        "delta": -1.1360388614693306,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 76.39672269772393,
+        "delta": -0.6525153000913377,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "오성저축은행",
+    "bank_code": "0010562",
+    "R": 0.8125,
+    "A": 0.94375,
+    "B": 0.8408964152537145,
+    "T": 1,
+    "P": 0.9285714285714286,
+    "stock_support": 0.9285714285714286,
+    "candidate_score": 78.0832385592735,
+    "old_h3_score": 88.81944444444444,
+    "current_regular": 13.0,
+    "previous_regular": 14.0,
+    "current_staff": 16.0,
+    "previous_staff": 14.0,
+    "exit_rate": 0.125,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "regular_count_ceiling",
+    "hire_count": 2,
+    "exit_count": 2,
+    "raw_exit_text": "12.5%\n(2명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 78.0832385592735,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 88.81944444444444,
+      "exit_decay_additive": 79.35959918956931,
+      "geometric_clipped": 87.89234209455294,
+      "multiplicative_worst_loss": 73.69105639031436,
+      "H4": 78.0832385592735
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 43,
+    "candidate_rank_same75": 26,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 80.93627996817003,
+        "delta": 2.85304140889653,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 72.07683559317553,
+        "delta": -6.006402966097966,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 65.28169564199811,
+        "delta": -12.801542917275384,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 70.72183694549796,
+        "delta": -7.361401613775541,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "오에스비저축은행",
+    "bank_code": "0010346",
+    "R": 0.8434782608695652,
+    "A": 0.9530434782608695,
+    "B": 0.8427636532553856,
+    "T": 0.9704641350210971,
+    "P": 0.9831223628691983,
+    "stock_support": 0.9248945147679325,
+    "candidate_score": 77.946748014169,
+    "old_h3_score": 89.22137487402537,
+    "current_regular": 194.0,
+    "previous_regular": 198.0,
+    "current_staff": 230.0,
+    "previous_staff": 237.0,
+    "exit_rate": 0.1234,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 25,
+    "exit_count": 29,
+    "raw_exit_text": "12.34%\n(29명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 77.946748014169,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 89.22137487402537,
+      "exit_decay_additive": 79.82120527560146,
+      "geometric_clipped": 88.43390431502567,
+      "multiplicative_worst_loss": 77.94674801416899,
+      "H4": 77.946748014169
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 38,
+    "candidate_rank_same75": 28,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 78.05342695761905,
+        "delta": 0.10667894345004925,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 77.84006907071895,
+        "delta": -0.10667894345004925,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 77.13861905314462,
+        "delta": -0.80812896102438,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 77.24467581627911,
+        "delta": -0.7020721978898905,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "오케이저축은행",
+    "bank_code": "0013351",
+    "R": 0.9729144095341279,
+    "A": 0.9918743228602384,
+    "B": 0.757858283255199,
+    "T": 0.9604578563995838,
+    "P": 0.9573361082206036,
+    "stock_support": 0.9526534859521333,
+    "candidate_score": 72.19763354007645,
+    "old_h3_score": 90.06325608068218,
+    "current_regular": 898.0,
+    "previous_regular": 939.0,
+    "current_staff": 923.0,
+    "previous_staff": 961.0,
+    "exit_rate": 0.2,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 153,
+    "exit_count": 180,
+    "raw_exit_text": "20%\n(180명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 72.19763354007645,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 90.06325608068218,
+      "exit_decay_additive": 74.57067033147247,
+      "geometric_clipped": 87.99602346656873,
+      "multiplicative_worst_loss": 71.96297167591585,
+      "H4": 72.19763354007645
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 32,
+    "candidate_rank_same75": 41,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 72.22129196723321,
+        "delta": 0.02365842715676081,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 72.17397511291969,
+        "delta": -0.02365842715676081,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 72.01481189763763,
+        "delta": -0.18282164243882448,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 72.0384362208408,
+        "delta": -0.15919731923565905,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "오투저축은행",
+    "bank_code": "0010510",
+    "R": 0.84,
+    "A": 0.952,
+    "B": 0.9023756229672744,
+    "T": 1.0,
+    "P": 1.0,
+    "stock_support": 0.952,
+    "candidate_score": 85.90615930648451,
+    "old_h3_score": 91.75060050274648,
+    "current_regular": 21.0,
+    "previous_regular": 20.0,
+    "current_staff": 25.0,
+    "previous_staff": 25.0,
+    "exit_rate": 0.0741,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 3,
+    "exit_count": 2,
+    "raw_exit_text": "7.41%\n(2명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 85.90615930648451,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 91.75060050274648,
+      "exit_decay_additive": 85.90615930648451,
+      "geometric_clipped": 91.31998423990402,
+      "multiplicative_worst_loss": 85.90615930648451,
+      "H4": 85.90615930648451
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 19,
+    "candidate_rank_same75": 4,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 86.98901005404524,
+        "delta": 1.0828507475607267,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 84.8233085589238,
+        "delta": -1.0828507475607125,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 77.85738147941903,
+        "delta": -8.048777827065479,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 78.88182070941139,
+        "delta": -7.024338597073125,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "우리금융저축은행",
+    "bank_code": "0010488",
+    "R": 0.8244274809160306,
+    "A": 0.9473282442748092,
+    "B": 0.7730319777657789,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.9473282442748092,
+    "candidate_score": 73.23150262651387,
+    "old_h3_score": 86.90200718871901,
+    "current_regular": 108.0,
+    "previous_regular": 107.0,
+    "current_staff": 131.0,
+    "previous_staff": 130.0,
+    "exit_rate": 0.1857,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 17,
+    "exit_count": 26,
+    "raw_exit_text": "18.57%\n(26명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 73.23150262651387,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 86.90200718871901,
+      "exit_decay_additive": 73.23150262651387,
+      "geometric_clipped": 85.16045150974118,
+      "multiplicative_worst_loss": 73.23150262651387,
+      "H4": 73.23150262651387
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 54,
+    "candidate_rank_same75": 39,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 73.4085328504297,
+        "delta": 0.17703022391582124,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 73.05447240259804,
+        "delta": -0.17703022391583545,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 72.42373687771038,
+        "delta": -0.8077657488034902,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 72.60023664264388,
+        "delta": -0.6312659838699943,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "우리저축은행",
+    "bank_code": "0010418",
+    "R": 1.0,
+    "A": 1.0,
+    "B": 0.7711054127039704,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 1.0,
+    "candidate_score": 77.11054127039704,
+    "old_h3_score": 92.10526315789474,
+    "current_regular": 15.0,
+    "previous_regular": 14.0,
+    "current_staff": 15.0,
+    "previous_staff": 14.0,
+    "exit_rate": 0.1875,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 4,
+    "exit_count": 3,
+    "raw_exit_text": "18.75%\n(3명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 77.11054127039704,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 92.10526315789474,
+      "exit_decay_additive": 77.11054127039704,
+      "geometric_clipped": 90.13878188659973,
+      "multiplicative_worst_loss": 77.11054127039704,
+      "H4": 77.11054127039704
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 17,
+    "candidate_rank_same75": 29,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 77.11054127039704,
+        "delta": 0.0,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 75.56833044498909,
+        "delta": -1.542210825407949,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 69.84084199279721,
+        "delta": -7.269699277599827,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "웰컴저축은행",
+    "bank_code": "0013350",
+    "R": 0.9501661129568106,
+    "A": 0.9850498338870431,
+    "B": 0.7214643434308141,
+    "T": 1,
+    "P": 0.991652754590985,
+    "stock_support": 0.9850498338870431,
+    "candidate_score": 71.06783316519481,
+    "old_h3_score": 88.97442895730003,
+    "current_regular": 572.0,
+    "previous_regular": 577.0,
+    "current_staff": 602.0,
+    "previous_staff": 599.0,
+    "exit_rate": 0.23550000000000001,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 134,
+    "exit_count": 142,
+    "raw_exit_text": "23.55%\n(142명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 71.06783316519481,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 88.97442895730003,
+      "exit_decay_additive": 71.06783316519481,
+      "geometric_clipped": 86.10504660400044,
+      "multiplicative_worst_loss": 70.474612521078,
+      "H4": 71.06783316519481
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 41,
+    "candidate_rank_same75": 44,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 71.10378653779102,
+        "delta": 0.0359533725962109,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 71.03187979259859,
+        "delta": -0.03595337259622511,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 70.90175712986495,
+        "delta": -0.1660760353298656,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 70.93768707435642,
+        "delta": -0.13014609083839446,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "유니온상호저축은행",
+    "bank_code": "0010438",
+    "R": 0.9310344827586207,
+    "A": 0.9793103448275862,
+    "B": 0.7506436028439225,
+    "T": 1.0,
+    "P": 0.9655172413793104,
+    "stock_support": 0.9655172413793104,
+    "candidate_score": 72.47593406768907,
+    "old_h3_score": 89.3594875443213,
+    "current_regular": 27.0,
+    "previous_regular": 28.0,
+    "current_staff": 29.0,
+    "previous_staff": 29.0,
+    "exit_rate": 0.2069,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "regular_count_ceiling",
+    "hire_count": 10,
+    "exit_count": 6,
+    "raw_exit_text": "20.69%\n(6명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 72.47593406768907,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 89.3594875443213,
+      "exit_decay_additive": 73.51130455437034,
+      "geometric_clipped": 87.1673222505166,
+      "multiplicative_worst_loss": 70.97643198352999,
+      "H4": 72.47593406768907
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 36,
+    "candidate_rank_same75": 40,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 74.28783241938129,
+        "delta": 1.8118983516922214,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 69.88750785098588,
+        "delta": -2.5884262167031835,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 66.6252520010452,
+        "delta": -5.85068206664387,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 68.35257334922045,
+        "delta": -4.123360718468618,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "유안타저축은행",
+    "bank_code": "0010389",
+    "R": 0.875,
+    "A": 0.9625,
+    "B": 0.8506278526894625,
+    "T": 0.9655172413793104,
+    "P": 1.0,
+    "stock_support": 0.9293103448275862,
+    "candidate_score": 79.04972631027937,
+    "old_h3_score": 90.33512766988942,
+    "current_regular": 49.0,
+    "previous_regular": 47.0,
+    "current_staff": 56.0,
+    "previous_staff": 58.0,
+    "exit_rate": 0.1167,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 7,
+    "exit_count": 7,
+    "raw_exit_text": "11.67%\n(7명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 79.04972631027937,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 90.33512766988942,
+      "exit_decay_additive": 81.28629092295425,
+      "geometric_clipped": 89.66202390866769,
+      "multiplicative_worst_loss": 79.04972631027937,
+      "H4": 79.04972631027937
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 29,
+    "candidate_rank_same75": 22,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 79.48970623408427,
+        "delta": 0.4399799238048985,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 78.60974638647447,
+        "delta": -0.4399799238048985,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 75.75074925134103,
+        "delta": -3.298977058938334,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 76.18033762138646,
+        "delta": -2.8693886888929114,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "융창저축은행",
+    "bank_code": "0010467",
+    "R": 0.972972972972973,
+    "A": 0.9918918918918919,
+    "B": 0.7630238195861496,
+    "T": 0.925,
+    "P": 0.95,
+    "stock_support": 0.9175,
+    "candidate_score": 70.00743544702922,
+    "old_h3_score": 89.52669232700192,
+    "current_regular": 36.0,
+    "previous_regular": 38.0,
+    "current_staff": 37.0,
+    "previous_staff": 40.0,
+    "exit_rate": 0.19510000000000002,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 5,
+    "exit_count": 8,
+    "raw_exit_text": "19.51%\n(8명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 70.00743544702922,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 89.52669232700192,
+      "exit_decay_additive": 74.53917826740913,
+      "geometric_clipped": 87.60513097460489,
+      "multiplicative_worst_loss": 70.00743544702924,
+      "H4": 70.00743544702922
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 35,
+    "candidate_rank_same75": 50,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 70.57970331171884,
+        "delta": 0.5722678646896213,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 69.43516758233962,
+        "delta": -0.5722678646896071,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 65.78014412521338,
+        "delta": -4.227291321815841,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 66.33291844559332,
+        "delta": -3.674517001435902,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "인성저축은행",
+    "bank_code": "0010419",
+    "R": 0.9393939393939394,
+    "A": 0.9818181818181818,
+    "B": 0.8248478888821484,
+    "T": 0.9705882352941176,
+    "P": 0.9705882352941176,
+    "stock_support": 0.9529411764705882,
+    "candidate_score": 78.60315176406354,
+    "old_h3_score": 91.49559359979115,
+    "current_regular": 31.0,
+    "previous_regular": 32.0,
+    "current_staff": 33.0,
+    "previous_staff": 34.0,
+    "exit_rate": 0.1389,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 4,
+    "exit_count": 5,
+    "raw_exit_text": "13.89%\n(5명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 78.60315176406354,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 91.49559359979115,
+      "exit_decay_additive": 80.49986081336473,
+      "geometric_clipped": 90.52908385338368,
+      "multiplicative_worst_loss": 78.60315176406355,
+      "H4": 78.60315176406354
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 22,
+    "candidate_rank_same75": 24,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 79.33095872484192,
+        "delta": 0.7278069607783806,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 77.63274248302572,
+        "delta": -0.9704092810378171,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 73.13359988954996,
+        "delta": -5.469551874513584,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 73.83232855091508,
+        "delta": -4.770823213148461,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "인천저축은행",
+    "bank_code": "0010426",
+    "R": 0.7586206896551724,
+    "A": 0.9275862068965517,
+    "B": 0.7071067811865476,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.9275862068965517,
+    "candidate_score": 65.59024970316597,
+    "old_h3_score": 82.75862068965517,
+    "current_regular": 22.0,
+    "previous_regular": 16.0,
+    "current_staff": 29.0,
+    "previous_staff": 22.0,
+    "exit_rate": 0.25,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 8,
+    "exit_count": 7,
+    "raw_exit_text": "25%\n(7명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 65.59024970316597,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 82.75862068965517,
+      "exit_decay_additive": 65.59024970316597,
+      "geometric_clipped": 79.71463035558041,
+      "multiplicative_worst_loss": 65.59024970316597,
+      "H4": 65.59024970316597
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 68,
+    "candidate_rank_same75": 63,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 66.32173947680722,
+        "delta": 0.7314897736412576,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 64.85875992952471,
+        "delta": -0.7314897736412576,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 61.41300829449615,
+        "delta": -4.177241408669815,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 62.124355880918884,
+        "delta": -3.4658938222470823,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "제이티저축은행",
+    "bank_code": "0011767",
+    "R": 0.9887640449438202,
+    "A": 0.996629213483146,
+    "B": 0.8608298437109339,
+    "T": 0.967391304347826,
+    "P": 0.967391304347826,
+    "stock_support": 0.9641304347826086,
+    "candidate_score": 82.99522514908678,
+    "old_h3_score": 94.13302881781782,
+    "current_regular": 176.0,
+    "previous_regular": 182.0,
+    "current_staff": 178.0,
+    "previous_staff": 184.0,
+    "exit_rate": 0.1081,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 10,
+    "exit_count": 20,
+    "raw_exit_text": "10.81%\n(20명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 82.99522514908678,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 94.13302881781782,
+      "exit_decay_additive": 85.2314062404072,
+      "geometric_clipped": 93.4988603820925,
+      "multiplicative_worst_loss": 82.99522514908676,
+      "H4": 82.99522514908678
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 4,
+    "candidate_rank_same75": 11,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 83.13557784099616,
+        "delta": 0.14035269190938493,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 82.80808822654092,
+        "delta": -0.18713692254586078,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 81.90794076776596,
+        "delta": -1.0872843813208135,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 82.04723998675875,
+        "delta": -0.947985162328024,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "제이티친애저축은행",
+    "bank_code": "0013308",
+    "R": 0.9877300613496932,
+    "A": 0.996319018404908,
+    "B": 0.7921249914721427,
+    "T": 0.9532163742690059,
+    "P": 0.9502923976608187,
+    "stock_support": 0.9497076023391813,
+    "candidate_score": 75.2287126403953,
+    "old_h3_score": 91.50078373045957,
+    "current_regular": 322.0,
+    "previous_regular": 339.0,
+    "current_staff": 326.0,
+    "previous_staff": 342.0,
+    "exit_rate": 0.1681,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 32,
+    "exit_count": 57,
+    "raw_exit_text": "16.81%\n(57명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 75.2287126403953,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 91.50078373045957,
+      "exit_decay_additive": 78.17974981308812,
+      "geometric_clipped": 90.00473186771055,
+      "multiplicative_worst_loss": 74.9979497181855,
+      "H4": 75.2287126403953
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 21,
+    "candidate_rank_same75": 35,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 75.29819728877004,
+        "delta": 0.06948464837473978,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 75.0434202447293,
+        "delta": -0.18529239566599642,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 74.6937122907008,
+        "delta": -0.5350003496944993,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 74.76291585366316,
+        "delta": -0.46579678673214175,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "조은저축은행",
+    "bank_code": "0010366",
+    "R": 0.9361702127659575,
+    "A": 0.9808510638297873,
+    "B": 0.7445290262471725,
+    "T": 1.0,
+    "P": 0.9361702127659575,
+    "stock_support": 0.9361702127659575,
+    "candidate_score": 69.70058969122466,
+    "old_h3_score": 89.31201931173862,
+    "current_regular": 44.0,
+    "previous_regular": 47.0,
+    "current_staff": 47.0,
+    "previous_staff": 47.0,
+    "exit_rate": 0.21280000000000002,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "regular_count_ceiling",
+    "hire_count": 10,
+    "exit_count": 10,
+    "raw_exit_text": "21.28%\n(10명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 69.70058969122466,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 89.31201931173862,
+      "exit_decay_additive": 73.02720874466947,
+      "geometric_clipped": 86.9859254411207,
+      "multiplicative_worst_loss": 68.36589754820122,
+      "H4": 69.70058969122466
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 37,
+    "candidate_rank_same75": 51,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 71.28469400238886,
+        "delta": 1.5841043111641966,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 68.11648538006047,
+        "delta": -1.5841043111641966,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 66.13668829880554,
+        "delta": -3.563901392419126,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 67.6747508173824,
+        "delta": -2.025838873842261,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "조흥저축은행",
+    "bank_code": "0010575",
+    "R": 0.8181818181818182,
+    "A": 0.9454545454545454,
+    "B": 0.8641777551373927,
+    "T": 0.88,
+    "P": 0.84,
+    "stock_support": 0.832,
+    "candidate_score": 71.89958922743106,
+    "old_h3_score": 87.38204189730473,
+    "current_regular": 18.0,
+    "previous_regular": 22.0,
+    "current_staff": 22.0,
+    "previous_staff": 25.0,
+    "exit_rate": 0.10529999999999999,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 5,
+    "exit_count": 2,
+    "raw_exit_text": "10.53%\n(2명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 71.89958922743106,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 87.38204189730473,
+      "exit_decay_additive": 79.63005205520558,
+      "geometric_clipped": 86.81408662740843,
+      "multiplicative_worst_loss": 68.63142608072967,
+      "H4": 71.89958922743106
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 51,
+    "candidate_rank_same75": 42,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 72.93660253359594,
+        "delta": 1.03701330616488,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 69.13422041099142,
+        "delta": -2.765368816439647,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 64.75090829152887,
+        "delta": -7.148680935902192,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 65.73198265958234,
+        "delta": -6.167606567848722,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "진주저축은행",
+    "bank_code": "0010576",
+    "R": 0.921875,
+    "A": 0.9765625,
+    "B": 0.8973856379788623,
+    "T": 0.9696969696969697,
+    "P": 0.9848484848484849,
+    "stock_support": 0.946969696969697,
+    "candidate_score": 84.97970056618014,
+    "old_h3_score": 93.4280764174066,
+    "current_regular": 59.0,
+    "previous_regular": 60.0,
+    "current_staff": 64.0,
+    "previous_staff": 66.0,
+    "exit_rate": 0.0781,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 5,
+    "exit_count": 5,
+    "raw_exit_text": "7.81%\n(5명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 84.97970056618014,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 93.4280764174066,
+      "exit_decay_additive": 87.09144612524972,
+      "geometric_clipped": 93.12595222010299,
+      "multiplicative_worst_loss": 84.97970056618014,
+      "H4": 84.97970056618014
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 8,
+    "candidate_rank_same75": 5,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 85.38760312889781,
+        "delta": 0.40790256271766623,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 84.57179800346249,
+        "delta": -0.407902562717652,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 81.88194945177392,
+        "delta": -3.097751114406222,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 82.2813735954411,
+        "delta": -2.6983269707390463,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "참저축은행",
+    "bank_code": "0010560",
+    "R": 0.9555555555555556,
+    "A": 0.9866666666666667,
+    "B": 0.581318207047926,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.9866666666666667,
+    "candidate_score": 57.35672976206204,
+    "old_h3_score": 84.60427897170513,
+    "current_regular": 43.0,
+    "previous_regular": 41.0,
+    "current_staff": 45.0,
+    "previous_staff": 43.0,
+    "exit_rate": 0.39130000000000004,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 16,
+    "exit_count": 18,
+    "raw_exit_text": "39.13%\n(18명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 57.35672976206204,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 84.60427897170513,
+      "exit_decay_additive": 57.35672976206203,
+      "geometric_clipped": 76.96237007098638,
+      "multiplicative_worst_loss": 57.35672976206204,
+      "H4": 57.35672976206204
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 63,
+    "candidate_rank_same75": 70,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 57.74427523342732,
+        "delta": 0.3875454713652786,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 56.96918429069675,
+        "delta": -0.3875454713652857,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 55.520016085503954,
+        "delta": -1.8367136765580838,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 55.90379499853739,
+        "delta": -1.4529347635246452,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "청주저축은행",
+    "bank_code": "0010489",
+    "R": 0.7777777777777778,
+    "A": 0.9333333333333333,
+    "B": 0.815524429810384,
+    "T": 1,
+    "P": 1.0,
+    "stock_support": 0.9333333333333333,
+    "candidate_score": 76.11561344896917,
+    "old_h3_score": 86.92151221921948,
+    "current_regular": 28.0,
+    "previous_regular": 25.0,
+    "current_staff": 36.0,
+    "previous_staff": 33.0,
+    "exit_rate": 0.1471,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 7,
+    "exit_count": 5,
+    "raw_exit_text": "14.71%\n(5명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 76.11561344896917,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 86.92151221921948,
+      "exit_decay_additive": 76.11561344896917,
+      "geometric_clipped": 85.64573018885899,
+      "multiplicative_worst_loss": 76.11561344896917,
+      "H4": 76.11561344896917
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 53,
+    "candidate_rank_same75": 33,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 76.79521714047782,
+        "delta": 0.6796036915086461,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 75.43600975746052,
+        "delta": -0.6796036915086461,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 72.83536296799105,
+        "delta": -3.2802504809781254,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 73.50562704438359,
+        "delta": -2.609986404585584,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "케이비저축은행",
+    "bank_code": "0013127",
+    "R": 0.90625,
+    "A": 0.971875,
+    "B": 0.7261804520160368,
+    "T": 0.935672514619883,
+    "P": 0.9707602339181287,
+    "stock_support": 0.9093567251461988,
+    "candidate_score": 66.03570777104896,
+    "old_h3_score": 86.52493469278764,
+    "current_regular": 145.0,
+    "previous_regular": 150.0,
+    "current_staff": 160.0,
+    "previous_staff": 171.0,
+    "exit_rate": 0.23079999999999998,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 22,
+    "exit_count": 39,
+    "raw_exit_text": "23.08%\n(39명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 66.03570777104896,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 86.52493469278764,
+      "exit_decay_additive": 69.64139543210081,
+      "geometric_clipped": 84.02699222657411,
+      "multiplicative_worst_loss": 66.03570777104895,
+      "H4": 66.03570777104896
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 57,
+    "candidate_rank_same75": 62,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 66.16310785035002,
+        "delta": 0.12740007930105435,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 65.9083076917479,
+        "delta": -0.12740007930106856,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 65.08128341355142,
+        "delta": -0.954424357497544,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 65.2076548376554,
+        "delta": -0.8280529333935647,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "키움예스저축은행",
+    "bank_code": "0010359",
+    "R": 0.9416666666666667,
+    "A": 0.9825,
+    "B": 0.7936638500793799,
+    "T": 0.975609756097561,
+    "P": 1.0,
+    "stock_support": 0.9585365853658536,
+    "candidate_score": 76.07558367834056,
+    "old_h3_score": 90.61811352428258,
+    "current_regular": 113.0,
+    "previous_regular": 108.0,
+    "current_staff": 120.0,
+    "previous_staff": 123.0,
+    "exit_rate": 0.16670000000000001,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 21,
+    "exit_count": 22,
+    "raw_exit_text": "16.67%\n(22명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 76.07558367834056,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 90.61811352428258,
+      "exit_decay_additive": 77.59032017269938,
+      "geometric_clipped": 89.212370031304,
+      "multiplicative_worst_loss": 76.07558367834055,
+      "H4": 76.07558367834056
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 27,
+    "candidate_rank_same75": 34,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 76.2691602271404,
+        "delta": 0.19357654879983954,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 75.88200712954071,
+        "delta": -0.19357654879985375,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 74.5849499256134,
+        "delta": -1.4906337527271631,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 74.77635698273644,
+        "delta": -1.2992266956041192,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "키움저축은행",
+    "bank_code": "0010456",
+    "R": 0.89171974522293,
+    "A": 0.967515923566879,
+    "B": 0.776038428587957,
+    "T": 1.0,
+    "P": 0.9936305732484076,
+    "stock_support": 0.967515923566879,
+    "candidate_score": 75.08295369586666,
+    "old_h3_score": 89.0205922721499,
+    "current_regular": 140.0,
+    "previous_regular": 141.0,
+    "current_staff": 157.0,
+    "previous_staff": 157.0,
+    "exit_rate": 0.18289999999999998,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 21,
+    "exit_count": 30,
+    "raw_exit_text": "18.29%\n(30명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 75.08295369586666,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 89.0205922721499,
+      "exit_decay_additive": 75.08295369586666,
+      "geometric_clipped": 87.33857871143267,
+      "multiplicative_worst_loss": 74.60471832200764,
+      "H4": 75.08295369586666
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 40,
+    "candidate_rank_same75": 36,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 75.23124129368603,
+        "delta": 0.14828759781936185,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 74.93466609804732,
+        "delta": -0.14828759781934764,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 73.93295044300339,
+        "delta": -1.1500032528632715,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 74.07993443990797,
+        "delta": -1.0030192559586908,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "페퍼저축은행",
+    "bank_code": "0010471",
+    "R": 0.9660493827160493,
+    "A": 0.9898148148148148,
+    "B": 0.6749254215450676,
+    "T": 0.8975069252077562,
+    "P": 0.9168975069252078,
+    "stock_support": 0.888365650969529,
+    "candidate_score": 59.95805614667678,
+    "old_h3_score": 85.8845648282667,
+    "current_regular": 313.0,
+    "previous_regular": 343.0,
+    "current_staff": 324.0,
+    "previous_staff": 361.0,
+    "exit_rate": 0.2836,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 24,
+    "exit_count": 97,
+    "raw_exit_text": " 28.36%(97명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 59.95805614667678,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 85.8845648282667,
+      "exit_decay_additive": 65.42161447985208,
+      "geometric_clipped": 81.97570275631062,
+      "multiplicative_worst_loss": 59.95805614667678,
+      "H4": 59.95805614667678
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 58,
+    "candidate_rank_same75": 67,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 60.014144131846734,
+        "delta": 0.0560879851699525,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 59.90196816150684,
+        "delta": -0.0560879851699454,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 59.542006337402555,
+        "delta": -0.4160498092742273,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 59.59787934929251,
+        "delta": -0.3601767973842698,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "평택저축은행",
+    "bank_code": "0010460",
+    "R": 0.9333333333333333,
+    "A": 0.98,
+    "B": 0.3714912151231469,
+    "T": 1.0,
+    "P": 0.9333333333333333,
+    "stock_support": 0.9333333333333333,
+    "candidate_score": 34.67251341149371,
+    "old_h3_score": 77.16642361313656,
+    "current_regular": 14.0,
+    "previous_regular": 15.0,
+    "current_staff": 15.0,
+    "previous_staff": 15.0,
+    "exit_rate": 0.7143,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "regular_count_ceiling",
+    "hire_count": 13,
+    "exit_count": 10,
+    "raw_exit_text": "71.43%(10명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 34.67251341149371,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 77.16642361313656,
+      "exit_decay_additive": 36.4061390820684,
+      "geometric_clipped": 52.355963127767424,
+      "multiplicative_worst_loss": 33.97906314326384,
+      "H4": 34.67251341149371
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 74,
+    "candidate_rank_same75": 75,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 37.14912151231469,
+        "delta": 2.4766081008209824,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 32.195905310672735,
+        "delta": -2.4766081008209753,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 29.353730911231256,
+        "delta": -5.318782500262454,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 31.6117102120952,
+        "delta": -3.06080319939851,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "푸른저축은행",
+    "bank_code": "0010356",
+    "R": 0.9457364341085271,
+    "A": 0.9837209302325581,
+    "B": 0.8945289012245834,
+    "T": 0.9626865671641791,
+    "P": 1.0,
+    "stock_support": 0.9470149253731344,
+    "candidate_score": 84.71322206373108,
+    "old_h3_score": 93.90498023473637,
+    "current_regular": 122.0,
+    "previous_regular": 120.0,
+    "current_staff": 129.0,
+    "previous_staff": 134.0,
+    "exit_rate": 0.08039999999999999,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 2,
+    "exit_count": 9,
+    "raw_exit_text": "8.04%(9명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 84.71322206373108,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 93.90498023473637,
+      "exit_decay_additive": 87.32912140174464,
+      "geometric_clipped": 93.58958032148075,
+      "multiplicative_worst_loss": 84.71322206373107,
+      "H4": 84.71322206373108
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 6,
+    "candidate_rank_same75": 6,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 84.91348972818435,
+        "delta": 0.20026766445326416,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 84.51295439927782,
+        "delta": -0.20026766445326416,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 83.18065261885027,
+        "delta": -1.5325694448808065,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 83.37885909848217,
+        "delta": -1.3343629652489142,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "하나저축은행",
+    "bank_code": "0013166",
+    "R": 0.9173553719008265,
+    "A": 0.9752066115702479,
+    "B": 0.7512682303794991,
+    "T": 0.9758064516129032,
+    "P": 0.9435483870967742,
+    "stock_support": 0.9435483870967742,
+    "candidate_score": 70.88579270516242,
+    "old_h3_score": 88.48584929564115,
+    "current_regular": 111.0,
+    "previous_regular": 118.0,
+    "current_staff": 121.0,
+    "previous_staff": 124.0,
+    "exit_rate": 0.20629999999999998,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "regular_count_ceiling",
+    "hire_count": 26,
+    "exit_count": 26,
+    "raw_exit_text": "20.63%(26명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 70.88579270516242,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 88.48584929564115,
+      "exit_decay_additive": 72.90065764720927,
+      "geometric_clipped": 86.38974850937133,
+      "multiplicative_worst_loss": 69.12829371247244,
+      "H4": 70.88579270516242
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 44,
+    "candidate_rank_same75": 45,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 71.49165418127491,
+        "delta": 0.6058614761124943,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 70.27993122904992,
+        "delta": -0.6058614761124943,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 69.49859187370879,
+        "delta": -1.387200831453626,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 70.09771766572352,
+        "delta": -0.788075039438894,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "한국투자저축은행",
+    "bank_code": "0010537",
+    "R": 0.9972972972972973,
+    "A": 0.9991891891891892,
+    "B": 0.798851916449148,
+    "T": 0.9226932668329177,
+    "P": 0.942643391521197,
+    "stock_support": 0.9219451371571072,
+    "candidate_score": 73.64976396789277,
+    "old_h3_score": 91.40204415230706,
+    "current_regular": 369.0,
+    "previous_regular": 392.0,
+    "current_staff": 370.0,
+    "previous_staff": 401.0,
+    "exit_rate": 0.162,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 32,
+    "exit_count": 64,
+    "raw_exit_text": "16.2%(64명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 73.64976396789277,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 91.40204415230706,
+      "exit_decay_additive": 78.58528722900647,
+      "geometric_clipped": 90.00795037467091,
+      "multiplicative_worst_loss": 73.64976396789278,
+      "H4": 73.64976396789277
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 23,
+    "candidate_rank_same75": 38,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 73.70952845042014,
+        "delta": 0.05976448252737043,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 73.58999948536541,
+        "delta": -0.05976448252735622,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 73.19706205128003,
+        "delta": -0.45270191661273884,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 73.25662027914926,
+        "delta": -0.3931436887435069,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "한성저축은행",
+    "bank_code": "0010492",
+    "R": 0.6862745098039216,
+    "A": 0.9058823529411765,
+    "B": 0.6040751732894659,
+    "T": 1,
+    "P": 0.9111111111111111,
+    "stock_support": 0.9058823529411765,
+    "candidate_score": 54.722103933281026,
+    "old_h3_score": 77.25587976463686,
+    "current_regular": 35.0,
+    "previous_regular": 39.0,
+    "current_staff": 51.0,
+    "previous_staff": 45.0,
+    "exit_rate": 0.3636,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 20,
+    "exit_count": 16,
+    "raw_exit_text": "36.36%(16명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 54.722103933281026,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 77.25587976463686,
+      "exit_decay_additive": 54.72210393328102,
+      "geometric_clipped": 71.25485259017341,
+      "multiplicative_worst_loss": 49.85791691698938,
+      "H4": 54.722103933281026
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 73,
+    "candidate_rank_same75": 71,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 55.077442270510126,
+        "delta": 0.35533833722909947,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 53.69557095906363,
+        "delta": -1.026532974217396,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 52.066616189766634,
+        "delta": -2.655487743514392,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 53.303198324273595,
+        "delta": -1.4189056090074317,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "한화저축은행",
+    "bank_code": "0010477",
+    "R": 0.9325842696629213,
+    "A": 0.9797752808988764,
+    "B": 0.8805031070214913,
+    "T": 0.9468085106382979,
+    "P": 0.9361702127659575,
+    "stock_support": 0.9276595744680851,
+    "candidate_score": 81.68071375773833,
+    "old_h3_score": 92.70963162377468,
+    "current_regular": 83.0,
+    "previous_regular": 89.0,
+    "current_staff": 89.0,
+    "previous_staff": 94.0,
+    "exit_rate": 0.09179999999999999,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "contract_and_total_staff",
+    "hire_count": 9,
+    "exit_count": 9,
+    "raw_exit_text": "9.18%(9명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 81.68071375773833,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 92.70963162377468,
+      "exit_decay_additive": 85.3328124684299,
+      "geometric_clipped": 92.31018154982357,
+      "multiplicative_worst_loss": 80.76295292899971,
+      "H4": 81.68071375773833
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 12,
+    "candidate_rank_same75": 14,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 81.96172538763881,
+        "delta": 0.2810116299004761,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 81.39970212783786,
+        "delta": -0.2810116299004761,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 79.56194866298189,
+        "delta": -2.1187650947564407,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 79.83884639614773,
+        "delta": -1.8418673615906016,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  },
+  {
+    "bank": "흥국저축은행",
+    "bank_code": "0010416",
+    "R": 0.8235294117647058,
+    "A": 0.9470588235294117,
+    "B": 0.6942850445059398,
+    "T": 1,
+    "P": 0.9090909090909091,
+    "stock_support": 0.9090909090909091,
+    "candidate_score": 63.116822227812705,
+    "old_h3_score": 84.28789628581009,
+    "current_regular": 28.0,
+    "previous_regular": 31.0,
+    "current_staff": 34.0,
+    "previous_staff": 33.0,
+    "exit_rate": 0.2632,
+    "alpha": 0.3,
+    "half_rate": 0.5,
+    "binding_stock_rule": "regular_count_ceiling",
+    "hire_count": 9,
+    "exit_count": 10,
+    "raw_exit_text": "26.32%(10명)",
+    "source_fisis_period": [
+      "2025-06-30",
+      "2026-06-30"
+    ],
+    "source_exit_period": null,
+    "source_exit_denominator": null,
+    "source_exit_label": "2026-09 사용자 제공 표시·실제 관측기간 미확인",
+    "hold_reasons": [],
+    "conditional_score": 63.116822227812705,
+    "production_score": null,
+    "model_id": "SB_EMP_REFERENCE_H4_20261101",
+    "comparison_candidates": {
+      "H3": 84.28789628581009,
+      "exit_decay_additive": 65.75287774438605,
+      "geometric_clipped": 80.9801436611796,
+      "multiplicative_worst_loss": 59.77534340398732,
+      "H4": 63.116822227812705
+    },
+    "score_meaning": "과거 계약구성·인력유출·인원감소 참고지수, 개인 잔존확률 아님",
+    "old_rank_same75": 64,
+    "candidate_rank_same75": 66,
+    "one_person_scenarios": [
+      {
+        "scenario": "정규직으로 1명 전환",
+        "score": 65.22071630207313,
+        "delta": 2.103894074260424,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직으로 1명 전환",
+        "score": 61.01292815355228,
+        "delta": -2.103894074260424,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "정규직 1명 추가 이탈·미충원",
+        "score": 58.5029311802225,
+        "delta": -4.613891047590208,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      },
+      {
+        "scenario": "비정규직 1명 추가 이탈·미충원",
+        "score": 60.52027363471292,
+        "delta": -2.596548593099783,
+        "assumption": "동일기간·범위이고 추가 이탈의 분모 D=E0로 가정; 실제 NICE 분모 확정 아님"
+      }
+    ]
+  }
+]

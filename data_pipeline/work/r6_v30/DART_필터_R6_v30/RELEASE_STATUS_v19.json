@@ -1,0 +1,34 @@
+{
+  "version": 19,
+  "stage": "filter_recovery_with_DB_block",
+  "snapshot_cutoff": "2026-10-25",
+  "additional_XBRL_collection_date_KST": "2026-10-26",
+  "companies": 49,
+  "required_cells": 2205,
+  "required_unresolved": 166,
+  "old_required_unresolved": 175,
+  "direct_source_values_recovered": 13,
+  "previous_ready_values_held": 4,
+  "net_reduction": 9,
+  "unit_tests": 638,
+  "unit_subtests": 99,
+  "unit_skips": 0,
+  "unit_deselected": 0,
+  "source_regressions_passed": 38,
+  "integrity_gate": "PASS",
+  "completeness_gate": "BLOCK",
+  "database_gate": "BLOCK",
+  "database_created": false,
+  "FY2025_separate_sample": {
+    "companies": 2,
+    "unresolved": 10,
+    "DB": "BLOCK"
+  },
+  "new_XBRL_collection": {
+    "companies": 13,
+    "cash_gap_periods_inspected": 19,
+    "debt_companies_inspected": 6,
+    "new_approved_financial_or_cash_values": 0
+  },
+  "nullable_DB_policy": "proposed_only_awaiting_explicit_user_decision"
+}

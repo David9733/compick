@@ -1,0 +1,15 @@
+{
+ "source": "Slack #프로젝트-2조 (C0C8V12RV7W)",
+ "message_ts": "1792995256.780339",
+ "author": "천안1반_조윤호 (U0BL1L7QCF5)",
+ "posted_kst": "2026-10-26 15:14:16",
+ "file_id": "F0CBWR9EBUK",
+ "file_name": "nonfin_map_추가2행.csv",
+ "size_bytes": 597,
+ "companion_doc": {
+  "file_id": "F0CC13VJGG6",
+  "name": "국민연금_3지표_추출과정.md"
+ },
+ "user_decision_2026-10-26": "두 행은 보조(국민연금 매칭용)로 추출만, 49개사 결측 없이. 완전성 게이트의 기존 45필수에는 넣지 않음.",
+ "local_copy_note": "CSV 본문 텍스트는 슬랙 파일과 동일(591바이트). 로컬 사본은 UTF-8 BOM을 빼고 CRLF를 LF로 바꿨다(원본 597바이트=BOM+CRLF). utf-8-sig로 읽으므로 파싱 결과 동일."
+}

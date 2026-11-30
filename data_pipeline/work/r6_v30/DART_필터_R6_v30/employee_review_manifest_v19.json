@@ -1,0 +1,241 @@
+{
+  "version": "employee-review-bound-admission-v19-1",
+  "scope": {
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "company_codes": [
+      "00114765",
+      "00125725",
+      "00127200",
+      "00128032",
+      "00139083",
+      "00144252",
+      "00152686",
+      "00152729",
+      "00153861",
+      "00155212",
+      "00158963",
+      "00162911",
+      "00253985",
+      "00264671",
+      "00300405",
+      "00359580",
+      "00364467",
+      "00364847",
+      "00365758",
+      "00398808",
+      "00407285",
+      "00410915",
+      "00432102",
+      "00447487",
+      "00456218",
+      "00486370",
+      "00492894",
+      "00540571",
+      "00543107",
+      "00573579",
+      "00642897",
+      "00763701",
+      "00765569",
+      "00803425",
+      "00982023",
+      "01090471",
+      "01168383",
+      "01203312",
+      "01207901",
+      "01217829",
+      "01234507",
+      "01251577",
+      "01275665",
+      "01326792",
+      "01344336",
+      "01357765",
+      "01414422",
+      "01494118",
+      "01505186"
+    ]
+  },
+  "raw_relative_path": "data/sample49_raw",
+  "producer": {
+    "path": "filter/employee_header_grid_v19.py",
+    "sha256": "8c421111fd43f577c40db33857d074a7fba5bd68f27455ab13f07601f0b1c0c9"
+  },
+  "independent_review": {
+    "path": "verification/independent_reviews/v19/employee_independent_review_final.json",
+    "sha256": "1cb6879837d6f16122ce18dff046773ebff79fcef450a1065f016f0c0232871c"
+  },
+  "independent_source_inventory": {
+    "path": "verification/independent_reviews/v19/employee_source_inventory_49.json",
+    "sha256": "8a0c3c6f3dd78573117a7b7b7a751f2bd92b0829bdc2f8ef850c9d76b44067ca"
+  },
+  "expected_universe": {
+    "path": "expected_universe_v18.json",
+    "sha256": "f3ba7127f716ff679cf2559bb436691ed13fabc44c305a2d86543f9c43ddbbab"
+  },
+  "admission_code_sha256": "c11d3c634c7326b787942308a05e5b190731a90e73a5d3c9e711490fb501c76f",
+  "source_manifest": {
+    "file_count": 1080,
+    "sha256": "f42c64dd0331a9a270abded97afde3dcf627c8ddb0fce1b94e2f6ca97b8a0ac7"
+  },
+  "employee_baseline_semantic_sha256": "b9d529607c227c5167dbcf7c2213b5f51c007e371dbd17fd9823939d08892566",
+  "candidate_proofs": [
+    {
+      "corp_code": "00139083",
+      "field": "emp_contract",
+      "value": 10,
+      "company_proof_sha256": "2aff3aacad58847dc5152f2106d1852625882de2d92dffd10320ef46bc1fc2dd",
+      "candidate_sha256": "865b15e970b713f80f744556cd70a19ebe41bf52730ce6d70234da97c317fe66",
+      "source_cell_sha256": "4c84d3cb7e5920d4d328675cffe0244ea5410dcdbd8d82982d44f772cbd93d32",
+      "source_offsets": [
+        2614334,
+        2614415
+      ]
+    },
+    {
+      "corp_code": "00144252",
+      "field": "emp_contract",
+      "value": 2,
+      "company_proof_sha256": "97cee8a7bfdbebb1c16605419b6b8b09751b92c88d77134a7f434e050eab474d",
+      "candidate_sha256": "1c7ff4e2c4eef508c96d6e9a0725a73c1df1a34497d0cf5eb613661cecd30281",
+      "source_cell_sha256": "9418872cb3c5a97c0948f0795513cfdff746e26a204050cbd379a7adb4a900a7",
+      "source_offsets": [
+        1693921,
+        1694001
+      ]
+    },
+    {
+      "corp_code": "00153861",
+      "field": "emp_contract",
+      "value": 409,
+      "company_proof_sha256": "3bcba1f5893bdc6ca248b8c417f9919c0f2f60a18252a25c2ba8cbad9cc9a157",
+      "candidate_sha256": "381ca39bd131a4dc06acddda7619683ecd372e9916c88e690bcb89018493bdd7",
+      "source_cell_sha256": "5423e654ddeddea47d3e144145d37c2a42d86c80bf45c8259220526273c2468f",
+      "source_offsets": [
+        8592481,
+        8592563
+      ]
+    },
+    {
+      "corp_code": "00153861",
+      "field": "emp_regular",
+      "value": 900,
+      "company_proof_sha256": "3bcba1f5893bdc6ca248b8c417f9919c0f2f60a18252a25c2ba8cbad9cc9a157",
+      "candidate_sha256": "bf098d2cbf30c8d4d29275e2f9712dbda633d33493c50e343244dea4f99d8720",
+      "source_cell_sha256": "a10407b5fb2e3402a6ee337d6d81c918e029f70bda9748c5d8716e6b55c2b63f",
+      "source_offsets": [
+        8592315,
+        8592397
+      ]
+    },
+    {
+      "corp_code": "00155212",
+      "field": "emp_contract",
+      "value": 195,
+      "company_proof_sha256": "52ced944959258b43e12e63bc0c42ca3cddbb32e6098a7298f1c48833ceebb8e",
+      "candidate_sha256": "1d655bd785d98d10730052779666f32bb5ec7fd27abd8a62588601d53a9d6d8a",
+      "source_cell_sha256": "9f2f024cb089cb9d939fe79a754388c2f72b7f84b26b6af1a9f3b2b431e2202e",
+      "source_offsets": [
+        2926984,
+        2927066
+      ]
+    },
+    {
+      "corp_code": "00300405",
+      "field": "emp_contract",
+      "value": 7,
+      "company_proof_sha256": "804e9c80dafa78af0ac636636de63ec924364d7b27d937424b5bd89f6c82a911",
+      "candidate_sha256": "6ae4bb495b513fa8d05f4e35b987f675577f53e2fabf0d63a911cfad865d0b28",
+      "source_cell_sha256": "eed5217807b10e8aff19b7c6cf5c9e01dd113de95771f4992687b2c104208c3f",
+      "source_offsets": [
+        1613536,
+        1613616
+      ]
+    },
+    {
+      "corp_code": "00359580",
+      "field": "emp_contract",
+      "value": 0,
+      "company_proof_sha256": "de7fc6c2f287840dc76a6e7cb66314768e5d4e7acc21b5c40d427a693109915c",
+      "candidate_sha256": "28787f65e3586f1c4394a6f255f655a3610ee055a4aec3e6945f62302a3db2e7",
+      "source_cell_sha256": "26c0c567e821199ee8e55d1f20289d83e613f7fd1b1c9f33f45f5d31f7aaa228",
+      "source_offsets": [
+        2007576,
+        2007656
+      ]
+    },
+    {
+      "corp_code": "00359580",
+      "field": "emp_regular",
+      "value": 14,
+      "company_proof_sha256": "de7fc6c2f287840dc76a6e7cb66314768e5d4e7acc21b5c40d427a693109915c",
+      "candidate_sha256": "b59bffd7aec2609903a332394c647c6cb745ed9eac42d30fb97c0096b25d5e4b",
+      "source_cell_sha256": "13ce2d851443097b81112bbe5a88942c9bff43dda6ff05c487a210ff3ce7a722",
+      "source_offsets": [
+        2007412,
+        2007493
+      ]
+    },
+    {
+      "corp_code": "00432102",
+      "field": "emp_contract",
+      "value": 10,
+      "company_proof_sha256": "b80946417261006afa9a303417732f239e48e52e74c38fbe4a399fa8ea4742f2",
+      "candidate_sha256": "75ea0387496ee8d63f117c2803718c7fc54d0f7c01fb733537100abede5bf1b1",
+      "source_cell_sha256": "ac40ef84b39aa5b3dbb101e69f73869c99a086a0007e37fe2e2e5321c7032dcb",
+      "source_offsets": [
+        6313888,
+        6313969
+      ]
+    },
+    {
+      "corp_code": "00573579",
+      "field": "emp_contract",
+      "value": 48,
+      "company_proof_sha256": "238d22f60f7a00d695c2f7bd065cd26658bfe3fca8b0325f00a2918797e01f10",
+      "candidate_sha256": "0b34dc2165818b10e9cbc84cffec70ade6bfa14ecadf7397498bf7e782a4483d",
+      "source_cell_sha256": "0671893ca0d4397b235ab71f4f2ffaafe0309b0d413a282ff43b14956dacb580",
+      "source_offsets": [
+        1630767,
+        1630848
+      ]
+    },
+    {
+      "corp_code": "00642897",
+      "field": "emp_contract",
+      "value": 1,
+      "company_proof_sha256": "36534cd889d98b674c5d197c26638c19454a65a24871d0c70e0fa77d56bd5b50",
+      "candidate_sha256": "35f38234a053495b761999b509e468042f6afd7cd0676d08b4a2042eacbfdc51",
+      "source_cell_sha256": "bf933fed4f310cc22dc96fbdda887ef1221b8cde039f3e41a97c05d076db27b3",
+      "source_offsets": [
+        1310510,
+        1310591
+      ]
+    },
+    {
+      "corp_code": "00765569",
+      "field": "emp_contract",
+      "value": 1,
+      "company_proof_sha256": "5c4a0ea825afd624bf566589e5ee50a5dc9cc32f4becb8e90156b66ed0ea1393",
+      "candidate_sha256": "d9c25980f2e8a2c5b33521b55e23aa13fe829ceb62982e0ffb33bed193ad36a7",
+      "source_cell_sha256": "a3870a257874641d0eaaefbdbcafc79d0f627302e4661e083c45c4fc2250808f",
+      "source_offsets": [
+        831771,
+        831851
+      ]
+    },
+    {
+      "corp_code": "01207901",
+      "field": "emp_contract",
+      "value": 1,
+      "company_proof_sha256": "308579cde706ce03d35d1f717b52a179be3fb0961d42e0a210cf677729131d10",
+      "candidate_sha256": "233e6c736200ba1badc1809379c3ac95e38b5c983e77009f6fbaf32048e37d33",
+      "source_cell_sha256": "c53ccc7d3d1ba0507f265869e86a5fafcf35245c677e301f70ac6a4d8e08d02c",
+      "source_offsets": [
+        1071686,
+        1071766
+      ]
+    }
+  ],
+  "all_company_quality_proofs_sha256": "92205b43f3b654811c475f444233c80ecb02e4af0b98ef2e6ed0b520560c5ac2",
+  "authority_scope": "direct employee counts only; no DB or completeness approval"
+}

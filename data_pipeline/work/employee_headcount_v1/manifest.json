@@ -1,0 +1,7 @@
+{
+  "fiscal_year": 2025,
+  "companies": 34,
+  "source": "규진 COMPICK_DB_v2.7.1_20261029 evidence/ (DART 공개 HTML 34개, staff_tables.json)",
+  "approved": "승연 2026-10-29: 2.7.1 직원 보정 채택, 단시간 근로자 더하는 5곳 규칙 승인",
+  "rule": "employee_headcount_v1.reconcile"
+}

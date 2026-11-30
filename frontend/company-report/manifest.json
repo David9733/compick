@@ -1,0 +1,808 @@
+{
+  "general:00264547": {
+    "html": "general-00264547.html",
+    "sample": false,
+    "pdf": null,
+    "company": "KG이니시스",
+    "warnings": []
+  },
+  "general:00405278": {
+    "html": "general-00405278.html",
+    "sample": false,
+    "pdf": null,
+    "company": "KG파이낸셜",
+    "warnings": []
+  },
+  "general:00357740": {
+    "html": "general-00357740.html",
+    "sample": false,
+    "pdf": null,
+    "company": "NHN KCP",
+    "warnings": []
+  },
+  "general:00363769": {
+    "html": "general-00363769.html",
+    "sample": false,
+    "pdf": null,
+    "company": "NICE인프라",
+    "warnings": []
+  },
+  "general:00158325": {
+    "html": "general-00158325.html",
+    "sample": false,
+    "pdf": null,
+    "company": "NICE평가정보",
+    "warnings": []
+  },
+  "general:00587457": {
+    "html": "general-00587457.html",
+    "sample": false,
+    "pdf": null,
+    "company": "갤럭시아머니트리",
+    "warnings": []
+  },
+  "general:00336297": {
+    "html": "general-00336297.html",
+    "sample": false,
+    "pdf": null,
+    "company": "고려신용정보",
+    "warnings": [
+      "다양한"
+    ]
+  },
+  "general:00606293": {
+    "html": "general-00606293.html",
+    "sample": false,
+    "pdf": null,
+    "company": "나이스디앤비",
+    "warnings": [
+      "혁신적"
+    ]
+  },
+  "general:00264945": {
+    "html": "general-00264945.html",
+    "sample": false,
+    "pdf": null,
+    "company": "나이스정보통신",
+    "warnings": []
+  },
+  "general:00389970": {
+    "html": "general-00389970.html",
+    "sample": false,
+    "pdf": null,
+    "company": "다날",
+    "warnings": [
+      "다양한",
+      "시너지"
+    ]
+  },
+  "general:01563667": {
+    "html": "general-01563667.html",
+    "sample": false,
+    "pdf": null,
+    "company": "더즌",
+    "warnings": []
+  },
+  "general:01466832": {
+    "html": "general-01466832.html",
+    "sample": false,
+    "pdf": null,
+    "company": "라피치",
+    "warnings": [
+      "유망"
+    ]
+  },
+  "general:00238199": {
+    "html": "general-00238199.html",
+    "sample": false,
+    "pdf": null,
+    "company": "로지시스",
+    "warnings": []
+  },
+  "general:00978075": {
+    "html": "general-00978075.html",
+    "sample": false,
+    "pdf": null,
+    "company": "머니무브",
+    "warnings": []
+  },
+  "general:01138595": {
+    "html": "general-01138595.html",
+    "sample": false,
+    "pdf": null,
+    "company": "뱅크웨어글로벌",
+    "warnings": []
+  },
+  "general:00260745": {
+    "html": "general-00260745.html",
+    "sample": false,
+    "pdf": null,
+    "company": "서울평가정보",
+    "warnings": []
+  },
+  "general:01113499": {
+    "html": "general-01113499.html",
+    "sample": false,
+    "pdf": null,
+    "company": "아이티센피엔에스",
+    "warnings": []
+  },
+  "general:01429840": {
+    "html": "general-01429840.html",
+    "sample": false,
+    "pdf": null,
+    "company": "아이티아이즈",
+    "warnings": []
+  },
+  "general:00595182": {
+    "html": "general-00595182.html",
+    "sample": false,
+    "pdf": null,
+    "company": "아톤",
+    "warnings": []
+  },
+  "general:00331016": {
+    "html": "general-00331016.html",
+    "sample": false,
+    "pdf": null,
+    "company": "에프앤가이드",
+    "warnings": []
+  },
+  "general:00323868": {
+    "html": "general-00323868.html",
+    "sample": false,
+    "pdf": null,
+    "company": "웹케시",
+    "warnings": []
+  },
+  "general:00353610": {
+    "html": "general-00353610.html",
+    "sample": false,
+    "pdf": null,
+    "company": "이니텍",
+    "warnings": []
+  },
+  "general:00634728": {
+    "html": "general-00634728.html",
+    "sample": false,
+    "pdf": null,
+    "company": "이크레더블",
+    "warnings": []
+  },
+  "general:00641171": {
+    "html": "general-00641171.html",
+    "sample": false,
+    "pdf": null,
+    "company": "인지소프트",
+    "warnings": []
+  },
+  "general:00491415": {
+    "html": "general-00491415.html",
+    "sample": false,
+    "pdf": null,
+    "company": "인포바인",
+    "warnings": []
+  },
+  "general:01244601": {
+    "html": "general-01244601.html",
+    "sample": false,
+    "pdf": null,
+    "company": "카카오페이",
+    "warnings": []
+  },
+  "general:00349732": {
+    "html": "general-00349732.html",
+    "sample": false,
+    "pdf": null,
+    "company": "코나아이",
+    "warnings": []
+  },
+  "general:01311055": {
+    "html": "general-01311055.html",
+    "sample": false,
+    "pdf": null,
+    "company": "쿠콘",
+    "warnings": []
+  },
+  "general:01142075": {
+    "html": "general-01142075.html",
+    "sample": false,
+    "pdf": null,
+    "company": "핑거",
+    "warnings": []
+  },
+  "general:00156956": {
+    "html": "general-00156956.html",
+    "sample": false,
+    "pdf": null,
+    "company": "한국기업평가",
+    "warnings": []
+  },
+  "general:00306454": {
+    "html": "general-00306454.html",
+    "sample": false,
+    "pdf": null,
+    "company": "한국정보인증",
+    "warnings": []
+  },
+  "general:00159342": {
+    "html": "general-00159342.html",
+    "sample": false,
+    "pdf": null,
+    "company": "한국정보통신",
+    "warnings": []
+  },
+  "general:01445024": {
+    "html": "general-01445024.html",
+    "sample": false,
+    "pdf": null,
+    "company": "한패스",
+    "warnings": []
+  },
+  "general:00763701": {
+    "html": "general-00763701.html",
+    "sample": false,
+    "pdf": null,
+    "company": "헥토파이낸셜",
+    "warnings": [
+      "혁신적"
+    ]
+  },
+  "finance:fb159": {
+    "html": "finance-fb159.html",
+    "sample": false,
+    "pdf": null,
+    "company": "SBI저축은행",
+    "warnings": []
+  },
+  "finance:fb231": {
+    "html": "finance-fb231.html",
+    "sample": false,
+    "pdf": null,
+    "company": "OK저축은행",
+    "warnings": []
+  },
+  "finance:fb073": {
+    "html": "finance-fb073.html",
+    "sample": false,
+    "pdf": null,
+    "company": "한국투자저축은행",
+    "warnings": []
+  },
+  "finance:fb232": {
+    "html": "finance-fb232.html",
+    "sample": false,
+    "pdf": null,
+    "company": "웰컴저축은행",
+    "warnings": []
+  },
+  "finance:fb157": {
+    "html": "finance-fb157.html",
+    "sample": false,
+    "pdf": null,
+    "company": "애큐온저축은행",
+    "warnings": []
+  },
+  "finance:fb027": {
+    "html": "finance-fb027.html",
+    "sample": false,
+    "pdf": null,
+    "company": "다올저축은행",
+    "warnings": []
+  },
+  "finance:fb002": {
+    "html": "finance-fb002.html",
+    "sample": false,
+    "pdf": null,
+    "company": "DB저축은행",
+    "warnings": []
+  },
+  "finance:fb218": {
+    "html": "finance-fb218.html",
+    "sample": false,
+    "pdf": null,
+    "company": "신한저축은행",
+    "warnings": []
+  },
+  "finance:fb225": {
+    "html": "finance-fb225.html",
+    "sample": false,
+    "pdf": null,
+    "company": "하나저축은행",
+    "warnings": []
+  },
+  "finance:fb227": {
+    "html": "finance-fb227.html",
+    "sample": false,
+    "pdf": null,
+    "company": "JT친애저축은행",
+    "warnings": []
+  },
+  "finance:fb195": {
+    "html": "finance-fb195.html",
+    "sample": false,
+    "pdf": null,
+    "company": "예가람저축은행",
+    "warnings": []
+  },
+  "finance:fb058": {
+    "html": "finance-fb058.html",
+    "sample": false,
+    "pdf": null,
+    "company": "페퍼저축은행",
+    "warnings": []
+  },
+  "finance:fb216": {
+    "html": "finance-fb216.html",
+    "sample": false,
+    "pdf": null,
+    "company": "대신저축은행",
+    "warnings": []
+  },
+  "finance:fb222": {
+    "html": "finance-fb222.html",
+    "sample": false,
+    "pdf": null,
+    "company": "KB저축은행",
+    "warnings": []
+  },
+  "finance:fb197": {
+    "html": "finance-fb197.html",
+    "sample": false,
+    "pdf": null,
+    "company": "JT저축은행",
+    "warnings": []
+  },
+  "finance:fb156": {
+    "html": "finance-fb156.html",
+    "sample": false,
+    "pdf": null,
+    "company": "OSB저축은행",
+    "warnings": []
+  },
+  "finance:fb049": {
+    "html": "finance-fb049.html",
+    "sample": false,
+    "pdf": null,
+    "company": "모아저축은행",
+    "warnings": []
+  },
+  "finance:fb117": {
+    "html": "finance-fb117.html",
+    "sample": false,
+    "pdf": null,
+    "company": "우리금융저축은행",
+    "warnings": []
+  },
+  "finance:fb134": {
+    "html": "finance-fb134.html",
+    "sample": false,
+    "pdf": null,
+    "company": "고려저축은행",
+    "warnings": [
+      "시너지"
+    ]
+  },
+  "finance:fb146": {
+    "html": "finance-fb146.html",
+    "sample": false,
+    "pdf": null,
+    "company": "NH저축은행",
+    "warnings": []
+  },
+  "finance:fb066": {
+    "html": "finance-fb066.html",
+    "sample": false,
+    "pdf": null,
+    "company": "상상인저축은행",
+    "warnings": []
+  },
+  "finance:fb151": {
+    "html": "finance-fb151.html",
+    "sample": false,
+    "pdf": null,
+    "company": "바로저축은행",
+    "warnings": []
+  },
+  "finance:fb053": {
+    "html": "finance-fb053.html",
+    "sample": false,
+    "pdf": null,
+    "company": "키움저축은행",
+    "warnings": [
+      "다양한"
+    ]
+  },
+  "finance:fb219": {
+    "html": "finance-fb219.html",
+    "sample": false,
+    "pdf": null,
+    "company": "BNK저축은행",
+    "warnings": []
+  },
+  "finance:fb145": {
+    "html": "finance-fb145.html",
+    "sample": false,
+    "pdf": null,
+    "company": "키움YES저축은행",
+    "warnings": []
+  },
+  "finance:fb019": {
+    "html": "finance-fb019.html",
+    "sample": false,
+    "pdf": null,
+    "company": "푸른저축은행",
+    "warnings": []
+  },
+  "finance:fb217": {
+    "html": "finance-fb217.html",
+    "sample": false,
+    "pdf": null,
+    "company": "IBK저축은행",
+    "warnings": []
+  },
+  "finance:fb169": {
+    "html": "finance-fb169.html",
+    "sample": false,
+    "pdf": null,
+    "company": "한화저축은행",
+    "warnings": []
+  },
+  "finance:fb144": {
+    "html": "finance-fb144.html",
+    "sample": false,
+    "pdf": null,
+    "company": "HB저축은행",
+    "warnings": []
+  },
+  "finance:fb083": {
+    "html": "finance-fb083.html",
+    "sample": false,
+    "pdf": null,
+    "company": "상상인플러스저축은행",
+    "warnings": []
+  },
+  "finance:fb124": {
+    "html": "finance-fb124.html",
+    "sample": false,
+    "pdf": null,
+    "company": "스마트저축은행",
+    "warnings": []
+  },
+  "finance:fb142": {
+    "html": "finance-fb142.html",
+    "sample": false,
+    "pdf": null,
+    "company": "더케이저축은행",
+    "warnings": []
+  },
+  "finance:fb107": {
+    "html": "finance-fb107.html",
+    "sample": false,
+    "pdf": null,
+    "company": "참저축은행",
+    "warnings": []
+  },
+  "finance:fb158": {
+    "html": "finance-fb158.html",
+    "sample": false,
+    "pdf": null,
+    "company": "유안타저축은행",
+    "warnings": []
+  },
+  "finance:fb062": {
+    "html": "finance-fb062.html",
+    "sample": false,
+    "pdf": null,
+    "company": "세람저축은행",
+    "warnings": []
+  },
+  "finance:fb150": {
+    "html": "finance-fb150.html",
+    "sample": false,
+    "pdf": null,
+    "company": "조은저축은행",
+    "warnings": []
+  },
+  "finance:fb164": {
+    "html": "finance-fb164.html",
+    "sample": false,
+    "pdf": null,
+    "company": "진주저축은행",
+    "warnings": []
+  },
+  "finance:fb166": {
+    "html": "finance-fb166.html",
+    "sample": false,
+    "pdf": null,
+    "company": "금화저축은행",
+    "warnings": []
+  },
+  "finance:fb090": {
+    "html": "finance-fb090.html",
+    "sample": false,
+    "pdf": null,
+    "company": "동원제일저축은행",
+    "warnings": []
+  },
+  "finance:fb059": {
+    "html": "finance-fb059.html",
+    "sample": false,
+    "pdf": null,
+    "company": "안양저축은행",
+    "warnings": []
+  },
+  "finance:fb167": {
+    "html": "finance-fb167.html",
+    "sample": false,
+    "pdf": null,
+    "company": "남양저축은행",
+    "warnings": []
+  },
+  "finance:fb141": {
+    "html": "finance-fb141.html",
+    "sample": false,
+    "pdf": null,
+    "company": "흥국저축은행",
+    "warnings": []
+  },
+  "finance:fb175": {
+    "html": "finance-fb175.html",
+    "sample": false,
+    "pdf": null,
+    "company": "인성저축은행",
+    "warnings": []
+  },
+  "finance:fb149": {
+    "html": "finance-fb149.html",
+    "sample": false,
+    "pdf": null,
+    "company": "스카이저축은행",
+    "warnings": []
+  },
+  "finance:fb176": {
+    "html": "finance-fb176.html",
+    "sample": false,
+    "pdf": null,
+    "company": "인천저축은행",
+    "warnings": []
+  },
+  "finance:fb120": {
+    "html": "finance-fb120.html",
+    "sample": false,
+    "pdf": null,
+    "company": "대한저축은행",
+    "warnings": []
+  },
+  "finance:fb122": {
+    "html": "finance-fb122.html",
+    "sample": false,
+    "pdf": null,
+    "company": "라인저축은행",
+    "warnings": []
+  },
+  "finance:fb174": {
+    "html": "finance-fb174.html",
+    "sample": false,
+    "pdf": null,
+    "company": "융창저축은행",
+    "warnings": []
+  },
+  "finance:fb054": {
+    "html": "finance-fb054.html",
+    "sample": false,
+    "pdf": null,
+    "company": "삼정저축은행",
+    "warnings": []
+  },
+  "finance:fb081": {
+    "html": "finance-fb081.html",
+    "sample": false,
+    "pdf": null,
+    "company": "오투저축은행",
+    "warnings": []
+  },
+  "finance:fb115": {
+    "html": "finance-fb115.html",
+    "sample": false,
+    "pdf": null,
+    "company": "청주저축은행",
+    "warnings": []
+  },
+  "finance:fb168": {
+    "html": "finance-fb168.html",
+    "sample": false,
+    "pdf": null,
+    "company": "부림저축은행",
+    "warnings": []
+  },
+  "finance:fb130": {
+    "html": "finance-fb130.html",
+    "sample": false,
+    "pdf": null,
+    "company": "엠에스저축은행",
+    "warnings": []
+  },
+  "finance:fb119": {
+    "html": "finance-fb119.html",
+    "sample": false,
+    "pdf": null,
+    "company": "CK저축은행",
+    "warnings": []
+  },
+  "finance:fb143": {
+    "html": "finance-fb143.html",
+    "sample": false,
+    "pdf": null,
+    "company": "민국저축은행",
+    "warnings": []
+  },
+  "finance:fb121": {
+    "html": "finance-fb121.html",
+    "sample": false,
+    "pdf": null,
+    "company": "동양저축은행",
+    "warnings": []
+  },
+  "finance:fb129": {
+    "html": "finance-fb129.html",
+    "sample": false,
+    "pdf": null,
+    "company": "유니온저축은행",
+    "warnings": []
+  },
+  "finance:fb118": {
+    "html": "finance-fb118.html",
+    "sample": false,
+    "pdf": null,
+    "company": "한성저축은행",
+    "warnings": []
+  },
+  "finance:fb127": {
+    "html": "finance-fb127.html",
+    "sample": false,
+    "pdf": null,
+    "company": "머스트삼일저축은행",
+    "warnings": []
+  },
+  "finance:fb103": {
+    "html": "finance-fb103.html",
+    "sample": false,
+    "pdf": null,
+    "company": "드림저축은행",
+    "warnings": []
+  },
+  "finance:fb036": {
+    "html": "finance-fb036.html",
+    "sample": false,
+    "pdf": null,
+    "company": "우리저축은행",
+    "warnings": []
+  },
+  "finance:fb041": {
+    "html": "finance-fb041.html",
+    "sample": false,
+    "pdf": null,
+    "company": "대백저축은행",
+    "warnings": []
+  },
+  "finance:fb140": {
+    "html": "finance-fb140.html",
+    "sample": false,
+    "pdf": null,
+    "company": "DH저축은행",
+    "warnings": []
+  },
+  "finance:fb091": {
+    "html": "finance-fb091.html",
+    "sample": false,
+    "pdf": null,
+    "company": "조흥저축은행",
+    "warnings": []
+  },
+  "finance:fb199": {
+    "html": "finance-fb199.html",
+    "sample": false,
+    "pdf": null,
+    "company": "삼호저축은행",
+    "warnings": []
+  },
+  "finance:fb171": {
+    "html": "finance-fb171.html",
+    "sample": false,
+    "pdf": null,
+    "company": "안국저축은행",
+    "warnings": []
+  },
+  "finance:fb084": {
+    "html": "finance-fb084.html",
+    "sample": false,
+    "pdf": null,
+    "company": "아산저축은행",
+    "warnings": []
+  },
+  "finance:fb173": {
+    "html": "finance-fb173.html",
+    "sample": false,
+    "pdf": null,
+    "company": "영진저축은행",
+    "warnings": []
+  },
+  "finance:fb114": {
+    "html": "finance-fb114.html",
+    "sample": false,
+    "pdf": null,
+    "company": "대명저축은행",
+    "warnings": []
+  },
+  "finance:fb135": {
+    "html": "finance-fb135.html",
+    "sample": false,
+    "pdf": null,
+    "company": "국제저축은행",
+    "warnings": []
+  },
+  "finance:fb177": {
+    "html": "finance-fb177.html",
+    "sample": false,
+    "pdf": null,
+    "company": "평택저축은행",
+    "warnings": []
+  },
+  "finance:fb162": {
+    "html": "finance-fb162.html",
+    "sample": false,
+    "pdf": null,
+    "company": "솔브레인저축은행",
+    "warnings": []
+  },
+  "finance:fb161": {
+    "html": "finance-fb161.html",
+    "sample": false,
+    "pdf": null,
+    "company": "에스앤티저축은행",
+    "warnings": []
+  },
+  "finance:fb183": {
+    "html": "finance-fb183.html",
+    "sample": false,
+    "pdf": null,
+    "company": "스타저축은행",
+    "warnings": []
+  },
+  "finance:fb101": {
+    "html": "finance-fb101.html",
+    "sample": false,
+    "pdf": null,
+    "company": "라온저축은행",
+    "warnings": []
+  },
+  "finance:fb123": {
+    "html": "finance-fb123.html",
+    "sample": false,
+    "pdf": null,
+    "company": "센트럴저축은행",
+    "warnings": []
+  },
+  "finance:fb128": {
+    "html": "finance-fb128.html",
+    "sample": false,
+    "pdf": null,
+    "company": "오성저축은행",
+    "warnings": []
+  },
+  "finance:fb104": {
+    "html": "finance-fb104.html",
+    "sample": false,
+    "pdf": null,
+    "company": "대아저축은행",
+    "warnings": []
+  },
+  "finance:fb105": {
+    "html": "finance-fb105.html",
+    "sample": false,
+    "pdf": null,
+    "company": "대원저축은행",
+    "warnings": []
+  }
+}

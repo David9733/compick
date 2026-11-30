@@ -1,0 +1,433 @@
+/* Data adapters only. The FINAL ZIP remains the source of layout and visual tokens. */
+.cp-search,.cp-model-select{box-sizing:border-box;position:relative;width:100%;height:100%;border:0;background:transparent;color:#302f29;font:400 14px/22px 'IBM Plex Sans KR',sans-serif;padding:8px 14px;outline-offset:2px;min-width:0}
+.cp-model-select{cursor:pointer;appearance:auto}.cp-search-form{display:flex;gap:12px;align-items:center;width:100%}.cp-search-form .cp-search{background:white;border:1px solid #e9e7e0;border-radius:12px;min-height:44px}
+.db-button{appearance:none;display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 16px;border:1px solid #e9e7e0;border-radius:999px;background:white;color:#302f29;font:500 13px/22px 'IBM Plex Sans KR',sans-serif;cursor:pointer;text-decoration:none;box-sizing:border-box}.db-button.primary{background:#ffbc00;border-color:#ffbc00}.db-button:disabled{opacity:.4;cursor:default}.db-button:focus-visible,.cp-search:focus-visible,.cp-model-select:focus-visible{outline:2px solid #b98700;outline-offset:2px}
+.cp-pagination{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:6px;white-space:nowrap;font:400 11px/18px 'IBM Plex Sans KR',sans-serif!important}.cp-pagination .db-button{min-height:26px;padding:2px 9px;font-size:11px;line-height:18px}
+.db-table-wrap{width:100%;overflow:auto}.db-table{border-collapse:collapse;width:100%;font:400 12px/20px 'IBM Plex Sans KR',sans-serif;color:#302f29;font-variant-numeric:tabular-nums}.db-table th,.db-table td{padding:7px 8px;border-bottom:1px solid #e9e7e0;text-align:left;vertical-align:top;overflow-wrap:anywhere}.db-table th{background:#f8f6f0;font-weight:500;color:#60584c}.db-table a{color:#8d6a00}.cp-muted{font:400 12px/20px 'IBM Plex Sans KR',sans-serif;color:#858279;white-space:normal;margin:8px 0}.cp-dialog{box-sizing:border-box;width:min(1100px,92vw);max-height:85vh;border:1px solid #e9e7e0;border-radius:18px;background:#fff;padding:24px;color:#302f29;font-family:'IBM Plex Sans KR',sans-serif;overflow:auto;box-shadow:0 16px 70px #302f2930}.cp-dialog::backdrop{background:#302f2950}.cp-dialog-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;position:sticky;top:-24px;background:#fff;padding:8px 0;z-index:1}.cp-dialog-heading h2{font-size:20px;line-height:30px;margin:0}.cp-source-body p{font-size:13px;line-height:22px}.cp-employee-body>p{margin-top:9px!important}.cp-compare-body{display:flex;flex-direction:column;gap:16px;padding:24px;border:1px solid #e9e7e0;border-radius:18px;background:white;box-sizing:border-box}.cp-extra-content{position:relative!important;width:100%;padding:16px;background:white;border:1px solid #e9e7e0;border-radius:16px;box-sizing:border-box;font:400 14px/23px 'IBM Plex Sans KR',sans-serif}.fr-source-card .db-table{font-size:11px;line-height:18px}.fr-paper .fr-data-notice p{white-space:normal}.fr-paper .fr-score-card .db-table{font-size:11px}.fr-pie-card>.cp-muted{margin-top:16px;line-height:23px}
+@media(max-width:700px){.cp-dialog{width:94vw;padding:16px}.cp-dialog-heading{top:-16px}.db-table{font-size:11px;line-height:18px}.cp-pagination{font-size:10px!important}.cp-pagination .db-button{font-size:10px;padding:2px 6px}.cp-compare-body{padding:16px}.fr-match{white-space:normal!important;flex-wrap:wrap}.fr-match strong{font-family:'IBM Plex Sans KR',sans-serif}}
+
+.cp-risk{color:#a13628!important;font-weight:600}.cp-dialog .cp-muted{white-space:normal}
+
+.cp-score-results{position:relative;flex:0 0 auto;width:100%;padding:24px 28px;border:1px solid #e9e7e0;border-radius:18px;background:#fff;font-family:'IBM Plex Sans KR',sans-serif;box-sizing:border-box}.cp-score-results h2{font-size:22px;margin:0 0 12px}.cp-score-results p{font-size:14px;line-height:1.7}.cp-score-result{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #eee}.cp-score-result>div{min-width:0}.cp-score-result button{padding:0;border:0;background:transparent;text-align:left;font-size:16px}.cp-score-result small{display:block;font-size:12px;line-height:1.6}.cp-score-result>strong{font-size:25px;white-space:nowrap;color:#24272b}@media(max-width:700px){.cp-score-results{padding:20px}.cp-score-results h2{font-size:20px}.cp-score-result>strong{font-size:22px}}
+
+.cp-score-result button{margin:0;min-height:0}.cp-score-result{padding:10px 0}.cp-score-results p{line-height:1.55}
+
+.cp-favorite-button{width:44px!important;min-width:44px!important;max-width:44px!important;height:44px!important;min-height:44px!important;flex:0 0 44px!important;padding:10px!important;border-radius:50%!important;display:flex!important;align-items:center!important;justify-content:center!important;background:#fff!important;color:#74777c!important;border:1px solid #e7e9ed!important;cursor:pointer;transition:background .16s,color .16s,transform .16s}.cp-favorite-button svg{display:block;flex:none}.cp-favorite-button[aria-pressed="true"]{color:#e6576a!important;background:#fff0f2!important;border-color:#f3bcc5!important}.cp-favorite-button:hover{background:#fff5f6!important;color:#e6576a!important;transform:translateY(-1px)}.cp-favorite-button:focus-visible{outline:2px solid #b98700;outline-offset:3px}
+
+/* Explorer: wider scorecard, continuous ranking scroll, matching input shapes. */
+.cp-explorer [data-name="Search and filters"]{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px!important;height:auto!important;min-height:48px!important}
+.cp-explorer [data-name="Search and filters"]>.node{width:100%!important;min-width:0!important;height:48px!important;border:1px solid #e7e9ed!important;border-radius:14px!important;background:#fff!important;overflow:hidden;padding:0!important;box-shadow:none!important}
+.cp-explorer [data-name="Search and filters"] .cp-search,.cp-explorer [data-name="Search and filters"] .cp-model-select{height:48px!important;border:0!important;border-radius:14px!important;background:#fff!important;padding:10px 18px!important;font-size:14px!important;box-sizing:border-box}
+.cp-explorer-layout{align-items:flex-start!important;height:auto!important;min-height:0!important}
+.cp-scorecard-sidebar{width:360px!important;min-width:360px!important;flex:0 0 360px!important;height:auto!important}
+.cp-scorecard-sidebar>[data-name^="점수표 제목"]{width:100%!important}
+.cp-explorer [data-name="My scorecard summary"]{width:100%!important;min-height:370px!important;height:auto!important;padding:24px!important;gap:18px!important;box-sizing:border-box}
+.cp-explorer [data-name="점수표 비중 차트"]{min-height:160px!important;height:auto!important;align-items:center!important}
+.cp-explorer [data-name="COMPICK/Scorecard ratio chart"]{width:100%!important;height:auto!important;min-height:150px!important;align-items:center!important;gap:24px!important}
+.cp-explorer [data-name="도넛형 파이 차트"]{transform:scale(1.2);transform-origin:left center;margin-right:24px;flex-shrink:0!important}
+.cp-explorer [data-name="Company results"]{min-width:0!important;height:auto!important;gap:14px!important}
+.cp-company-scroll{position:relative!important;left:auto!important;top:auto!important;display:flex;flex-direction:column;gap:12px;width:100%;max-height:500px;overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;scrollbar-gutter:stable;scrollbar-width:thin;padding:0 8px 4px 0;box-sizing:border-box;flex:0 0 auto;scroll-behavior:auto}
+.cp-company-scroll:focus-visible{outline:2px solid #b98700;outline-offset:3px;border-radius:14px}
+.cp-company-row{flex-shrink:0!important;background:#fff!important}
+.cp-company-row.is-selected{background:#fff7db!important}
+.cp-list-count{font:400 12px/20px 'IBM Plex Sans KR',sans-serif!important;white-space:normal!important;color:#858279!important;display:block!important}
+.cp-list-empty{padding:24px;background:#fff;border:1px solid #e9e7e0;border-radius:14px}
+@media(max-width:700px){
+ .cp-explorer [data-name="Search and filters"]{grid-template-columns:1fr;gap:10px!important}
+ .cp-scorecard-sidebar{width:100%!important;min-width:0!important;flex:0 0 auto!important}
+ .cp-explorer [data-name="My scorecard summary"]{min-height:235px!important;padding:24px!important}
+ .cp-explorer [data-name="점수표 비중 차트"]{min-height:150px!important}
+ .cp-explorer [data-name="COMPICK/Scorecard ratio chart"]{gap:16px!important}
+ .cp-explorer [data-name="도넛형 파이 차트"]{transform:scale(1.12);margin-right:16px}
+ .cp-explorer [data-name="Company results"]{width:100%!important}
+ .cp-company-scroll{max-height:560px;padding-right:6px}
+}
+
+.cp-compare-companies{display:flex;flex-direction:column;gap:12px}.cp-compare-company{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid #e9e7e0;border-radius:12px;background:#fbfaf7}.cp-compare-identity{flex:1;min-width:0;font-size:16px}.cp-compare-identity small{display:block;font-size:11px;line-height:1.5;margin:4px 0 0}.cp-compare-company img{width:40px;height:40px;flex:0 0 40px;object-fit:contain}.cp-compare-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%;max-width:480px}.cp-compare-actions button{min-width:0;width:100%;padding:8px;font-size:13px}@media(max-width:700px){.cp-compare-company{padding:10px;gap:8px}.cp-compare-company .db-button{font-size:11px;padding:6px 9px;min-height:34px}.cp-compare-identity{font-size:13px}.cp-compare-company img{width:32px;height:32px;flex-basis:32px}}
+
+/* Official wordmarks need a wider slot than the former generic square icon. */
+.cp-explorer [data-name="Company identity"]>.text{height:auto!important;overflow-wrap:anywhere}
+.cp-explorer [data-name="Personal match"]{width:72px!important;min-width:72px!important;flex-shrink:0!important}
+
+/* Keep the original scorecard layout and its existing settings actions. */
+.cp-scorecard-commute-action{width:100%;flex-shrink:0;border-radius:999px;background:#fff;color:#24272b}
+/* Scorecard: criteria and commute above the full-width personal-fit card. */
+.cp-scorecard-grid{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px!important;align-items:stretch!important;min-width:0!important;width:auto!important;flex:1!important}
+.cp-scorecard-grid>[data-name="Scored criteria"]{grid-column:1;grid-row:1;width:100%!important;min-width:0!important;box-sizing:border-box;padding:22px!important;gap:14px!important;justify-content:flex-start!important}
+.cp-scorecard-grid>[data-name="Scored criteria"]>.node{width:100%!important;min-width:0!important;box-sizing:border-box}
+.cp-scorecard-grid [data-name="Criterion value"]{min-width:0!important;width:100%!important}
+.cp-scorecard-grid [data-name="Criterion value"]>.text:first-child{min-width:0!important;height:auto!important;white-space:normal!important;flex:1!important;width:auto!important}
+.cp-scorecard-grid>[data-name="Scored criteria"]>.text{width:100%!important;height:auto!important;min-height:0!important;white-space:normal!important}
+.cp-scorecard-commute{grid-column:2;grid-row:1;position:relative;min-width:0;box-sizing:border-box;padding:22px;background:#fff;border:1px solid #e9e7e0;border-radius:18px;font:14px/1.5 'IBM Plex Sans KR',sans-serif;color:#24272b}
+.cp-scorecard-commute h2{font-size:22px;margin:0 0 12px;line-height:1.4}
+.cp-scorecard-grid>.cp-score-results{grid-column:1/-1;grid-row:2;padding:22px!important;min-width:0!important}
+.cp-scorecard-commute .cm-inline-top{flex-wrap:wrap;gap:8px}.cp-scorecard-commute .cm-inline-top>.cm-field{flex:1 1 100%;min-width:0}.cp-scorecard-commute .cm-inline-top>select{flex:1;min-width:0;width:auto}.cp-scorecard-commute .cm-inline-top>.cm-button{min-width:95px}
+.cp-scorecard-commute .cm-field input{width:100%;box-sizing:border-box;min-width:0;border:1px solid #d9dde4;border-radius:10px;background:#fff;padding:8px 10px;font:inherit;color:inherit}
+.cp-scorecard-commute .cm-inline-target p{margin:3px 0;font-size:12px}.cp-scorecard-commute .cm-inline-result{flex-wrap:wrap;font-size:12px;gap:5px 9px}.cp-scorecard-commute .cm-inline-actions .cm-button{font-size:12px;padding:7px 10px}.cp-scorecard-commute .cm-inline-guide summary{font-size:11px}.cp-scorecard-commute .cm-inline-guide p{font-size:12px;line-height:1.6}
+@media(max-width:1000px){.cp-scorecard-grid{grid-template-columns:minmax(0,1fr)}.cp-scorecard-grid>[data-name="Scored criteria"]{grid-column:1;grid-row:1}.cp-scorecard-commute{grid-column:1;grid-row:2}.cp-scorecard-grid>.cp-score-results{grid-column:1;grid-row:3}.cp-scorecard-commute,.cp-scorecard-grid>[data-name="Scored criteria"],.cp-scorecard-grid>.cp-score-results{padding:20px!important}}
+
+.cp-scorecard-grid>.cp-score-results h2{margin-bottom:8px}.cp-scorecard-grid>.cp-score-results .cp-score-result{padding:8px 0}.cp-scorecard-commute .cm-inline-companies{max-height:180px;overflow:auto}.cp-scorecard-commute .cm-inline-results{max-height:110px;overflow:auto}
+/* Use the same 700px breakpoint as the prototype's desktop/mobile screens. */
+.cp-scorecard-grid{container-type:inline-size;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}
+.cp-scorecard-grid>[data-name="Scored criteria"],.cp-scorecard-grid>.cp-scorecard-commute{aspect-ratio:1/1!important;height:calc((100cqw - 16px)/2)!important;min-height:0!important;max-height:calc((100cqw - 16px)/2)!important;overflow:hidden!important;grid-row:1!important;padding:20px!important}
+.cp-scorecard-grid>[data-name="Scored criteria"]{grid-column:1!important}
+.cp-scorecard-grid>.cp-scorecard-commute{grid-column:2!important;display:flex;flex-direction:column}
+.cp-scorecard-grid>.cp-scorecard-commute>h2{flex:0 0 auto;font-size:20px;margin-bottom:10px}
+.cp-scorecard-grid>.cp-scorecard-commute>.cw-commute-editor{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;padding-right:3px}
+.cp-scorecard-grid>.cp-score-results{grid-column:1/-1!important;grid-row:2!important;padding:18px 20px!important}
+.cp-scorecard-grid>.cp-score-results h2{font-size:20px;margin:0 0 8px;line-height:1.4}
+.cp-scorecard-grid>.cp-score-results>p{font-size:12px;line-height:18px;margin:0 0 8px}
+.cp-scorecard-grid>.cp-score-results .cp-score-result{padding:7px 0}
+.cp-scorecard-grid>.cp-score-results .cp-score-result button{font-size:14px;line-height:20px}
+.cp-scorecard-grid>.cp-score-results .cp-score-result small{font-size:11px;line-height:16px}
+.cp-scorecard-grid>.cp-score-results .cp-score-result>strong{font-size:23px}
+.cp-scorecard-layout [data-name="My priorities"]{align-self:flex-start!important;min-height:0!important;height:auto!important;gap:28px!important}
+@media(max-width:700px){
+ .cp-scorecard-grid{grid-template-columns:minmax(0,1fr)!important}
+ .cp-scorecard-grid>[data-name="Scored criteria"],.cp-scorecard-grid>.cp-scorecard-commute{aspect-ratio:auto!important;height:auto!important;max-height:none!important;overflow:visible!important;grid-column:1!important}
+ .cp-scorecard-grid>[data-name="Scored criteria"]{grid-row:1!important}
+ .cp-scorecard-grid>.cp-scorecard-commute{grid-row:2!important}
+ .cp-scorecard-grid>.cp-scorecard-commute>.cw-commute-editor{max-height:380px;overflow:auto}
+ .cp-scorecard-grid>.cp-score-results{grid-row:3!important}
+ .cp-scorecard-layout [data-name="My priorities"]{align-self:stretch!important}
+}
+.cp-scorecard-commute .cm-inline-actions{position:sticky;bottom:0;z-index:2;background:#fff;padding-top:6px;border-top:1px solid #f0f1f3}
+/* A single, compact trip form fits inside the square without any nested scroll. */
+.cp-scorecard-grid>.cp-scorecard-commute>.cw-commute-editor.cm-compact{display:flex;flex-direction:column;gap:9px;overflow:visible!important;max-height:none!important;padding:0;min-height:0}
+.cm-compact-field{display:flex;flex-direction:column;gap:4px;margin:0;font-size:12px;line-height:17px;min-width:0}
+.cm-location-row,.cm-company-selectors{display:flex;align-items:center;gap:6px;min-width:0;width:100%}
+.cm-compact .cm-location-row input,.cm-compact .cm-location-row select{width:0;flex:1;min-width:0;height:34px;box-sizing:border-box;border:1px solid #d9dde4;border-radius:10px;background:#fff;padding:6px 9px;color:#24272b;font:12px/20px 'IBM Plex Sans KR',sans-serif}
+.cm-compact .cm-location-row .cm-button{flex:0 0 58px;min-height:34px;height:34px;padding:5px 9px;font-size:12px}
+.cm-company-selectors select{height:34px!important;font-size:12px!important;min-width:0!important}
+.cm-company-selectors select:first-child{width:105px;flex:0 0 105px}.cm-company-selectors select:last-child{width:0;flex:1}
+.cp-scorecard-commute .cm-compact .cm-check{margin:0;gap:5px;font-size:11px;line-height:16px;align-items:center}.cm-compact .cm-check input{margin:0}
+.cm-compact-address{font-size:11px;line-height:16px;color:#72777f;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;min-height:16px}
+.cm-compact-actions{display:flex;gap:6px}.cm-compact-actions .cm-button{min-height:35px;font-size:12px;line-height:18px;padding:7px 10px}.cm-compact-actions .primary{flex:1}.cm-compact-actions .cm-button:last-child{flex:0 0 62px}
+.cm-compact-feedback{display:flex;justify-content:space-between;align-items:center;gap:6px;min-height:27px;font-size:12px;line-height:17px;overflow-wrap:anywhere}.cm-compact-feedback strong{font-size:14px;line-height:19px}.cm-compact-feedback .cm-muted{font-size:11px;line-height:16px;margin:0}.cm-compact-feedback .cm-button{min-height:26px;font-size:11px;line-height:16px;padding:4px 7px;flex-shrink:0}.cm-error-text{color:#9e3328;font-size:11px;line-height:16px}
+.cm-compact-footer{display:flex;align-items:center;justify-content:space-between;gap:5px;margin-top:auto;min-width:0}.cm-compact-footer small{font-size:10px;line-height:15px;color:#72777f}.cm-compact-footer .cm-button{border:0;background:transparent;padding:2px;min-height:22px;font-size:10px;line-height:15px;white-space:nowrap}
+.cm-dialog .cm-company-selectors select{border:1px solid #d9dde4;border-radius:10px;padding:6px 9px;font:inherit;background:#fff;color:inherit}
+@media(max-width:700px){.cp-scorecard-grid>.cp-scorecard-commute>.cw-commute-editor.cm-compact{overflow:visible!important;max-height:none!important;flex:none}.cm-compact{gap:8px!important}.cm-company-selectors select:first-child{flex-basis:94px;width:94px}.cm-compact-footer{flex-wrap:wrap}}
+/* The mobile prototype uses a column parent, so the grid must fill its width. */
+@media(max-width:700px){.cp-scorecard-grid{width:100%!important;flex:none!important;align-self:stretch!important}}
+/* Readable compact commute form; keep the existing square card dimensions. */
+.cp-scorecard-grid>.cp-scorecard-commute{padding:16px!important}
+.cp-scorecard-commute h2{font-size:22px;line-height:28px;margin:0 0 8px}
+.cp-scorecard-grid>.cp-scorecard-commute>.cm-compact{gap:5px}
+.cm-compact-field>span{display:none}
+.cm-compact .cm-location-row input,.cm-compact .cm-location-row select{height:38px;font-size:14px;line-height:22px;padding:7px 10px}
+.cm-compact .cm-location-row .cm-button{height:38px;font-size:14px;min-height:38px}
+.cm-compact .cm-company-selectors select{height:38px!important;font-size:14px!important}
+.cm-compact .cm-company-selectors select:first-child{flex-basis:100px;width:100px}
+.cp-scorecard-commute .cm-compact .cm-check{font-size:12px;line-height:18px}
+.cm-compact-address{font-size:14px;line-height:20px;min-height:20px;color:#42474e}
+.cm-compact-actions{align-items:stretch;min-height:42px}
+.cm-compact-actions .cm-button{font-size:15px;min-height:42px;flex:1!important}
+.cm-highlight-score{display:flex;align-items:center;justify-content:space-between;gap:9px;background:#fff4c7;border:1px solid #f4cf56;border-radius:10px;padding:3px 10px;flex:1;min-width:0}
+.cm-highlight-score>span{font-size:12px;line-height:16px;color:#575045}.cm-highlight-score>strong{font-size:23px;line-height:30px;color:#24272b;white-space:nowrap}
+.cm-travel-modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.cm-travel-mode{display:flex;justify-content:center;align-items:center;flex-direction:column;border:1px solid #e1e4e9;border-radius:9px;background:#f8f9fb;min-height:43px;box-sizing:border-box}
+.cm-travel-mode>span{font-size:12px;line-height:16px;color:#606772}.cm-travel-mode>strong{font-size:17px;line-height:22px;color:#24272b}
+.cm-compact-feedback{min-height:24px;font-size:12px;line-height:16px}.cm-compact-feedback .cm-muted{font-size:12px;line-height:16px}
+.cm-compact-footer{margin-top:0;display:block}.cm-compact-footer small{display:block;font-size:12px;line-height:17px;color:#42474e;font-weight:600}
+.cm-footer-actions{display:flex;justify-content:space-between}.cm-footer-actions .cm-button{font-size:12px!important;line-height:16px!important;min-height:20px!important;padding:0!important}
+@media(max-width:700px){.cp-scorecard-grid>.cp-scorecard-commute>.cm-compact{gap:6px!important}}
+.cm-travel-modes{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cm-travel-modes .cm-travel-mode{padding:3px 8px;min-height:44px;flex-direction:row;gap:12px}
+.cm-travel-mode[aria-pressed="true"]{border-color:#e3ad00;background:#fff6d3;box-shadow:inset 0 0 0 1px #e3ad00}
+.cm-travel-mode[aria-pressed="true"]>span{color:#302a18;font-weight:600}
+
+.cp-company-row{cursor:pointer}.cp-company-row:focus-visible{outline:2px solid #dfad00;outline-offset:-2px}
+
+/* Autocomplete updates without replacing the input, preserving Korean IME and focus. */
+.cp-explorer [data-name="Search and filters"]>.cp-live-search{position:relative!important;overflow:visible!important;z-index:30}
+.cp-company-suggestions{position:absolute;top:calc(100% + 6px);left:0;right:0;z-index:100;max-height:264px;overflow-y:auto;background:#fff;border:1px solid #e1e4e9;border-radius:12px;box-shadow:0 8px 24px #24272b1a;padding:5px;box-sizing:border-box}
+.cp-company-suggestions[hidden]{display:none!important}
+.cp-company-suggestions .db-button{display:flex;width:100%;justify-content:space-between;gap:12px;border:0;border-radius:8px;min-height:43px;padding:8px 12px;text-align:left;font-size:14px}
+.cp-company-suggestions .db-button:hover,.cp-company-suggestions [aria-selected="true"]{background:#fff4c7}
+.cp-company-suggestions strong{font-size:14px;font-weight:600}.cp-company-suggestions small{font-size:12px;color:#72777f;white-space:nowrap}
+.cp-suggestion-empty{padding:12px;font:14px/22px 'IBM Plex Sans KR',sans-serif;color:#72777f;margin:0}
+
+/* Residence is collected with criterion four; results contain only a saved summary. */
+.cp-scorecard-with-residence{grid-template-columns:minmax(0,1fr)!important}
+.cp-scorecard-with-residence>[data-name="Scored criteria"]{grid-column:1/-1!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;overflow:visible!important}
+.cp-scorecard-with-residence>.cp-score-results{grid-column:1/-1!important;grid-row:2!important}
+.cp-commute-saved-summary{border-top:1px solid #e7e9ed;padding-top:12px;font:14px/1.5 'IBM Plex Sans KR',sans-serif}
+.cp-commute-saved-summary p{margin:5px 0}.cp-commute-saved-summary small{display:block;color:#616772;font-size:12px}.cp-commute-saved-summary .cm-button{margin-top:7px;font-size:13px}
+.cm-residence-question{position:relative;width:100%;box-sizing:border-box;padding:14px 16px;border:1px solid #e9e3cd;border-radius:12px;background:#fffaf0;font:14px/1.5 'IBM Plex Sans KR',sans-serif;color:#24272b;flex-shrink:0}
+.cm-residence-field{display:flex;flex-direction:column;gap:5px}.cm-residence-row{display:flex;gap:8px;min-width:0}
+.cm-residence-row input,.cm-residence-row select{flex:1;min-width:0;width:0;height:40px;padding:8px 12px;border:1px solid #d9dde4;border-radius:10px;background:#fff;font:inherit;color:inherit;box-sizing:border-box}
+.cm-residence-question .cm-check{font-size:12px;line-height:18px;margin:8px 0}.cm-residence-modes{display:flex;gap:8px}.cm-residence-modes .cm-button{min-height:34px;font-size:13px}.cm-residence-modes [aria-pressed="true"]{background:#ffbc00;border-color:#e3ad00}
+.cm-residence-status{font-size:12px;line-height:18px;color:#59616b;margin:6px 0 0}
+@media(max-width:700px){.cm-residence-question{padding:12px}.cp-scorecard-with-residence>.cp-score-results{grid-row:2!important}}
+
+.cp-commute-saved-summary{width:100%;box-sizing:border-box}
+
+.cm-location-candidates{display:flex;flex-direction:column;gap:5px;font-size:13px;line-height:20px;margin-top:6px}.cm-location-candidates .cm-button{display:flex;align-items:flex-start;flex-direction:column;border-radius:8px;padding:7px 10px;font-size:13px;white-space:normal;text-align:left}.cm-location-candidates .cm-button span{color:#616772}.cm-resolved-address{display:block;padding:7px 10px;border-radius:8px;background:#edf7ee;color:#285a38;font-size:14px}.cm-residence-row input:focus{outline:2px solid #dba900;outline-offset:1px}
+
+/* Related addresses sit directly below the input, without lengthening the question card. */
+.cm-residence-search{position:relative;width:100%;min-width:0}
+.cm-location-candidates.is-open{position:absolute;top:100%;left:0;right:0;z-index:50;max-height:264px;overflow-y:auto;display:flex;gap:0;margin-top:4px;background:#fff;border:1px solid #d9dde4;border-radius:10px;box-shadow:0 8px 24px #24272b24;padding:4px}
+.cm-location-candidates.is-open .cm-button{flex-shrink:0;width:100%;border:0;border-bottom:1px solid #eef0f3;border-radius:6px;background:#fff;padding:9px 12px;min-height:58px;font-size:14px;line-height:21px}
+.cm-location-candidates.is-open .cm-button:hover,.cm-location-candidates.is-open .cm-button[aria-selected="true"]{background:#fff5cf}
+.cm-location-candidates mark{background:transparent;color:#1669ce;font-weight:700}.cm-location-candidates strong{font-size:14px}.cm-location-candidates .cm-button span{font-size:12px;line-height:18px}
+@media(min-width:701px){.cm-criteria-screen [data-name="Criteria navigation"]{height:var(--criteria-menu-height)!important;min-height:0!important;gap:8px!important;justify-content:space-between!important;align-self:flex-start!important}.cm-criteria-screen [data-name="Criteria navigation"]>.node{height:auto!important;min-height:0!important;flex:1 1 0!important;padding:8px 10px!important;box-sizing:border-box}.cm-criteria-screen [data-name="Criteria navigation"] .text{font-size:15px!important;line-height:22px!important}}
+
+/* Ranking headings and rows share the same four columns. */
+@media(min-width:701px){
+ .cp-columns-aligned [data-name="Table headings"],.cp-columns-aligned .cp-company-row [data-name="Company overview"]{display:grid!important;grid-template-columns:minmax(0,1fr) 104px 80px 80px!important;column-gap:12px!important;align-items:center!important;box-sizing:border-box}
+ .cp-columns-aligned [data-name="Table headings"]{padding:0 24px!important;height:28px!important;min-height:28px!important}
+ .cp-columns-aligned [data-name="Table headings"]>.text{width:auto!important;min-width:0!important;height:auto!important;text-align:center!important;white-space:nowrap}
+ .cp-columns-aligned [data-name="Table headings"]>.text:first-child{margin-left:-24px!important;text-align:left!important}
+ .cp-columns-aligned .cp-company-row{padding:24px!important;height:auto!important;min-height:104px!important;box-sizing:border-box}
+ .cp-columns-aligned .cp-company-row [data-name="Company overview"]{width:100%!important;height:auto!important;min-width:0!important}
+ .cp-company-main{display:flex;align-items:center;gap:12px;min-width:0}
+ .cp-company-main>.text{width:24px!important;min-width:24px;flex:0 0 24px!important}
+ .cp-company-main>[data-name="Company identity"]{width:auto!important;flex:1!important;min-width:0!important}
+ .cp-columns-aligned [data-name="Personal match"]{width:104px!important;min-width:104px!important;align-items:center!important;justify-self:center;text-align:center!important}
+ .cp-columns-aligned [data-name="Personal match"]>.text{width:100%!important;text-align:center!important}
+ .cp-columns-aligned [data-name="보고서 문서 아이콘 버튼"]{width:80px!important;min-width:0!important;justify-content:center!important;justify-self:center}
+ .cp-columns-aligned .cp-favorite-button{justify-self:center!important}
+}
+.cp-explorer .cp-favorites-actions{width:100%!important;height:auto!important;min-height:44px!important;background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;box-shadow:none!important}
+.cp-explorer .cp-favorites-action-content{width:100%!important;height:auto!important;min-height:44px!important;justify-content:flex-end!important;background:transparent!important;padding:0!important}
+.cp-explorer .cp-favorites-action-content>.node{margin-left:auto!important;flex:0 0 auto!important}
+
+.cp-detail-criterion{display:flex!important;flex-direction:column!important;gap:7px!important;padding:12px 0!important;border-bottom:1px solid #e9ebef;box-sizing:border-box}.cp-detail-criterion:last-child{border-bottom:0}.cp-detail-criterion-heading{display:flex;align-items:center;gap:12px;width:100%;font:14px/22px 'IBM Plex Sans KR',sans-serif}.cp-detail-criterion-heading>strong{flex:1;min-width:0;font-weight:600}.cp-detail-score{display:flex;align-items:baseline;gap:7px;white-space:nowrap}.cp-detail-score small{font-size:11px;color:#72777f}.cp-detail-criterion-heading .report-details-toggle{min-height:36px;font-size:12px;padding:6px 12px;flex-shrink:0}.cp-detail-score-track{height:6px;border-radius:99px;background:#eceef2;width:100%;overflow:hidden}.cp-detail-score-track>div{height:100%;background:#ffbc00;border-radius:99px}.cp-detail-criterion-summary{margin:0;font-size:12px!important;line-height:18px!important}.cp-criterion-table-body{width:100%}.cp-criterion-table-body .db-table-wrap{width:100%}.cp-criterion-table-body .cp-muted{font-size:12px;line-height:1.7}.cp-criterion-table-body .db-table{table-layout:auto}
+@media(max-width:700px){.cp-detail-criterion-heading{gap:6px;font-size:13px}.cp-detail-score{gap:4px}.cp-detail-criterion-heading .report-details-toggle{padding:5px 8px;font-size:11px}}
+@media(min-width:701px){.cp-columns-aligned [data-name="Table headings"]{border:1px solid transparent!important}.cp-columns-aligned [data-name="Table headings"]>.text:first-child{margin-left:-25px!important}}
+
+.report-details-panel>[data-name="Divider"]{display:none!important}
+
+.cm-departure-fields{display:flex;gap:10px;margin-top:8px}.cm-departure-fields label{display:flex;align-items:center;gap:7px;font-size:12px}.cm-departure-fields input{min-width:0;max-width:155px;height:34px;padding:5px 8px;border:1px solid #d9dde4;border-radius:8px;background:white;font:inherit;color:#24272b}
+/* Two equal square result cards; do not stack the ranking below the criteria on desktop. */
+@media(min-width:701px){
+ .cp-scorecard-grid.cp-scorecard-with-residence{grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important}
+ .cp-scorecard-grid.cp-scorecard-with-residence>[data-name="Scored criteria"],.cp-scorecard-grid.cp-scorecard-with-residence>.cp-score-results{height:calc((100cqw - 16px)/2)!important;min-height:0!important;max-height:none!important;aspect-ratio:1/1!important;padding:18px!important;box-sizing:border-box;overflow:visible!important}
+ .cp-scorecard-grid.cp-scorecard-with-residence>[data-name="Scored criteria"]{grid-column:1!important;grid-row:1!important;gap:8px!important}
+ .cp-scorecard-grid.cp-scorecard-with-residence>.cp-score-results{grid-column:2!important;grid-row:1!important}
+ .cp-scorecard-with-residence [data-name^="Quantitative criterion "]{gap:5px!important}
+ .cp-scorecard-with-residence .cp-commute-saved-summary{padding-top:7px;font-size:12px;line-height:16px}
+ .cp-scorecard-with-residence .cp-commute-saved-summary p{margin:3px 0;font-size:11px;line-height:15px}
+ .cp-scorecard-with-residence .cp-commute-saved-summary small{font-size:10px;line-height:14px}
+ .cp-scorecard-with-residence .cp-commute-saved-summary .cm-button{font-size:11px;min-height:27px;padding:4px 8px;margin-top:4px;margin-right:5px}
+ .cp-scorecard-with-residence .cp-score-results>h2{font-size:20px;margin:0 0 8px}.cp-scorecard-with-residence .cp-score-results>p{font-size:12px;line-height:17px;margin:0 0 10px}
+ .cp-scorecard-with-residence .cp-score-result{padding:10px 0!important;gap:8px}.cp-scorecard-with-residence .cp-score-result button{font-size:14px!important}.cp-scorecard-with-residence .cp-score-result small{font-size:11px!important;line-height:15px!important}.cp-scorecard-with-residence .cp-score-result>strong{font-size:22px!important}
+}
+@media(max-width:700px){.cm-departure-fields{flex-wrap:wrap}.cp-scorecard-grid.cp-scorecard-with-residence>.cp-score-results{grid-row:2!important}}
+
+/* KB Yellow Positive: RGB 255, 188, 0 from the supplied brand palette. */
+.cp-compare-feedback{margin:0;padding:10px 12px;border-radius:12px;background:#fff5cf;color:#60584c;font-size:13px;line-height:1.6;height:auto!important;min-height:0!important;flex-shrink:0}
+
+/* Each company owns its disclosure table; matching metrics retain the same row order. */
+.cp-compare-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+.cp-compare-card{min-width:0;padding:20px;border:1px solid #e9e7e0;border-radius:16px;background:#fff;box-sizing:border-box}
+.cp-compare-card .cp-compare-company{padding:0 0 18px;border:0;border-radius:0;background:transparent;min-height:70px;box-sizing:border-box}
+.cp-compare-card .cp-compare-identity h2{font-size:20px;line-height:28px;margin:0;color:#24272b}
+.cp-compare-card .cp-compare-company .db-button{flex-shrink:0;white-space:nowrap;font-size:12px;padding:8px 12px}
+.cp-compare-card .db-table{table-layout:fixed;font-size:13px;line-height:20px}
+.cp-compare-card .db-table th,.cp-compare-card .db-table td{height:42px;box-sizing:border-box;padding:10px 12px;vertical-align:middle}
+.cp-compare-card .db-table th:first-child,.cp-compare-card .db-table td:first-child{width:52%}
+.cp-compare-card .db-table td:last-child,.cp-compare-card .db-table th:last-child{text-align:right}
+@media(max-width:700px){.cp-compare-cards{grid-template-columns:1fr;gap:14px}.cp-compare-card{padding:16px}.cp-compare-card .cp-compare-identity h2{font-size:18px}}
+
+.cp-score-rank{flex:0 0 26px;color:#72777f;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;text-align:center;align-self:flex-start;line-height:22px}.cp-score-result-identity{flex:1;min-width:0}
+
+/* Comparison: one attribute column, aligned company columns, quiet section headings. */
+.cp-comparison-page .cp-compare-body{padding:0;border:1px solid #e5e7eb;border-radius:18px;overflow:hidden;gap:0;background:#fff}
+.cp-comparison-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 24px;border-bottom:1px solid #e9ebef;color:#6b717b;font:13px/20px 'IBM Plex Sans KR',sans-serif}
+.cp-comparison-tools{display:flex;gap:8px}.cp-comparison-tools .db-button{min-height:34px;font-size:12px;padding:5px 12px;background:white;border-color:#e5e7eb}
+.cp-comparison-tools .db-button:last-child{color:#6b717b;border-color:transparent}
+.cp-comparison-matrix{width:100%;overflow-x:auto}
+.cp-comparison-table{width:100%;border-collapse:collapse;table-layout:fixed;font-family:'IBM Plex Sans KR',sans-serif;color:#24272b;font-variant-numeric:tabular-nums}
+.cp-comparison-table thead th{padding:22px 24px;vertical-align:middle;background:white;text-align:left}
+.cp-comparison-table .cp-matrix-label-head{width:24%;font-size:14px;font-weight:500;color:#72777f;background:#fafafa;box-sizing:border-box}
+.cp-matrix-company{width:38%;box-sizing:border-box;border-left:1px solid #eceef1;border-top:3px solid #ffbc00}
+.cp-matrix-company:last-child{border-top-color:#60584c}
+.cp-matrix-identity{display:flex;align-items:center;gap:14px;min-height:48px}
+.cp-matrix-identity img{width:80px;height:44px;object-fit:contain;flex-shrink:0}
+.cp-matrix-identity h2{font-size:23px;line-height:30px;margin:0;overflow-wrap:anywhere}
+.cp-matrix-identity small{display:block;font-size:12px;color:#72777f;line-height:20px;margin-top:3px;font-weight:400}
+.cp-matrix-company .db-button{margin-top:12px;min-height:32px;font-size:12px;padding:4px 12px;background:#f7f8fa;border-color:#e9ebef}
+.cp-comparison-table .cp-matrix-group th{text-align:left;background:#f3f4f6;border-top:1px solid #e8eaed;border-bottom:1px solid #e8eaed;padding:9px 24px;font-size:12px;line-height:18px;font-weight:600;color:#656c76}
+.cp-comparison-table .cp-matrix-value{padding:12px 24px;text-align:right;font-size:17px;line-height:24px;font-weight:500;border-bottom:1px solid #eceef1;border-left:1px solid #eceef1;background:white}
+.cp-comparison-table .cp-matrix-label{padding:12px 24px;text-align:left;font-size:14px;line-height:24px;font-weight:500;background:#fafafa;border-bottom:1px solid #eceef1;color:#4b515b}
+.cp-comparison-table .cp-matrix-key-row .cp-matrix-value{font-size:20px;font-weight:700;background:#fffdf6}
+.cp-comparison-table tbody tr:not(.cp-matrix-group):hover td,.cp-comparison-table tbody tr:not(.cp-matrix-group):hover th{background:#fff8df}
+@media(max-width:700px){.cp-comparison-toolbar{padding:10px 12px}.cp-comparison-tools{gap:2px}.cp-comparison-tools .db-button{padding:4px 7px;font-size:11px}.cp-comparison-table thead th{padding:14px 8px}.cp-matrix-identity{flex-direction:column;align-items:flex-start;gap:6px}.cp-matrix-identity h2{font-size:16px;line-height:22px}.cp-matrix-identity small{font-size:10px}.cp-comparison-table .cp-matrix-label-head{width:28%;font-size:12px}.cp-matrix-company{width:36%}.cp-comparison-table .cp-matrix-value{font-size:13px;padding:10px 8px}.cp-comparison-table .cp-matrix-label{font-size:12px;line-height:18px;padding:10px 8px}.cp-comparison-table .cp-matrix-key-row .cp-matrix-value{font-size:15px}.cp-comparison-table .cp-matrix-group th{padding:7px 10px}.cp-matrix-company .db-button{font-size:10px;padding:4px 6px}}
+
+/* Readable commute summary without enlarging the square scorecard. */
+.cp-scorecard-with-residence .cp-commute-saved-summary{padding-top:10px;line-height:20px}
+.cp-scorecard-with-residence .cp-commute-saved-summary .cm-summary-title{display:block;font-size:16px;line-height:22px;color:#24272b;margin-bottom:4px}
+.cp-scorecard-with-residence .cp-commute-saved-summary p{margin:2px 0;font-size:13px;line-height:19px;color:#4c5159}
+.cp-scorecard-with-residence .cp-commute-saved-summary .cm-summary-origin{font-size:15px;font-weight:600;line-height:21px;color:#24272b}
+.cp-scorecard-with-residence .cp-commute-saved-summary small{font-size:12px;line-height:18px;color:#60584c;margin-top:4px}
+.cp-scorecard-with-residence .cm-summary-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:7px}
+.cp-scorecard-with-residence .cp-commute-saved-summary .cm-button{font-size:13px;line-height:18px;min-height:34px;padding:6px 10px;margin:0}
+.cp-scorecard-grid>[data-name="Scored criteria"]> .text:first-child,.cp-score-results>h2{font-weight:700!important}
+@media(min-width:701px){.cp-scorecard-grid.cp-scorecard-with-residence>[data-name="Scored criteria"]{gap:6px!important}}
+
+.cp-score-result-heading{display:flex;align-items:baseline;gap:8px;min-width:0}.cp-score-result-heading .cp-score-rank{align-self:baseline;line-height:22px}.cp-score-result-heading .db-button{line-height:22px!important;font-family:inherit}.cp-score-result-identity>small{margin-left:34px}
+
+/* First visit: a small pixel guide shows what COMPICK brings together. */
+.cp-home-intro{height:auto!important;min-height:460px!important;box-sizing:border-box!important;padding:24px 28px 20px!important;gap:0!important;background:#fbfaf7!important;border:1px solid #eeeae0!important;border-radius:24px!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;justify-content:center!important;box-shadow:0 6px 24px #60584c06!important}
+.cp-home-intro-heading{position:relative;z-index:1;align-self:flex-start}
+.cp-home-intro-tag{display:inline-block;font:600 12px/18px 'IBM Plex Sans KR',sans-serif;color:#806400;background:#fff1be;padding:5px 10px;border-radius:8px;margin-bottom:10px}
+.cp-home-intro-heading h2{font:700 27px/36px 'IBM Plex Sans KR',sans-serif;color:#24272b;margin:0 0 5px;letter-spacing:-.5px}
+.cp-home-intro-heading p{font:400 14px/22px 'IBM Plex Sans KR',sans-serif;color:#72777f;margin:0}
+.cp-home-intro-art{position:relative!important;display:block!important;width:100%!important;height:auto!important;max-height:320px!important;min-height:0!important;object-fit:contain!important;flex:0 1 auto;mix-blend-mode:multiply;pointer-events:none;user-select:none}
+.cp-home-intro-labels{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:-8px;position:relative;z-index:1}
+.cp-home-intro-labels span{font:500 13px/20px 'IBM Plex Sans KR',sans-serif;color:#60584c;background:#fff;border:1px solid #e9e4d9;padding:6px 15px;border-radius:99px}
+@media(max-width:700px){.cp-home-intro{min-height:0!important;padding:20px 18px!important;border-radius:20px!important}.cp-home-intro-heading h2{font-size:24px;line-height:32px}.cp-home-intro-heading p{font-size:13px;line-height:21px}.cp-home-intro-art{max-height:270px!important}.cp-home-intro-labels{gap:6px;margin-top:0}.cp-home-intro-labels span{font-size:12px;padding:5px 10px}}
+
+.cp-home-intro-heading{width:100%}.cp-home-intro-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}.cp-home-intro-top .cp-home-intro-tag{margin-bottom:0}.cp-home-intro-top .cp-kokki-story-link{background:transparent;border:0;color:#72777f;font-size:12px;padding:4px 0;min-height:28px;text-decoration:underline;text-underline-offset:3px}
+.cp-kokki-story{max-width:620px;margin:0 auto;padding:12px 0 18px}.cp-kokki-story-tag{font-size:12px;color:#806400;background:#fff3c8;padding:5px 10px;border-radius:8px}.cp-kokki-story h3{font-size:25px;line-height:1.5;margin:20px 0 14px}.cp-kokki-story p{font-size:16px;line-height:1.9;color:#60584c;margin:14px 0}.cp-kokki-story>strong{display:block;margin-top:24px;padding:16px;background:#fff8df;border-radius:12px;font-size:17px;line-height:1.6;color:#24272b}
+@media(max-width:700px){.cp-home-intro-heading h2{font-size:21px;line-height:30px}.cp-home-intro-top{gap:6px}.cp-kokki-story p{font-size:14px}}
+.cp-home-intro-art{object-fit:cover!important;object-position:center 50%;border-radius:16px}.cp-home-intro-labels{align-self:stretch;width:100%;justify-content:center}
+@media(min-width:701px){.cp-home-intro-art{max-height:340px!important;margin-top:8px}}
+/* One short collection sequence, followed by a quiet idle motion. */
+.cp-kokki-scene{position:relative;width:100%;height:340px;flex:0 0 auto;margin:10px 0 12px;overflow:hidden;border-radius:16px;background:#f8f6ef}
+.cp-kokki-picture{position:absolute;inset:0;opacity:0;transition:opacity .2s}
+.cp-kokki-scene.is-ready .cp-kokki-picture{opacity:1}
+.cp-kokki-preload{display:none!important}
+.cp-kokki-sprite{background-image:url('illustrations/compick-animation-sprites-v1.webp');background-repeat:no-repeat;background-size:300% 200%;aspect-ratio:1;pointer-events:none}
+.cp-kokki-guide{position:absolute;left:0;bottom:4%;width:42%;z-index:3}
+.cp-kokki-chick{width:100%;background-position:0 0;transform-origin:50% 94%}
+.is-ready .cp-kokki-chick{animation:kokki-idle 3.2s ease-in-out infinite}
+.cp-kokki-card{position:absolute;width:19%;aspect-ratio:1;z-index:2;opacity:1}
+.cp-kokki-card>.cp-kokki-sprite{width:100%;height:100%}
+.cp-kokki-company{background-position:50% 0}.cp-kokki-news{background-position:100% 0}.cp-kokki-map{background-position:0 100%}
+.cp-kokki-card-company{left:35%;top:3%;transform:rotate(-9deg)}
+.cp-kokki-card-news{left:49%;top:31%;transform:rotate(8deg)}
+.cp-kokki-card-map{left:35%;top:59%;transform:rotate(-5deg)}
+.cp-kokki-report{position:absolute;left:62%;top:15%;width:36%;z-index:4;background-position:50% 100%;opacity:0;transform:scale(.7)}
+.cp-kokki-complete{position:absolute;left:65%;bottom:7%;font:600 14px/22px 'IBM Plex Sans KR',sans-serif;color:#60584c;background:#fff2b9;border:1px solid #f1d777;padding:5px 14px;border-radius:99px;opacity:0;z-index:5;white-space:nowrap}
+.cp-kokki-spark{position:absolute;color:#ffbc00;font-size:29px;line-height:1;opacity:0;z-index:5}.cp-kokki-spark-1{left:61%;top:14%}.cp-kokki-spark-2{left:91%;top:26%;font-size:22px}.cp-kokki-spark-3{left:90%;top:70%;font-size:16px}
+.cp-kokki-replay{position:absolute;right:10px;top:10px;width:32px;height:32px;padding:0;border:1px solid #e5dfd1;border-radius:50%;background:#fff;color:#60584c;font:22px/30px sans-serif;cursor:pointer;z-index:6}.cp-kokki-replay:hover{background:#fff2bd}.cp-kokki-replay:focus-visible{outline:2px solid #a47d00;outline-offset:2px}
+.is-playing .cp-kokki-card-company{animation:kokki-company-collect 5.4s var(--hero-elapsed,0s) ease-in-out both}
+.is-playing .cp-kokki-card-news{animation:kokki-news-collect 5.4s var(--hero-elapsed,0s) ease-in-out both}
+.is-playing .cp-kokki-card-map{animation:kokki-map-collect 5.4s var(--hero-elapsed,0s) ease-in-out both}
+.is-playing .cp-kokki-report{animation:kokki-report-assemble 5.4s var(--hero-elapsed,0s) cubic-bezier(.2,.7,.3,1) both}
+.is-playing .cp-kokki-complete{animation:kokki-report-badge 5.4s var(--hero-elapsed,0s) ease-out both}
+.is-playing .cp-kokki-spark{animation:kokki-report-spark 5.4s var(--hero-elapsed,0s) ease-out both}
+.cp-kokki-scene.is-complete .cp-kokki-card{opacity:0;visibility:hidden}.cp-kokki-scene.is-complete .cp-kokki-report{opacity:1;transform:scale(1)}.cp-kokki-scene.is-complete .cp-kokki-complete{opacity:1}
+.cp-home-intro .cp-home-intro-labels{margin-top:0}
+.cp-kokki-load-note{padding:70px 25px;text-align:center;font:500 18px/1.8 'IBM Plex Sans KR',sans-serif;color:#60584c}
+@keyframes kokki-idle{0%,100%{transform:translateY(0) rotate(0)}45%{transform:translateY(-4px) rotate(-1.5deg)}65%{transform:translateY(-2px) rotate(.5deg)}}
+@keyframes kokki-company-collect{0%,15%{left:35%;top:3%;opacity:1;transform:rotate(-9deg) scale(1)}35%{left:69%;top:28%;opacity:1;transform:rotate(6deg) scale(.7)}43%,100%{left:74%;top:35%;opacity:0;transform:rotate(0) scale(.2)}}
+@keyframes kokki-news-collect{0%,31%{left:49%;top:31%;opacity:1;transform:rotate(8deg) scale(1)}50%{left:70%;top:31%;opacity:1;transform:rotate(-7deg) scale(.7)}59%,100%{left:74%;top:35%;opacity:0;transform:rotate(0) scale(.2)}}
+@keyframes kokki-map-collect{0%,47%{left:35%;top:59%;opacity:1;transform:rotate(-5deg) scale(1)}65%{left:69%;top:39%;opacity:1;transform:rotate(5deg) scale(.7)}74%,100%{left:74%;top:35%;opacity:0;transform:rotate(0) scale(.2)}}
+@keyframes kokki-report-assemble{0%,68%{opacity:0;transform:scale(.65) translateY(10px)}79%{opacity:1;transform:scale(1.07) translateY(-3px)}88%,100%{opacity:1;transform:scale(1) translateY(0)}}
+@keyframes kokki-report-badge{0%,81%{opacity:0;transform:translateY(6px)}92%,100%{opacity:1;transform:translateY(0)}}
+@keyframes kokki-report-spark{0%,75%{opacity:0;transform:scale(.3)}85%{opacity:1;transform:scale(1.2)}100%{opacity:0;transform:scale(.8)}}
+@media(max-width:700px){.cp-kokki-scene{height:auto;aspect-ratio:1.45;margin-top:12px}.cp-kokki-complete{font-size:11px;line-height:18px;padding:3px 8px;left:61%;bottom:8%}.cp-kokki-replay{width:28px;height:28px;font-size:19px;line-height:26px;right:6px;top:6px}}
+@media(prefers-reduced-motion:reduce){.cp-kokki-scene .cp-kokki-picture{transition:none}.cp-kokki-scene .cp-kokki-chick,.cp-kokki-scene .cp-kokki-card,.cp-kokki-scene .cp-kokki-report,.cp-kokki-scene .cp-kokki-complete,.cp-kokki-scene .cp-kokki-spark{animation:none!important}.cp-kokki-scene .cp-kokki-card{display:none}.cp-kokki-scene .cp-kokki-report{opacity:1;transform:none}.cp-kokki-scene .cp-kokki-complete{opacity:1}.cp-kokki-scene .cp-kokki-spark{display:none}}
+
+/* Let the home hero own its true height, with an unframed illustration. */
+.cp-home-intro-page [data-name="Main content"]{height:auto!important;min-height:0!important;gap:24px!important}
+.cp-home-intro-page [data-name="Hero"]{height:auto!important;min-height:480px!important;align-items:center!important;flex-shrink:0!important}
+.cp-home-intro-page .cp-home-intro{height:auto!important;min-height:0!important;padding:16px 20px 0!important;border:0!important;box-shadow:none!important;background:transparent!important;border-radius:0!important;overflow:visible!important}
+.cp-home-intro-page .cp-kokki-scene{background:transparent;border-radius:0;margin-bottom:0}
+.cp-kokki-picture{opacity:1;transition:none;visibility:hidden}.is-ready .cp-kokki-picture{visibility:visible}
+@media(max-width:700px){.cp-home-intro-page [data-name="Hero"]{min-height:0!important;gap:24px!important}.cp-home-intro-page .cp-home-intro{padding:8px 0 0!important}}
+
+.cp-scorecard-grid>[data-name="Scored criteria"]>.text:first-child,.cp-scorecard-grid>.cp-score-results>h2{font-size:20px!important;line-height:28px!important;font-weight:700!important;font-family:'IBM Plex Sans KR',sans-serif!important}
+.cp-commute-saved-summary .cm-summary-origin{display:flex;align-items:center;gap:7px}.cm-location-pin{display:block;width:18px;height:22px;flex:0 0 18px;color:#e75161}
+
+/* One centered introduction: explanation, mascot, and immediately available actions. */
+.cp-home-intro-page [data-name="Hero"]{flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;min-height:0!important;gap:0!important}
+.cp-home-intro-page .cp-home-intro{width:min(100%,840px)!important;max-width:100%!important;flex:0 0 auto!important;align-items:center!important;padding:8px 0 0!important;min-height:0!important}
+.cp-home-intro-page .cp-home-intro-heading{width:100%;align-self:stretch;text-align:center}
+.cp-home-intro-page .cp-home-intro-top{justify-content:center;margin-bottom:8px}
+.cp-home-intro-heading h1{font:700 40px/50px 'IBM Plex Sans KR',sans-serif;letter-spacing:-1.1px;color:#24272b;margin:0}
+.cp-home-intro-page .cp-home-intro-heading p{max-width:600px;margin:8px auto 0;font-size:16px;line-height:25px;white-space:pre-line;color:#72777f}
+.cp-home-intro-page .cp-kokki-scene{width:min(100%,640px);height:260px;aspect-ratio:auto;margin:8px 0 12px;overflow:hidden}
+.cp-home-start-actions{display:flex;justify-content:center;align-items:center;gap:12px;width:100%;flex-wrap:wrap}
+.cp-home-start-actions .db-button{min-height:46px;padding:10px 22px;border-radius:99px;font:600 14px/22px 'IBM Plex Sans KR',sans-serif}
+.cp-home-start-actions .db-button.primary{min-width:240px;background:#ffbc00;color:#24272b;border-color:#ffbc00}
+.cp-home-start-actions .db-button:not(.primary){min-width:145px;background:transparent;border-color:#e1e3e7;color:#4b515b}
+.cp-home-start-meta{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:8px;font:400 12px/20px 'IBM Plex Sans KR',sans-serif;color:#858a93}
+.cp-home-start-meta .cp-kokki-story-link{border:0;background:transparent;min-height:24px;padding:0;font:inherit;color:#72777f;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){.cp-home-intro-page [data-name="Main content"]{gap:24px!important}.cp-home-intro-page .cp-home-intro{padding-top:12px!important}.cp-home-intro-heading h1{font-size:29px;line-height:39px;letter-spacing:-.7px}.cp-home-intro-page .cp-home-intro-heading p{font-size:13px;line-height:21px;margin-top:6px}.cp-home-intro-page .cp-home-intro-tag{font-size:11px;padding:4px 9px}.cp-home-intro-page .cp-kokki-scene{height:auto;aspect-ratio:1.65;margin:8px 0 12px}.cp-home-start-actions{gap:8px}.cp-home-start-actions .db-button{font-size:13px;min-height:44px;padding:9px 12px}.cp-home-start-actions .db-button.primary{min-width:0;flex:1 1 190px;max-width:260px}.cp-home-start-actions .db-button:not(.primary){min-width:0;flex:0 0 auto}.cp-home-start-meta{font-size:11px;gap:12px}}
+
+/* Home city scene: clear introduction and CTA, quiet scenery at each side. */
+.cp-home-intro-page .cp-home-intro{width:100%!important;position:relative!important;padding:0!important;overflow:visible!important}
+.cp-home-hero-tools{display:flex;justify-content:flex-end;align-items:center;align-self:stretch;gap:16px;min-height:32px;margin:0 4px 2px;position:relative;z-index:5}
+.cp-home-hero-tools .cp-kokki-story-link,.cp-home-hero-tools .cp-kokki-replay{position:static;display:inline-flex;align-items:center;justify-content:center;width:auto;height:auto;min-height:32px;padding:4px 0;border:0;border-radius:0;background:transparent;color:#6b655b;font:500 13px/22px 'IBM Plex Sans KR',sans-serif;text-decoration:none}
+.cp-home-hero-tools .cp-kokki-replay{border-left:1px solid #ded9cf;padding-left:16px}
+.cp-home-hero-tools button:hover{color:#24272b;text-decoration:underline;text-underline-offset:4px;background:transparent}
+.cp-home-intro-page .cp-home-intro-top{margin-bottom:8px}
+.cp-home-intro-page .cp-home-intro-heading h1{font-size:42px;line-height:54px;letter-spacing:-1.2px}
+.cp-home-intro-page .cp-home-intro-heading p{font-size:16px;line-height:25px;margin-top:8px;color:#6e737c}
+.cp-home-intro-page .cp-home-start-actions{margin-top:20px;gap:12px;position:relative;z-index:5}
+.cp-home-intro-page .cp-home-start-actions .db-button{min-height:50px;font-size:15px;line-height:24px;padding:12px 28px}
+.cp-home-intro-page .cp-home-start-actions .db-button.primary{min-width:260px;background:#ffbc00;box-shadow:0 5px 12px #ffbc0020}
+.cp-home-intro-page .cp-home-start-actions .db-button:not(.primary){min-width:160px;background:#fff;border-color:#dedbd2;color:#454a50}
+.cp-home-intro-page .cp-kokki-scene{width:100%;height:282px;aspect-ratio:auto;margin:14px 0 0;overflow:hidden;isolation:isolate}
+.cp-home-intro-page .cp-kokki-picture{inset:auto;left:50%;bottom:0;width:640px;max-width:70%;height:270px;transform:translateX(-50%);z-index:2}
+.cp-home-intro-page .cp-kokki-guide{width:38%;bottom:4%;left:2%}
+.cp-home-intro-page .cp-kokki-report{left:64%;top:10%;width:30%}
+.cp-home-intro-page .cp-kokki-complete{left:79%;bottom:0;transform:translateX(-50%);font-size:13px;line-height:22px;padding:3px 13px;border:0;background:#fff0b8}
+.cp-home-city{position:absolute;bottom:0;width:27%;max-width:320px;height:auto;max-height:280px;object-fit:contain;object-position:center bottom;z-index:0;pointer-events:none;user-select:none;image-rendering:pixelated;opacity:.84}
+.cp-home-city-left{left:-12px}.cp-home-city-right{right:-12px;transform:scaleX(-1)}
+@media(min-width:701px) and (max-width:1100px){.cp-home-city{width:23%;opacity:.65}.cp-home-intro-page .cp-kokki-picture{max-width:72%;height:250px}.cp-home-intro-page .cp-kokki-scene{height:260px}}
+@media(max-width:700px){
+ .cp-home-hero-tools{gap:12px;min-height:30px;margin-bottom:8px}
+ .cp-home-hero-tools .cp-kokki-story-link,.cp-home-hero-tools .cp-kokki-replay{font-size:12px;min-height:30px}
+ .cp-home-hero-tools .cp-kokki-replay{padding-left:12px}
+ .cp-home-intro-page .cp-home-intro-heading h1{font-size:30px;line-height:40px;letter-spacing:-.8px}
+ .cp-home-intro-page .cp-home-intro-heading p{font-size:13px;line-height:21px;margin-top:7px}
+ .cp-home-intro-page .cp-home-start-actions{margin-top:16px;gap:8px;flex-wrap:nowrap}
+ .cp-home-intro-page .cp-home-start-actions .db-button{min-height:46px;font-size:13px;line-height:22px;padding:11px 12px}
+ .cp-home-intro-page .cp-home-start-actions .db-button.primary{min-width:0;flex:1 1 auto;max-width:none}
+ .cp-home-intro-page .cp-home-start-actions .db-button:not(.primary){min-width:105px;flex:0 0 auto}
+ .cp-home-intro-page .cp-kokki-scene{height:210px;margin-top:12px;overflow:hidden}
+ .cp-home-intro-page .cp-kokki-picture{max-width:none;width:100%;height:200px}
+ .cp-home-intro-page .cp-kokki-guide{width:43%;left:0;bottom:12%}
+ .cp-home-intro-page .cp-kokki-report{left:64%;width:32%;top:13%}
+ .cp-home-intro-page .cp-kokki-complete{left:80%;bottom:10%;font-size:11px;line-height:18px;padding:3px 8px}
+ .cp-home-city{width:30%;max-height:140px;opacity:.33;bottom:0}
+ .cp-home-city-left{left:-20px}.cp-home-city-right{right:-20px}
+}
+.cp-home-intro-page .is-playing .cp-kokki-complete{animation-name:kokki-city-report-badge}
+@keyframes kokki-city-report-badge{0%,81%{opacity:0;transform:translate(-50%,6px)}92%,100%{opacity:1;transform:translate(-50%,0)}}
+
+.cp-favorites-nav{display:flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;color:#24272b!important}.cp-favorites-nav svg{flex:0 0 auto;width:18px;height:18px}.cp-favorites-nav-label{font:700 14px/21px 'IBM Plex Sans KR',sans-serif;white-space:nowrap}
+
+/* FISIS headcounts remain separate from the withheld employment score. */
+.cp-employment-reference{min-width:0;max-width:100%;margin-top:16px}
+.cp-employment-reference h3{font-size:18px;line-height:1.5;margin:0 0 8px}
+.cp-employment-status{display:inline-block;padding:4px 9px;margin-bottom:12px;border-radius:8px;background:#fff5cd;color:#796114;font-size:12px;line-height:1.5;font-weight:600}
+.cp-employment-reference .db-table{min-width:0;table-layout:fixed;width:100%}
+.cp-employment-reference .db-table th,.cp-employment-reference .db-table td{white-space:normal;overflow-wrap:anywhere;vertical-align:top}
+.cp-employment-reference .cp-muted,.cp-employment-source{font-size:13px;line-height:1.7;overflow-wrap:anywhere}
+.cp-employment-source{color:#697079;margin:10px 0 0}
+.cp-employment-source a,.cp-employment-compare>a{color:#756018;text-underline-offset:3px}
+.cp-employment-compare{margin-top:24px}
+@media(max-width:700px){.cp-employment-reference .db-table th,.cp-employment-reference .db-table td{padding:10px 7px;font-size:12px}.cp-employment-reference h3{font-size:16px}.cp-employment-compare{padding:16px!important}}
+
+/* 2026-11-01: 기업 탐색 한 화면 정리 — 페이지 번호와 관심기업 보기 버튼을 한 줄에 */
+.cp-explorer .cp-pager-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:4px;width:100%}
+.cp-explorer .cp-pager-row .cp-pager{margin:0}
+.cp-explorer .cp-pager-row [data-name="Comparison tray"]{position:static!important;left:auto!important;top:auto!important;margin:0!important;flex:0 0 auto}
+/* 2026-11-02 중요도 버튼 색은 디자인 원본의 예시 선택(4)이 아니라 실제 선택(aria-pressed)을 따른다 */
+[data-name^="Importance "][aria-pressed="false"]{background:#F5F4F0!important}
+[data-name^="Importance "][aria-pressed="true"]{background:#FFBC00!important}
+/* 2026-11-02 모바일 보고서 머리 카드: 기준 칩을 오른쪽 좁은 칸에 몰지 않고 카드 너비 전체로, 적합도는 한 줄(라벨 왼쪽·점수 오른쪽)로 */
+@media(max-width:700px){
+  [data-name="Report identity"] .dp-report-chips{width:100%!important;max-width:none!important;margin:14px 0 0!important;align-self:stretch!important;left:auto!important;position:static!important}
+  [data-name="Report identity"] .fb-chips{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+  [data-name="Report identity"] .fb-chip{padding:6px 6px!important;min-width:0}
+  [data-name="Report identity"] .fb-chip-value{font-size:14px!important}
+  [data-name="Overall match"]{flex-direction:row!important;flex-wrap:wrap!important;align-items:baseline!important;justify-content:space-between!important;width:100%!important;margin-top:14px!important;padding-top:12px!important;border-top:1px solid #ECEAE3!important;height:auto!important}
+  [data-name="Overall match"]>*{text-align:left!important;width:auto!important;position:static!important}
+  [data-name="Overall match"]>:nth-child(3){flex-basis:100%!important;text-align:right!important}
+}
+@media(max-width:700px){
+  [data-name="Report identity"]{gap:0!important;height:auto!important}
+  [data-name="Report identity"] .dp-report-chips{margin-top:16px!important}
+}
+
+/* 2026-11-03 데이터 분석 '숫자 읽는 법' */
+.cp-reading-tips{margin:12px 0 0;padding:12px 14px;border-left:3px solid #ffbc00;background:#fffaf0;border-radius:8px;font:400 12px/1.7 'IBM Plex Sans KR',sans-serif;color:#302f29}.cp-reading-tips>strong{display:block;font-weight:600;margin-bottom:4px}.cp-reading-tips ul{margin:0;padding-left:18px}.cp-reading-tips li{margin:2px 0;overflow-wrap:anywhere}.cp-reading-tips .cp-muted{margin:6px 0 0}.cp-reading-tip-line{margin:8px 0 0;padding:8px 12px;border-left:3px solid #ffbc00;background:#fffaf0;border-radius:8px;font:400 12px/1.7 'IBM Plex Sans KR',sans-serif;color:#302f29}
+/* 2026-11-03 질문 11 사업 유형 군집 */
+.cp-biz-peers{margin:12px 0 0;padding:12px 14px;border:1px solid #e9e7e0;border-radius:8px;background:#fff;font:400 12px/1.7 'IBM Plex Sans KR',sans-serif;color:#302f29}.cp-biz-peers>strong{display:block;font-weight:600;margin-bottom:8px}.cp-biz-peer-list{display:flex;flex-wrap:wrap;gap:6px}.cp-biz-peer{min-height:32px;padding:4px 12px;border:1px solid #e3ddca;border-radius:99px;background:#fffaf0;color:#302f29;font:500 12px/20px 'IBM Plex Sans KR',sans-serif;cursor:pointer}.cp-biz-peer:hover,.cp-biz-peer:focus-visible{border-color:#ffbc00;outline:none}.cp-biz-peers .cp-muted{margin:8px 0 0}

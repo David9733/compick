@@ -1,0 +1,6 @@
+/* 콕이의 기존 40~144px 크기보다 작은 정적인 보조 장식. */
+.kf-cameo{display:flex;align-items:center;justify-content:center;width:36px;height:36px;flex:0 0 36px;margin:0 auto 8px;line-height:0;pointer-events:none;user-select:none;overflow:hidden}
+.kf-crop{display:block;position:relative;flex:none;overflow:hidden;contain:paint}
+.kf-crop img{position:absolute;display:block;max-width:none!important;max-height:none!important;object-fit:fill;image-rendering:pixelated;margin:0!important;padding:0!important;border:0!important;animation:none!important;transform:none!important;box-shadow:none!important}
+.cp-compare-body > p:has(> .kf-cameo){text-align:center}
+@media(max-width:700px){.kf-cameo{margin-bottom:6px}}

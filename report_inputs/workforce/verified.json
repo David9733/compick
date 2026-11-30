@@ -1,0 +1,2826 @@
+{
+  "00264547": {
+    "name": "KG이니시스",
+    "corp_code": "00264547",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260318000474&dcmNo=11135979&eleId=139&offset=6281495&length=40815&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000474",
+    "receipt": "20260318000474",
+    "source_sha256": "6821b7481bfad452dd0e79a00fbb5dbd308747c804f1561d33d4fc2974d57350",
+    "staff_table_index": 5,
+    "staff_total": 216,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 216명으로 공시합니다.",
+      "인원수는 당해 연말 재직자 기준으로 작성했다고 명시합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 17,
+        "unit": "명",
+        "table_index": 7,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "17",
+          "9",
+          "1"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기\n(제28기)",
+            "전기\n(제27기)",
+            "전전기\n(제26기)"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "5",
+            "2",
+            "0"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "12",
+            "7",
+            "1"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 196,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "196",
+          "160",
+          "115"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기\n(제28기)",
+            "전기\n(제27기)",
+            "전전기\n(제26기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "여",
+            "여",
+            "여"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "196",
+            "160",
+            "115"
+          ]
+        ]
+      },
+      {
+        "label": "선택근무제 사용자 수",
+        "value": 0,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 3,
+        "source_row": [
+          "선택근무제 사용자 수",
+          "0",
+          "0",
+          "0"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기\n(제28기)",
+            "전기\n(제27기)",
+            "전전기\n(제26기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "여",
+            "여",
+            "여"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "196",
+            "160",
+            "115"
+          ]
+        ]
+      },
+      {
+        "label": "원격근무제 사용자 수",
+        "value": 0,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 4,
+        "source_row": [
+          "원격근무제(재택근무 포함)\n사용자 수",
+          "0",
+          "0",
+          "0"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기\n(제28기)",
+            "전기\n(제27기)",
+            "전전기\n(제26기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "여",
+            "여",
+            "여"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "196",
+            "160",
+            "115"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00405278": {
+    "name": "KG파이낸셜",
+    "corp_code": "00405278",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260313001362&dcmNo=11122812&eleId=129&offset=4277409&length=37181&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001362",
+    "receipt": "20260313001362",
+    "source_sha256": "3b81fa3ff7beb3ab31d2443217e5afc6f1991f4bc51f45ebbb2bdc67f33f2d71",
+    "staff_table_index": 5,
+    "staff_total": 147,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 147명으로 공시합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 5,
+        "unit": "명",
+        "table_index": 6,
+        "row_index": 3,
+        "source_row": [
+          "전체",
+          "5",
+          "5",
+          "1"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(제26기)",
+            "전기(제25기)",
+            "전전기(제24기)"
+          ],
+          [
+            "육아휴직 사용자수",
+            "남",
+            "2",
+            "1",
+            "-"
+          ],
+          [
+            "여",
+            "3",
+            "4",
+            "1"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 57,
+        "unit": "명",
+        "table_index": 7,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "57",
+          "54",
+          "50"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(제26기)",
+            "당기(제25기)",
+            "전기(제24기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "활용",
+            "활용",
+            "활용"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "57",
+            "54",
+            "50"
+          ]
+        ]
+      },
+      {
+        "label": "선택근무제 사용자 수",
+        "value": 34,
+        "unit": "명",
+        "table_index": 7,
+        "row_index": 3,
+        "source_row": [
+          "선택근무제 사용자 수",
+          "34",
+          "43",
+          "48"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(제26기)",
+            "당기(제25기)",
+            "전기(제24기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "활용",
+            "활용",
+            "활용"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "57",
+            "54",
+            "50"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00357740": {
+    "name": "NHN KCP",
+    "corp_code": "00357740",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified_with_caution",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260318000635&dcmNo=11136981&eleId=118&offset=7167779&length=62000&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000635",
+    "receipt": "20260318000635",
+    "source_sha256": "ce56fac17adb75d188b3a43bfc35974d075e079ed71f6d6d82d425080e523592",
+    "staff_table_index": 6,
+    "staff_total": 452,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 452명으로 공시합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 6,
+        "unit": "명",
+        "table_index": 8,
+        "row_index": 3,
+        "source_row": [
+          "전체",
+          "6",
+          "12",
+          "14"
+        ],
+        "headers": [
+          [
+            "구 분",
+            "당기(31기)",
+            "전기(30기)",
+            "전전기(29기)"
+          ],
+          [
+            "육아휴직 사용자수",
+            "남",
+            "2",
+            "-",
+            "1"
+          ],
+          [
+            "여",
+            "4",
+            "12",
+            "13"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 455,
+        "unit": "명",
+        "table_index": 10,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "455",
+          "407",
+          "393"
+        ],
+        "headers": [
+          [
+            "구 분",
+            "당기(31기)",
+            "전기(30기)",
+            "전전기(29기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "활용",
+            "활용",
+            "활용"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "455",
+            "407",
+            "393"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "원격근무 사용자 수의 산식은 연간 활용 건수를 연간 총 평일 수로 나누는 방식입니다.",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00363769": {
+    "name": "NICE인프라",
+    "corp_code": "00363769",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260323001581&dcmNo=11168806&eleId=126&offset=4723257&length=52324&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001581",
+    "receipt": "20260323001581",
+    "source_sha256": "1a503add4b75f59519b7dab0415a1b84c3c9685d9430a09b41c7bba73411c036",
+    "staff_table_index": 5,
+    "staff_total": 456,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 456명으로 공시합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 9,
+        "unit": "명",
+        "table_index": 7,
+        "row_index": 3,
+        "source_row": [
+          "전체",
+          "9",
+          "7",
+          "13"
+        ],
+        "headers": [
+          [
+            "구분",
+            "제26기(당기)",
+            "제25기(전기)",
+            "제24기(전전기)"
+          ],
+          [
+            "육아휴직 사용자수",
+            "남",
+            "2",
+            "3",
+            "9"
+          ],
+          [
+            "여",
+            "7",
+            "4",
+            "4"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 11,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "11",
+          "6",
+          "-"
+        ],
+        "headers": [
+          [
+            "구분",
+            "제26기(당기)",
+            "제25기(전기)",
+            "제24기(전전기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "활용",
+            "활용",
+            "활용"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "11",
+            "6",
+            "-"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00158325": {
+    "name": "NICE평가정보",
+    "corp_code": "00158325",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260313001207&dcmNo=11121942&eleId=119&offset=4511565&length=59355&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001207",
+    "receipt": "20260313001207",
+    "source_sha256": "e93ff3acdf558236f460fc705536f67f5a33ab37f2b54fdcb51ac602e6014445",
+    "staff_table_index": 4,
+    "staff_total": 770,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 770명으로 공시합니다.",
+      "직원 수와 평균근속은 기준일 재직자 기준입니다.",
+      "급여 총액에는 퇴사자를 포함하며, 평균급여 산정 인원에도 당기 중 퇴직 인원을 포함합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 21,
+        "unit": "명",
+        "table_index": 6,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자 수(전체)",
+          "21",
+          "17",
+          "17"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(42기)",
+            "전기(41기)",
+            "전전기(40기)"
+          ],
+          [
+            "육아휴직 사용자 수(남)",
+            "3",
+            "-",
+            "2"
+          ],
+          [
+            "육아휴직 사용자 수(여)",
+            "18",
+            "5",
+            "5"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 323,
+        "unit": "명",
+        "table_index": 8,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "323",
+          "328",
+          "321"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(42기)",
+            "전기(41기)",
+            "전전기(40기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "활용",
+            "활용",
+            "활용"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "323",
+            "328",
+            "321"
+          ]
+        ]
+      },
+      {
+        "label": "선택근무제 사용자 수",
+        "value": 43,
+        "unit": "명",
+        "table_index": 8,
+        "row_index": 3,
+        "source_row": [
+          "선택근무제 사용자 수",
+          "43",
+          "57",
+          "30"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(42기)",
+            "전기(41기)",
+            "전전기(40기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "활용",
+            "활용",
+            "활용"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "323",
+            "328",
+            "321"
+          ]
+        ]
+      },
+      {
+        "label": "원격근무제 사용자 수",
+        "value": 21,
+        "unit": "명",
+        "table_index": 8,
+        "row_index": 4,
+        "source_row": [
+          "원격근무제(재택근무 포함) 사용자 수",
+          "21",
+          "18",
+          "22"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(42기)",
+            "전기(41기)",
+            "전전기(40기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "활용",
+            "활용",
+            "활용"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "323",
+            "328",
+            "321"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00587457": {
+    "name": "갤럭시아머니트리",
+    "corp_code": "00587457",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified_with_caution",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260323001081&dcmNo=11165423&eleId=128&offset=4144675&length=45370&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001081",
+    "receipt": "20260323001081",
+    "source_sha256": "64412a7671ab9365aca69e48cb2aed373a0bc92ace7122abf6a43f9014d38be4",
+    "staff_table_index": 6,
+    "staff_total": 150,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 150명으로 공시합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 5,
+        "unit": "명",
+        "table_index": 8,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "5",
+          "5",
+          "0"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(제32기)",
+            "전기(제31기)",
+            "전전기(제30기)"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "-",
+            "0",
+            "0"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "5",
+            "5",
+            "0"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 43,
+        "unit": "명",
+        "table_index": 10,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "43",
+          "-",
+          "-"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(제32기)",
+            "전기(제31기)",
+            "전전기(제30기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "시차출퇴근제",
+            "미도입",
+            "미도입"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "43",
+            "-",
+            "-"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "시차출퇴근제 사용자 수는 9~18시 시간대 외 근무자를 포함한 수치입니다.",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00336297": {
+    "name": "고려신용정보",
+    "corp_code": "00336297",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260317000717&dcmNo=11133045&eleId=52&offset=1433654&length=50827&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000717",
+    "receipt": "20260317000717",
+    "source_sha256": "851bf9eec7853c8b259cdecaf916983515055bd91523abb650237c854b52644a",
+    "staff_table_index": 5,
+    "staff_total": 824,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 824명으로 공시합니다.",
+      "직원 현황은 미등기임원을 포함한다고 명시합니다.",
+      "1인 평균급여는 월별 급여 총액을 해당 월 평균 근무 인원으로 나눈 값의 연간 합계입니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 10,
+        "unit": "명",
+        "table_index": 7,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "10",
+          "6",
+          "8"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(35기)",
+            "전기(34기)",
+            "전전기(33기)"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "1",
+            "-",
+            "-"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "9",
+            "6",
+            "8"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00606293": {
+    "name": "나이스디앤비",
+    "corp_code": "00606293",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260317000091&dcmNo=11130718&eleId=52&offset=1222262&length=40182&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000091",
+    "receipt": "20260317000091",
+    "source_sha256": "41c0421377416d0a6d563f7bf0a923cf786d3e5c72ff73d66543cf7b7ba23ae5",
+    "staff_table_index": 5,
+    "staff_total": 288,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 288명으로 공시합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "자녀 출생 후 1년 안에 육아휴직을 사용한 직원 수",
+        "value": 2,
+        "unit": "명",
+        "table_index": 7,
+        "row_index": 3,
+        "source_row": [
+          "자녀를 득하고 1년 안에 육아휴직 사용자수(전체)",
+          "2",
+          "2",
+          "2"
+        ],
+        "headers": [
+          [
+            "구분",
+            "제24기\n(당기)",
+            "제23기\n(전기)",
+            "제22기\n(전전기)"
+          ],
+          [
+            "자녀를 득하고 1년 안에 육아휴직 사용자수(남)",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "자녀를 득하고 1년 안에 육아휴직 사용자수(여)",
+            "2",
+            "2",
+            "2"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 99,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "99",
+          "71",
+          "76"
+        ],
+        "headers": [
+          [
+            "구분",
+            "제24기\n(당기)",
+            "제23기\n(전기)",
+            "제22기\n(전전기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "활용\n(시차출퇴근제)\n(원격근무제)",
+            "활용\n(시차출퇴근제)\n(원격근무제)",
+            "활용\n(시차출퇴근제)\n(원격근무제)"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "99",
+            "71",
+            "76"
+          ]
+        ]
+      },
+      {
+        "label": "원격근무제 사용자 수",
+        "value": 34,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 3,
+        "source_row": [
+          "원격근무제(재택근무 포함) 사용자수",
+          "34",
+          "47",
+          "48"
+        ],
+        "headers": [
+          [
+            "구분",
+            "제24기\n(당기)",
+            "제23기\n(전기)",
+            "제22기\n(전전기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "활용\n(시차출퇴근제)\n(원격근무제)",
+            "활용\n(시차출퇴근제)\n(원격근무제)",
+            "활용\n(시차출퇴근제)\n(원격근무제)"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "99",
+            "71",
+            "76"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00264945": {
+    "name": "나이스정보통신",
+    "corp_code": "00264945",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260316001148&dcmNo=11127398&eleId=130&offset=5016266&length=63576&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001148",
+    "receipt": "20260316001148",
+    "source_sha256": "a144974337600e4a8745aeecbfb38ae9fb0c44812a83dc5f4318c94cce343c6a",
+    "staff_table_index": 5,
+    "staff_total": 432,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 432명으로 공시합니다.",
+      "2025년 10월 합병한 나이스페이먼츠 결제사업부문의 1~9월 급여는 연간 급여 총액에서 제외합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 9,
+        "unit": "명",
+        "table_index": 7,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "9",
+          "5",
+          "3"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(38기)",
+            "전기(37기)",
+            "전전기(36기)"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "3",
+            "3",
+            "-"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "6",
+            "2",
+            "3"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 419,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "419",
+          "230",
+          "238"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(38기)",
+            "전기(37기)",
+            "전전기(36기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "여",
+            "여",
+            "여"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "419",
+            "230",
+            "238"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00389970": {
+    "name": "다날",
+    "corp_code": "00389970",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260319000938&dcmNo=11150367&eleId=134&offset=4847499&length=46500&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000938",
+    "receipt": "20260319000938",
+    "source_sha256": "d6065cedf9d95f6eccd17b5dd67f8c6b5b129e749d8d2659c124d83fa723963f",
+    "staff_table_index": 9,
+    "staff_total": 273,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 273명으로 공시합니다.",
+      "직원 수는 작성기준일 재직 직원과 미등기임원을 기준으로 작성합니다.",
+      "1인 평균급여는 월별 급여 총액을 월평균 근무 인원으로 나눈 값의 연간 합계입니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 18,
+        "unit": "명",
+        "table_index": 12,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자 수(전체)",
+          "18",
+          "16",
+          "9"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(제29기)",
+            "전기(제28기)",
+            "전전기(제27기)"
+          ],
+          [
+            "육아휴직 사용자 수(남)",
+            "8",
+            "7",
+            "2"
+          ],
+          [
+            "육아휴직 사용자 수(여)",
+            "10",
+            "9",
+            "7"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 31,
+        "unit": "명",
+        "table_index": 15,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "31",
+          "24",
+          "29"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(제29기)",
+            "전기(제28기)",
+            "전전기(제27기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "활용",
+            "활용",
+            "활용"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "31",
+            "24",
+            "29"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "01563667": {
+    "name": "더즌",
+    "corp_code": "01563667",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified_with_caution",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260320000486&dcmNo=11155589&eleId=52&offset=1364572&length=48359&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000486",
+    "receipt": "20260320000486",
+    "source_sha256": "2feb8a752f1278c4fdfdc1ebd8539fbd421dfa92bf14e6ce0db6d3bcc5c13a73",
+    "staff_table_index": 6,
+    "staff_total": 149,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 149명으로 공시합니다.",
+      "연간 급여 총액에는 주식매수선택권 행사차익을 포함합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 1,
+        "unit": "명",
+        "table_index": 11,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "1",
+          "1",
+          "-"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기\n(제9기)",
+            "전기\n(제8기)",
+            "전전기\n(제7기)"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "-",
+            "-",
+            "-"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "1",
+            "1",
+            "-"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 5,
+        "unit": "명",
+        "table_index": 14,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "5",
+          "12",
+          "23"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기\n(제9기)",
+            "전기\n(제8기)",
+            "전전기\n(제7기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "-",
+            "-",
+            "-"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "5",
+            "12",
+            "23"
+          ]
+        ]
+      },
+      {
+        "label": "원격근무제 사용자 수",
+        "value": 2,
+        "unit": "명",
+        "table_index": 14,
+        "row_index": 4,
+        "source_row": [
+          "원격근무제(재택근무 포함) 사용자 수",
+          "2",
+          "3",
+          "4"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기\n(제9기)",
+            "전기\n(제8기)",
+            "전전기\n(제7기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "-",
+            "-",
+            "-"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "5",
+            "12",
+            "23"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "유연근무제 활용 여부는 원문에서 대시로 표시되어 있으나, 시차출퇴근 및 원격근무 사용 수치는 별도로 기재되어 있습니다.",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "01466832": {
+    "name": "라피치",
+    "corp_code": "01466832",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260311003697&dcmNo=11107750&eleId=44&offset=726391&length=34952&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003697",
+    "receipt": "20260311003697",
+    "source_sha256": "7cc48976c4ec30a9f4a56853cdfcf9a63a9129d680ab659abe9629bc3e2a69a9",
+    "staff_table_index": 5,
+    "staff_total": 119,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 119명으로 공시합니다."
+    ],
+    "culture_metrics": [],
+    "culture_status": "usage_table_not_found_in_section",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00238199": {
+    "name": "로지시스",
+    "corp_code": "00238199",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified_with_caution",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260318001482&dcmNo=11143188&eleId=48&offset=774348&length=37040&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001482",
+    "receipt": "20260318001482",
+    "source_sha256": "f84c3574bf09011b45e65d201f14d272dabc2fc1462572fde40207a2e31ca919",
+    "staff_table_index": 5,
+    "staff_total": 488,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 488명으로 공시합니다.",
+      "직원 현황은 등기임원을 제외하고 미등기임원을 포함하는 기준입니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 32,
+        "unit": "명",
+        "table_index": 7,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "32",
+          "32",
+          "26"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(30기)",
+            "전기(29기)",
+            "전전기(28기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "부",
+            "부",
+            "부"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "32",
+            "32",
+            "26"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "유연근무제 활용 여부는 원문에 부로 표시되어 있으나, 시차출퇴근 사용자 수는 32명으로 기재되어 있습니다.",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00978075": {
+    "name": "머니무브",
+    "corp_code": "00978075",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260323000299&dcmNo=11161529&eleId=42&offset=505812&length=25746&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000299",
+    "receipt": "20260323000299",
+    "source_sha256": "efbd574206db181cf80f2689d5dbc4778cd7d763722762e0002df49f0edce738",
+    "staff_table_index": 5,
+    "staff_total": 25,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 25명으로 공시합니다."
+    ],
+    "culture_metrics": [],
+    "culture_status": "usage_table_not_found_in_section",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "01138595": {
+    "name": "뱅크웨어글로벌",
+    "corp_code": "01138595",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260828001550&dcmNo=11558088&eleId=54&offset=1634039&length=47346&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260828001550",
+    "receipt": "20260828001550",
+    "source_sha256": "3e37fd4e609d027cb15b5d77ffa4358bc823949a0a80bef05e078b6eff7480f1",
+    "staff_table_index": 6,
+    "staff_total": 388,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 388명으로 공시합니다.",
+      "2025년 12월 31일 기준이며 등기이사를 제외합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 6,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "6",
+          "5",
+          "1",
+          "-"
+        ],
+        "headers": [
+          [
+            "구 분",
+            "당기(제17기)\n(2025년)",
+            "전기(제16기)\n(2024년)",
+            "전전기(제15기)\n(2023년)",
+            "비고"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "2",
+            "3",
+            "0",
+            "-"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "4",
+            "2",
+            "1",
+            "-"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 48,
+        "unit": "명",
+        "table_index": 12,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "48",
+          "-",
+          "-"
+        ],
+        "headers": [
+          [
+            "구 분",
+            "당기(제17기)\n(2025년)",
+            "전기(제16기)\n(2024년)",
+            "전전기(제15기)\n(2023년)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "활용",
+            "-",
+            "-"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "48",
+            "-",
+            "-"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00260745": {
+    "name": "서울평가정보",
+    "corp_code": "00260745",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified_with_caution",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260323000571&dcmNo=11162545&eleId=52&offset=1340271&length=49329&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000571",
+    "receipt": "20260323000571",
+    "source_sha256": "989bc9fe3a6ca27f24edc667d00218633107a026af044ad178e7f0c308d8290d",
+    "staff_table_index": 6,
+    "staff_total": 177,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 177명으로 공시합니다.",
+      "직원 현황은 미등기임원을 포함하고 등기임원을 제외합니다.",
+      "1인 평균급여는 월별 급여 총액을 해당 월 평균 근무 인원으로 나눈 값의 연간 합계입니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 5,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "5",
+          "2",
+          "4"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(34기)",
+            "당기(33기)",
+            "전기(32기)"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "1",
+            "0",
+            "1"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "4",
+            "2",
+            "3"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "유연근무 표의 당기 열은 제33기로 표기되어 있어 2025년 수치로 사용하지 않았습니다.",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "01113499": {
+    "name": "아이티센피엔에스",
+    "corp_code": "01113499",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260318001634&dcmNo=11144393&eleId=52&offset=1657384&length=31409&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001634",
+    "receipt": "20260318001634",
+    "source_sha256": "29d8ac0a30fe1fef1c8e5046d2bd52256c2fad1347ad37f7fbef1e8078306f8f",
+    "staff_table_index": 5,
+    "staff_total": 83,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 83명으로 공시합니다.",
+      "직원 수는 2025년 12월 말 재직자 기준이며, 등기임원을 제외하고 미등기임원을 포함합니다.",
+      "평균급여는 연간 급여 총액을 12월 말 재직 직원 수로 나눈 값입니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 2,
+        "unit": "명",
+        "table_index": 7,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "2",
+          "2",
+          "2"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(제15기)",
+            "전기(제14기)",
+            "전전기(제13기)"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "1",
+            "2",
+            "1"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "1",
+            "-",
+            "1"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 12,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "12",
+          "1",
+          "-"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(제15기)",
+            "전기(제14기)",
+            "전전기(제13기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "활용",
+            "활용",
+            "미활용"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "12",
+            "1",
+            "-"
+          ]
+        ]
+      },
+      {
+        "label": "선택근무제 사용자 수",
+        "value": 45,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 3,
+        "source_row": [
+          "선택근무제 사용자 수",
+          "45",
+          "45",
+          "-"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(제15기)",
+            "전기(제14기)",
+            "전전기(제13기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "활용",
+            "활용",
+            "미활용"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "12",
+            "1",
+            "-"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "01429840": {
+    "name": "아이티아이즈",
+    "corp_code": "01429840",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260319000846&dcmNo=11149678&eleId=129&offset=4212017&length=63299&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000846",
+    "receipt": "20260319000846",
+    "source_sha256": "c7ff8c6cd36f8fd986b237a8a7ec3c06bfa6efe02b9366c9a4752fea63f567fe",
+    "staff_table_index": 5,
+    "staff_total": 286,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 286명으로 공시합니다.",
+      "등기임원에게 지급한 급여는 연간 급여 총액에 포함하지 않습니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 3,
+        "unit": "명",
+        "table_index": 6,
+        "row_index": 4,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "3",
+          "2",
+          "-"
+        ],
+        "headers": [
+          [
+            "(단위: 명, %)"
+          ],
+          [
+            "구분",
+            "당기(14기)",
+            "전기(13기)",
+            "전전기(12기)"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "2",
+            "-",
+            "-"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00595182": {
+    "name": "아톤",
+    "corp_code": "00595182",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260320001370&dcmNo=11160078&eleId=54&offset=2092208&length=31056&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001370",
+    "receipt": "20260320001370",
+    "source_sha256": "5399be295ba6e07bad1ca13dd05b7a0563ef87815e45e8c77de035d850f65cb3",
+    "staff_table_index": 5,
+    "staff_total": 113,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 113명으로 공시합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 2,
+        "unit": "명",
+        "table_index": 6,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "2",
+          "1",
+          "3"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기\n(27기)",
+            "전기\n(26기)",
+            "전전기\n(25기)"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "-",
+            "0",
+            "2"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "2",
+            "1",
+            "1"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 112,
+        "unit": "명",
+        "table_index": 7,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "112",
+          "111",
+          "107"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기\n(27기)",
+            "전기\n(26기)",
+            "전전기\n(25기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "예",
+            "예",
+            "예"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "112",
+            "111",
+            "107"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00331016": {
+    "name": "에프앤가이드",
+    "corp_code": "00331016",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260309001578&dcmNo=11100521&eleId=52&offset=1525680&length=38255&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260309001578",
+    "receipt": "20260309001578",
+    "source_sha256": "e278b58e2ebc8e7c8369538f70bfa8a2b28d282b88ec7379dd15ed1556f515be",
+    "staff_table_index": 6,
+    "staff_total": 160,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 160명으로 공시합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 3,
+        "unit": "명",
+        "table_index": 7,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "3",
+          "7",
+          "8"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(26기)",
+            "전기(25기)",
+            "전전기(24기)"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "-",
+            "-",
+            "-"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "3",
+            "7",
+            "8"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 25,
+        "unit": "명",
+        "table_index": 8,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "25",
+          "26",
+          "25"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(26기)",
+            "전기(25기)",
+            "전전기(24기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "O",
+            "O",
+            "O"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "25",
+            "26",
+            "25"
+          ]
+        ]
+      },
+      {
+        "label": "원격근무제 사용자 수",
+        "value": 1,
+        "unit": "명",
+        "table_index": 8,
+        "row_index": 4,
+        "source_row": [
+          "원격근무제(재택근무 포함) 사용자 수",
+          "1",
+          "1",
+          "1"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(26기)",
+            "전기(25기)",
+            "전전기(24기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "O",
+            "O",
+            "O"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "25",
+            "26",
+            "25"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00323868": {
+    "name": "웹케시",
+    "corp_code": "00323868",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260313001112&dcmNo=11121634&eleId=48&offset=1170453&length=48311&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001112",
+    "receipt": "20260313001112",
+    "source_sha256": "2f5f2a10cb88061f277ba4730a1c1af3799d820e50f09ffea29035e86664e6d9",
+    "staff_table_index": 5,
+    "staff_total": 264,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 264명으로 공시합니다.",
+      "평균근속연수에는 계열회사 등의 재직기간을 포함합니다."
+    ],
+    "culture_metrics": [],
+    "culture_status": "usage_table_not_found_in_section",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00353610": {
+    "name": "이니텍",
+    "corp_code": "00353610",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260320001193&dcmNo=11159006&eleId=52&offset=1691064&length=41066&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001193",
+    "receipt": "20260320001193",
+    "source_sha256": "8f87e4be6458ff450a609eb64ac2d4ab9396efb42a71311aa727d40753a9b84b",
+    "staff_table_index": 5,
+    "staff_total": 129,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 129명으로 공시합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 7,
+        "unit": "명",
+        "table_index": 7,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "7",
+          "4",
+          "4"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(제29기)",
+            "전기(제28기)",
+            "전전기(제27기)"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "1",
+            "2",
+            "1"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "6",
+            "2",
+            "3"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 127,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "127",
+          "147",
+          "173"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(2025년)",
+            "전기(2024년)",
+            "전전기(2023년)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "시차출퇴근제",
+            "시차출퇴근제",
+            "시차출퇴근제"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "127",
+            "147",
+            "173"
+          ]
+        ]
+      },
+      {
+        "label": "원격근무제 사용자 수",
+        "value": 2,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 4,
+        "source_row": [
+          "원격근무제(재택근무 포함) 사용자 수",
+          "2",
+          "-",
+          "-"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(2025년)",
+            "전기(2024년)",
+            "전전기(2023년)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "시차출퇴근제",
+            "시차출퇴근제",
+            "시차출퇴근제"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "127",
+            "147",
+            "173"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00634728": {
+    "name": "이크레더블",
+    "corp_code": "00634728",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260318000576&dcmNo=11136631&eleId=52&offset=980997&length=44200&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000576",
+    "receipt": "20260318000576",
+    "source_sha256": "3c2604f3512f1dd673f92178a0a7bbfbec2c4913eb5f6317c2bf06bb1e941978",
+    "staff_table_index": 5,
+    "staff_total": 209,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 209명으로 공시합니다.",
+      "인원, 급여, 근속연수 계산에서 등기임원을 제외합니다.",
+      "직원 수는 2025년 말 재직자 기준이며, 평균급여는 지급명세서 합계금액을 인원수로 나눈 값입니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 5,
+        "unit": "명",
+        "table_index": 7,
+        "row_index": 3,
+        "source_row": [
+          "전체",
+          "5",
+          "3",
+          "4"
+        ],
+        "headers": [
+          [
+            "구 분",
+            "제26기(당기)",
+            "제25기(전기)",
+            "제24기(전전기)"
+          ],
+          [
+            "육아휴직 사용자 수",
+            "남",
+            "3",
+            "1",
+            "-"
+          ],
+          [
+            "여",
+            "2",
+            "2",
+            "4"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 39,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "39",
+          "7",
+          "10"
+        ],
+        "headers": [
+          [
+            "구 분",
+            "제26기(당기)",
+            "제25기(전기)",
+            "제24기(전전기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "활용",
+            "활용",
+            "활용"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "39",
+            "7",
+            "10"
+          ]
+        ]
+      },
+      {
+        "label": "원격근무제 사용자 수",
+        "value": 39,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 4,
+        "source_row": [
+          "원격근무제(재택근무 포함) 사용자 수",
+          "39",
+          "40",
+          "40"
+        ],
+        "headers": [
+          [
+            "구 분",
+            "제26기(당기)",
+            "제25기(전기)",
+            "제24기(전전기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "활용",
+            "활용",
+            "활용"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "39",
+            "7",
+            "10"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00641171": {
+    "name": "인지소프트",
+    "corp_code": "00641171",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260814001568&dcmNo=11530303&eleId=54&offset=1417389&length=24415&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814001568",
+    "receipt": "20260814001568",
+    "source_sha256": "1d46637477183b8a9187721274f5bab7b7aa3074ee4ace73b2b92275fe2357b9",
+    "staff_table_index": 5,
+    "staff_total": 142,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 142명으로 공시합니다.",
+      "평균급여는 급여 총액을 직원 수로 나눈 단순 평균입니다.",
+      "평균근속연수는 신입사원을 포함한 전체 직원 기준입니다."
+    ],
+    "culture_metrics": [],
+    "culture_status": "usage_table_not_found_in_section",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00491415": {
+    "name": "인포바인",
+    "corp_code": "00491415",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260319000903&dcmNo=11150140&eleId=52&offset=1301762&length=26443&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000903",
+    "receipt": "20260319000903",
+    "source_sha256": "4f65ef84408206c263f8272636910f89eece79d9a8be13fe2186e569075153f0",
+    "staff_table_index": 5,
+    "staff_total": 90,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 90명으로 공시합니다."
+    ],
+    "culture_metrics": [],
+    "culture_status": "usage_table_not_found_in_section",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "01244601": {
+    "name": "카카오페이",
+    "corp_code": "01244601",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified_with_caution",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260312001366&dcmNo=11117152&eleId=132&offset=7244235&length=67725&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001366",
+    "receipt": "20260312001366",
+    "source_sha256": "352b69fe5b27f86107e73dc7b0561adef6204d4e3bb1b52c1b5230e03692b9d1",
+    "staff_table_index": 9,
+    "staff_total": 1282,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 1,282명으로 공시합니다.",
+      "직원 현황은 등기임원을 제외하고 미등기임원을 포함합니다.",
+      "급여 총액은 주식매수선택권 행사이익을 제외하며, 평균급여는 월별 급여 지급 인원 기준으로 산정합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 72,
+        "unit": "명",
+        "table_index": 12,
+        "row_index": 3,
+        "source_row": [
+          "전체",
+          "72",
+          "83",
+          "55"
+        ],
+        "headers": [
+          [
+            "구분",
+            "제9기\n(당기)",
+            "제8기\n(전기)",
+            "제7기\n(전전기)"
+          ],
+          [
+            "육아휴직 사용자수",
+            "남",
+            "24",
+            "24",
+            "19"
+          ],
+          [
+            "여",
+            "48",
+            "59",
+            "36"
+          ]
+        ]
+      },
+      {
+        "label": "선택근무제 사용자 수",
+        "value": 1282,
+        "unit": "명",
+        "table_index": 15,
+        "row_index": 3,
+        "source_row": [
+          "선택근무제 사용자 수",
+          "1,282",
+          "1,198",
+          "1,183"
+        ],
+        "headers": [
+          [
+            "구분",
+            "제9기\n(당기)",
+            "제8기\n(전기)",
+            "제7기\n(전전기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "Y",
+            "Y",
+            "Y"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "-",
+            "-",
+            "-"
+          ]
+        ]
+      },
+      {
+        "label": "원격근무제 사용자 수",
+        "value": 1282,
+        "unit": "명",
+        "table_index": 15,
+        "row_index": 4,
+        "source_row": [
+          "원격근무제(재택근무 포함) 사용자 수",
+          "1,282",
+          "-",
+          "1,183"
+        ],
+        "headers": [
+          [
+            "구분",
+            "제9기\n(당기)",
+            "제8기\n(전기)",
+            "제7기\n(전전기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "Y",
+            "Y",
+            "Y"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "-",
+            "-",
+            "-"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "원격근무 수치는 임신, 부상 및 질병, 가족돌봄 사유의 한시적 원격근무를 제외한 공시값입니다.",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00349732": {
+    "name": "코나아이",
+    "corp_code": "00349732",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260311003779&dcmNo=11108080&eleId=135&offset=5491863&length=77191&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003779",
+    "receipt": "20260311003779",
+    "source_sha256": "2a9ba0ec94c940e82bc03fb10e94ceee3f9f691dfb2024dbf70d1ca3611311e0",
+    "staff_table_index": 6,
+    "staff_total": 383,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 383명으로 공시합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 23,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "23",
+          "16",
+          "12"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기\n(제 28기)",
+            "전기\n(제27기)",
+            "전전기\n(제 26기)"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "7",
+            "3",
+            "2"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "16",
+            "13",
+            "10"
+          ]
+        ]
+      },
+      {
+        "label": "원격근무제 사용자 수",
+        "value": 32,
+        "unit": "명",
+        "table_index": 12,
+        "row_index": 4,
+        "source_row": [
+          "원격근무제(재택근무포함) 사용자 수",
+          "32",
+          "33",
+          "113"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기\n(제 28기)",
+            "전기\n(제27기)",
+            "전전기\n(제 26기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "여",
+            "여",
+            "여"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "-",
+            "-",
+            "-"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "01311055": {
+    "name": "쿠콘",
+    "corp_code": "01311055",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260319001041&dcmNo=11151091&eleId=88&offset=2593900&length=47350&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001041",
+    "receipt": "20260319001041",
+    "source_sha256": "22d77376041f5815917dca0f8294a72acb607f7fb800a0691a2766ebbf095877",
+    "staff_table_index": 5,
+    "staff_total": 212,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 212명으로 공시합니다.",
+      "평균근속연수에는 계열회사 등의 재직기간을 포함합니다."
+    ],
+    "culture_metrics": [],
+    "culture_status": "usage_table_not_found_in_section",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "01142075": {
+    "name": "핑거",
+    "corp_code": "01142075",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260323001250&dcmNo=11166567&eleId=52&offset=1704885&length=32769&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001250",
+    "receipt": "20260323001250",
+    "source_sha256": "98174e9739bcaa663df33b19ae7e6433a776964a7b1a1a79580696dfcae07df6",
+    "staff_table_index": 5,
+    "staff_total": 295,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 295명으로 공시합니다.",
+      "2025년 직원 현황은 임원을 제외한 기준입니다.",
+      "연간 급여 총액에는 퇴사자를 포함하며, 평균급여는 급여 총액을 인원수로 나눈 단순 평균입니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 6,
+        "unit": "명",
+        "table_index": 7,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "6",
+          "3",
+          "2"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(제26기)",
+            "전기(제25기)",
+            "전전기(제24기)"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "2",
+            "1",
+            "-"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "4",
+            "2",
+            "2"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 4,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "4",
+          "4",
+          "-"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(제26기)",
+            "전기(제25기)",
+            "전전기(제24기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "도입, 활용",
+            "도입, 활용",
+            "도입, 활용"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "4",
+            "4",
+            "-"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00156956": {
+    "name": "한국기업평가",
+    "corp_code": "00156956",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260326001257&dcmNo=11183930&eleId=54&offset=1707299&length=34715&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260326001257",
+    "receipt": "20260326001257",
+    "source_sha256": "710db19f91dd9bc92e9e00d17bb30f6741ed982f217123dcb9ea10a66ae0d021",
+    "staff_table_index": 3,
+    "staff_total": 172,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 172명으로 공시합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 7,
+        "unit": "명",
+        "table_index": 5,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "7",
+          "7",
+          "8"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(제44기)\n2025.12.31",
+            "전기(제43기)\n2024년",
+            "전전기(제42기)\n2023년"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "2",
+            "2",
+            "1"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "5",
+            "5",
+            "7"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00306454": {
+    "name": "한국정보인증",
+    "corp_code": "00306454",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260318001623&dcmNo=11144277&eleId=137&offset=7505463&length=48129&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001623",
+    "receipt": "20260318001623",
+    "source_sha256": "2fc0f387dc2ce782f1058e0f0aab742c814739506bdfa8301580f3450bc336ed",
+    "staff_table_index": 5,
+    "staff_total": 141,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 141명으로 공시합니다.",
+      "연간 급여 총액에는 2025년에 퇴사한 미등기임원 1명의 급여가 포함됩니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 2,
+        "unit": "명",
+        "table_index": 6,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "2",
+          "-",
+          "1"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기\n(제27기)",
+            "전기\n(제26기)",
+            "전전기\n(제25기)"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "-",
+            "-",
+            "-"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "2",
+            "-",
+            "1"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 27,
+        "unit": "명",
+        "table_index": 7,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "27",
+          "-",
+          "-"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기\n(제27기)",
+            "전기\n(제26기)",
+            "전전기\n(제25기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "여",
+            "부",
+            "부"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "27",
+            "-",
+            "-"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00159342": {
+    "name": "한국정보통신",
+    "corp_code": "00159342",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260312001132&dcmNo=11116078&eleId=124&offset=3791322&length=46092&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001132",
+    "receipt": "20260312001132",
+    "source_sha256": "ec7cde9cc3ca8f995b0f2e94b64f2c8693662017b9cbb5eb5c071f7c16b03aeb",
+    "staff_table_index": 5,
+    "staff_total": 281,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 281명으로 공시합니다.",
+      "직원 수와 평균근속은 작성기준일 재직 인원 기준이며 미등기임원을 포함합니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 12,
+        "unit": "명",
+        "table_index": 7,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "12",
+          "9",
+          "4"
+        ],
+        "headers": [
+          [
+            "구분",
+            "제40기",
+            "제39기",
+            "제38기"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "7",
+            "3",
+            "-"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "5",
+            "6",
+            "4"
+          ]
+        ]
+      },
+      {
+        "label": "선택근무제 사용자 수",
+        "value": 41,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 3,
+        "source_row": [
+          "선택근무제 사용자 수",
+          "41",
+          "52",
+          "48"
+        ],
+        "headers": [
+          [
+            "구분",
+            "제40기",
+            "제39기",
+            "제38기"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "도입",
+            "도입",
+            "도입"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "-",
+            "-",
+            "-"
+          ]
+        ]
+      },
+      {
+        "label": "원격근무제 사용자 수",
+        "value": 2,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 4,
+        "source_row": [
+          "원격근무제(재택근무 포함)\n사용자 수",
+          "2",
+          "1",
+          "-"
+        ],
+        "headers": [
+          [
+            "구분",
+            "제40기",
+            "제39기",
+            "제38기"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "도입",
+            "도입",
+            "도입"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "-",
+            "-",
+            "-"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "01445024": {
+    "name": "한패스",
+    "corp_code": "01445024",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified_with_caution",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260327001386&dcmNo=11190267&eleId=52&offset=1579208&length=52784&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327001386",
+    "receipt": "20260327001386",
+    "source_sha256": "ab669a43374a67eadcdba3a337efc0717c1bae048bc08a7eccd1b5f273db2d7e",
+    "staff_table_index": 5,
+    "staff_total": 323,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 323명으로 공시합니다.",
+      "직원 수는 등기임원을 제외한 기준입니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 1,
+        "unit": "명",
+        "table_index": 9,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "1",
+          "3",
+          "2"
+        ],
+        "headers": [
+          [
+            "구분",
+            "2025년\n(제9기)",
+            "2024년\n(제8기)",
+            "2023년\n(제7기)"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "-",
+            "-",
+            "1"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "1",
+            "3",
+            "1"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "제도 사용 수치는 연도에 걸친 휴직 및 분할 사용의 중복 집계를 포함할 수 있습니다.",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  },
+  "00763701": {
+    "name": "헥토파이낸셜",
+    "corp_code": "00763701",
+    "fiscal_year": 2025,
+    "reviewed_at": "2026-10-27",
+    "status": "verified_with_caution",
+    "source_url": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20260319001380&dcmNo=11153567&eleId=129&offset=5018692&length=42798&dtd=dart4.xsd",
+    "main_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001380",
+    "receipt": "20260319001380",
+    "source_sha256": "04d83b5893586a06ae0bccaf63abdbd0e4819403e393bf5b9660b58fd4f76961",
+    "staff_table_index": 3,
+    "staff_total": 222,
+    "staff_basis": [
+      "직원 현황표는 기간의 정함이 없는 근로자와 기간제 근로자를 구분하며, 합계 222명으로 공시합니다.",
+      "직원 현황은 미등기임원을 포함합니다.",
+      "1인 평균급여는 연간 보수 총액을 기준일 현재 인원수로 나눈 단순 평균입니다."
+    ],
+    "culture_metrics": [
+      {
+        "label": "육아휴직 사용자 수",
+        "value": 5,
+        "unit": "명",
+        "table_index": 4,
+        "row_index": 3,
+        "source_row": [
+          "육아휴직 사용자수(전체)",
+          "5",
+          "10",
+          "5"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기(제26기)",
+            "전기(제25기)",
+            "전전기(제24기)"
+          ],
+          [
+            "육아휴직 사용자수(남)",
+            "0",
+            "5",
+            "2"
+          ],
+          [
+            "육아휴직 사용자수(여)",
+            "5",
+            "5",
+            "3"
+          ]
+        ]
+      },
+      {
+        "label": "시차출퇴근제 사용자 수",
+        "value": 25,
+        "unit": "명",
+        "table_index": 5,
+        "row_index": 2,
+        "source_row": [
+          "시차출퇴근제 사용자 수",
+          "25",
+          "16",
+          "14"
+        ],
+        "headers": [
+          [
+            "구분",
+            "당기\n(제26기)",
+            "전기(제25기)",
+            "전전기(제24기)"
+          ],
+          [
+            "유연근무제 활용 여부",
+            "-",
+            "-",
+            "-"
+          ],
+          [
+            "시차출퇴근제 사용자 수",
+            "25",
+            "16",
+            "14"
+          ]
+        ]
+      }
+    ],
+    "culture_status": "usage_disclosed",
+    "caution": "유연근무제 활용 여부는 원문에서 대시로 표시되어 있으나, 시차출퇴근 사용자 수는 25명으로 기재되어 있습니다.",
+    "review_scope": "2025년 사업보고서, 임원 및 직원 등의 현황 본문과 표 주석. 전체 공개 자료에 대한 부재 판정이 아님."
+  }
+}

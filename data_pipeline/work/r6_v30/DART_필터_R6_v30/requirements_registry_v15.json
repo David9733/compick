@@ -1,0 +1,506 @@
+{
+  "registry_version": 15,
+  "score_version": 14,
+  "score_weights_changed": false,
+  "sources_verified_2026_10_25": [
+    {
+      "title": "OpenDART 단일회사 전체 재무제표",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS003&apiId=2019020"
+    },
+    {
+      "title": "OpenDART 직원현황",
+      "url": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS002&apiId=2019011"
+    }
+  ],
+  "fields": [
+    {
+      "key": "assets",
+      "label": "자산총계",
+      "role": "dart_scored_input",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": "assets",
+      "periods": "Latest FY plus comparative/opening years as required; four annual receipts collected by default",
+      "admission_rule": "Existing account_filter mappings/sign/dedup/identity validation. OFS baseline, never cross-scope aggregation. Keep each receipt independently."
+    },
+    {
+      "key": "liabilities",
+      "label": "부채총계",
+      "role": "dart_scored_input",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": "liabilities",
+      "periods": "Latest FY plus comparative/opening years as required; four annual receipts collected by default",
+      "admission_rule": "Existing account_filter mappings/sign/dedup/identity validation. OFS baseline, never cross-scope aggregation. Keep each receipt independently."
+    },
+    {
+      "key": "equity",
+      "label": "자본총계",
+      "role": "dart_scored_input",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": "equity",
+      "periods": "Latest FY plus comparative/opening years as required; four annual receipts collected by default",
+      "admission_rule": "Existing account_filter mappings/sign/dedup/identity validation. OFS baseline, never cross-scope aggregation. Keep each receipt independently."
+    },
+    {
+      "key": "current_assets",
+      "label": "유동자산",
+      "role": "dart_scored_input",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": "current_assets",
+      "periods": "Latest FY plus comparative/opening years as required; four annual receipts collected by default",
+      "admission_rule": "Existing account_filter mappings/sign/dedup/identity validation. OFS baseline, never cross-scope aggregation. Keep each receipt independently."
+    },
+    {
+      "key": "current_liab",
+      "label": "유동부채",
+      "role": "dart_scored_input",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": "current_liab",
+      "periods": "Latest FY plus comparative/opening years as required; four annual receipts collected by default",
+      "admission_rule": "Existing account_filter mappings/sign/dedup/identity validation. OFS baseline, never cross-scope aggregation. Keep each receipt independently."
+    },
+    {
+      "key": "revenue",
+      "label": "매출액",
+      "role": "dart_scored_input",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": "revenue",
+      "periods": "Latest FY plus comparative/opening years as required; four annual receipts collected by default",
+      "admission_rule": "Existing account_filter mappings/sign/dedup/identity validation. OFS baseline, never cross-scope aggregation. Keep each receipt independently."
+    },
+    {
+      "key": "op_income",
+      "label": "영업이익",
+      "role": "dart_scored_input",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": "op_income",
+      "periods": "Latest FY plus comparative/opening years as required; four annual receipts collected by default",
+      "admission_rule": "Existing account_filter mappings/sign/dedup/identity validation. OFS baseline, never cross-scope aggregation. Keep each receipt independently."
+    },
+    {
+      "key": "net_income",
+      "label": "당기순이익",
+      "role": "dart_scored_input",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": "net_income",
+      "periods": "Latest FY plus comparative/opening years as required; four annual receipts collected by default",
+      "admission_rule": "Existing account_filter mappings/sign/dedup/identity validation. OFS baseline, never cross-scope aggregation. Keep each receipt independently."
+    },
+    {
+      "key": "st_borrowings",
+      "label": "단기차입금",
+      "role": "dart_scored_input",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": "st_borrowings",
+      "periods": "Latest FY plus comparative/opening years as required; four annual receipts collected by default",
+      "admission_rule": "Existing account_filter mappings/sign/dedup/identity validation. OFS baseline, never cross-scope aggregation. Keep each receipt independently."
+    },
+    {
+      "key": "current_ltd",
+      "label": "유동성장기부채",
+      "role": "dart_scored_input",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": "current_ltd",
+      "periods": "Latest FY plus comparative/opening years as required; four annual receipts collected by default",
+      "admission_rule": "Existing account_filter mappings/sign/dedup/identity validation. OFS baseline, never cross-scope aggregation. Keep each receipt independently."
+    },
+    {
+      "key": "lt_borrowings",
+      "label": "장기차입금",
+      "role": "dart_scored_input",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": "lt_borrowings",
+      "periods": "Latest FY plus comparative/opening years as required; four annual receipts collected by default",
+      "admission_rule": "Existing account_filter mappings/sign/dedup/identity validation. OFS baseline, never cross-scope aggregation. Keep each receipt independently."
+    },
+    {
+      "key": "bonds",
+      "label": "사채",
+      "role": "dart_scored_input",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": "bonds",
+      "periods": "Latest FY plus comparative/opening years as required; four annual receipts collected by default",
+      "admission_rule": "Existing account_filter mappings/sign/dedup/identity validation. OFS baseline, never cross-scope aggregation. Keep each receipt independently."
+    },
+    {
+      "key": "combined_borrowings",
+      "label": "기간구분없는차입금",
+      "role": "dart_scored_input",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": "combined_borrowings",
+      "periods": "Latest FY plus comparative/opening years as required; four annual receipts collected by default",
+      "admission_rule": "Existing account_filter mappings/sign/dedup/identity validation. OFS baseline, never cross-scope aggregation. Keep each receipt independently."
+    },
+    {
+      "key": "revenue_growth",
+      "label": "매출액증가율",
+      "role": "derived_scored",
+      "source": "validated DART canonical cells",
+      "source_fields": "revenue_y/revenue_y1-1",
+      "periods": "Latest FY; four asset FYs allow three-year sensitivity only",
+      "admission_rule": "Use existing score-v14 denominator/negative-equity/missing policy and fixed industry reference. This registry does not change scoring."
+    },
+    {
+      "key": "assets_growth",
+      "label": "총자산증가율",
+      "role": "derived_scored",
+      "source": "validated DART canonical cells",
+      "source_fields": "assets_y/assets_y1-1",
+      "periods": "Latest FY; four asset FYs allow three-year sensitivity only",
+      "admission_rule": "Use existing score-v14 denominator/negative-equity/missing policy and fixed industry reference. This registry does not change scoring."
+    },
+    {
+      "key": "operating_margin",
+      "label": "매출액영업이익률",
+      "role": "derived_scored",
+      "source": "validated DART canonical cells",
+      "source_fields": "op_income_y/revenue_y",
+      "periods": "Latest FY; four asset FYs allow three-year sensitivity only",
+      "admission_rule": "Use existing score-v14 denominator/negative-equity/missing policy and fixed industry reference. This registry does not change scoring."
+    },
+    {
+      "key": "roa",
+      "label": "ROA",
+      "role": "derived_scored",
+      "source": "validated DART canonical cells",
+      "source_fields": "net_income_y / ((assets_y+assets_y1)/2)",
+      "periods": "Latest FY; four asset FYs allow three-year sensitivity only",
+      "admission_rule": "Use existing score-v14 denominator/negative-equity/missing policy and fixed industry reference. This registry does not change scoring."
+    },
+    {
+      "key": "debt_ratio",
+      "label": "부채비율",
+      "role": "derived_scored",
+      "source": "validated DART canonical cells",
+      "source_fields": "liabilities_y/equity_y",
+      "periods": "Latest FY; four asset FYs allow three-year sensitivity only",
+      "admission_rule": "Use existing score-v14 denominator/negative-equity/missing policy and fixed industry reference. This registry does not change scoring."
+    },
+    {
+      "key": "borrowings_dependency",
+      "label": "차입금의존도",
+      "role": "derived_scored",
+      "source": "validated DART canonical cells",
+      "source_fields": "total_borrowings_y/assets_y",
+      "periods": "Latest FY; four asset FYs allow three-year sensitivity only",
+      "admission_rule": "Use existing score-v14 denominator/negative-equity/missing policy and fixed industry reference. This registry does not change scoring."
+    },
+    {
+      "key": "current_ratio",
+      "label": "유동비율",
+      "role": "derived_scored",
+      "source": "validated DART canonical cells",
+      "source_fields": "current_assets_y/current_liab_y",
+      "periods": "Latest FY; four asset FYs allow three-year sensitivity only",
+      "admission_rule": "Use existing score-v14 denominator/negative-equity/missing policy and fixed industry reference. This registry does not change scoring."
+    },
+    {
+      "key": "total_borrowings",
+      "label": "총차입금 리스제외",
+      "role": "derived_scored",
+      "source": "validated BS debt cells",
+      "source_fields": "st_borrowings+current_ltd+lt_borrowings+bonds+combined_borrowings",
+      "periods": "FY y",
+      "admission_rule": "Parent-child same-row overlap eliminated. Missing component is not zero without complete debt evidence."
+    },
+    {
+      "key": "ocf",
+      "label": "ocf",
+      "role": "dart_scored_input",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": [
+        "ifrs-full_CashFlowsFromUsedInOperatingActivities"
+      ],
+      "periods": "FY y,y-1,y-2 from a single aligned annual receipt",
+      "admission_rule": "CF classification kept separate. Pure API absence never zero. Generic finance cost never P&L interest-expense substitute. interest paid canonical cash payment magnitude retains raw sign."
+    },
+    {
+      "key": "interest_paid_operating",
+      "label": "interest_paid_operating",
+      "role": "dart_scored_input",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": [
+        "ifrs-full_InterestPaidClassifiedAsOperatingActivities"
+      ],
+      "periods": "FY y,y-1,y-2 from a single aligned annual receipt",
+      "admission_rule": "CF classification kept separate. Pure API absence never zero. Generic finance cost never P&L interest-expense substitute. interest paid canonical cash payment magnitude retains raw sign."
+    },
+    {
+      "key": "interest_paid_investing",
+      "label": "interest_paid_investing",
+      "role": "dart_context_optional",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": [
+        "ifrs-full_InterestPaidClassifiedAsInvestingActivities"
+      ],
+      "periods": "FY y,y-1,y-2 from a single aligned annual receipt",
+      "admission_rule": "CF classification kept separate. Pure API absence never zero. Generic finance cost never P&L interest-expense substitute. interest paid canonical cash payment magnitude retains raw sign."
+    },
+    {
+      "key": "interest_paid_financing",
+      "label": "interest_paid_financing",
+      "role": "dart_context_optional",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": [
+        "ifrs-full_InterestPaidClassifiedAsFinancingActivities"
+      ],
+      "periods": "FY y,y-1,y-2 from a single aligned annual receipt",
+      "admission_rule": "CF classification kept separate. Pure API absence never zero. Generic finance cost never P&L interest-expense substitute. interest paid canonical cash payment magnitude retains raw sign."
+    },
+    {
+      "key": "interest_received_operating",
+      "label": "interest_received_operating",
+      "role": "dart_context_optional",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": [
+        "ifrs-full_InterestReceivedClassifiedAsOperatingActivities"
+      ],
+      "periods": "FY y,y-1,y-2 from a single aligned annual receipt",
+      "admission_rule": "CF classification kept separate. Pure API absence never zero. Generic finance cost never P&L interest-expense substitute. interest paid canonical cash payment magnitude retains raw sign."
+    },
+    {
+      "key": "interest_received_investing",
+      "label": "interest_received_investing",
+      "role": "dart_context_optional",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": [
+        "ifrs-full_InterestReceivedClassifiedAsInvestingActivities"
+      ],
+      "periods": "FY y,y-1,y-2 from a single aligned annual receipt",
+      "admission_rule": "CF classification kept separate. Pure API absence never zero. Generic finance cost never P&L interest-expense substitute. interest paid canonical cash payment magnitude retains raw sign."
+    },
+    {
+      "key": "interest_received_financing",
+      "label": "interest_received_financing",
+      "role": "dart_context_optional",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": [
+        "ifrs-full_InterestReceivedClassifiedAsFinancingActivities"
+      ],
+      "periods": "FY y,y-1,y-2 from a single aligned annual receipt",
+      "admission_rule": "CF classification kept separate. Pure API absence never zero. Generic finance cost never P&L interest-expense substitute. interest paid canonical cash payment magnitude retains raw sign."
+    },
+    {
+      "key": "dividends_received_operating",
+      "label": "dividends_received_operating",
+      "role": "dart_context_optional",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": [
+        "ifrs-full_DividendsReceivedClassifiedAsOperatingActivities"
+      ],
+      "periods": "FY y,y-1,y-2 from a single aligned annual receipt",
+      "admission_rule": "CF classification kept separate. Pure API absence never zero. Generic finance cost never P&L interest-expense substitute. interest paid canonical cash payment magnitude retains raw sign."
+    },
+    {
+      "key": "dividends_received_investing",
+      "label": "dividends_received_investing",
+      "role": "dart_context_optional",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": [
+        "ifrs-full_DividendsReceivedClassifiedAsInvestingActivities"
+      ],
+      "periods": "FY y,y-1,y-2 from a single aligned annual receipt",
+      "admission_rule": "CF classification kept separate. Pure API absence never zero. Generic finance cost never P&L interest-expense substitute. interest paid canonical cash payment magnitude retains raw sign."
+    },
+    {
+      "key": "dividends_received_financing",
+      "label": "dividends_received_financing",
+      "role": "dart_context_optional",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": [
+        "ifrs-full_DividendsReceivedClassifiedAsFinancingActivities"
+      ],
+      "periods": "FY y,y-1,y-2 from a single aligned annual receipt",
+      "admission_rule": "CF classification kept separate. Pure API absence never zero. Generic finance cost never P&L interest-expense substitute. interest paid canonical cash payment magnitude retains raw sign."
+    },
+    {
+      "key": "interest_expense_pnl",
+      "label": "interest_expense_pnl",
+      "role": "dart_context_optional",
+      "source": "fnlttSinglAcntAll.json",
+      "source_fields": [
+        "ifrs-full_InterestExpense",
+        "dart_InterestExpenseFinanceExpense"
+      ],
+      "periods": "FY y,y-1,y-2 from a single aligned annual receipt",
+      "admission_rule": "CF classification kept separate. Pure API absence never zero. Generic finance cost never P&L interest-expense substitute. interest paid canonical cash payment magnitude retains raw sign."
+    },
+    {
+      "key": "ocf_preinterest",
+      "label": "지급이자 조정영업CF",
+      "role": "derived_scored",
+      "source": "validated CF + optional exact full-primary-table adjudication",
+      "source_fields": "ocf+interest_paid_operating",
+      "periods": "FY y,y-1,y-2",
+      "admission_rule": "Operating-interest absence can only be adjudicated from complete matching receipt/source hash/scope/year. Financing-only API tag alone insufficient. Existing signed source audited separately."
+    },
+    {
+      "key": "cash_level",
+      "label": "지급이자조정CF/평균자산",
+      "role": "derived_scored",
+      "source": "validated canonical cells",
+      "source_fields": "ocf_preinterest_y / ((assets_y+assets_y1)/2)",
+      "periods": "Latest FY",
+      "admission_rule": "Positive denominator, operating-interest basis verified. Existing score-v14 normalization policy remains."
+    },
+    {
+      "key": "cash_frequency",
+      "label": "지급이자조정CF 양수빈도",
+      "role": "derived_scored",
+      "source": "validated canonical cells",
+      "source_fields": "count(ocf_preinterest_y_i>0)/3",
+      "periods": "FY y,y-1,y-2",
+      "admission_rule": "All three years verified, otherwise unknown. Not a mean-asset ratio."
+    },
+    {
+      "key": "salary_disclosed",
+      "label": "회사공시 1인 평균급여",
+      "role": "dart_scored_input",
+      "source": "empSttus.json plus document.xml matched receipt",
+      "source_fields": "jan_salary_am; company total employee table and declared monetary unit",
+      "periods": "Latest FY",
+      "admission_rule": "Use disclosed company aggregate; do not recompute from end-year headcount. API detail-only needs exact primary company-total row. Not an individual/new-grad offer."
+    },
+    {
+      "key": "employee_count",
+      "label": "employee_count",
+      "role": "dart_context_only",
+      "source": "empSttus.json and document.xml",
+      "source_fields": "sm",
+      "periods": "FY y,y-1 where comparable",
+      "admission_rule": "Disclosed total or nonoverlapping detail reconciliation. Existing employee_validation_v12 must run before display."
+    },
+    {
+      "key": "regular_employee_composition",
+      "label": "regular_employee_composition",
+      "role": "dart_context_only",
+      "source": "empSttus.json and document.xml",
+      "source_fields": "rgllbr_co,cnttk_co,sm",
+      "periods": "FY y,y-1 where comparable",
+      "admission_rule": "Count reconciliation; quarantine conflicts. No score and no leftover budget transfer. Existing employee_validation_v12 must run before display."
+    },
+    {
+      "key": "mean_tenure",
+      "label": "mean_tenure",
+      "role": "dart_context_only",
+      "source": "empSttus.json and document.xml",
+      "source_fields": "avrg_cnwk_sdytrn",
+      "periods": "FY y,y-1 where comparable",
+      "admission_rule": "Company disclosed mean; no weighted-average repair of inconsistent disclosure. Existing employee_validation_v12 must run before display."
+    },
+    {
+      "key": "salary_growth",
+      "label": "salary_growth",
+      "role": "dart_context_only",
+      "source": "empSttus.json and document.xml",
+      "source_fields": "jan_salary_am FYy/FYy1",
+      "periods": "FY y,y-1 where comparable",
+      "admission_rule": "Composition-sensitive company trend; no automatic points. Existing employee_validation_v12 must run before display."
+    },
+    {
+      "key": "headcount_growth",
+      "label": "headcount_growth",
+      "role": "dart_context_only",
+      "source": "empSttus.json and document.xml",
+      "source_fields": "sm FYy/FYy1",
+      "periods": "FY y,y-1 where comparable",
+      "admission_rule": "Stock growth, not hiring, retention, or layoffs. Existing employee_validation_v12 must run before display."
+    },
+    {
+      "key": "flexwork_childcare",
+      "label": "flexwork_childcare",
+      "role": "dart_context_only",
+      "source": "empSttus.json and document.xml",
+      "source_fields": "document.xml employee/welfare tables",
+      "periods": "FY y,y-1 where comparable",
+      "admission_rule": "Adoption is not individual availability, absence of table is not absence of policy. Existing employee_validation_v12 must run before display."
+    },
+    {
+      "key": "desired_task_share",
+      "label": "희망직무비중",
+      "role": "user_or_job_posting_only",
+      "source": "Individual offer/job posting/user verified input",
+      "source_fields": "source_url,confirmed_date,verified_value",
+      "periods": "Current application",
+      "admission_rule": "Unavailable from DART. Never infer from company employment ratio/tenure/wage/headquarters address. Contract is condition gate; H/Y/C follow existing score-v14 mode rules."
+    },
+    {
+      "key": "learning_support",
+      "label": "학습지원 공통확인",
+      "role": "user_or_job_posting_only",
+      "source": "Individual offer/job posting/user verified input",
+      "source_fields": "source_url,confirmed_date,verified_value",
+      "periods": "Current application",
+      "admission_rule": "Unavailable from DART. Never infer from company employment ratio/tenure/wage/headquarters address. Contract is condition gate; H/Y/C follow existing score-v14 mode rules."
+    },
+    {
+      "key": "personal_offer",
+      "label": "개인 확정현금연봉",
+      "role": "user_or_job_posting_only",
+      "source": "Individual offer/job posting/user verified input",
+      "source_fields": "source_url,confirmed_date,verified_value",
+      "periods": "Current application",
+      "admission_rule": "Unavailable from DART. Never infer from company employment ratio/tenure/wage/headquarters address. Contract is condition gate; H/Y/C follow existing score-v14 mode rules."
+    },
+    {
+      "key": "contract",
+      "label": "공고 계약형태·기간·전환조건",
+      "role": "user_or_job_posting_only",
+      "source": "Individual offer/job posting/user verified input",
+      "source_fields": "source_url,confirmed_date,verified_value",
+      "periods": "Current application",
+      "admission_rule": "Unavailable from DART. Never infer from company employment ratio/tenure/wage/headquarters address. Contract is condition gate; H/Y/C follow existing score-v14 mode rules."
+    },
+    {
+      "key": "commute",
+      "label": "편도별 통근분",
+      "role": "user_or_job_posting_only",
+      "source": "Individual offer/job posting/user verified input",
+      "source_fields": "source_url,confirmed_date,verified_value",
+      "periods": "Current application",
+      "admission_rule": "Unavailable from DART. Never infer from company employment ratio/tenure/wage/headquarters address. Contract is condition gate; H/Y/C follow existing score-v14 mode rules."
+    },
+    {
+      "key": "onsite_days",
+      "label": "주당출근일",
+      "role": "user_or_job_posting_only",
+      "source": "Individual offer/job posting/user verified input",
+      "source_fields": "source_url,confirmed_date,verified_value",
+      "periods": "Current application",
+      "admission_rule": "Unavailable from DART. Never infer from company employment ratio/tenure/wage/headquarters address. Contract is condition gate; H/Y/C follow existing score-v14 mode rules."
+    },
+    {
+      "key": "weekly_workhours",
+      "label": "주당근로시간",
+      "role": "user_or_job_posting_only",
+      "source": "Individual offer/job posting/user verified input",
+      "source_fields": "source_url,confirmed_date,verified_value",
+      "periods": "Current application",
+      "admission_rule": "Unavailable from DART. Never infer from company employment ratio/tenure/wage/headquarters address. Contract is condition gate; H/Y/C follow existing score-v14 mode rules."
+    },
+    {
+      "key": "identity",
+      "label": "법인·업종·결산월",
+      "role": "dart_gate",
+      "source": "company.json",
+      "source_fields": "corp_code,corp_cls,induty_code,acc_mt,adres",
+      "periods": "Collection date",
+      "admission_rule": "Y/K/N, December year-end baseline. Financial/holding exclusions use existing nonfinancial industry gates; current listing is not historical membership. HQ address is context only."
+    },
+    {
+      "key": "filing_receipt",
+      "label": "공시정정·원문추적",
+      "role": "dart_provenance",
+      "source": "list.json; financial/employee response receipt; document.xml",
+      "source_fields": "rcept_no,report_nm,rm,rcept_dt",
+      "periods": "All pages within as_of",
+      "admission_rule": "Only annual report matching fiscal label. Full response receipts drive document fetch, no arbitrary latest filing substitution. Exact legal entity/year/period/scope/currency/source hash retained."
+    }
+  ],
+  "limitations": [
+    "Financial endpoint does not normally echo fs_div: new response bound to immutable request sidecar; legacy caches only filename-bound.",
+    "Current API response is not historical point-in-time evidence.",
+    "No guarantee of no missing data: undisclosed, structurally unavailable and ambiguous facts stay unknown.",
+    "Existing employee primary-document parsing is required to admit mean-wage company totals.",
+    "Complete primary CF absence adjudication cannot be manufactured from API absence."
+  ]
+}

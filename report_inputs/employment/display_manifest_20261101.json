@@ -1,0 +1,20 @@
+{
+  "schema_id": "COMPICK_EMPLOYMENT_SOURCE_DISPLAY_V1",
+  "model_id": "SB_EMP_REFERENCE_H4_20261101",
+  "source_file": "h4_source_20261101.json",
+  "source_sha256": "5b148ca822ca2e901bd159de136c432e6c287dce4412ab1cd81c35beb92fb7d2",
+  "expected_rows": 79,
+  "expected_periods": [
+    "2025-06-30",
+    "2026-06-30"
+  ],
+  "source_name": "팀 공유 FISIS 직원 현황 정리값",
+  "source_url": "https://fisis.fss.or.kr/",
+  "production_score_allowed": true,
+  "history_holds": {
+    "0013313": "전년 직원 현황에 집계 범위 충돌이 있어 원공시를 확인 중이에요."
+  },
+  "verification_note": "고용 점수는 H4 참고점수예요(계약 구성·인력 유출·인원 감소). 이탈율의 관측 기간이 아직 확인되지 않았어요.",
+  "snapshot_frozen_at": "2026-11-01",
+  "original_source_revalidated": false
+}

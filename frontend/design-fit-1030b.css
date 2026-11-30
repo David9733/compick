@@ -1,0 +1,9 @@
+/* 2026-10-30 비교 화면: 회사 카드마다 반복되던 반올림 각주는 '기준점수, 반영 비중 보기'를 펼쳤을 때만 */
+.fb-compare-card .fb-contribution-rounding{display:none!important}
+.fb-compare-card .fb-contribution-basis[open] .fb-contribution-rounding{display:block!important}
+.fb-compare-card + .fb-compare-card .fb-contribution-heading{visibility:hidden}
+/* 2026-10-30 자료 및 산정 기준: 지표 × 연도 가로 표 */
+.cp-source-pivot .db-table th[scope=row]{font-weight:500;text-align:left;color:#3f3a33}
+.cp-source-pivot .db-table td{text-align:right;font-variant-numeric:tabular-nums}
+.cp-source-pivot .db-table thead th:not(:first-child){text-align:right}
+.cp-source-pivot .cp-source-group th{background:#faf6ea;color:#7a5a00;font-size:12px;font-weight:700;text-align:left;padding-top:6px;padding-bottom:6px}

@@ -1,0 +1,73 @@
+/* 2026-10-30 승연: 기능을 붙이며 무너진 '한 화면 맞춤'을 되살린다. 핵심 숫자는 그대로 두고, 설명·반복 각주는 접거나 한 번만. 마지막에 로드 */
+/* ---- 내 점수표 ---- */
+.cp-score-results > p.cp-muted{display:none!important}
+.cp-score-results .fb-banner{padding:6px 10px!important;font-size:13px!important;margin:6px 0!important;min-height:0!important}
+.cp-score-results .fb-banner img{width:22px!important;height:auto!important}
+.cp-score-results .fb-result{padding-top:8px!important;padding-bottom:8px!important;gap:6px!important}
+.cp-score-results .fb-result + .fb-result .fb-contribution-basis{display:none!important}
+.cp-score-results .fb-contribution-rounding{display:none!important}
+.cp-score-results .fb-contribution-basis[open] .fb-contribution-rounding{display:block!important}
+.cp-score-results .fb-contribution-heading{margin:0 0 4px!important}
+.cp-score-results .fb-contribution-basis summary{font-size:12px}
+.cp-score-results h2{margin-bottom:4px!important}
+/* ---- 기업 상세 ---- */
+.dp-report-chips .fb-contribution-rounding{display:none!important}
+.dp-report-chips .fb-contribution-basis[open] .fb-contribution-rounding{display:block!important}
+.company-report .cp-detail-criterion{padding-top:10px!important;padding-bottom:10px!important;gap:4px!important}
+.company-report .cp-detail-criterion .tf-extra{display:flex!important;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:2px 0 0!important}
+.company-report .cp-detail-criterion .tf-extra > *{margin:0!important}
+.company-report .cp-detail-criterion details.tf-company-basis{border:0!important;padding:0!important;background:transparent!important}
+.company-report .cp-detail-criterion details.tf-company-basis summary{font-size:12.5px;padding:0!important}
+.company-report .cp-detail-criterion-summary{margin:2px 0!important}
+.km-talk{padding:10px 12px!important}
+.km-talk .km-talk-bubble p:nth-child(n+3){display:none}
+.tf-news li:nth-child(n+3),.tf-news .tf-news-item:nth-child(n+3){display:none}
+/* ACC-05: 로그인 상태에서 홈이 아닌 화면은 위 메뉴가 오른쪽으로 밀려 '재무 교실'이 종 버튼에 가렸다. 메뉴 간격을 줄인다 */
+/* 위 메뉴는 디자인 좌표(간격 44px, 홈 외 화면은 좌우 여백 120px)라 '재무 교실'을 더하면 오른쪽 종과 닿는다. 메뉴 사이 간격만 줄인다 */
+[data-name="Global navigation"]:has(.kq-nav){gap:30px!important}
+/* ---- 기업 상세 한 화면 맞춤 2차 (2026-10-30): 핵심 숫자는 그대로, 여백·반복 설명만 줄인다. 데스크톱만 ---- */
+@media (min-width:701px){
+  /* 머리: 기여 칩을 한 줄 높이로. 제목은 화면에서만 숨기고 읽기 프로그램에는 남긴다 */
+  .dp-report-chips .fb-contribution-heading{position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
+  .dp-report-chips .fb-chip{display:grid!important;grid-template-columns:auto 1fr;align-items:center;column-gap:6px;row-gap:3px;padding:5px 8px!important}
+  .dp-report-chips .fb-chip-top{grid-column:1}
+  .dp-report-chips .fb-contribution-group .fb-chip-value{grid-column:2;justify-self:end;margin:0!important;font-size:16px!important;line-height:1.2!important}
+  .dp-report-chips .fb-contribution-group .fb-chip.is-missing .fb-chip-value{font-size:12px!important}
+  .dp-report-chips .fb-chip-track{grid-column:1 / -1;height:4px!important}
+  .dp-report-chips .fb-contribution-basis summary{margin-top:2px}
+  [data-name="Company report overview"]{padding-top:6px!important;padding-bottom:6px!important}
+  [data-name="Overall match"]{gap:2px!important}
+  /* 왼쪽 네 기준: 줄 간격과 버튼 높이만 줄인다 */
+  .company-report .cp-detail-criterion{padding-top:6px!important;padding-bottom:6px!important;gap:3px!important}
+  .company-report .cp-detail-criterion-heading{min-height:0!important;height:auto!important}
+  .company-report .cp-detail-criterion .report-details-toggle{height:28px!important;min-height:28px!important;padding:2px 10px!important}
+  [data-name="Four quantitative criteria"]{gap:4px!important;padding-top:8px!important;padding-bottom:8px!important}
+  .company-report .cm-cost-slot .cc-compact{margin-top:4px!important;padding:6px 10px!important}
+  .company-report .cm-cost-slot .cc-note{display:inline!important;margin-left:6px}
+  /* 오른쪽 안내 카드: 간격·버튼 높이를 줄이고 뉴스는 제목 한 줄 */
+  [data-name="Report actions"]{gap:6px!important;padding-top:12px!important;padding-bottom:12px!important}
+  [data-name="Report actions"] > .node.interactive,[data-name="Report actions"] > .fa-entry{height:36px!important;min-height:36px!important}
+  [data-name="Report actions"] > p.node.text{line-height:1.45!important}
+  [data-name="Report actions"] .cp-compare-feedback{margin:0!important;padding:6px 10px!important;font-size:12px!important;line-height:1.45!important}
+  [data-name="Report actions"] .tf-news{margin-top:0!important;padding-top:8px!important;gap:4px!important}
+  [data-name="Report actions"] .tf-news,[data-name="Report actions"] .tf-news-item{min-width:0!important;max-width:100%!important;box-sizing:border-box}
+  [data-name="Report actions"] .tf-news-item{gap:0!important}
+  [data-name="Report actions"] .tf-news-link{max-width:100%;display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden!important;white-space:normal!important;font-size:13px!important;line-height:1.4!important}
+  [data-name="Report actions"] .tf-news-more{min-height:0!important;padding-top:0!important;padding-bottom:0!important}
+  [data-name="Report actions"] .km-talk{margin-top:0!important;padding:6px 10px!important}
+  [data-name="Report actions"] .km-talk-bubble{padding:6px 10px!important}
+  [data-name="Report actions"] .km-talk .km-chick{width:44px!important}
+  [data-name="Report actions"] .km-mood.km-xl .km-item svg{width:22px!important;height:22px!important}
+}
+
+/* 2026-10-30 승연 제보: 상세 화면 순위 줄이 세로 배치+가운데 정렬로 가운데에 떠 있었다. 왼쪽에 붙인다 */
+.cp-detail-criterion .tf-extra{align-items:flex-start!important;text-align:left}
+/* 2026-10-30 칩에 실제 값이 들어간 뒤: 상세 화면 머리의 작은 칩은 예전처럼 기여 점수만, 점수표의 좁은 칩은 아이콘+지표 이름만 */
+.dp-report-chips .fb-chip-fact,.dp-report-chips .fb-chip-fact-label{display:none!important}
+.dp-report-chips .fb-contribution-group .fb-chip-points{grid-column:2;justify-self:end;margin:0!important;font:700 16px/1.2 'IBM Plex Sans KR',sans-serif!important;color:#1f2226!important}
+.dp-report-chips .fb-contribution-group .fb-chip-points::before{content:''}
+.dp-report-chips .fb-contribution-group .fb-chip.is-missing .fb-chip-points{font-size:12px!important;color:#6b6f76!important}
+.cp-score-results .fb-chip .fb-chip-name{display:none}
+.cp-score-results .fb-chip .fb-chip-top .fb-chip-fact-label::before{content:''}
+.cp-score-results .fb-chip .fb-chip-fact{font-size:15px}
+.cp-score-results .fb-chip .fb-chip-fact.is-long{font-size:12.5px}

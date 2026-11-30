@@ -1,0 +1,995 @@
+{
+  "rule": {
+    "min_cluster": 5,
+    "null_quantile": 0.95,
+    "min_jaccard": 0.6,
+    "clip": 3.0,
+    "starts": 50,
+    "null_runs": 200,
+    "null_starts": 10,
+    "boot_runs": 200,
+    "boot_starts": 10
+  },
+  "seeds": [
+    20261102,
+    20261103,
+    20261104
+  ],
+  "features": {
+    "log_assets": "총자산(로그)",
+    "log_deposits": "총수신(로그)",
+    "log_loans": "대출금(로그)",
+    "ldr": "예대율",
+    "log_branches": "점포수(로그)",
+    "log_staff": "임직원수(로그)",
+    "log_customers": "거래자수(로그)",
+    "overdraft_share": "종합통장대출 비중"
+  },
+  "db_unchanged": true,
+  "db_sha256": {
+    "compick_fsb_fisis_v1.duckdb": "2cb1fe7bbd992e84d9e8be0b254337e222111845027c669f1232d6e07f2278f0",
+    "compick_finance_fsb_3y.duckdb": "66405bcb4a14c8287d1d3caedb704c19ac3dfecb6fa519acaefb860683eef3a5"
+  },
+  "customer_flags": [
+    {
+      "corp_code": "fb049",
+      "name": "모아",
+      "period": "2023→2024",
+      "customers_before": 185022.0,
+      "customers_after": 81997.0,
+      "customers_change_pct": -55.7,
+      "deposits_change_pct": -24.7,
+      "staff_change_pct": -6.9
+    },
+    {
+      "corp_code": "fb130",
+      "name": "엠에스",
+      "period": "2024→2025",
+      "customers_before": 11026.0,
+      "customers_after": 19133.0,
+      "customers_change_pct": 73.5,
+      "deposits_change_pct": -4.3,
+      "staff_change_pct": -19.4
+    },
+    {
+      "corp_code": "fb199",
+      "name": "삼호",
+      "period": "2023→2024",
+      "customers_before": 86262.0,
+      "customers_after": 31697.0,
+      "customers_change_pct": -63.3,
+      "deposits_change_pct": -10.4,
+      "staff_change_pct": -1.6
+    }
+  ],
+  "deposit_per_customer_extreme": [
+    {
+      "name": "대원",
+      "sb_customers": 2981.0,
+      "sb_deposits_total": 35.0,
+      "deposit_per_customer": 0.01,
+      "z": -3.57
+    }
+  ],
+  "pca": {
+    "A": {
+      "variance": [
+        0.595,
+        0.235,
+        0.121,
+        0.031,
+        0.012,
+        0.005,
+        0.001,
+        0.0
+      ],
+      "used_components": [
+        1,
+        2
+      ]
+    },
+    "B": {
+      "variance": [
+        0.595,
+        0.235,
+        0.121,
+        0.031,
+        0.012,
+        0.005,
+        0.001,
+        0.0
+      ],
+      "used_components": [
+        2,
+        3
+      ]
+    }
+  },
+  "loadings": {
+    "PC1": {
+      "log_assets": -0.43,
+      "log_deposits": -0.43,
+      "log_loans": -0.43,
+      "ldr": -0.06,
+      "log_branches": -0.25,
+      "log_staff": -0.36,
+      "log_customers": -0.42,
+      "overdraft_share": 0.27
+    },
+    "PC2": {
+      "log_assets": 0.14,
+      "log_deposits": 0.13,
+      "log_loans": 0.17,
+      "ldr": 0.69,
+      "log_branches": -0.07,
+      "log_staff": 0.01,
+      "log_customers": -0.09,
+      "overdraft_share": 0.67
+    },
+    "PC3": {
+      "log_assets": 0.1,
+      "log_deposits": 0.1,
+      "log_loans": 0.07,
+      "ldr": -0.69,
+      "log_branches": 0.1,
+      "log_staff": 0.11,
+      "log_customers": 0.12,
+      "overdraft_share": 0.68
+    },
+    "PC4": {
+      "log_assets": -0.21,
+      "log_deposits": -0.21,
+      "log_loans": -0.28,
+      "ldr": 0.16,
+      "log_branches": 0.85,
+      "log_staff": 0.28,
+      "log_customers": 0.01,
+      "overdraft_share": 0.08
+    }
+  },
+  "evaluation": {
+    "A": [
+      {
+        "k": 2,
+        "passes_all_seeds": true,
+        "seeds": [
+          {
+            "silhouette": 0.495,
+            "null95": 0.489,
+            "sizes": [
+              29,
+              50
+            ],
+            "jaccard": [
+              0.959,
+              0.933
+            ],
+            "jaccard_min": 0.933,
+            "passed": true
+          },
+          {
+            "silhouette": 0.495,
+            "null95": 0.489,
+            "sizes": [
+              29,
+              50
+            ],
+            "jaccard": [
+              0.964,
+              0.941
+            ],
+            "jaccard_min": 0.941,
+            "passed": true
+          },
+          {
+            "silhouette": 0.495,
+            "null95": 0.489,
+            "sizes": [
+              29,
+              50
+            ],
+            "jaccard": [
+              0.966,
+              0.945
+            ],
+            "jaccard_min": 0.945,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "k": 3,
+        "passes_all_seeds": false,
+        "seeds": [
+          {
+            "silhouette": 0.533,
+            "null95": 0.487,
+            "sizes": [
+              2,
+              28,
+              49
+            ],
+            "jaccard": [
+              0.909,
+              0.919,
+              0.757
+            ],
+            "jaccard_min": 0.757,
+            "passed": false
+          }
+        ]
+      },
+      {
+        "k": 4,
+        "passes_all_seeds": false,
+        "seeds": [
+          {
+            "silhouette": 0.419,
+            "null95": 0.493,
+            "sizes": [
+              2,
+              15,
+              18,
+              44
+            ],
+            "jaccard": [
+              0.72,
+              0.81,
+              0.546,
+              0.84
+            ],
+            "jaccard_min": 0.546,
+            "passed": false
+          }
+        ]
+      },
+      {
+        "k": 5,
+        "passes_all_seeds": false,
+        "seeds": [
+          {
+            "silhouette": 0.459,
+            "null95": 0.46,
+            "sizes": [
+              2,
+              7,
+              10,
+              15,
+              45
+            ],
+            "jaccard": [
+              0.724,
+              0.875,
+              0.614,
+              0.672,
+              0.719
+            ],
+            "jaccard_min": 0.614,
+            "passed": false
+          }
+        ]
+      },
+      {
+        "k": 6,
+        "passes_all_seeds": false,
+        "seeds": [
+          {
+            "silhouette": 0.386,
+            "null95": 0.455,
+            "sizes": [
+              2,
+              7,
+              10,
+              15,
+              17,
+              28
+            ],
+            "jaccard": [
+              0.537,
+              0.761,
+              0.903,
+              0.635,
+              0.732,
+              0.843
+            ],
+            "jaccard_min": 0.537,
+            "passed": false
+          }
+        ]
+      },
+      {
+        "k": 7,
+        "passes_all_seeds": false,
+        "seeds": [
+          {
+            "silhouette": 0.417,
+            "null95": 0.425,
+            "sizes": [
+              2,
+              7,
+              9,
+              10,
+              13,
+              16,
+              22
+            ],
+            "jaccard": [
+              0.631,
+              0.869,
+              0.836,
+              0.768,
+              0.51,
+              0.876,
+              0.716
+            ],
+            "jaccard_min": 0.51,
+            "passed": false
+          }
+        ]
+      }
+    ],
+    "B": [
+      {
+        "k": 2,
+        "passes_all_seeds": true,
+        "seeds": [
+          {
+            "silhouette": 0.517,
+            "null95": 0.499,
+            "sizes": [
+              12,
+              67
+            ],
+            "jaccard": [
+              0.927,
+              0.786
+            ],
+            "jaccard_min": 0.786,
+            "passed": true
+          },
+          {
+            "silhouette": 0.517,
+            "null95": 0.491,
+            "sizes": [
+              12,
+              67
+            ],
+            "jaccard": [
+              0.929,
+              0.777
+            ],
+            "jaccard_min": 0.777,
+            "passed": true
+          },
+          {
+            "silhouette": 0.517,
+            "null95": 0.488,
+            "sizes": [
+              12,
+              67
+            ],
+            "jaccard": [
+              0.775,
+              0.924
+            ],
+            "jaccard_min": 0.775,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "k": 3,
+        "passes_all_seeds": false,
+        "seeds": [
+          {
+            "silhouette": 0.388,
+            "null95": 0.426,
+            "sizes": [
+              13,
+              22,
+              44
+            ],
+            "jaccard": [
+              0.868,
+              0.57,
+              0.793
+            ],
+            "jaccard_min": 0.57,
+            "passed": false
+          }
+        ]
+      },
+      {
+        "k": 4,
+        "passes_all_seeds": false,
+        "seeds": [
+          {
+            "silhouette": 0.352,
+            "null95": 0.417,
+            "sizes": [
+              7,
+              12,
+              28,
+              32
+            ],
+            "jaccard": [
+              0.703,
+              0.677,
+              0.785,
+              0.56
+            ],
+            "jaccard_min": 0.56,
+            "passed": false
+          }
+        ]
+      },
+      {
+        "k": 5,
+        "passes_all_seeds": false,
+        "seeds": [
+          {
+            "silhouette": 0.372,
+            "null95": 0.421,
+            "sizes": [
+              5,
+              7,
+              11,
+              26,
+              30
+            ],
+            "jaccard": [
+              0.728,
+              0.71,
+              0.462,
+              0.78,
+              0.717
+            ],
+            "jaccard_min": 0.462,
+            "passed": false
+          }
+        ]
+      },
+      {
+        "k": 6,
+        "passes_all_seeds": false,
+        "seeds": [
+          {
+            "silhouette": 0.391,
+            "null95": 0.405,
+            "sizes": [
+              2,
+              4,
+              7,
+              10,
+              25,
+              31
+            ],
+            "jaccard": [
+              0.756,
+              0.724,
+              0.707,
+              0.682,
+              0.672,
+              0.662
+            ],
+            "jaccard_min": 0.662,
+            "passed": false
+          }
+        ]
+      },
+      {
+        "k": 7,
+        "passes_all_seeds": false,
+        "seeds": [
+          {
+            "silhouette": 0.388,
+            "null95": 0.41,
+            "sizes": [
+              2,
+              4,
+              7,
+              8,
+              13,
+              16,
+              29
+            ],
+            "jaccard": [
+              0.495,
+              0.764,
+              0.665,
+              0.661,
+              0.572,
+              0.758,
+              0.686
+            ],
+            "jaccard_min": 0.495,
+            "passed": false
+          }
+        ]
+      }
+    ]
+  },
+  "chosen": {
+    "A": 2,
+    "B": 2
+  },
+  "results": {
+    "A_k2": {
+      "profile": [
+        {
+          "cluster": 0,
+          "n": 50,
+          "jaccard": 0.959,
+          "same_all_years": 47,
+          "small_loan_known": 18,
+          "flagged": [
+            "엠에스",
+            "삼호"
+          ],
+          "banks": [
+            "푸른",
+            "HB",
+            "더케이",
+            "세람",
+            "유안타",
+            "동원제일",
+            "참",
+            "금화",
+            "진주",
+            "남양",
+            "인성",
+            "안양",
+            "흥국",
+            "스카이",
+            "조은",
+            "인천",
+            "대한",
+            "라인",
+            "삼정",
+            "오투",
+            "융창",
+            "엠에스",
+            "CK",
+            "청주",
+            "동양",
+            "부림",
+            "민국",
+            "드림",
+            "한성",
+            "유니온",
+            "안국",
+            "우리",
+            "머스트삼일",
+            "삼호",
+            "DH",
+            "조흥",
+            "대백",
+            "영진",
+            "아산",
+            "대명",
+            "국제",
+            "솔브레인",
+            "평택",
+            "에스앤티",
+            "스타",
+            "라온",
+            "센트럴",
+            "오성",
+            "대아",
+            "대원"
+          ],
+          "medians": {
+            "sb_total_assets": 3921.5,
+            "sb_deposits_total": 3274.5,
+            "sb_branches": 1.5,
+            "sb_staff_total": 32.5,
+            "sb_customers": 13714.5,
+            "cust_per_branch": 8971.25,
+            "cust_per_staff": 410.64,
+            "staff_per_branch": 19.5,
+            "deposit_per_customer": 0.24,
+            "ldr": 90.03,
+            "overdraft_share": 26.26,
+            "general_loan_share": 59.88,
+            "small_loan_share": 0.35,
+            "loan_yield": 6.87,
+            "loan_share": 76.39,
+            "securities_share": 5.74,
+            "exp_ratio": 1.18,
+            "sb_substandard_ratio": 9.66,
+            "delinq": 7.77,
+            "sb_bis_ratio": 15.24,
+            "sb_roa": 0.08
+          }
+        },
+        {
+          "cluster": 1,
+          "n": 29,
+          "jaccard": 0.933,
+          "same_all_years": 27,
+          "small_loan_known": 28,
+          "flagged": [
+            "모아"
+          ],
+          "banks": [
+            "SBI",
+            "OK",
+            "한국투자",
+            "웰컴",
+            "애큐온",
+            "다올",
+            "신한",
+            "페퍼",
+            "DB",
+            "하나",
+            "KB",
+            "JT친애",
+            "상상인",
+            "OSB",
+            "NH",
+            "대신",
+            "모아",
+            "JT",
+            "키움",
+            "우리금융",
+            "바로",
+            "예가람",
+            "BNK",
+            "키움YES",
+            "IBK",
+            "고려",
+            "한화",
+            "상상인플러스",
+            "스마트"
+          ],
+          "medians": {
+            "sb_total_assets": 22717.0,
+            "sb_deposits_total": 19042.0,
+            "sb_branches": 4.0,
+            "sb_staff_total": 171.0,
+            "sb_customers": 142709.0,
+            "cust_per_branch": 39689.5,
+            "cust_per_staff": 686.0,
+            "staff_per_branch": 47.33,
+            "deposit_per_customer": 0.14,
+            "ldr": 88.69,
+            "overdraft_share": 15.58,
+            "general_loan_share": 77.06,
+            "small_loan_share": 0.69,
+            "loan_yield": 8.03,
+            "loan_share": 82.15,
+            "securities_share": 6.73,
+            "exp_ratio": 1.3,
+            "sb_substandard_ratio": 8.72,
+            "delinq": 6.55,
+            "sb_bis_ratio": 13.75,
+            "sb_roa": -0.11
+          }
+        }
+      ],
+      "same_all_years": 74,
+      "sensitivity_ari": {
+        "mean_3y": 1.0,
+        "year_2025_only": 0.9,
+        "no_customers": 0.949,
+        "drop_flagged": 1.0,
+        "drop_daea_daewon": 0.948,
+        "drop_samho": 1.0,
+        "drop_log_assets": 0.9,
+        "drop_log_deposits": 0.949,
+        "drop_log_loans": 0.949,
+        "drop_ldr": 1.0,
+        "drop_log_branches": 0.949,
+        "drop_log_staff": 1.0,
+        "drop_log_customers": 0.949,
+        "drop_overdraft_share": 0.949
+      },
+      "size_kw": {
+        "n": 79,
+        "h": 53.92593103448277,
+        "p": 0.0001999600079984003,
+        "epsilon2": 0.6913580901856766
+      },
+      "outside": {
+        "loan_yield": {
+          "n": 79,
+          "h": 25.965620689655168,
+          "p": 0.0001999600079984003,
+          "epsilon2": 0.332892572944297
+        },
+        "general_loan_share": {
+          "n": 79,
+          "h": 17.30493103448276,
+          "p": 0.0001999600079984003,
+          "epsilon2": 0.2218580901856764
+        },
+        "small_loan_share": {
+          "n": 46,
+          "h": 1.8542299898682868,
+          "p": 0.17556488702259548,
+          "epsilon2": 0.04120511088596193
+        },
+        "loan_share": {
+          "n": 79,
+          "h": 17.30493103448276,
+          "p": 0.0001999600079984003,
+          "epsilon2": 0.2218580901856764
+        },
+        "securities_share": {
+          "n": 79,
+          "h": 0.7474137931034487,
+          "p": 0.3863227354529094,
+          "epsilon2": 0.00958222811671088
+        },
+        "exp_ratio": {
+          "n": 79,
+          "h": 1.9274741379310314,
+          "p": 0.16536692661467706,
+          "epsilon2": 0.024711206896551683
+        },
+        "sb_substandard_ratio": {
+          "n": 79,
+          "h": 3.2409310344827595,
+          "p": 0.07218556288742252,
+          "epsilon2": 0.0415503978779841
+        },
+        "delinq": {
+          "n": 79,
+          "h": 3.617482758620693,
+          "p": 0.057388522295540895,
+          "epsilon2": 0.046377984084880676
+        },
+        "sb_bis_ratio": {
+          "n": 79,
+          "h": 6.753129310344826,
+          "p": 0.008598280343931213,
+          "epsilon2": 0.08657858090185674
+        },
+        "sb_roa": {
+          "n": 79,
+          "h": 0.5362758620689657,
+          "p": 0.46530693861227757,
+          "epsilon2": 0.00687533156498674
+        }
+      }
+    },
+    "B_k2": {
+      "profile": [
+        {
+          "cluster": 0,
+          "n": 67,
+          "jaccard": 0.927,
+          "same_all_years": 55,
+          "small_loan_known": 38,
+          "flagged": [
+            "모아",
+            "엠에스",
+            "삼호"
+          ],
+          "banks": [
+            "SBI",
+            "OK",
+            "한국투자",
+            "웰컴",
+            "애큐온",
+            "다올",
+            "페퍼",
+            "DB",
+            "JT친애",
+            "상상인",
+            "OSB",
+            "대신",
+            "모아",
+            "JT",
+            "키움",
+            "바로",
+            "BNK",
+            "키움YES",
+            "푸른",
+            "한화",
+            "상상인플러스",
+            "스마트",
+            "HB",
+            "더케이",
+            "세람",
+            "유안타",
+            "동원제일",
+            "참",
+            "금화",
+            "진주",
+            "남양",
+            "인성",
+            "안양",
+            "흥국",
+            "스카이",
+            "조은",
+            "인천",
+            "대한",
+            "라인",
+            "오투",
+            "융창",
+            "엠에스",
+            "CK",
+            "청주",
+            "동양",
+            "부림",
+            "민국",
+            "드림",
+            "한성",
+            "유니온",
+            "안국",
+            "우리",
+            "머스트삼일",
+            "삼호",
+            "DH",
+            "조흥",
+            "대백",
+            "영진",
+            "아산",
+            "대명",
+            "국제",
+            "솔브레인",
+            "평택",
+            "에스앤티",
+            "스타",
+            "센트럴",
+            "오성"
+          ],
+          "medians": {
+            "sb_total_assets": 5497.0,
+            "sb_deposits_total": 4577.0,
+            "sb_branches": 2.0,
+            "sb_staff_total": 47.0,
+            "sb_customers": 20050.0,
+            "cust_per_branch": 13486.0,
+            "cust_per_staff": 437.47,
+            "staff_per_branch": 28.44,
+            "deposit_per_customer": 0.21,
+            "ldr": 90.08,
+            "overdraft_share": 24.63,
+            "general_loan_share": 64.07,
+            "small_loan_share": 0.51,
+            "loan_yield": 7.21,
+            "loan_share": 78.12,
+            "securities_share": 6.26,
+            "exp_ratio": 1.19,
+            "sb_substandard_ratio": 9.49,
+            "delinq": 7.73,
+            "sb_bis_ratio": 14.69,
+            "sb_roa": 0.11
+          }
+        },
+        {
+          "cluster": 1,
+          "n": 12,
+          "jaccard": 0.786,
+          "same_all_years": 8,
+          "small_loan_known": 8,
+          "flagged": [],
+          "banks": [
+            "신한",
+            "하나",
+            "KB",
+            "NH",
+            "우리금융",
+            "예가람",
+            "IBK",
+            "고려",
+            "삼정",
+            "라온",
+            "대아",
+            "대원"
+          ],
+          "medians": {
+            "sb_total_assets": 18204.0,
+            "sb_deposits_total": 15801.0,
+            "sb_branches": 3.0,
+            "sb_staff_total": 149.0,
+            "sb_customers": 130299.0,
+            "cust_per_branch": 26499.17,
+            "cust_per_staff": 813.67,
+            "staff_per_branch": 41.95,
+            "deposit_per_customer": 0.08,
+            "ldr": 65.29,
+            "overdraft_share": 11.78,
+            "general_loan_share": 83.58,
+            "small_loan_share": 0.82,
+            "loan_yield": 7.2,
+            "loan_share": 78.6,
+            "securities_share": 2.7,
+            "exp_ratio": 1.61,
+            "sb_substandard_ratio": 8.45,
+            "delinq": 5.94,
+            "sb_bis_ratio": 14.18,
+            "sb_roa": -1.48
+          }
+        }
+      ],
+      "same_all_years": 63,
+      "sensitivity_ari": {
+        "mean_3y": 0.767,
+        "year_2025_only": 0.67,
+        "no_customers": 0.936,
+        "drop_flagged": 1.0,
+        "drop_daea_daewon": 0.599,
+        "drop_samho": 1.0,
+        "drop_log_assets": 0.936,
+        "drop_log_deposits": 1.0,
+        "drop_log_loans": 0.936,
+        "drop_ldr": -0.058,
+        "drop_log_branches": 1.0,
+        "drop_log_staff": 1.0,
+        "drop_log_customers": 0.936,
+        "drop_overdraft_share": 0.819
+      },
+      "size_kw": {
+        "n": 79,
+        "h": 0.7641791044776132,
+        "p": 0.4071185762847431,
+        "epsilon2": 0.009797168006123246
+      },
+      "outside": {
+        "loan_yield": {
+          "n": 79,
+          "h": 0.8882462686567165,
+          "p": 0.35032993401319734,
+          "epsilon2": 0.01138777267508611
+        },
+        "general_loan_share": {
+          "n": 79,
+          "h": 12.709141791044777,
+          "p": 0.0001999600079984003,
+          "epsilon2": 0.16293771526980483
+        },
+        "small_loan_share": {
+          "n": 46,
+          "h": 3.6584546472564385,
+          "p": 0.05698860227954409,
+          "epsilon2": 0.08129899216125419
+        },
+        "loan_share": {
+          "n": 79,
+          "h": 0.04197761194029853,
+          "p": 0.8340331933613278,
+          "epsilon2": 0.0005381745120551093
+        },
+        "securities_share": {
+          "n": 79,
+          "h": 3.009141791044776,
+          "p": 0.08358328334333133,
+          "epsilon2": 0.03857874091083046
+        },
+        "exp_ratio": {
+          "n": 79,
+          "h": 10.04179104477612,
+          "p": 0.0003999200159968006,
+          "epsilon2": 0.12874091083046307
+        },
+        "sb_substandard_ratio": {
+          "n": 79,
+          "h": 0.2485541044776112,
+          "p": 0.6220755848830234,
+          "epsilon2": 0.0031865910830462976
+        },
+        "delinq": {
+          "n": 79,
+          "h": 6.949440298507461,
+          "p": 0.005198960207958408,
+          "epsilon2": 0.08909538844240335
+        },
+        "sb_bis_ratio": {
+          "n": 79,
+          "h": 0.554151119402985,
+          "p": 0.47030593881223753,
+          "epsilon2": 0.0071045015308075
+        },
+        "sb_roa": {
+          "n": 79,
+          "h": 5.551539179104476,
+          "p": 0.016796640671865627,
+          "epsilon2": 0.07117357921928816
+        }
+      }
+    }
+  }
+}

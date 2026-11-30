@@ -1,0 +1,174 @@
+{
+  "version": 18,
+  "purpose": "Persistent causes, fixes and executable recurrence checks; not a zero-missing assertion",
+  "rules": [
+    {
+      "id": "R01",
+      "missed_reason": "단위 테스트 통과를 실제 데이터 완전성 통과로 해석했다. 과거 보고서 미수집과 원문 충돌이 남았는데 DB 단계로 이동하려 했다.",
+      "change": "필터 테스트·실제 원문 무결성·필수 데이터 완전성을 별도 게이트로 만들고 셋 모두 통과해야 DB 단계 허용.",
+      "checks": [
+        "test_gate_truth_table_does_not_confuse_test_pass_with_data_complete",
+        "test_unchanged_source_can_pass_integrity_while_completeness_blocks"
+      ]
+    },
+    {
+      "id": "R02",
+      "missed_reason": "API 상세가 불완전할 때 원문 전체합계에서 급여와 근속만 복구했고 직원 수 자체를 복구하지 않았다. 실제 원문 기대값 검사가 없었다.",
+      "change": "같은 회사/접수/기간의 직접 회사합계는 직원 수도 복구하고 실제 원문 1309명·14명 회귀를 고정.",
+      "checks": [
+        "direct_company_total_headcount_taeyoung",
+        "direct_company_total_headcount_idis"
+      ]
+    },
+    {
+      "id": "R03",
+      "missed_reason": "급여 계산식 정규식이 평균급여액 표현에 좁게 묶여 평균 지급액·당기 급여총액·재직인원 동의어를 놓쳤다.",
+      "change": "동의어 확장과 평균인원·분기·다른 표/법인/기간 오염 반례를 함께 검사. 산식 충돌을 숫자로 덮지 않는다.",
+      "checks": [
+        "salary_synonym_formula_conflict",
+        "explicit_salary_formula_conflict",
+        "monthly_salary_not_annual"
+      ]
+    },
+    {
+      "id": "R04",
+      "missed_reason": "영업현금흐름의 합계가 맞으면 별도 이자가 없다는 산술을 실제 OCF 포함 이자 0의 의미로 확대했다. 집계 내부 이자 가능성을 빠뜨렸다.",
+      "change": "항등식만의 0은 후보로 보류. 회사 전체의 명시 분류 정책·연결/별도·전년 정책·원문 금액을 추가 검증.",
+      "checks": [
+        "cash_arithmetic_only_is_not_zero_proof",
+        "cash_blank_is_not_zero",
+        "materialized_cash_adversarial_corpus"
+      ]
+    },
+    {
+      "id": "R05",
+      "missed_reason": "원문과 API 충돌을 탐지해도 기존 API ready가 우선하고 이미 계산한 파생값이 남을 수 있었다.",
+      "change": "충돌을 관측값보다 먼저 처리하고 의존 파생값을 비운 뒤 검증된 입력에서만 다시 계산. 이미 값이 있던 회사도 원문 비교.",
+      "checks": [
+        "primary_API_cash_conflict_dependency_invalidation"
+      ]
+    },
+    {
+      "id": "R06",
+      "missed_reason": "같은 로직을 재실행하는 검사만으로는 공유된 의미 오류를 발견할 수 없다. 이미 BLOCK인 자료에 오류를 주입하고 BLOCK만 확인하면 검사가 공허해진다.",
+      "change": "실제 원문 기대값·상태·이유를 독립 고정하고 변조마다 구체적인 새 위반 코드까지 검사.",
+      "checks": [
+        "test_actual_source_mutations_have_specific_new_violation",
+        "test_source_hash_ledger_change_is_not_ignored"
+      ]
+    },
+    {
+      "id": "R07",
+      "missed_reason": "결과 raw에서 기대 회사집합을 역산하면 수집 단계에서 회사 전체가 빠진 경우를 놓칠 수 있다.",
+      "change": "수집 전 회사집합을 버전 파일로 고정하고 원본과 후보 양쪽을 대조. 회사가 빠지면 known case도 건너뛰지 않는다.",
+      "checks": [
+        "precollection_expected_universe_pin",
+        "company_population_changed",
+        "source_company_population_changed"
+      ]
+    },
+    {
+      "id": "R08",
+      "missed_reason": "이전 PASS나 직접 DB writer 경로를 재사용하면 새 코드/원문 검증을 우회할 수 있다.",
+      "change": "테스트가 검증한 코드 해시를 기록하고 코드 변경시 STALE. DB 직전 실제 재추출. 기존 --db, storage writer, repair 진입점은 현재 단계에서 차단.",
+      "checks": [
+        "test_saved_allowed_true_is_not_database_authorization",
+        "test_legacy_storage_writer_is_blocked_before_delete",
+        "test_legacy_cli_database_argument_cannot_bypass_gate"
+      ]
+    },
+    {
+      "id": "R09",
+      "missed_reason": "원문 공란과 파싱 실패, 관측값과 계산값을 같은 결측/확보로 뭉뚱그리면 원인을 찾지 못하고 0 대입을 정당화할 수 있다.",
+      "change": "실제 공란은 원문 literal과 SHA를 요구. 직접관측·등식파생·분류정책 파생은 value_kind와 근거를 분리한다.",
+      "checks": [
+        "literal_source_dash_not_parse_failure",
+        "net_debt_formula_not_fabricated_raw_zero"
+      ]
+    },
+    {
+      "id": "R10",
+      "missed_reason": "회계정책 소급변경과 합병 때문에 과거 비교 범위가 바뀌는 경우를 단순 연도 일치로 다룰 위험이 있다.",
+      "change": "비교 기간·OFS/CFS·기초값 기준을 별도 검토. 세중과 비투엔은 근거 없는 구 기초값을 섞지 않고 보류한다.",
+      "checks": [
+        "asset_opening_source_review_v18.json",
+        "scope_period_mismatch",
+        "merger_cross_scope_opening_assets_held",
+        "restatement_unknown_opening_assets_held"
+      ]
+    },
+    {
+      "id": "R11",
+      "missed_reason": "금융부채 범주표의 모든 행 합계가 맞으면 전체 차입금이 빠짐없이 포함됐다고 오인할 수 있다. 실제 모두투어 범주표에 장기차입금 30억원이 누락되어 있었다.",
+      "change": "범주표의 산술 검증과 전체 차입금 커버리지 검증을 분리한다. 독립 차입금·사채 주석과 전체 범위가 대조되지 않은 후보 3건은 승격하지 않는다.",
+      "checks": [
+        "financial_category_subtotal_not_complete_debt",
+        "modu_category_omitted_loan_counterexample_v18.json"
+      ],
+      "verification_status": "실제 원문 반례 및 독립 category 테스트 18개 통과; production 실제 원문 기대 상태 회귀 고정, 후보 3건은 승격 금지"
+    },
+    {
+      "id": "R12",
+      "missed_reason": "기존 캐시에 실제 HTTP 요청 기록이 없는데도 파일명과 같은 코드 재실행만으로 OFS 범위를 증명할 위험이 있었다.",
+      "change": "44개사 실제 API를 재수집해 모든 응답과 접수번호가 동일함을 확인하고 49개사 OFS 요청 sidecar 확보. main/opening에 sidecar가 없거나 불일치하면 별도 무결성 BLOCK.",
+      "checks": [
+        "unverified_source_scope_provenance",
+        "scope_provenance_gate_patch_result.json"
+      ],
+      "source_collection": "scope_binding_result.json;44 real requests; all semantic payloads identical"
+    },
+    {
+      "id": "R13",
+      "missed_reason": "정정본문·첨부변경·파생목록을 구분하지 않으면 예전 접수 원문을 최신 응답에 붙이거나 HTTP목록과 파생view를 중복집계할 수 있다.",
+      "change": "49개사 last_reprt_at=N 전체HTTP페이지를 실제 재수집. 최신재무·직원 API각접수와원문을분리바인딩. 정정·첨부·철회·보고서종류를 구분하고 파생view는HTTP추가공시로세지않음. 현재스냅샷과과거시점복원주장을구분.",
+      "checks": [
+        "revision_collection_result.json",
+        "filing_revision_v18.py",
+        "test_filing_revision_v18.py"
+      ],
+      "verification_status": "49社current snapshot PASS / historical lineage4 BLOCK;36tests+10independent actualsource mutations"
+    },
+    {
+      "id": "R14",
+      "missed_reason": "검증근거tuple이JSON저장후list로변해원자료가동일해도재추출근거전체비교에서차이가발생했다.",
+      "change": "근거의serialization을고정하고실제회사proofJSONroundtrip일치검사를추가. 원문회귀를느슨하게바꿔통과시키지않음.",
+      "checks": [
+        "test_actual_proof_is_json_stable_for_source_replay"
+      ],
+      "verification_status": "22tests및수정1곳역patchSHA독립검토통과"
+    },
+    {
+      "id": "R15",
+      "missed_reason": "검토자도 자본 조정 0과 후년 자산 일치에서 앞선 자산 측정기준 불변을 과도하게 추론할 수 있었다.",
+      "change": "오킨스 후보 승인을 철회. 자산·부채 동액 변경으로 자본은 불변인 반례를 고정하고 3사 기초자산 보류를 유지. 단순 산술 후보는 DB/점수 입력으로 승격하지 않는다.",
+      "checks": [
+        "test_audit_asset_opening_v18.py",
+        "unchanged_opening_equity_is_not_direct_opening_asset_proof"
+      ],
+      "verification_status": "14 tests+9 subtests; explicit response fs_div check independently reviewed"
+    },
+    {
+      "id": "R16",
+      "missed_reason": "수집과 검증이 별도 제목 정규식을 쓰면 전각 숫자·띄어쓰기 표기를 한쪽만 인식해 필요한 정정 원문을 수집하지 못한다.",
+      "change": "원문 발견과 검증이 동일 classify_title 함수를 공유. 원본/정정/첨부 전체 자동수집, 중복 document 요청 방지, 전각 숫자 반례를 검사한다.",
+      "checks": [
+        "test_revision_collection_v18.py"
+      ],
+      "verification_status": "6 collector regressions; 2 live FY2025 companies fetched with4 real requests"
+    },
+    {
+      "id": "R17",
+      "missed_reason": "구조화 ACODE가 붙은 잔액표의 대시를 숫자 0으로 오인하거나 일부 채권 회차 전환을 회사 전체 CB 부재로 확대할 위험이 있었다.",
+      "change": "젬백스 stock nil 후보를 보류. ACODE는항목식별자이며 대시자체는 None유지, 명시관측/완전범위증거없이 차입총액을부분합으로확정하지않는다.",
+      "checks": [
+        "convertible_stock_template_dash_not_whole_debt_total_zero",
+        "00492894_stock_nil_hold_review.json"
+      ],
+      "verification_status": "source inspection and8supplemental diagnostic regressions PASS; no new producer"
+    }
+  ],
+  "source_reference": {
+    "IAS7_paragraphs_31_32": "https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2021/issued/part-a/ias-7-statement-of-cash-flows.pdf?bypass=on",
+    "interpretation": "Separate disclosure and classification require source evidence; absent API rows do not establish zero."
+  }
+}

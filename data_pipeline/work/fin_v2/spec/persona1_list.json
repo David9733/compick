@@ -1,0 +1,290 @@
+{
+ "source": "공개 DART 상세검색(KSIC 64/65/66, 사업보고서 2025 제출), 키 없음",
+ "note": "저축은행은 DART 사업보고서 제출사만. 나머지는 별도 출처 조사 중",
+ "companies": [
+  {
+   "corp_code": "00502410",
+   "name": "오릭스캐피탈코리아",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250630000368"
+  },
+  {
+   "corp_code": "00573551",
+   "name": "알씨아이파이낸셜서비스코리아",
+   "업권": "자동차금융",
+   "market": "etc",
+   "FY_report_receipt": "20250623000280"
+  },
+  {
+   "corp_code": "00136101",
+   "name": "메이슨캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "kosdaq",
+   "FY_report_receipt": "20250617000184"
+  },
+  {
+   "corp_code": "00251738",
+   "name": "미래에셋캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250522000328"
+  },
+  {
+   "corp_code": "00148434",
+   "name": "오케이캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250515001542"
+  },
+  {
+   "corp_code": "00275251",
+   "name": "아이비케이캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250414001893"
+  },
+  {
+   "corp_code": "00875167",
+   "name": "폭스바겐파이낸셜서비스코리아",
+   "업권": "자동차금융",
+   "market": "etc",
+   "FY_report_receipt": "20250331004003"
+  },
+  {
+   "corp_code": "00844936",
+   "name": "BNK캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250331003677"
+  },
+  {
+   "corp_code": "00229058",
+   "name": "DB캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250331003569"
+  },
+  {
+   "corp_code": "00796471",
+   "name": "아이엠캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250331003504"
+  },
+  {
+   "corp_code": "00933504",
+   "name": "메리츠캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250331003471"
+  },
+  {
+   "corp_code": "00208514",
+   "name": "현대캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250331002733"
+  },
+  {
+   "corp_code": "00219051",
+   "name": "롯데카드",
+   "업권": "카드",
+   "market": "etc",
+   "FY_report_receipt": "20250331002692"
+  },
+  {
+   "corp_code": "00595012",
+   "name": "애큐온캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250331002463"
+  },
+  {
+   "corp_code": "00260356",
+   "name": "산은캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250331002444"
+  },
+  {
+   "corp_code": "00248938",
+   "name": "엠지캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250331002386"
+  },
+  {
+   "corp_code": "00455389",
+   "name": "메르세데스벤츠파이낸셜서비스코리아",
+   "업권": "자동차금융",
+   "market": "etc",
+   "FY_report_receipt": "20250331002130"
+  },
+  {
+   "corp_code": "00673523",
+   "name": "엔에이치농협캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250331001948"
+  },
+  {
+   "corp_code": "00222295",
+   "name": "롯데캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250331001716"
+  },
+  {
+   "corp_code": "00124656",
+   "name": "비씨카드",
+   "업권": "카드",
+   "market": "etc",
+   "FY_report_receipt": "20250331000455"
+  },
+  {
+   "corp_code": "00137456",
+   "name": "신한캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250331000197"
+  },
+  {
+   "corp_code": "01339389",
+   "name": "키움캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250328002189"
+  },
+  {
+   "corp_code": "00904663",
+   "name": "롯데오토리스",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250328001423"
+  },
+  {
+   "corp_code": "00110060",
+   "name": "대백저축은행",
+   "업권": "저축은행",
+   "market": "etc",
+   "FY_report_receipt": "20250328000759"
+  },
+  {
+   "corp_code": "01064272",
+   "name": "한국투자캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250327000810"
+  },
+  {
+   "corp_code": "00222374",
+   "name": "현대카드",
+   "업권": "카드",
+   "market": "etc",
+   "FY_report_receipt": "20250321001518"
+  },
+  {
+   "corp_code": "00603278",
+   "name": "현대커머셜",
+   "업권": "자동차금융",
+   "market": "etc",
+   "FY_report_receipt": "20250321001505"
+  },
+  {
+   "corp_code": "00234971",
+   "name": "제이비우리캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250319000539"
+  },
+  {
+   "corp_code": "00307897",
+   "name": "신한카드",
+   "업권": "카드",
+   "market": "etc",
+   "FY_report_receipt": "20250318001133"
+  },
+  {
+   "corp_code": "00124805",
+   "name": "푸른저축은행",
+   "업권": "저축은행",
+   "market": "kosdaq",
+   "FY_report_receipt": "20250318000957"
+  },
+  {
+   "corp_code": "00209443",
+   "name": "우리금융캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250318000865"
+  },
+  {
+   "corp_code": "00958822",
+   "name": "우리카드",
+   "업권": "카드",
+   "market": "etc",
+   "FY_report_receipt": "20250318000048"
+  },
+  {
+   "corp_code": "01042623",
+   "name": "하나카드",
+   "업권": "카드",
+   "market": "etc",
+   "FY_report_receipt": "20250317000680"
+  },
+  {
+   "corp_code": "00152932",
+   "name": "하나캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250317000495"
+  },
+  {
+   "corp_code": "00857392",
+   "name": "케이비국민카드",
+   "업권": "카드",
+   "market": "etc",
+   "FY_report_receipt": "20250314001563"
+  },
+  {
+   "corp_code": "00161408",
+   "name": "케이비캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "etc",
+   "FY_report_receipt": "20250314001558"
+  },
+  {
+   "corp_code": "00149594",
+   "name": "한국캐피탈",
+   "업권": "캐피탈·리스",
+   "market": "kosdaq",
+   "FY_report_receipt": "20250313001128"
+  },
+  {
+   "corp_code": "00126292",
+   "name": "삼성카드",
+   "업권": "카드",
+   "market": "kospi",
+   "FY_report_receipt": "20250312000920"
+  }
+ ],
+ "excluded": [
+  {
+   "name": "크리스탈신소재 IR",
+   "reason": "이름의 리스 오탐(제조업)"
+  },
+  {
+   "name": "큐캐피탈 IR",
+   "reason": "사모펀드 운용사(여신 아님)"
+  },
+  {
+   "name": "푸르덴셜파이낸셜인크",
+   "reason": "보험 지주(해외)"
+  },
+  {
+   "name": "헥토파이낸셜 IR",
+   "reason": "페르소나2(핀테크)"
+  }
+ ]
+}

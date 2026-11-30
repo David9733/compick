@@ -1,0 +1,16 @@
+{
+ "decision_id": "R6-general-model-excludes-financial-sector-2026-10-26",
+ "authority": "사용자(원승연)가 팀 의견을 전달해 채팅에서 명시 지시: '1번은 금융사를 빼야한다고하더라고 금융사는 구조가 아예달라서 이부분은 새로만들던지해야함'",
+ "recorded_kst": "2026-10-26",
+ "scope": "일반 R6 모델(성장·수익·재무구조·현금 7비율)의 완전성 판정 대상에서 금융업 2개사를 제외하고, 별도 금융사 모델 대기 집단으로 보관",
+ "companies": [
+  {"corp_code": "00432102", "corp_name": "한국투자금융지주(주)", "induty_code": "64992"},
+  {"corp_code": "01203312", "corp_name": "주식회사 케이뱅크", "induty_code": "64121"}
+ ],
+ "rule": "KSIC 64(금융업) 이면서 FY2024 OFS 재무상태표 API에 ifrs-full_CurrentAssets(유동/비유동 구분)가 없는 회사",
+ "not_excluded_example": "00763701 (주)헥토파이낸셜 KSIC 661: 일반 재무상태표 구조이므로 일반 모델 유지",
+ "data_preserved": true,
+ "missing_cells_preserved_separately": true,
+ "not_a_completeness_pass_for_financial_companies": true,
+ "financial_model_status": "PENDING_SEPARATE_MODEL"
+}

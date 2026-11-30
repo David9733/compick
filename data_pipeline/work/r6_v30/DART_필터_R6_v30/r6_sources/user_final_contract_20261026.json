@@ -1,0 +1,40 @@
+{
+  "contract_version": "2026-10-26-user-final-R6-growth4to1",
+  "authority": "User explicitly designated the file uploaded by Seongyong in today folder as final",
+  "file_id": "1jUlN1e5m_P7MAojmHvuGqyIo6BF5Jtv3",
+  "drive_url": "https://drive.google.com/file/d/1jUlN1e5m_P7MAojmHvuGqyIo6BF5Jtv3/view",
+  "folder_id": "1quyaOSMERQ-c-p5lCrOiiPgBO2Xji9nN",
+  "observed_modified_utc": "2026-10-26T00:56:24.699Z",
+  "local_source_snapshot": "work/final_r6_20261026/성용_팀기준본_20261026.md",
+  "received_UTF8_bytes": 20018,
+  "received_UTF8_sha256": "afe649f222590e7a40981f8a96dd3ae86a6f0dd7c69c9f75b86bb5af4e700c20",
+  "model": "R6-성장확장(4:1)",
+  "financial_indicator_count": 7,
+  "growth_weights": {
+    "revenue_growth_relative_score": 0.8,
+    "asset_growth_relative_score": 0.2
+  },
+  "overall_axis_weights": null,
+  "profitability_internal_weights": "not newly finalized; prior experimental50:50 is not production approval",
+  "balance_internal_weights": "not newly finalized; prior experimental50:50 is not production approval",
+  "reference_rules": "same valid7-metric cohort, common reference for pair comparison; industry rules provisional",
+  "original_data_preserved": true,
+  "legacy_scope_required_unresolved": 162,
+  "legacy_scope": {
+    "company_count": 49,
+    "fiscal_year": 2024,
+    "fs_div": "OFS",
+    "required_fields_per_company": 45
+  },
+  "database_creation_allowed": false,
+  "legacy_A7_F4_rank_benchmark_applies_to_new_R6": false,
+  "financial_score_finalized": false,
+  "source_snapshot_method": "Drive connector readable UTF8 content; locally added trailing newline removed to preserve received10400 characters/20018bytes; remote SHA not returned",
+  "raw_download_metadata_file_size_bytes": 20018,
+  "current_R6_primitive_input_cells": 539,
+  "current_R6_unresolved_primitive_cells": 12,
+  "R6_all_seven_raw_ratios_valid_companies": 41,
+  "classification_policy_three_years": "not finalized; conditionally40 numeric valid companies if retained",
+  "input_audit_completed": true,
+  "legacy_database_gate": "BLOCK"
+}

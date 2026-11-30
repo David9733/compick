@@ -1,0 +1,24 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "frontend",
+  "regions": [
+    "icn1"
+  ],
+  "functions": {
+    "api/index.py": {
+      "maxDuration": 60,
+      "excludeFiles": "{frontend/assets/**,frontend/illustrations/**,frontend/reports/**,frontend/company-report/**,frontend/company-logos/**,frontend/model.json,tests/**,docs/**,analysis/**,data_pipeline/**,report_inputs/**,company_report/assets/**}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/:route",
+      "destination": "/api/index?route=:route"
+    },
+    {
+      "source": "/",
+      "destination": "/host.html"
+    }
+  ]
+}

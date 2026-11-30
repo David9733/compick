@@ -1,0 +1,108 @@
+/* 콕이에게 물어보기 (2026-11-01). 대화창 틀은 kokki-quiz.css의 .kq-dialog를 같이 쓴다. */
+.kc-fab,.kc-dialog,.kc-dialog *{box-sizing:border-box;word-break:keep-all;overflow-wrap:anywhere}
+/* 오른쪽 아래 떠 있는 버튼. 왼쪽 아래는 '이전' 버튼(browser-navigation.css)이 쓴다. */
+.kc-fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));z-index:10000;display:flex;flex-direction:column;align-items:flex-end;gap:4px;padding:0;border:0;background:none;cursor:pointer;font:700 14px 'IBM Plex Sans KR',sans-serif;color:#282c30}
+.kc-fab-kokki{width:84px;height:84px;image-rendering:pixelated;filter:drop-shadow(0 6px 10px #2623162e);transition:transform .18s ease}
+.kc-fab:hover .kc-fab-kokki{transform:translateY(-3px) rotate(-3deg)}
+.kc-fab:focus-visible{outline:3px solid #967013;outline-offset:4px;border-radius:14px}
+.kc-fab-bubble{position:relative;margin-right:18px;padding:7px 12px;font-size:13px;border:1.5px solid #282c30;border-radius:14px 14px 4px 14px;background:#fff;white-space:nowrap;letter-spacing:-.2px;box-shadow:0 4px 0 #282c301f;animation:kc-pop .35s ease-out both}
+.kc-fab.is-open .kc-fab-bubble{visibility:hidden}
+@keyframes kc-pop{from{opacity:0;transform:translateY(6px) scale(.9)}to{opacity:1;transform:none}}
+.kc-avatar{image-rendering:pixelated}
+.kc-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.kc-chip{border:1px solid #e1e5d9;background:#fff;color:#4d5547;border-radius:999px;padding:5px 11px;font-size:12.5px;line-height:1.5;font-weight:600;cursor:pointer;text-align:left;min-height:32px;font-family:inherit}
+.kc-chip:hover{background:#fff8e1;border-color:#eab626}
+
+/* 떠 있는 채팅창: 버튼 바로 위에 붙는다. 모달이 아니라 화면 뒤를 그대로 쓸 수 있다. */
+.kc-dialog.kc-panel{position:fixed;inset:auto max(20px,env(safe-area-inset-right)) calc(max(12px,env(safe-area-inset-bottom)) + 96px) auto;margin:0;z-index:10000;width:min(420px,calc(100vw - 40px));height:min(620px,calc(100dvh - 120px));max-height:none;border-radius:18px;box-shadow:0 18px 60px #26231638}
+.kc-answer-company{display:inline-block;margin-bottom:6px;padding:1px 8px;border-radius:999px;background:#fff4cf;color:#7a5a0d;font-size:12px;font-weight:700}
+.kc-header-sub{display:block;color:#77766f;font-size:12px;line-height:1.5;margin-top:2px}
+.kc-panel .kq-header{padding:14px 16px 12px}
+.kc-panel .kq-header h2{font-size:18px;margin-top:2px}
+.kc-panel .kq-close{min-height:34px;padding:5px 10px;font-size:12px}
+.kc-panel .kc-log{padding:14px 16px}
+.kc-panel .kc-composer{padding:10px 16px 12px}
+.kc-panel .kc-bubble{font-size:14px}
+.kc-header{border-bottom:1px solid #e9e7e0}
+.kc-log{flex:1 1 auto;min-height:0;overflow-y:auto;padding:20px 30px;display:flex;flex-direction:column;gap:14px;background:#fff;scroll-behavior:smooth}
+.kc-msg{display:flex;gap:10px;align-items:flex-start;max-width:100%}
+.kc-msg-user{justify-content:flex-end}
+.kc-avatar{width:36px;height:auto;flex:none;margin-top:2px}
+.kc-bubble{margin:0;min-width:0;max-width:calc(100% - 46px);padding:12px 15px;border-radius:13px;background:#f7f8f2;border:1px solid #e6eadc;line-height:1.7;font-size:14.5px}
+.kc-bubble-user{background:#fff4cf;border-color:#f0dc9a;white-space:pre-wrap;max-width:80%}
+.kc-answer{margin:0;white-space:pre-wrap}
+.kc-cite-ref{line-height:0}
+.kc-dialog .kc-cite-btn{min-height:0;min-width:18px;padding:0 4px;margin:0 1px;border:1px solid #eab626;border-radius:6px;background:#fff;color:#7a5a0d;font-size:11px;font-weight:800;line-height:1.5;vertical-align:super}
+.kc-dialog .kc-cite-btn:hover{background:#fff4cf}
+.kc-hint{margin:8px 0 0;color:#6b7068;font-size:13px}
+.kc-msg-soft .kc-bubble{background:#fbfaf6;border-style:dashed;color:#4d5547}
+.kc-facts{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.kc-fact{display:inline-flex;gap:6px;align-items:baseline;padding:3px 10px;border-radius:999px;background:#fff;border:1px solid #e1e5d9;font-size:12.5px;line-height:1.6}
+.kc-fact-label{color:#6b7068}.kc-fact-value{color:#282c30}
+.kc-sources{margin-top:12px;padding-top:10px;border-top:1px solid #e6eadc}
+.kc-sources-title{display:block;color:#77766f;font-size:12px;font-weight:700;margin-bottom:6px}
+.kc-source-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.kc-source{padding:8px 10px;border-radius:10px;background:#fff;border:1px solid #ecebe5;font-size:13px;line-height:1.6}
+.kc-source.is-current{border-color:#eab626;box-shadow:0 0 0 2px #f4c94e55}
+.kc-source:focus{outline:none}.kc-source:focus-visible{outline:3px solid #967013;outline-offset:2px}
+.kc-source-head{display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}
+.kc-source-n{color:#7a5a0d;font-weight:800}.kc-source-label{font-weight:700;color:#3f4440;flex:1 1 auto;min-width:0}
+.kc-source-link{color:#7a5a0d;font-weight:700;font-size:12.5px;text-decoration:underline;flex:none}
+.kc-source-snippet{margin:4px 0 0;color:#5c615b;font-size:12.5px}
+.kc-msg-error .kc-bubble{background:#fbf6f1;border-color:#eadbd0}
+.kc-error-text{margin:0;color:#6b4a35}
+.kc-dialog .kc-retry{margin-top:8px;min-height:36px;padding:6px 13px}
+.kc-typing .kc-bubble{color:#77766f}
+.kc-typing .kc-bubble::after{content:'';display:inline-block;width:6px;height:6px;margin-left:6px;border-radius:50%;background:#eab626;vertical-align:middle;animation:kc-blink 1s ease-in-out infinite}
+@keyframes kc-blink{50%{opacity:.25}}
+.kc-composer{flex:none;display:grid;grid-template-columns:1fr auto;gap:8px 10px;padding:14px 30px 18px;border-top:1px solid #e9e7e0;background:#fff}
+.kc-input{width:100%;min-height:52px;max-height:140px;resize:vertical;padding:10px 12px;border:1px solid #dcd9d0;border-radius:10px;font:inherit;font-size:14.5px;line-height:1.6;color:#282c30;background:#fff}
+.kc-input:disabled{background:#f6f5f1;color:#8b8a83}
+.kc-dialog .kc-send{align-self:stretch;min-width:84px}
+.kc-dialog .kc-send:disabled{opacity:.55;cursor:default}
+.kc-meta{grid-column:1/-1;display:flex;gap:10px;justify-content:space-between;align-items:center;color:#77766f;font-size:12px;line-height:1.5}
+.kc-status{flex:1 1 auto;color:#8a5a2b}.kc-remaining{flex:none}.kc-count{flex:none;font-variant-numeric:tabular-nums}
+/* 2026-11-01: 끌어서 옮기기 */
+.kc-fab{touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}.kc-fab img{-webkit-user-drag:none;pointer-events:none}.kc-fab.is-dragging{cursor:grabbing;transition:none}.kc-fab.is-dragging .kc-fab-kokki{transform:scale(1.06);transition:none}.kc-fab.is-dragging .kc-fab-bubble{visibility:hidden;animation:none}
+/* 2026-11-01: 창이 낮으면 말풍선이 카드와 겹친다. 콕이만 작게 남긴다 */
+@media(max-height:720px){.kc-fab-bubble{display:none}.kc-fab-kokki{width:64px;height:64px}}
+@media(max-width:700px){
+  .kc-dialog.kc-panel{inset:0;width:100vw;height:100dvh;max-width:100vw;max-height:100dvh;margin:0;border-radius:0;border:0}
+  /* 2026-11-02: 폰에서는 말풍선이 본문 글자를 가린다. 콕이만 작게 두고, 화면 아래쪽 여백 안에 붙인다 */
+  .kc-fab-kokki{width:52px;height:52px}
+  .kc-fab-bubble{display:none}
+  .kc-fab{right:max(10px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom))}
+  .kc-fab.is-open{display:none}
+  .kc-dialog .kq-header{padding:16px 16px 12px}
+  .kc-dialog .kq-header h2{font-size:20px}
+  .kc-log{padding:14px 16px}
+  .kc-composer{padding:10px 16px calc(12px + env(safe-area-inset-bottom))}
+  .kc-bubble{font-size:14px}
+  .kc-bubble-user{max-width:88%}
+}
+@media(prefers-reduced-motion:reduce){.kc-fab-kokki,.kc-fab-bubble{transition:none;animation:none}.kc-fab:hover .kc-fab-kokki{transform:none}.kc-log{scroll-behavior:auto}.kc-typing .kc-bubble::after{animation:none}}
+
+/* 11/03 추천 질문 머리말 */
+.kc-chips-label{flex-basis:100%;margin:2px 0 0;font-size:12px;font-weight:600;color:var(--kc-muted,#8a8578)}
+/* 11/03 모바일 챗봇 정리(승연): 입력칸을 누르면 아이폰이 확대하던 것(16px 미만 글자), 굵은 갈색 테두리, 크기 조절 손잡이,
+   글자 수 한 줄, 세 줄 머리글, 위로 뜬 근거 번호를 고친다 */
+.kc-dialog .kc-input:focus,.kc-dialog .kc-input:focus-visible{outline:none;border-color:#eab626;box-shadow:0 0 0 3px #fff1c2}
+.kc-dialog .kc-cite-btn{vertical-align:baseline;line-height:1.2;padding:0 5px;font-size:11px;position:relative;top:-1px}
+@media(max-width:700px){
+  .kc-dialog .kq-header{padding:12px 14px 10px;align-items:center}
+  .kc-dialog .kq-header .kq-eyebrow,.kc-dialog .kc-header-sub{display:none}
+  .kc-dialog .kq-header h2{font-size:18px;margin:0}
+  .kc-dialog .kq-close{min-height:36px;padding:6px 12px;font-size:13px}
+  .kc-log{padding:12px 12px;gap:12px}
+  .kc-avatar{width:28px}
+  .kc-msg{gap:8px}
+  .kc-panel .kc-bubble{font-size:15px;line-height:1.65;padding:12px 13px;max-width:calc(100% - 36px)}
+  .kc-chips{gap:6px;margin-top:8px}
+  .kc-dialog .kc-chip{font-size:13.5px;padding:7px 12px;min-height:36px}
+  .kc-composer{grid-template-columns:1fr 64px;gap:6px 8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom))}
+  .kc-input{font-size:16px;min-height:44px;max-height:120px;resize:none;padding:10px 12px;line-height:1.45}
+  .kc-dialog .kc-send{min-width:0;padding:0 8px;font-size:15px;min-height:44px}
+  .kc-meta{font-size:11px;min-height:0}
+  .kc-meta .kc-count{display:none}
+  .kc-meta:not(:has(.kc-status:not(:empty))):not(:has(.kc-remaining:not(:empty))){display:none}
+}

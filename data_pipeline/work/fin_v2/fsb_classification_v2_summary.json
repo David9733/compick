@@ -1,0 +1,39 @@
+{
+ "version": "fin-missing-filter-v2",
+ "summary": {
+  "version": "fin-missing-filter-v2",
+  "cells": 1264,
+  "by_status": {
+   "관측": 1182,
+   "명시적0": 11,
+   "공란": 1,
+   "공시면제": 8,
+   "면제추정": 62,
+   "해당없음": 0,
+   "미공시": 0,
+   "충돌": 0,
+   "파싱실패": 0,
+   "출처없음": 0
+  },
+  "gap_cells": 63,
+  "not_gaps": [
+   "관측",
+   "명시적0",
+   "해당없음",
+   "공시면제"
+  ],
+  "presumed_exempt_is_gap": true,
+  "blank_is_not_zero": true,
+  "no_imputation": true
+ },
+ "code_sha256": {
+  "filter/fin_missing_filter_v2.py": "ea7caf7e89ce400fa04812ba06ec31f47c1339c79d8708a35c143bd54bddf60f",
+  "filter/fsb_adapter_v2.py": "230d48ae06210334d17a871ecf96da8aa02f23abfb2472c57facfed120451958",
+  "spec/fin_filter_map_v2.csv": "c6243ff43232950903c7f8c231ef1d46d8721dc4530dfd17bb4678da24d2fd00",
+  "test_fin_missing_filter_v2.py": "7583137a543a35a814e7a927f11118ff6532ebdc26619832dc7e95bf2a35e467",
+  "build_persona1_ledger_v2.py": "c4ff33da1c83d195d84f78f9f325b61c6eef5c5799c21b041332fd71570e5930",
+  "persona1_ledger_v2.csv": "0736740b5f2bcc544891cb8c2affd09cc6928f464699c3d32fa100fc51de90ad",
+  "data/fsb/fsb_settlement_latest_all_banks.json": "c57ff720d2e4bbb0b5d66b5257e2b428e1f01a9c76d61405fed2a94978d0565c"
+ },
+ "database_created": false
+}

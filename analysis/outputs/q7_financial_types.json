@@ -1,0 +1,950 @@
+{
+  "scope": "팀이 선정한 상장 34곳. DART 전체 조회가 아니며 업계 전체로 일반화하지 않음",
+  "db_unchanged": true,
+  "db_sha256": "30a2daa03835d76022d0c26c885c6103ba46da3fba8854a15c31a08d0c5c879e",
+  "rule": {
+    "min_cluster": 5,
+    "null_quantile": 0.95,
+    "min_jaccard": 0.6,
+    "clip": 3.0,
+    "starts": 50,
+    "null_runs": 200,
+    "null_starts": 10,
+    "boot_runs": 200,
+    "boot_starts": 10
+  },
+  "seeds": [
+    20261102,
+    20261103,
+    20261104
+  ],
+  "features": {
+    "revenue_growth": "매출액증가율",
+    "op_margin": "영업이익률",
+    "roa": "ROA",
+    "equity_ratio": "자기자본비율",
+    "current_ratio": "유동비율",
+    "cash_generation": "현금창출력"
+  },
+  "n_total": 34,
+  "n_primary": 33,
+  "excluded_missing": [
+    "이니텍"
+  ],
+  "market_counts": {
+    "코스닥": 30,
+    "코스피": 2,
+    "코넥스": 2
+  },
+  "cash_policy_applied": [
+    "로지시스",
+    "서울평가정보",
+    "인포바인",
+    "머니무브",
+    "라피치"
+  ],
+  "pca": {
+    "variance": [
+      0.589,
+      0.177,
+      0.133,
+      0.049,
+      0.032,
+      0.02
+    ],
+    "used": [
+      1,
+      2,
+      3
+    ],
+    "loadings": {
+      "PC1": {
+        "revenue_growth": 0.3,
+        "op_margin": -0.44,
+        "roa": -0.58,
+        "equity_ratio": -0.34,
+        "current_ratio": -0.26,
+        "cash_generation": -0.44
+      },
+      "PC2": {
+        "revenue_growth": 0.77,
+        "op_margin": -0.02,
+        "roa": 0.26,
+        "equity_ratio": -0.18,
+        "current_ratio": -0.25,
+        "cash_generation": 0.5
+      },
+      "PC3": {
+        "revenue_growth": -0.49,
+        "op_margin": 0.04,
+        "roa": -0.22,
+        "equity_ratio": -0.2,
+        "current_ratio": -0.67,
+        "cash_generation": 0.46
+      },
+      "PC4": {
+        "revenue_growth": -0.19,
+        "op_margin": -0.5,
+        "roa": 0.72,
+        "equity_ratio": -0.15,
+        "current_ratio": -0.29,
+        "cash_generation": -0.3
+      }
+    }
+  },
+  "pca_without_moneymove": {
+    "variance": [
+      0.489,
+      0.223,
+      0.161,
+      0.064,
+      0.044,
+      0.017
+    ],
+    "PC1": {
+      "revenue_growth": 0.13,
+      "op_margin": -0.42,
+      "roa": -0.68,
+      "equity_ratio": -0.26,
+      "current_ratio": -0.32,
+      "cash_generation": -0.42
+    }
+  },
+  "identity_max_abs_error": {
+    "equity_ratio": 0.0,
+    "op_margin": 0.0,
+    "revenue_growth": 0.0,
+    "asset_growth": 0.0,
+    "roa_on_average_assets": 0.0,
+    "roa_on_year_end_assets": 2.1895711413029004
+  },
+  "evaluation": [
+    {
+      "k": 2,
+      "passes_all_seeds": false,
+      "seeds": [
+        {
+          "silhouette": 0.438,
+          "null95": 0.489,
+          "sizes": [
+            5,
+            28
+          ],
+          "jaccard": [
+            0.833,
+            0.53
+          ],
+          "jaccard_min": 0.53,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "passes_all_seeds": false,
+      "seeds": [
+        {
+          "silhouette": 0.286,
+          "null95": 0.327,
+          "sizes": [
+            5,
+            8,
+            20
+          ],
+          "jaccard": [
+            0.644,
+            0.527,
+            0.632
+          ],
+          "jaccard_min": 0.527,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "passes_all_seeds": false,
+      "seeds": [
+        {
+          "silhouette": 0.271,
+          "null95": 0.313,
+          "sizes": [
+            1,
+            4,
+            8,
+            20
+          ],
+          "jaccard": [
+            0.62,
+            0.675,
+            0.7,
+            0.559
+          ],
+          "jaccard_min": 0.559,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "passes_all_seeds": false,
+      "seeds": [
+        {
+          "silhouette": 0.251,
+          "null95": 0.318,
+          "sizes": [
+            1,
+            4,
+            8,
+            8,
+            12
+          ],
+          "jaccard": [
+            0.683,
+            0.674,
+            0.518,
+            0.676,
+            0.519
+          ],
+          "jaccard_min": 0.518,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "k": 6,
+      "passes_all_seeds": false,
+      "seeds": [
+        {
+          "silhouette": 0.265,
+          "null95": 0.316,
+          "sizes": [
+            1,
+            2,
+            4,
+            8,
+            8,
+            10
+          ],
+          "jaccard": [
+            0.528,
+            0.732,
+            0.669,
+            0.687,
+            0.654,
+            0.52
+          ],
+          "jaccard_min": 0.52,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "k": 7,
+      "passes_all_seeds": false,
+      "seeds": [
+        {
+          "silhouette": 0.242,
+          "null95": 0.324,
+          "sizes": [
+            1,
+            2,
+            4,
+            5,
+            5,
+            6,
+            10
+          ],
+          "jaccard": [
+            0.626,
+            0.656,
+            0.562,
+            0.551,
+            0.716,
+            0.659,
+            0.695
+          ],
+          "jaccard_min": 0.551,
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "evaluation_no_pca": [
+    {
+      "k": 2,
+      "passes_all_seeds": false,
+      "seeds": [
+        {
+          "silhouette": 0.4,
+          "null95": 0.312,
+          "sizes": [
+            5,
+            28
+          ],
+          "jaccard": [
+            0.539,
+            0.83
+          ],
+          "jaccard_min": 0.539,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "passes_all_seeds": false,
+      "seeds": [
+        {
+          "silhouette": 0.24,
+          "null95": 0.252,
+          "sizes": [
+            5,
+            8,
+            20
+          ],
+          "jaccard": [
+            0.653,
+            0.575,
+            0.593
+          ],
+          "jaccard_min": 0.575,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "passes_all_seeds": false,
+      "seeds": [
+        {
+          "silhouette": 0.213,
+          "null95": 0.244,
+          "sizes": [
+            1,
+            5,
+            8,
+            19
+          ],
+          "jaccard": [
+            0.621,
+            0.616,
+            0.59,
+            0.624
+          ],
+          "jaccard_min": 0.59,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "passes_all_seeds": false,
+      "seeds": [
+        {
+          "silhouette": 0.196,
+          "null95": 0.223,
+          "sizes": [
+            1,
+            4,
+            8,
+            8,
+            12
+          ],
+          "jaccard": [
+            0.509,
+            0.667,
+            0.624,
+            0.535,
+            0.658
+          ],
+          "jaccard_min": 0.509,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "k": 6,
+      "passes_all_seeds": false,
+      "seeds": [
+        {
+          "silhouette": 0.212,
+          "null95": 0.229,
+          "sizes": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            11
+          ],
+          "jaccard": [
+            0.567,
+            0.491,
+            0.698,
+            0.572,
+            0.671,
+            0.556
+          ],
+          "jaccard_min": 0.491,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "k": 7,
+      "passes_all_seeds": false,
+      "seeds": [
+        {
+          "silhouette": 0.208,
+          "null95": 0.225,
+          "sizes": [
+            1,
+            1,
+            2,
+            4,
+            6,
+            8,
+            11
+          ],
+          "jaccard": [
+            0.543,
+            0.486,
+            0.653,
+            0.622,
+            0.721,
+            0.702,
+            0.591
+          ],
+          "jaccard_min": 0.486,
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "chosen_k": null,
+  "margin_k": 3,
+  "results": {
+    "k2": {
+      "k": 2,
+      "passes": false,
+      "profile": [
+        {
+          "cluster": 0,
+          "n": 28,
+          "jaccard": 0.833,
+          "banks": [
+            "카카오페이",
+            "나이스정보통신",
+            "KG이니시스",
+            "다날",
+            "NHN KCP",
+            "NICE인프라",
+            "NICE평가정보",
+            "코나아이",
+            "KG파이낸셜",
+            "한국정보통신",
+            "헥토파이낸셜",
+            "갤럭시아머니트리",
+            "쿠콘",
+            "한국정보인증",
+            "더즌",
+            "한국기업평가",
+            "웹케시",
+            "아톤",
+            "한패스",
+            "인포바인",
+            "나이스디앤비",
+            "고려신용정보",
+            "에프앤가이드",
+            "인지소프트",
+            "핑거",
+            "이크레더블",
+            "서울평가정보",
+            "로지시스"
+          ],
+          "medians": {
+            "revenue_growth": 0.07,
+            "op_margin": 0.157,
+            "roa": 0.076,
+            "equity_ratio": 0.672,
+            "current_ratio": 2.321,
+            "cash_generation": 0.134,
+            "asset_growth": 0.106,
+            "total_assets": 217665089520.5,
+            "staff_total": 243.0
+          },
+          "settlement": 14,
+          "low_silhouette": [],
+          "industries": {
+            "소프트웨어 개발 및 공급업": 10,
+            "기타 정보 서비스업": 5,
+            "기타 사업지원 서비스업": 4,
+            "전기 통신업": 4,
+            "금융 지원 서비스업": 3,
+            "컴퓨터 프로그래밍, 시스템 통합 및 관리업": 1,
+            "기타 금융업": 1
+          },
+          "q11": {
+            "결제·송금": 7,
+            "신용정보·평가": 6,
+            "VAN·결제 인프라": 5,
+            "보안·인증": 4,
+            "금융 데이터 중계·B2B": 4,
+            "금융 솔루션·정보": 2
+          }
+        },
+        {
+          "cluster": 1,
+          "n": 5,
+          "jaccard": 0.53,
+          "banks": [
+            "아이티센피엔에스",
+            "뱅크웨어글로벌",
+            "아이티아이즈",
+            "라피치",
+            "머니무브"
+          ],
+          "medians": {
+            "revenue_growth": 0.201,
+            "op_margin": -0.056,
+            "roa": -0.063,
+            "equity_ratio": 0.366,
+            "current_ratio": 0.905,
+            "cash_generation": -0.153,
+            "asset_growth": -0.064,
+            "total_assets": 31836628364.0,
+            "staff_total": 119.0
+          },
+          "settlement": 0,
+          "low_silhouette": [
+            "라피치"
+          ],
+          "industries": {
+            "소프트웨어 개발 및 공급업": 4,
+            "기타 금융업": 1
+          },
+          "q11": {
+            "금융 솔루션·정보": 3,
+            "신용정보·평가": 1,
+            "보안·인증": 1
+          }
+        }
+      ],
+      "sensitivity_ari": {
+        "drop_revenue_growth": 0.852,
+        "drop_op_margin": 0.237,
+        "drop_roa": 1.0,
+        "drop_equity_ratio": 1.0,
+        "drop_current_ratio": 1.0,
+        "drop_cash_generation": 0.329,
+        "drop_moneymove": 0.163,
+        "drop_moneymove_infobine": 0.151,
+        "asset_growth_instead": 0.468,
+        "log_current_ratio": 1.0,
+        "no_pca": 1.0,
+        "no_clip": 0.252,
+        "with_innitech_no_cash": 0.266
+      },
+      "outside": {
+        "log_assets": {
+          "n": 33,
+          "h": 10.326050420168066,
+          "p": 0.0005998800239952009,
+          "epsilon2": 0.32268907563025206
+        },
+        "staff_total": {
+          "n": 33,
+          "h": 2.268907563025211,
+          "p": 0.132373525294941,
+          "epsilon2": 0.07090336134453784
+        },
+        "asset_growth": {
+          "n": 33,
+          "h": 2.4226890756302515,
+          "p": 0.13557288542291543,
+          "epsilon2": 0.07570903361344536
+        }
+      },
+      "versus": {
+        "industry_ari": -0.06,
+        "q11_ari": 0.027,
+        "settlement_ari": -0.004
+      }
+    },
+    "k3": {
+      "k": 3,
+      "passes": false,
+      "profile": [
+        {
+          "cluster": 0,
+          "n": 20,
+          "jaccard": 0.644,
+          "banks": [
+            "카카오페이",
+            "나이스정보통신",
+            "KG이니시스",
+            "다날",
+            "NHN KCP",
+            "NICE인프라",
+            "NICE평가정보",
+            "코나아이",
+            "KG파이낸셜",
+            "한국정보통신",
+            "헥토파이낸셜",
+            "갤럭시아머니트리",
+            "쿠콘",
+            "더즌",
+            "웹케시",
+            "아톤",
+            "한패스",
+            "고려신용정보",
+            "핑거",
+            "로지시스"
+          ],
+          "medians": {
+            "revenue_growth": 0.065,
+            "op_margin": 0.106,
+            "roa": 0.059,
+            "equity_ratio": 0.502,
+            "current_ratio": 1.603,
+            "cash_generation": 0.147,
+            "asset_growth": 0.117,
+            "total_assets": 510229966511.0,
+            "staff_total": 288.0
+          },
+          "settlement": 14,
+          "low_silhouette": [
+            "NICE평가정보",
+            "웹케시"
+          ],
+          "industries": {
+            "소프트웨어 개발 및 공급업": 8,
+            "전기 통신업": 3,
+            "금융 지원 서비스업": 3,
+            "기타 정보 서비스업": 2,
+            "기타 사업지원 서비스업": 2,
+            "컴퓨터 프로그래밍, 시스템 통합 및 관리업": 1,
+            "기타 금융업": 1
+          },
+          "q11": {
+            "결제·송금": 7,
+            "VAN·결제 인프라": 5,
+            "금융 데이터 중계·B2B": 4,
+            "신용정보·평가": 2,
+            "보안·인증": 1,
+            "금융 솔루션·정보": 1
+          }
+        },
+        {
+          "cluster": 1,
+          "n": 5,
+          "jaccard": 0.527,
+          "banks": [
+            "아이티센피엔에스",
+            "뱅크웨어글로벌",
+            "아이티아이즈",
+            "라피치",
+            "머니무브"
+          ],
+          "medians": {
+            "revenue_growth": 0.201,
+            "op_margin": -0.056,
+            "roa": -0.063,
+            "equity_ratio": 0.366,
+            "current_ratio": 0.905,
+            "cash_generation": -0.153,
+            "asset_growth": -0.064,
+            "total_assets": 31836628364.0,
+            "staff_total": 119.0
+          },
+          "settlement": 0,
+          "low_silhouette": [
+            "뱅크웨어글로벌",
+            "라피치"
+          ],
+          "industries": {
+            "소프트웨어 개발 및 공급업": 4,
+            "기타 금융업": 1
+          },
+          "q11": {
+            "금융 솔루션·정보": 3,
+            "신용정보·평가": 1,
+            "보안·인증": 1
+          }
+        },
+        {
+          "cluster": 2,
+          "n": 8,
+          "jaccard": 0.632,
+          "banks": [
+            "한국정보인증",
+            "한국기업평가",
+            "인포바인",
+            "나이스디앤비",
+            "에프앤가이드",
+            "인지소프트",
+            "이크레더블",
+            "서울평가정보"
+          ],
+          "medians": {
+            "revenue_growth": 0.08,
+            "op_margin": 0.241,
+            "roa": 0.144,
+            "equity_ratio": 0.835,
+            "current_ratio": 4.295,
+            "cash_generation": 0.125,
+            "asset_growth": 0.057,
+            "total_assets": 96084124777.0,
+            "staff_total": 166.0
+          },
+          "settlement": 0,
+          "low_silhouette": [],
+          "industries": {
+            "기타 정보 서비스업": 3,
+            "기타 사업지원 서비스업": 2,
+            "소프트웨어 개발 및 공급업": 2,
+            "전기 통신업": 1
+          },
+          "q11": {
+            "신용정보·평가": 4,
+            "보안·인증": 3,
+            "금융 솔루션·정보": 1
+          }
+        }
+      ],
+      "sensitivity_ari": {
+        "drop_revenue_growth": 1.0,
+        "drop_op_margin": 0.896,
+        "drop_roa": 0.706,
+        "drop_equity_ratio": 1.0,
+        "drop_current_ratio": 0.133,
+        "drop_cash_generation": 0.822,
+        "drop_moneymove": 0.906,
+        "drop_moneymove_infobine": 0.9,
+        "asset_growth_instead": 0.424,
+        "log_current_ratio": 0.133,
+        "no_pca": 1.0,
+        "no_clip": 0.133,
+        "with_innitech_no_cash": 0.72
+      },
+      "outside": {
+        "log_assets": {
+          "n": 33,
+          "h": 16.255614973262038,
+          "p": 0.0001999600079984003,
+          "epsilon2": 0.5079879679144387
+        },
+        "staff_total": {
+          "n": 33,
+          "h": 8.258823529411762,
+          "p": 0.012397520495900819,
+          "epsilon2": 0.25808823529411756
+        },
+        "asset_growth": {
+          "n": 33,
+          "h": 3.772727272727271,
+          "p": 0.15816836632673464,
+          "epsilon2": 0.11789772727272722
+        }
+      },
+      "versus": {
+        "industry_ari": -0.029,
+        "q11_ari": 0.137,
+        "settlement_ari": 0.234
+      }
+    }
+  },
+  "by_group": {
+    "industry": {
+      "revenue_growth": {
+        "n": 33,
+        "h": 6.3668,
+        "p": 0.3977,
+        "epsilon2": 0.199
+      },
+      "op_margin": {
+        "n": 33,
+        "h": 11.22,
+        "p": 0.057,
+        "epsilon2": 0.3506
+      },
+      "roa": {
+        "n": 33,
+        "h": 11.7462,
+        "p": 0.0372,
+        "epsilon2": 0.3671
+      },
+      "equity_ratio": {
+        "n": 33,
+        "h": 7.5476,
+        "p": 0.2751,
+        "epsilon2": 0.2359
+      },
+      "current_ratio": {
+        "n": 33,
+        "h": 4.2612,
+        "p": 0.6879,
+        "epsilon2": 0.1332
+      },
+      "cash_generation": {
+        "n": 33,
+        "h": 16.2763,
+        "p": 0.0012,
+        "epsilon2": 0.5086
+      }
+    },
+    "q11": {
+      "revenue_growth": {
+        "n": 33,
+        "h": 5.3286,
+        "p": 0.3943,
+        "epsilon2": 0.1665
+      },
+      "op_margin": {
+        "n": 33,
+        "h": 8.4913,
+        "p": 0.1172,
+        "epsilon2": 0.2654
+      },
+      "roa": {
+        "n": 33,
+        "h": 7.8875,
+        "p": 0.1558,
+        "epsilon2": 0.2465
+      },
+      "equity_ratio": {
+        "n": 33,
+        "h": 8.2077,
+        "p": 0.1346,
+        "epsilon2": 0.2565
+      },
+      "current_ratio": {
+        "n": 33,
+        "h": 7.434,
+        "p": 0.1842,
+        "epsilon2": 0.2323
+      },
+      "cash_generation": {
+        "n": 33,
+        "h": 14.6969,
+        "p": 0.0052,
+        "epsilon2": 0.4593
+      }
+    },
+    "settlement": {
+      "revenue_growth": {
+        "n": 33,
+        "h": 0.0332,
+        "p": 0.8668,
+        "epsilon2": 0.001
+      },
+      "op_margin": {
+        "n": 33,
+        "h": 0.7643,
+        "p": 0.4033,
+        "epsilon2": 0.0239
+      },
+      "roa": {
+        "n": 33,
+        "h": 0.8969,
+        "p": 0.3641,
+        "epsilon2": 0.028
+      },
+      "equity_ratio": {
+        "n": 33,
+        "h": 6.6886,
+        "p": 0.0094,
+        "epsilon2": 0.209
+      },
+      "current_ratio": {
+        "n": 33,
+        "h": 6.6886,
+        "p": 0.0096,
+        "epsilon2": 0.209
+      },
+      "cash_generation": {
+        "n": 33,
+        "h": 0.7643,
+        "p": 0.3875,
+        "epsilon2": 0.0239
+      }
+    }
+  },
+  "size_spearman": {
+    "revenue_growth": {
+      "rho": -0.25133689839572193,
+      "n": 33
+    },
+    "op_margin": {
+      "rho": 0.17479946524064172,
+      "n": 33
+    },
+    "roa": {
+      "rho": -0.02339572192513369,
+      "n": 33
+    },
+    "equity_ratio": {
+      "rho": -0.17279411764705885,
+      "n": 33
+    },
+    "current_ratio": {
+      "rho": -0.2847593582887701,
+      "n": 33
+    },
+    "cash_generation": {
+      "rho": 0.33021390374331555,
+      "n": 33
+    }
+  },
+  "rank_corr": {
+    "revenue_growth": {
+      "revenue_growth": 1.0,
+      "op_margin": -0.27,
+      "roa": -0.15,
+      "equity_ratio": -0.27,
+      "current_ratio": -0.3,
+      "cash_generation": -0.01
+    },
+    "op_margin": {
+      "revenue_growth": -0.27,
+      "op_margin": 1.0,
+      "roa": 0.63,
+      "equity_ratio": 0.55,
+      "current_ratio": 0.44,
+      "cash_generation": 0.43
+    },
+    "roa": {
+      "revenue_growth": -0.15,
+      "op_margin": 0.63,
+      "roa": 1.0,
+      "equity_ratio": 0.65,
+      "current_ratio": 0.49,
+      "cash_generation": 0.64
+    },
+    "equity_ratio": {
+      "revenue_growth": -0.27,
+      "op_margin": 0.55,
+      "roa": 0.65,
+      "equity_ratio": 1.0,
+      "current_ratio": 0.86,
+      "cash_generation": 0.21
+    },
+    "current_ratio": {
+      "revenue_growth": -0.3,
+      "op_margin": 0.44,
+      "roa": 0.49,
+      "equity_ratio": 0.86,
+      "current_ratio": 1.0,
+      "cash_generation": 0.03
+    },
+    "cash_generation": {
+      "revenue_growth": -0.01,
+      "op_margin": 0.43,
+      "roa": 0.64,
+      "equity_ratio": 0.21,
+      "current_ratio": 0.03,
+      "cash_generation": 1.0
+    }
+  }
+}

@@ -1,0 +1,768 @@
+{
+  "db_version_folder": "COMPICK_run_package_20261102",
+  "db_sha256": {
+    "compick_fsb_fisis_v1.duckdb": "2cb1fe7bbd992e84d9e8be0b254337e222111845027c669f1232d6e07f2278f0",
+    "compick_finance_fsb_3y.duckdb": "66405bcb4a14c8287d1d3caedb704c19ac3dfecb6fa519acaefb860683eef3a5"
+  },
+  "db_unchanged": true,
+  "rule": {
+    "min_cluster": 5,
+    "null_quantile": 0.95,
+    "min_jaccard": 0.6,
+    "clip": 3.0,
+    "starts": 50,
+    "null_runs": 200,
+    "null_starts": 10,
+    "boot_runs": 200,
+    "boot_starts": 10
+  },
+  "seed": 20261102,
+  "features": {
+    "loan_share": "대출금/자산총계",
+    "securities_share": "유가증권/자산총계",
+    "overdraft_share": "종합통장대출/대출금",
+    "other_loan_share": "기타대출채권/대출금",
+    "loan_yield": "대출금이자(누계)/평균 대출금",
+    "exp_ratio": "총자산경비율(공시값)",
+    "fee_to_assets": "수수료수익(누계)/평균 자산"
+  },
+  "n_banks": 79,
+  "bank_counts_by_year": {
+    "2023": 79,
+    "2024": 79,
+    "2025": 79
+  },
+  "missing_bank_years": {
+    "loan_share": 0,
+    "securities_share": 0,
+    "overdraft_share": 0,
+    "other_loan_share": 0,
+    "loan_yield": 0,
+    "exp_ratio": 0,
+    "fee_to_assets": 0
+  },
+  "excluded_banks": [],
+  "pca_variance": [
+    0.26859395565715466,
+    0.24883519266097215,
+    0.15744730161790177,
+    0.11784873400451194,
+    0.09096587346607386,
+    0.07825575457991274,
+    0.038053188013472954
+  ],
+  "pca_loadings": {
+    "PC1": {
+      "loan_share": -0.559,
+      "securities_share": 0.23,
+      "overdraft_share": 0.043,
+      "other_loan_share": 0.186,
+      "loan_yield": 0.008,
+      "exp_ratio": 0.335,
+      "fee_to_assets": -0.697
+    },
+    "PC2": {
+      "loan_share": 0.276,
+      "securities_share": -0.169,
+      "overdraft_share": -0.606,
+      "other_loan_share": -0.117,
+      "loan_yield": 0.571,
+      "exp_ratio": 0.41,
+      "fee_to_assets": -0.141
+    },
+    "PC3": {
+      "loan_share": -0.332,
+      "securities_share": -0.221,
+      "overdraft_share": 0.297,
+      "other_loan_share": -0.686,
+      "loan_yield": -0.002,
+      "exp_ratio": 0.467,
+      "fee_to_assets": 0.254
+    }
+  },
+  "feature_rank_corr": {
+    "loan_share": {
+      "loan_share": 1.0,
+      "securities_share": -0.39,
+      "overdraft_share": -0.33,
+      "other_loan_share": -0.04,
+      "loan_yield": 0.24,
+      "exp_ratio": -0.0,
+      "fee_to_assets": 0.34
+    },
+    "securities_share": {
+      "loan_share": -0.39,
+      "securities_share": 1.0,
+      "overdraft_share": 0.2,
+      "other_loan_share": 0.37,
+      "loan_yield": 0.06,
+      "exp_ratio": -0.16,
+      "fee_to_assets": -0.18
+    },
+    "overdraft_share": {
+      "loan_share": -0.33,
+      "securities_share": 0.2,
+      "overdraft_share": 1.0,
+      "other_loan_share": 0.07,
+      "loan_yield": -0.39,
+      "exp_ratio": -0.24,
+      "fee_to_assets": 0.08
+    },
+    "other_loan_share": {
+      "loan_share": -0.04,
+      "securities_share": 0.37,
+      "overdraft_share": 0.07,
+      "other_loan_share": 1.0,
+      "loan_yield": -0.14,
+      "exp_ratio": -0.08,
+      "fee_to_assets": -0.17
+    },
+    "loan_yield": {
+      "loan_share": 0.24,
+      "securities_share": 0.06,
+      "overdraft_share": -0.39,
+      "other_loan_share": -0.14,
+      "loan_yield": 1.0,
+      "exp_ratio": 0.22,
+      "fee_to_assets": 0.02
+    },
+    "exp_ratio": {
+      "loan_share": -0.0,
+      "securities_share": -0.16,
+      "overdraft_share": -0.24,
+      "other_loan_share": -0.08,
+      "loan_yield": 0.22,
+      "exp_ratio": 1.0,
+      "fee_to_assets": -0.19
+    },
+    "fee_to_assets": {
+      "loan_share": 0.34,
+      "securities_share": -0.18,
+      "overdraft_share": 0.08,
+      "other_loan_share": -0.17,
+      "loan_yield": 0.02,
+      "exp_ratio": -0.19,
+      "fee_to_assets": 1.0
+    }
+  },
+  "evaluation": [
+    {
+      "k": 2,
+      "silhouette": 0.19831346451662818,
+      "null95": 0.24998547701200058,
+      "sizes": [
+        24,
+        55
+      ],
+      "jaccard": [
+        0.541,
+        0.702
+      ],
+      "jaccard_min": 0.5411957328474069,
+      "passes_all": false
+    },
+    {
+      "k": 3,
+      "silhouette": 0.19161198449181188,
+      "null95": 0.1936331698211274,
+      "sizes": [
+        36,
+        13,
+        30
+      ],
+      "jaccard": [
+        0.65,
+        0.636,
+        0.645
+      ],
+      "jaccard_min": 0.6363424550161005,
+      "passes_all": false
+    },
+    {
+      "k": 4,
+      "silhouette": 0.19821649324577145,
+      "null95": 0.18467795336985715,
+      "sizes": [
+        13,
+        35,
+        19,
+        12
+      ],
+      "jaccard": [
+        0.645,
+        0.563,
+        0.535,
+        0.827
+      ],
+      "jaccard_min": 0.5351586705132505,
+      "passes_all": false
+    },
+    {
+      "k": 5,
+      "silhouette": 0.21706759803015357,
+      "null95": 0.1892119886207306,
+      "sizes": [
+        35,
+        17,
+        2,
+        12,
+        13
+      ],
+      "jaccard": [
+        0.592,
+        0.531,
+        0.519,
+        0.883,
+        0.725
+      ],
+      "jaccard_min": 0.5192949321807455,
+      "passes_all": false
+    },
+    {
+      "k": 6,
+      "silhouette": 0.2083573933216618,
+      "null95": 0.19372259343706114,
+      "sizes": [
+        3,
+        14,
+        12,
+        10,
+        18,
+        22
+      ],
+      "jaccard": [
+        0.504,
+        0.501,
+        0.868,
+        0.749,
+        0.47,
+        0.543
+      ],
+      "jaccard_min": 0.4696049645846748,
+      "passes_all": false
+    },
+    {
+      "k": 7,
+      "silhouette": 0.2173774609240495,
+      "null95": 0.1930035066104452,
+      "sizes": [
+        2,
+        10,
+        11,
+        18,
+        15,
+        12,
+        11
+      ],
+      "jaccard": [
+        0.68,
+        0.789,
+        0.506,
+        0.547,
+        0.393,
+        0.844,
+        0.545
+      ],
+      "jaccard_min": 0.39295953114392546,
+      "passes_all": false
+    }
+  ],
+  "chosen_k": null,
+  "report_k": 5,
+  "silhouette_boundary_banks": [
+    "우리",
+    "동원제일",
+    "한성",
+    "오성",
+    "애큐온",
+    "유안타",
+    "솔브레인",
+    "금화",
+    "융창",
+    "평택",
+    "스타",
+    "KB",
+    "JT친애"
+  ],
+  "profile": [
+    {
+      "cluster": 0,
+      "n": 35,
+      "banks": [
+        "애큐온",
+        "DB",
+        "하나",
+        "상상인",
+        "OSB",
+        "모아",
+        "NH",
+        "대신",
+        "키움",
+        "JT",
+        "바로",
+        "우리금융",
+        "키움YES",
+        "IBK",
+        "한화",
+        "상상인플러스",
+        "HB",
+        "더케이",
+        "참",
+        "진주",
+        "인성",
+        "안양",
+        "인천",
+        "대한",
+        "동양",
+        "엠에스",
+        "청주",
+        "드림",
+        "유니온",
+        "조흥",
+        "영진",
+        "아산",
+        "대명",
+        "국제",
+        "에스앤티"
+      ],
+      "medians": {
+        "loan_share": 79.739,
+        "securities_share": 6.397,
+        "overdraft_share": 23.626,
+        "other_loan_share": 9.878,
+        "loan_yield": 7.1,
+        "exp_ratio": 1.193,
+        "fee_to_assets": 0.157,
+        "cash_share": 12.987,
+        "general_loan_share": 64.82,
+        "sb_total_assets": 8244.667,
+        "sb_staff_total": 78.0,
+        "sb_substandard_ratio": 10.427,
+        "sb_bis_ratio": 14.257,
+        "sb_roa": -0.703,
+        "delinq": 8.353
+      },
+      "center_z": {
+        "loan_share": 0.25,
+        "securities_share": -0.06,
+        "overdraft_share": -0.09,
+        "other_loan_share": 0.65,
+        "loan_yield": 0.04,
+        "exp_ratio": -0.01,
+        "fee_to_assets": 0.09
+      }
+    },
+    {
+      "cluster": 1,
+      "n": 17,
+      "banks": [
+        "푸른",
+        "동원제일",
+        "유안타",
+        "남양",
+        "스카이",
+        "삼정",
+        "융창",
+        "부림",
+        "민국",
+        "한성",
+        "안국",
+        "솔브레인",
+        "평택",
+        "스타",
+        "라온",
+        "센트럴",
+        "오성"
+      ],
+      "medians": {
+        "loan_share": 69.361,
+        "securities_share": 11.937,
+        "overdraft_share": 32.247,
+        "other_loan_share": 5.641,
+        "loan_yield": 6.877,
+        "exp_ratio": 1.363,
+        "fee_to_assets": 0.035,
+        "cash_share": 18.384,
+        "general_loan_share": 55.563,
+        "sb_total_assets": 3752.333,
+        "sb_staff_total": 29.0,
+        "sb_substandard_ratio": 9.8,
+        "sb_bis_ratio": 22.807,
+        "sb_roa": 0.263,
+        "delinq": 7.69
+      },
+      "center_z": {
+        "loan_share": -1.09,
+        "securities_share": 0.61,
+        "overdraft_share": 0.88,
+        "other_loan_share": 0.47,
+        "loan_yield": -0.09,
+        "exp_ratio": 0.37,
+        "fee_to_assets": -0.41
+      }
+    },
+    {
+      "cluster": 2,
+      "n": 2,
+      "banks": [
+        "대아",
+        "대원"
+      ],
+      "medians": {
+        "loan_share": 7.429,
+        "securities_share": 0.867,
+        "overdraft_share": 11.979,
+        "other_loan_share": 0.0,
+        "loan_yield": 7.047,
+        "exp_ratio": 13.74,
+        "fee_to_assets": 0.004,
+        "cash_share": 61.424,
+        "general_loan_share": 88.021,
+        "sb_total_assets": 64.167,
+        "sb_staff_total": 10.5,
+        "sb_substandard_ratio": 14.738,
+        "sb_bis_ratio": 12.243,
+        "sb_roa": -19.968,
+        "delinq": 2.487
+      },
+      "center_z": {
+        "loan_share": -3.0,
+        "securities_share": -0.81,
+        "overdraft_share": -0.84,
+        "other_loan_share": -0.4,
+        "loan_yield": -0.04,
+        "exp_ratio": 3.0,
+        "fee_to_assets": -0.75
+      }
+    },
+    {
+      "cluster": 3,
+      "n": 12,
+      "banks": [
+        "한국투자",
+        "BNK",
+        "금화",
+        "조은",
+        "흥국",
+        "라인",
+        "오투",
+        "CK",
+        "우리",
+        "머스트삼일",
+        "DH",
+        "대백"
+      ],
+      "medians": {
+        "loan_share": 80.962,
+        "securities_share": 4.716,
+        "overdraft_share": 27.762,
+        "other_loan_share": 2.069,
+        "loan_yield": 6.593,
+        "exp_ratio": 0.987,
+        "fee_to_assets": 0.522,
+        "cash_share": 14.453,
+        "general_loan_share": 70.739,
+        "sb_total_assets": 4727.0,
+        "sb_staff_total": 32.333,
+        "sb_substandard_ratio": 9.247,
+        "sb_bis_ratio": 13.695,
+        "sb_roa": 0.307,
+        "delinq": 7.668
+      },
+      "center_z": {
+        "loan_share": 0.2,
+        "securities_share": -0.26,
+        "overdraft_share": 0.29,
+        "other_loan_share": -0.16,
+        "loan_yield": -0.22,
+        "exp_ratio": -0.37,
+        "fee_to_assets": 2.14
+      }
+    },
+    {
+      "cluster": 4,
+      "n": 13,
+      "banks": [
+        "SBI",
+        "OK",
+        "웰컴",
+        "다올",
+        "페퍼",
+        "신한",
+        "KB",
+        "JT친애",
+        "예가람",
+        "고려",
+        "스마트",
+        "세람",
+        "삼호"
+      ],
+      "medians": {
+        "loan_share": 78.714,
+        "securities_share": 8.382,
+        "overdraft_share": 11.455,
+        "other_loan_share": 3.957,
+        "loan_yield": 9.753,
+        "exp_ratio": 1.75,
+        "fee_to_assets": 0.145,
+        "cash_share": 11.292,
+        "general_loan_share": 82.065,
+        "sb_total_assets": 24588.333,
+        "sb_staff_total": 211.667,
+        "sb_substandard_ratio": 8.283,
+        "sb_bis_ratio": 13.93,
+        "sb_roa": 0.403,
+        "delinq": 6.583
+      },
+      "center_z": {
+        "loan_share": 0.14,
+        "securities_share": 0.21,
+        "overdraft_share": -0.74,
+        "other_loan_share": 0.09,
+        "loan_yield": 1.84,
+        "exp_ratio": 0.92,
+        "fee_to_assets": 0.08
+      }
+    }
+  ],
+  "outside_variables": {
+    "log_assets": {
+      "n": 79,
+      "h": 28.20915614541825,
+      "p": 9.999000099990002e-05,
+      "epsilon2": 0.3616558480181827
+    },
+    "sb_staff_total": {
+      "n": 79,
+      "h": 34.32510548693673,
+      "p": 9.999000099990002e-05,
+      "epsilon2": 0.4400654549607273
+    },
+    "sb_substandard_ratio": {
+      "n": 79,
+      "h": 5.337223346738887,
+      "p": 0.25637436256374363,
+      "epsilon2": 0.06842594034280625
+    },
+    "delinq": {
+      "n": 79,
+      "h": 13.251615069591617,
+      "p": 0.006299370062993701,
+      "epsilon2": 0.16989250089220023
+    },
+    "sb_bis_ratio": {
+      "n": 79,
+      "h": 19.397067619647668,
+      "p": 0.00039996000399960006,
+      "epsilon2": 0.24868035409804704
+    },
+    "sb_roa": {
+      "n": 79,
+      "h": 15.221794694508764,
+      "p": 0.0021997800219978004,
+      "epsilon2": 0.19515121403216365
+    }
+  },
+  "feature_size_spearman": {
+    "loan_share": {
+      "rho": 0.5575618157467889,
+      "n": 79
+    },
+    "securities_share": {
+      "rho": 0.13365465953667377,
+      "n": 79
+    },
+    "overdraft_share": {
+      "rho": -0.42125378076352604,
+      "n": 79
+    },
+    "other_loan_share": {
+      "rho": 0.07397850509378158,
+      "n": 79
+    },
+    "loan_yield": {
+      "rho": 0.6721194749362227,
+      "n": 79
+    },
+    "exp_ratio": {
+      "rho": -0.002178795091776416,
+      "n": 79
+    },
+    "fee_to_assets": {
+      "rho": 0.14466981907411933,
+      "n": 79
+    }
+  },
+  "sensitivity_ari": {
+    "no_clip": 0.24879258449359912,
+    "pca_80pct": {
+      "components": 5,
+      "ari": 0.9193588914085419
+    },
+    "drop_loan_share": 0.28904543996905174,
+    "drop_securities_share": 0.8809190832830488,
+    "drop_overdraft_share": 0.8320766275325944,
+    "drop_other_loan_share": 0.9451640461578085,
+    "drop_loan_yield": 0.40787749930202094,
+    "drop_exp_ratio": 0.5361380024162073,
+    "drop_fee_to_assets": 0.22580956921768486,
+    "add_log_assets": 0.8082927894830907,
+    "drop_smallest_10pct": 0.9293066609720045
+  },
+  "all_three_years_same_cluster": {
+    "count": 50,
+    "n": 79
+  },
+  "feature_summary": {
+    "loan_share": {
+      "count": 79.0,
+      "mean": 75.781,
+      "std": 13.105,
+      "min": 0.797,
+      "25%": 73.188,
+      "50%": 78.184,
+      "75%": 82.138,
+      "max": 89.288
+    },
+    "securities_share": {
+      "count": 79.0,
+      "mean": 7.433,
+      "std": 4.886,
+      "min": 0.127,
+      "25%": 3.331,
+      "50%": 6.859,
+      "75%": 10.701,
+      "max": 25.901
+    },
+    "overdraft_share": {
+      "count": 79.0,
+      "mean": 24.144,
+      "std": 12.294,
+      "min": 1.419,
+      "25%": 15.86,
+      "50%": 23.408,
+      "75%": 29.468,
+      "max": 67.211
+    },
+    "other_loan_share": {
+      "count": 79.0,
+      "mean": 8.03,
+      "std": 8.288,
+      "min": 0.0,
+      "25%": 1.618,
+      "50%": 4.177,
+      "75%": 11.976,
+      "max": 31.898
+    },
+    "loan_yield": {
+      "count": 79.0,
+      "mean": 7.5,
+      "std": 1.31,
+      "min": 5.366,
+      "25%": 6.579,
+      "50%": 7.1,
+      "75%": 8.077,
+      "max": 11.277
+    },
+    "exp_ratio": {
+      "count": 79.0,
+      "mean": 1.605,
+      "std": 2.196,
+      "min": 0.577,
+      "25%": 1.02,
+      "50%": 1.203,
+      "75%": 1.512,
+      "max": 19.377
+    },
+    "fee_to_assets": {
+      "count": 79.0,
+      "mean": 0.256,
+      "std": 0.425,
+      "min": 0.0,
+      "25%": 0.067,
+      "50%": 0.145,
+      "75%": 0.257,
+      "max": 2.602
+    },
+    "cash_share": {
+      "count": 79.0,
+      "mean": 15.748,
+      "std": 9.696,
+      "min": 5.529,
+      "25%": 11.114,
+      "50%": 13.641,
+      "75%": 17.219,
+      "max": 84.881
+    },
+    "general_loan_share": {
+      "count": 79.0,
+      "mean": 67.395,
+      "std": 14.451,
+      "min": 29.244,
+      "25%": 56.569,
+      "50%": 67.148,
+      "75%": 78.661,
+      "max": 95.748
+    },
+    "sb_total_assets": {
+      "count": 79.0,
+      "mean": 15416.456,
+      "std": 24380.583,
+      "min": 39.333,
+      "25%": 3319.333,
+      "50%": 5804.0,
+      "75%": 20183.833,
+      "max": 142184.667
+    },
+    "sb_staff_total": {
+      "count": 79.0,
+      "mean": 121.194,
+      "std": 164.142,
+      "min": 10.0,
+      "25%": 28.667,
+      "50%": 55.667,
+      "75%": 151.833,
+      "max": 996.667
+    },
+    "sb_substandard_ratio": {
+      "count": 79.0,
+      "mean": 10.296,
+      "std": 3.684,
+      "min": 2.907,
+      "25%": 7.937,
+      "50%": 9.797,
+      "75%": 12.187,
+      "max": 22.697
+    },
+    "sb_bis_ratio": {
+      "count": 79.0,
+      "mean": 17.048,
+      "std": 6.726,
+      "min": 9.413,
+      "25%": 12.847,
+      "50%": 14.65,
+      "75%": 19.037,
+      "max": 40.23
+    },
+    "sb_roa": {
+      "count": 79.0,
+      "mean": -0.853,
+      "std": 3.37,
+      "min": -21.503,
+      "25%": -1.132,
+      "50%": -0.143,
+      "75%": 0.505,
+      "max": 2.58
+    },
+    "delinq": {
+      "count": 79.0,
+      "mean": 7.994,
+      "std": 2.964,
+      "min": 0.807,
+      "25%": 6.242,
+      "50%": 7.617,
+      "75%": 9.322,
+      "max": 16.477
+    }
+  }
+}

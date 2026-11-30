@@ -1,0 +1,212 @@
+/* 로그인 + 커뮤니티 (2026-10-29 v1) */
+.lv-account{position:absolute;right:120px;top:14px;z-index:120;font-family:'IBM Plex Sans KR',sans-serif}
+.lv-account-m{right:auto;left:166px;top:18px}
+.lv-account-btn{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 16px;border-radius:999px;border:1px solid #e3dfd3;background:#fff;color:#2a2d33;font:600 14px/1 'IBM Plex Sans KR',sans-serif;cursor:pointer;transition:background-color .15s ease-out,transform .12s ease-out;white-space:nowrap}
+.lv-account-btn:hover{background:#fff7d6}
+.lv-account-btn:active{transform:scale(.97)}
+.lv-account-btn.lv-account-in{border-color:#f0d27a;background:#fffbea}
+.lv-account-m .lv-account-btn{padding:0 12px;font-size:13px}
+.lv-menu{position:absolute;right:0;top:44px;min-width:220px;padding:12px;border-radius:14px;background:#fff;border:1px solid #eeece6;box-shadow:0 10px 30px rgba(42,36,22,.12);display:flex;flex-direction:column;gap:4px}
+.lv-account-m .lv-menu{right:auto;left:0}
+.lv-menu-name{font-weight:700;font-size:15px;color:#2a2416}
+.lv-menu-id{font-size:12.5px;color:#6b6f76;margin-bottom:6px}
+.lv-menu-home{display:flex;flex-direction:column;gap:2px;padding:8px 10px;border-radius:10px;background:#fbfaf7;font-size:13px;color:#2a2416;margin-bottom:4px}
+.lv-menu-label{font-size:12px;color:#6b6f76}
+.lv-menu-item{text-align:left;border:0;background:none;padding:9px 10px;border-radius:8px;font:500 14px 'IBM Plex Sans KR',sans-serif;color:#2a2d33;cursor:pointer}
+.lv-menu-item:hover{background:#fff7d6}
+
+.lv-modal-back{position:fixed;inset:0;z-index:10000;background:rgba(42,36,22,.38);display:flex;align-items:center;justify-content:center;padding:16px;font-family:'IBM Plex Sans KR',sans-serif}
+.lv-modal{position:relative;width:min(420px,100%);max-height:calc(100vh - 32px);overflow:auto;background:#fff;border-radius:18px;padding:28px 26px 22px;box-shadow:0 20px 60px rgba(42,36,22,.22);animation:lv-in .18s cubic-bezier(.23,1,.32,1)}
+@keyframes lv-in{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.lv-modal{animation:none}}
+.lv-modal-title{margin:0 0 6px;font-size:22px;font-weight:700;color:#2a2416}
+.lv-modal-sub{margin:0 0 18px;font-size:13.5px;line-height:1.55;color:#5d6168;word-break:keep-all}
+.lv-modal-close{position:absolute;right:14px;top:12px;width:36px;height:36px;border:0;border-radius:50%;background:none;font-size:22px;color:#6b6f76;cursor:pointer}
+.lv-modal-close:hover{background:#f4f2ec}
+.lv-form{display:flex;flex-direction:column;gap:14px}
+.lv-field{display:flex;flex-direction:column;gap:6px}
+.lv-field-label{font-size:13px;font-weight:600;color:#3d3a33}
+.lv-field-hint{font-size:12px;color:#6b6f76;word-break:keep-all}
+.lv-input{width:100%;box-sizing:border-box;border:1px solid #dcd8cc;border-radius:10px;padding:11px 12px;font:400 14.5px/1.5 'IBM Plex Sans KR',sans-serif;color:#2a2416;background:#fff}
+.lv-input:focus{outline:2px solid #ffbc00;outline-offset:1px;border-color:#f2b400}
+.lv-textarea{resize:vertical;min-height:72px}
+.lv-error{margin:0;padding:10px 12px;border-radius:10px;background:#fdecea;color:#a1271b;font-size:13.5px;line-height:1.5}
+.lv-swap{margin:16px 0 0;font-size:13.5px;color:#5d6168;display:flex;gap:6px;justify-content:center;align-items:center}
+.lv-primary,.lv-ghost,.lv-danger{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 20px;border-radius:999px;font:600 14.5px 'IBM Plex Sans KR',sans-serif;cursor:pointer;transition:background-color .15s ease-out,transform .12s ease-out;white-space:nowrap}
+.lv-primary{border:0;background:#ffbc00;color:#2a2416}
+.lv-primary:hover{background:#f2b400}
+.lv-ghost{border:1px solid #dcd8cc;background:#fff;color:#2a2d33}
+.lv-ghost:hover{background:#f7f5ef}
+.lv-danger{border:0;background:#c0392b;color:#fff}
+.lv-primary:active,.lv-ghost:active,.lv-danger:active{transform:scale(.97)}
+.lv-primary:disabled,.lv-ghost:disabled{opacity:.55;cursor:default;transform:none}
+.lv-small{min-height:36px;padding:0 14px;font-size:13.5px}
+.lv-wide{width:100%}
+.lv-link{border:0;background:none;padding:4px 2px;font:600 13px 'IBM Plex Sans KR',sans-serif;color:#b88700;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.lv-danger-text{color:#c0392b}
+button:focus-visible{outline:2px solid #2a2416;outline-offset:2px}
+
+.lv-board{font-family:'IBM Plex Sans KR',sans-serif;color:#2a2416;background:#fbfaf7;z-index:5}
+/* 본문은 공용 .content-scroll 한 곳에서만 스크롤한다. 고정 높이의 안쪽 스크롤은 만들지 않는다. */
+.lv-scroll{position:relative;overflow:visible}
+.lv-inner{max-width:1176px;margin:0 auto;padding:20px 0 32px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+.lv-main{min-width:0;display:flex;flex-direction:column;gap:14px}
+.lv-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.lv-title{margin:0;font-size:28px;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
+.lv-sub{margin:6px 0 0;font-size:14px;color:#5d6168}
+.lv-chips{display:flex;flex-wrap:wrap;gap:8px}
+.lv-chip{min-height:38px;padding:0 16px;border-radius:999px;border:1px solid #e3dfd3;background:#fff;font:500 14px 'IBM Plex Sans KR',sans-serif;color:#3d3a33;cursor:pointer}
+.lv-chip.on{background:#ffbc00;border-color:#ffbc00;color:#2a2416;font-weight:700}
+.lv-bar-row{display:flex;gap:12px;align-items:center}
+.lv-bar{flex:1;display:flex;gap:8px;min-width:0}
+.lv-search{flex:1;min-width:0}
+.lv-sort{display:flex;gap:2px;flex:0 0 auto}
+.lv-sort-btn{border:0;background:none;padding:8px 10px;font:500 14px 'IBM Plex Sans KR',sans-serif;color:#9a9ea5;cursor:pointer;border-bottom:2px solid transparent}
+.lv-sort-btn.on{color:#2a2416;font-weight:700;border-bottom-color:#2a2416}
+.lv-list{display:flex;flex-direction:column;gap:10px;transition:opacity .15s ease-out}
+.lv-dim{opacity:.55}
+.lv-card{position:relative;background:#fff;border:1px solid #eeece6;border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:6px;transition:border-color .15s ease-out,box-shadow .15s ease-out}
+.lv-card:hover{border-color:#f0d27a;box-shadow:0 4px 14px rgba(42,36,22,.06)}
+.lv-card-open{position:absolute;inset:0;border:0;background:none;border-radius:14px;cursor:pointer;z-index:1}
+.lv-card .lv-like{position:relative;z-index:2}
+.lv-skeleton{height:96px;background:linear-gradient(90deg,#f4f2ec 0,#faf8f3 50%,#f4f2ec 100%);background-size:200% 100%;animation:lv-shimmer 1.2s linear infinite;border:0}
+.lv-tall{height:260px}
+@keyframes lv-shimmer{to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){.lv-skeleton{animation:none}}
+.lv-meta{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.lv-cat{font-size:12.5px;font-weight:600;color:#3d3a33}
+.lv-company{font-size:12px;padding:2px 8px;border-radius:999px;background:#fff7d6;color:#7a5a00}
+.lv-example{font-size:12px;padding:2px 8px;border-radius:999px;background:#eeece6;color:#5d6168}
+.lv-card-title{margin:0;font-size:17px;font-weight:700;line-height:1.4}
+.lv-preview{margin:0;font-size:14px;color:#5d6168;line-height:1.5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lv-card-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:4px}
+.lv-author{margin:0;font-size:12.5px;color:#6b6f76}
+.lv-stats{display:flex;align-items:center;gap:10px}
+.lv-count{font-size:12.5px;color:#6b6f76}
+.lv-like{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid #e3dfd3;background:#fff;font:600 13.5px 'IBM Plex Sans KR',sans-serif;color:#3d3a33;cursor:pointer}
+.lv-like.sm{min-height:32px;padding:0 12px;font-size:12.5px}
+.lv-like.on{color:#c2410c;border-color:#f6c9a8;background:#fff4ec}
+.lv-like:disabled{opacity:.6}
+.lv-pager{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;padding-top:6px}
+.lv-page{min-width:40px;min-height:40px;padding:0 10px;border-radius:10px;border:1px solid #e3dfd3;background:#fff;font:500 14px 'IBM Plex Sans KR',sans-serif;color:#3d3a33;cursor:pointer;font-variant-numeric:tabular-nums}
+.lv-page.on{background:#2a2416;color:#fff;border-color:#2a2416}
+.lv-page:disabled{opacity:.4;cursor:default}
+.lv-empty{background:#fff;border:1px dashed #dcd8cc;border-radius:14px;padding:28px;text-align:center;color:#5d6168;display:flex;flex-direction:column;gap:6px;align-items:center}
+.lv-empty p{margin:0}
+.lv-empty-title{font-weight:700;color:#2a2416}
+.lv-back{align-self:flex-start;border:0;background:none;padding:6px 0;font:600 14px 'IBM Plex Sans KR',sans-serif;color:#5d6168;cursor:pointer}
+.lv-back:hover{color:#2a2416}
+.lv-detail{background:#fff;border:1px solid #eeece6;border-radius:16px;padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.lv-detail-title{margin:0;font-size:24px;line-height:1.35;text-wrap:balance}
+.lv-body{white-space:pre-wrap;font-size:15px;line-height:1.75;color:#2a2416;word-break:keep-all;overflow-wrap:anywhere;padding:8px 0}
+.lv-detail-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.lv-confirm{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13.5px;color:#a1271b}
+.lv-note{margin:0;font-size:12.5px;color:#6b6f76;padding:8px 10px;background:#fbfaf7;border-radius:8px}
+.lv-comments{background:#fff;border:1px solid #eeece6;border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:12px}
+.lv-h2{margin:0;font-size:17px;font-weight:700}
+.lv-muted{margin:0;font-size:13.5px;color:#6b6f76;line-height:1.55;word-break:keep-all}
+.lv-comment{padding:12px 0;border-bottom:1px solid #f1efe9;display:flex;flex-direction:column;gap:4px}
+.lv-comment.reply{margin-left:22px;padding-left:14px;border-left:2px solid #f0d27a;border-bottom:0}
+.lv-comment-author{font-size:12.5px;color:#6b6f76}
+.lv-comment.own .lv-comment-author{color:#7a5a00;font-weight:600}
+.lv-comment-body{margin:0;font-size:14.5px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+.lv-comment-actions{display:flex;gap:8px;align-items:center}
+.lv-compose{display:flex;flex-direction:column;gap:8px}
+.lv-compose.reply{margin-left:22px}
+.lv-compose-row{display:flex;gap:8px;justify-content:flex-end}
+.lv-write{background:#fff;border:1px solid #eeece6;border-radius:16px;padding:24px 26px;display:flex;flex-direction:column;gap:16px}
+.lv-body-input{min-height:200px}
+.lv-side{display:flex;flex-direction:column;gap:14px;position:relative;align-self:stretch;min-height:0}
+.lv-side>.lv-side-card{flex-shrink:0}
+.lv-rules-card{position:sticky;top:16px}
+.lv-side-card{background:#fff;border:1px solid #eeece6;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.lv-side-row{display:flex;gap:8px}
+.lv-side-home{margin:0;display:flex;flex-direction:column;gap:2px;padding:10px 12px;background:#fbfaf7;border-radius:10px;font-size:14px}
+.lv-rules{margin:0;padding-left:18px;font-size:13.5px;line-height:1.75;color:#3d3a33}
+.lv-side-note{padding:12px 14px;border-radius:12px;background:#fff7d6;font-size:13px;color:#3d3a33;display:flex;flex-direction:column;gap:4px}
+.lv-side-note p{margin:0;line-height:1.55;color:#5d6168}
+.lv-side-note.lv-side-worry{flex-direction:row;align-items:center;gap:8px;word-break:keep-all;overflow-wrap:normal}
+.lv-worried-kokki{width:40px;height:40px;object-fit:contain;flex:none}
+.lv-toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:10001;background:#2a2d33;color:#fff;padding:10px 16px;border-radius:12px;font:500 13.5px 'IBM Plex Sans KR',sans-serif}
+
+/* 모바일 */
+.lv-m .lv-inner{grid-template-columns:minmax(0,1fr);padding:14px 16px 28px;gap:16px}
+.lv-m .lv-side{position:static}
+.lv-m .lv-rules-card{position:static}
+.lv-m .lv-title{font-size:22px}
+.lv-m .lv-head{align-items:center}
+.lv-m .lv-bar-row{flex-direction:column;align-items:stretch}
+.lv-m .lv-sort{justify-content:flex-end}
+.lv-m .lv-detail,.lv-m .lv-write,.lv-m .lv-comments{padding:18px 16px}
+.lv-m .lv-detail-title{font-size:20px}
+.lv-m .lv-chip{min-height:36px;padding:0 12px;font-size:13px}
+
+/* 2026-10-29 비밀번호 보기/숨기기, 비밀번호 확인 */
+.lv-pw-box{position:relative;display:block}
+.lv-pw-box .lv-input{padding-right:46px}
+.lv-pw-eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:8px;background:transparent;color:#6b6f76;cursor:pointer;padding:0}
+.lv-pw-eye:hover{background:#f3f1ec;color:#2a2416}
+.lv-pw-eye:focus-visible{outline:2px solid #ffbc00;outline-offset:1px}
+.lv-pw-eye[aria-pressed="true"]{color:#8d6a00}
+.lv-field-hint.lv-ok{color:#1f6b3a}
+.lv-field-hint.lv-bad{color:#a1271b}
+
+/* 2026-10-29 v4 알림 종 */
+.lv-account{display:flex;align-items:center;gap:8px}
+.lv-bell{position:relative;width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;padding:0;border-radius:50%;border:1px solid #e3dfd3;background:#fff;color:#2a2d33;cursor:pointer;transition:background-color .15s ease-out,transform .12s ease-out}
+.lv-bell:hover{background:#fff7d6}
+.lv-bell:active{transform:scale(.95)}
+.lv-bell[aria-expanded="true"]{background:#fffbea;border-color:#f0d27a}
+.lv-bell-badge{position:absolute;top:-4px;right:-5px;min-width:18px;height:18px;padding:0 5px;box-sizing:border-box;border-radius:999px;background:#d9480f;color:#fff;font:700 11px/18px 'IBM Plex Sans KR',sans-serif;text-align:center;font-variant-numeric:tabular-nums;box-shadow:0 0 0 2px #fff}
+.lv-bell-badge[hidden]{display:none}
+.lv-notes{position:absolute;right:0;top:44px;width:340px;max-height:440px;overflow-y:auto;overscroll-behavior:contain;padding:8px;box-sizing:border-box;border-radius:14px;background:#fff;border:1px solid #eeece6;box-shadow:0 10px 30px rgba(42,36,22,.12);display:flex;flex-direction:column;gap:2px;animation:lv-in .14s cubic-bezier(.23,1,.32,1)}
+@media (prefers-reduced-motion:reduce){.lv-notes{animation:none}}
+.lv-account-m{left:158px;gap:6px}
+.lv-account-m .lv-account-btn.lv-account-in{width:36px;padding:0;justify-content:center}
+.lv-account-m .lv-notes{right:auto;left:-142px;width:358px}
+.lv-notes-head{display:flex;justify-content:space-between;align-items:center;padding:6px 8px 8px;font-size:15px;color:#2a2416}
+.lv-notes-all:disabled{color:#b3b0a8;text-decoration:none;cursor:default}
+.lv-notes-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.lv-notes-item{width:100%;display:flex;flex-direction:column;gap:3px;text-align:left;border:0;border-radius:10px;background:none;padding:10px 12px 10px 22px;position:relative;cursor:pointer;font-family:'IBM Plex Sans KR',sans-serif}
+.lv-notes-item:hover{background:#fbfaf7}
+.lv-notes-item.unread{background:#fffbea}
+.lv-notes-item.unread:hover{background:#fff4c7}
+.lv-notes-item.unread::before{content:'';position:absolute;left:9px;top:17px;width:6px;height:6px;border-radius:50%;background:#d9480f}
+.lv-notes-text{font-size:13.5px;line-height:1.45;color:#2a2416;font-weight:500;word-break:keep-all}
+.lv-notes-item.unread .lv-notes-text{font-weight:700}
+.lv-notes-sub{font-size:12px;color:#6b6f76;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lv-notes-empty{margin:0;padding:14px 10px 16px;font-size:13.5px;line-height:1.55;color:#6b6f76;word-break:keep-all}
+
+/* 2026-10-29 v4 관련 기업 자동완성 */
+.lv-combo{position:relative}
+.lv-suggest{position:absolute;top:calc(100% + 6px);left:0;right:0;z-index:20;list-style:none;margin:0;max-height:344px;overflow-y:auto;background:#fff;border:1px solid #e3dfd3;border-radius:12px;box-shadow:0 8px 24px rgba(42,36,22,.1);padding:5px;box-sizing:border-box}
+.lv-suggest[hidden]{display:none}
+.lv-suggest-item{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:40px;padding:8px 12px;border-radius:8px;cursor:pointer;font-size:14px;color:#2a2416}
+.lv-suggest-item:hover,.lv-suggest-item[aria-selected="true"]{background:#fff4c7}
+.lv-suggest-item strong{font-weight:600}
+.lv-suggest-item small{font-size:12px;color:#6b6f76;white-space:nowrap}
+.lv-suggest{font-family:'IBM Plex Sans KR',sans-serif}
+.lv-search-combo{flex:1;min-width:0}
+.lv-search-combo .lv-search{width:100%}
+.lv-like.lv-like-comment{min-height:28px;padding:0 10px;font-size:12px;gap:4px}
+.lv-comment-actions{align-items:center}
+
+/* 2026-10-29 닉네임 가시성 */
+.lv-author,.lv-comment-author{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.lv-nick{font-size:13.5px;font-weight:700;color:#1f2329}
+.lv-when{font-size:12px;font-weight:400;color:#8a8f96}
+.lv-when::before{content:'·';margin-right:6px;color:#c2c5ca}
+.lv-comment.own .lv-nick{color:#7a5a00}
+.lv-rules-head{display:flex;align-items:center;gap:12px}
+.lv-rules-kokki{width:56px;height:56px;object-fit:contain;flex:none}
+.lv-rules-bubble{position:relative;flex:1;background:#fff7d6;border-radius:14px;padding:10px 14px}
+.lv-rules-bubble::before{content:'';position:absolute;left:-7px;top:50%;margin-top:-7px;border:7px solid transparent;border-left:0;border-right-color:#fff7d6}
+.lv-rules-bubble .lv-h2{margin:0;font-size:16px}
+.lv-rules-bubble .lv-muted{margin:2px 0 0;font-size:12.5px}
+
+/* 계정 버튼 닉네임 말줄임 (2026-10-30) */
+.lv-account-name{display:inline-block;max-width:56px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:bottom}
+.lv-account-sir{white-space:nowrap}
+@media(max-width:1199px){.lv-account-btn.lv-account-in .lv-account-name,.lv-account-btn.lv-account-in .lv-account-sir{display:none}.lv-account-btn.lv-account-in{padding:0 10px}}
+.lv-account-btn.lv-account-in{padding:0 12px}
+.lv-account-sir{margin-left:3px}

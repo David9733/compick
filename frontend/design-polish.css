@@ -1,0 +1,151 @@
+/* COMPICK design polish (2026-10-29, UI 디자이너 페르소나 compick-ui-designer 리뷰): 빈 공간 활용·한 화면 배치.
+   마지막 <link>로 로드되어 앞 CSS를 덮어쓴다. 데스크톱 전용(모바일은 기존 그대로). 문구·JS 동작은 바꾸지 않는다.
+   측정(리뷰 당시): 비교 축소율 0.77→0.99, 탐색 0.80→0.99, 뉴스 0.79→1.00. 넘치면 scroll-layout.js가 스크롤로 보여 준다. */
+@media (min-width:701px){
+/* 07 compare */
+.cp-comparison-page [data-name="Main content"]{gap:8px!important}
+.cp-comparison-toolbar{padding:6px 20px!important}
+.cp-comparison-tools .db-button{min-height:30px!important}
+.cp-comparison-page .fb-compare{margin:0!important;padding:12px 20px!important;border-width:0 0 1px!important;border-radius:0!important}
+.cp-comparison-page .fb-verdict-row{gap:10px!important;margin-bottom:8px!important}
+.cp-comparison-page .fb-kokki-verdict{width:40px!important}
+.cp-comparison-page .fb-verdict{font-size:15px!important;line-height:1.5!important}
+.cp-comparison-page .fb-warn{margin:0 0 8px!important;padding:5px 10px!important;font-size:12.5px!important}
+.cp-comparison-page .fb-compare-grid{gap:10px!important}
+.cp-comparison-page .fb-compare-card{padding:8px 12px!important}
+.cp-comparison-page .fb-chips{margin:4px 0 2px!important}
+.cp-comparison-page .fb-chip{padding:4px 8px!important}
+.cp-comparison-page .fb-chip-value{font-size:16px!important;margin:0 0 3px!important}
+.cp-comparison-page .fb-hint{margin-top:6px!important}
+.cp-comparison-table thead th{padding:10px 20px!important}
+.cp-comparison-table thead th.cp-matrix-company{position:relative}
+.cp-matrix-identity{gap:10px!important;min-height:0!important;padding-right:112px}
+.cp-matrix-identity img{width:56px!important;height:32px!important}
+.cp-matrix-identity h2{font-size:18px!important;line-height:24px!important}
+.cp-matrix-identity small{margin-top:0!important;line-height:16px!important}
+.cp-matrix-company .db-button{position:absolute;right:16px;top:50%;transform:translateY(-50%);margin:0!important}
+.cp-comparison-table .cp-matrix-group th{padding:6px 20px!important}
+.cp-comparison-table .cp-matrix-label,.cp-comparison-table .cp-matrix-value{padding:8px 20px!important}
+.cp-comparison-table .cp-matrix-key-row .cp-matrix-value{font-size:18px!important}
+.cp-comparison-page .cp-more-button{margin:0!important;padding:9px!important;border-width:1px 0 0!important;border-radius:0!important}
+.cp-comparison-page>.content-scroll>.content-plane>[data-name="Page footer · 팀 SVG 로고"]{display:none!important}
+
+/* 05 explorer */
+.cp-explorer .cp-company-scroll{gap:8px!important}
+.cp-columns-aligned .cp-company-row{padding:12px 20px!important;min-height:0!important}
+.cp-explorer [data-name="Company identity"]{gap:1px!important}
+.cp-explorer [data-name="Personal match"]>.text:first-child{font-size:24px!important;line-height:1.25!important}
+.cp-explorer:not(.cp-favorites-page) .cp-favorites-actions{width:240px!important;align-self:flex-end!important;margin-top:-54px!important}
+.cp-explorer:not(.cp-favorites-page) .cp-favorites-action-content{width:240px!important}
+.cp-explorer:not(.cp-favorites-page) .cp-favorites-action-content>.node{left:0!important}
+/* 06 favorites empty */
+.cp-favorites-page [data-name="Company results"]{align-self:stretch!important}
+.cp-favorites-page .cp-company-scroll{flex:1 1 auto!important;display:flex!important}
+.cp-favorites-page .cp-list-empty{flex:1 1 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;margin:0}
+
+/* 04 scorecard */
+.fb-scorecard [data-name="Scorecard next"]{display:none!important}
+.fb-scorecard [data-name="Personal scorecard layout"]{align-items:stretch!important}
+.fb-scorecard [data-name="My priorities"]{height:auto!important;align-self:stretch!important}
+.fb-scorecard .fb-action-card{height:100%}
+.fb-scorecard .fb-action-card>p{flex:1 1 auto}
+.fb-scorecard .cp-commute-saved-summary .cm-summary-title{margin-bottom:2px!important}
+
+/* 01 home */
+.cp-home-intro{position:relative}
+.cp-home-hero-tools{position:absolute!important;top:12px;right:20px;width:auto!important;z-index:2}
+.cp-home-intro-page [data-name="Three steps"]>.ui-card{height:auto!important;padding-top:12px!important;padding-bottom:12px!important}
+.cp-home-intro-page .cp-kokki-scene{margin:4px 0 0!important}
+
+/* 02-03 criteria */
+.cm-criteria-screen [data-name="Criterion question"]:not(:has(.cm-residence-question)){min-height:572px!important}
+.cm-criteria-screen [data-name="Criterion question"]:not(:has(.cm-residence-question)) [data-name="Question actions"]{margin-top:auto!important}
+.cm-criteria-screen [data-name="Criterion question"]:not(:has(.cm-residence-question)) [data-name="Importance choices"]>.node{height:120px!important}
+.cm-criteria-screen [data-name="Importance choices"]>.node{height:80px!important;min-height:0!important}
+.cm-residence-question{padding:10px 16px!important}
+.cm-residence-status{margin-top:2px!important}
+.cm-residence-question .cm-check{margin:4px 0!important}
+
+/* 08 report */
+.company-report [data-name="Report two columns"]{align-items:stretch!important}
+.company-report [data-name="Report contents"]{align-items:stretch!important}
+.company-report [data-name="보고서 안내와 기업 탐색"]{height:auto!important}
+.company-report [data-name="Report actions"]{flex:1 1 auto!important}
+.company-report [data-name="Four quantitative criteria"]{justify-content:flex-start!important}
+.company-report .cp-detail-criterion{flex:1 1 auto!important;justify-content:center!important}
+
+/* 09 news */
+.rss-news .sa-heading{margin-bottom:10px!important}
+.rss-layout{margin-top:14px!important}
+.rss-sidebar{padding:18px!important}
+.rss-sidebar .rss-label{margin:12px 0 6px!important}
+.rss-article{padding:16px 20px!important;margin-bottom:10px!important}
+.rss-article h2{font-size:19px!important;margin:6px 0!important;line-height:1.5!important}
+.rss-news h1{margin:2px 0!important}
+.rss-news .sa-tabs{padding-bottom:10px!important}
+.rss-news .sa-tabs .sa-button{padding:7px 16px!important}
+.rss-sidebar h2{margin:0 0 4px!important}
+.rss-sidebar .sa-muted{font-size:13px!important;line-height:1.5!important;margin:4px 0!important}
+.rss-sidebar .rss-select{padding:8px 12px!important}
+.rss-sidebar form>.sa-button{margin:6px 0 0!important}
+.rss-sidebar form .rss-label{margin-bottom:0!important}
+.rss-sidebar .sa-button{padding:7px 16px!important}
+.rss-article .sa-button{padding:6px 14px!important}
+.rss-sources{padding-top:10px!important}
+[data-name="News scroll viewport"]{padding-top:16px!important;padding-bottom:16px!important}
+.rss-news .sa-heading>.sa-muted{margin:4px 0 0!important}
+.rss-article>.sa-muted{margin:4px 0!important}
+.rss-article .sa-between .sa-button{margin:0!important}
+}
+
+/* design-polish.js: 빈 공간 활용 3가지 (2026-10-29) */
+/* 내 점수표 어두운 카드: 비교함 상태 */
+.fb-scorecard .fb-action-card>p{flex:0 0 auto!important}
+.fb-action-card .dp-compare-status + button{margin-top:auto}
+.fb-scorecard .fb-action-card{min-width:0;max-width:100%}
+.fb-action-card .dp-compare-status{min-width:0;max-width:100%;box-sizing:border-box;display:flex;flex-direction:column;gap:8px;margin:8px 0 12px;padding:14px 16px;border:1px solid #ffffff26;border-radius:14px;background:#ffffff0f}
+.dp-compare-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.dp-compare-head strong{font-size:16px!important;line-height:1.4!important;color:#fff}
+.dp-compare-head span{font-size:13px;color:#c9ccd3}
+.dp-compare-slot{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:40px;padding:8px 12px;border-radius:10px;background:#ffffff14;font-size:14px;color:#fff}
+.dp-compare-slot.is-empty{background:transparent;border:1px dashed #ffffff40;color:#c9ccd3}
+.dp-slot-name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dp-slot-score{flex:0 0 auto;font-family:Inter,'IBM Plex Sans KR',sans-serif;font-variant-numeric:tabular-nums;font-weight:600}
+.dp-compare-slot.is-empty .dp-slot-score{font-family:inherit;font-weight:400;font-size:13px}
+.fb-action-card .dp-fav-list{margin:0!important;font-size:13px!important;line-height:1.5!important;color:#c9ccd3!important;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fb-action-card .dp-compare-hint{margin:2px 0 0!important;font-size:13px!important;color:#c9ccd3!important}
+.fb-action-card .dp-compare-go{min-height:38px!important;background:transparent!important;color:#fff!important;border:1px solid #ffffff59!important}
+
+/* 기업 상세 머리: 기준별 점수 칩 */
+.company-report [data-name="Report identity"]{gap:24px!important}
+.dp-report-chips{flex:1 1 auto;min-width:0;max-width:520px;align-self:center;margin-left:auto}
+.dp-report-chips .fb-chips{margin:0!important}
+
+/* 홈 3단계 카드: 누르면 이동 */
+.dp-step-link{cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
+.dp-step-link:hover{transform:translateY(-2px);box-shadow:0 8px 24px #302f2914;border-color:#f1d777!important}
+.dp-step-link:focus-visible{outline:3px solid #f5b800;outline-offset:3px}
+.dp-step-arrow{position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:18px;color:#8d6a00;opacity:.55;transition:opacity .15s ease,right .15s ease}
+.dp-step-link:hover .dp-step-arrow,.dp-step-link:focus-visible .dp-step-arrow{opacity:1;right:16px}
+@media (prefers-reduced-motion:reduce){.dp-step-link,.dp-step-arrow{transition:none}.dp-step-link:hover{transform:none}}
+
+/* 내 점수표: 중요도 0~5 바로 고치기 */
+.dp-imp-cell{display:flex!important;align-items:center;gap:10px;white-space:nowrap}
+.dp-imp{display:inline-flex;gap:2px}
+.dp-imp-btn{width:23px;height:24px;padding:0;border:1px solid #e4e1d8;border-radius:8px;background:#fff;color:#60584c;font:600 12px/1 Inter,'IBM Plex Sans KR',sans-serif;cursor:pointer}
+.dp-imp-btn:hover{border-color:#f1d777;background:#fffbea}
+.dp-imp-btn[aria-checked="true"]{background:#ffc21a;border-color:#f5b800;color:#302f29}
+.dp-imp-btn:disabled{opacity:.35;cursor:not-allowed}
+.dp-imp-btn:focus-visible{outline:2px solid #f5b800;outline-offset:2px}
+.dp-imp-share{font-size:12px;color:#858279;font-variant-numeric:tabular-nums;min-width:46px;text-align:right}
+/* 점수표 출퇴근: 출발지 주소와 바로 고치기 */
+.cm-summary-address{margin:0 0 2px;font-size:12px;line-height:1.5;color:#858279}
+.cm-inline-residence{margin-top:10px;padding:12px 14px!important;border:1px solid #f1d777;border-radius:12px;background:#fffdf5}
+.fb-scorecard .fb-criterion-name{white-space:nowrap}
+
+/* 내 기준 중요도 칸: 높이를 줄여도 숫자와 이름이 칸 안 가운데에 오게 (4단계에서 이름 아래가 잘리던 것) */
+.cm-criteria-screen [data-name="Importance choices"]>.node{justify-content:center!important;padding-top:0!important;padding-bottom:0!important;gap:4px!important}
+.cm-criteria-screen [data-name="Importance choices"]>.node>*{margin-top:0!important;margin-bottom:0!important}
+
+/* 내 점수표: 중요도 막대는 0~5 버튼·비중 %와 같은 정보라 뺀다 (2026-10-29 승연) */
+.fb-scorecard [data-name^="Quantitative criterion "] [data-name="Weight track"]{display:none!important}

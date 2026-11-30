@@ -1,0 +1,64 @@
+{
+  "runs": 2,
+  "reproducible": true,
+  "status": "PASS",
+  "audit": {
+    "versions": {
+      "general": {
+        "version": "2.5.0"
+      },
+      "finance": {
+        "version": "2.5.0"
+      },
+      "fisis": {
+        "version": "2.5.0",
+        "companies": 79,
+        "rows": 146940,
+        "scores_available": false,
+        "bank_mapping_confirmed": false
+      }
+    },
+    "source_hashes": {
+      "compick_general_p2_fy2025.duckdb": "5457522f7448f45c2eb2351556880430f92bb29cce6cf3c8c9373a6f01b751e5",
+      "compick_finance_fsb_3y.duckdb": "000d06d64e0c0e0bc63c043c011255f24701d68c14f704a046170e66ed3bf38c",
+      "compick_fsb_fisis_v1.duckdb": "2baeb663a04d5c682fbe5c44c084ec7622e28bd41b5d36a755c38a48f693944e"
+    },
+    "integrity": {
+      "compick_general_p2_fy2025.duckdb": {
+        "foreign_keys": 24,
+        "matching_materialized_views": [
+          "app_company_card",
+          "app_metrics",
+          "app_trend"
+        ]
+      },
+      "compick_finance_fsb_3y.duckdb": {
+        "foreign_keys": 7,
+        "matching_materialized_views": [
+          "app_bank_card",
+          "app_bank_metrics"
+        ]
+      },
+      "compick_fsb_fisis_v1.duckdb": {
+        "foreign_keys": 7,
+        "matching_materialized_views": [
+          "app_fisis_raw"
+        ]
+      }
+    },
+    "fisis_statuses": [
+      [
+        "provisional",
+        146934
+      ],
+      [
+        "verified",
+        6
+      ]
+    ],
+    "frontend": {
+      "files": 460,
+      "all_hashes_unchanged": true
+    }
+  }
+}

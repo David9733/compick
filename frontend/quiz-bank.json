@@ -1,0 +1,5458 @@
+{
+ "version": 2,
+ "generated_at": "2026-10-31T08:23:51+00:00",
+ "model": "claude-opus-5-5",
+ "count": 188,
+ "questions": [
+  {
+   "key": "kq2:calc:op_margin:00264945:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "면접 준비로 나이스정보통신 재무제표를 보고 있어요. 2025년 영업이익은 494.0억원, 같은 해 매출액은 5,020.3억원이에요. 이 회사의 2025년 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "7.8%",
+    "9.8%",
+    "1,016.3%",
+    "4.5%"
+   ],
+   "answer": "9.8%",
+   "explanation": "영업이익률은 영업이익 ÷ 매출액 × 100으로 구해서 9.8%가 돼요. 매출액을 영업이익으로 거꾸로 나누면 엄청 큰 숫자가 나오고, 자산 같은 다른 값으로 나누면 엉뚱한 비율이 나오니까 분모가 매출액인지 꼭 확인해 봐!",
+   "evidence": [
+    {
+     "company": "나이스정보통신",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "494.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001148"
+    },
+    {
+     "company": "나이스정보통신",
+     "year": 2025,
+     "label": "매출액",
+     "display": "5,020.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001148"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:00264547:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "KG이니시스 면접을 앞두고 실적을 살펴보는 중이에요. 2025년 영업이익은 509.4억원, 같은 해 매출액은 7,060.5억원이에요. 2025년 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "5.8%",
+    "1,386.0%",
+    "7.2%",
+    "5.3%"
+   ],
+   "answer": "7.2%",
+   "explanation": "영업이익 ÷ 매출액 × 100을 하면 7.2%가 나와요. 매출액을 영업이익으로 나누면 천 단위의 엉뚱한 숫자가 되고, 비슷해 보이는 작은 숫자들은 분모를 다른 값으로 잡았을 때 나오는 함정이야. 분모는 언제나 매출액!",
+   "evidence": [
+    {
+     "company": "KG이니시스",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "509.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000474"
+    },
+    {
+     "company": "KG이니시스",
+     "year": 2025,
+     "label": "매출액",
+     "display": "7,060.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000474"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:01311055:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "쿠콘에 지원하려고 회사 숫자를 정리하고 있어요. 2025년 영업이익은 188.6억원, 같은 해 매출액은 694.6억원이에요. 2025년 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "368.3%",
+    "27.2%",
+    "6.0%",
+    "30.9%"
+   ],
+   "answer": "27.2%",
+   "explanation": "영업이익 ÷ 매출액 × 100 = 27.2%예요. 매출액을 영업이익으로 거꾸로 나누면 몇백 %짜리 숫자가 나오고, 매출액 말고 다른 값으로 나누면 비슷하지만 틀린 숫자가 나와. 영업이익률은 '매출 중 영업이익이 차지하는 몫'이라고 기억하면 쉬워!",
+   "evidence": [
+    {
+     "company": "쿠콘",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "188.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001041"
+    },
+    {
+     "company": "쿠콘",
+     "year": 2025,
+     "label": "매출액",
+     "display": "694.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001041"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00336297:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "고려신용정보 면접 전에 재무상태표를 훑어보고 있어요. 2025년 부채총계는 405.9억원, 자본총계는 579.9억원이에요. 이 회사의 2025년 부채비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "58.8%",
+    "41.2%",
+    "142.9%",
+    "70.0%"
+   ],
+   "answer": "70.0%",
+   "explanation": "부채비율은 부채총계 ÷ 자본총계 × 100이라서 70.0%가 돼요. 자본을 부채로 거꾸로 나누면 100%가 넘는 숫자가 나오고, 자산(부채+자본)으로 나누면 더 작은 숫자가 나오니 조심해! 분모는 자산이 아니라 자본이야.",
+   "evidence": [
+    {
+     "company": "고려신용정보",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "405.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000717"
+    },
+    {
+     "company": "고려신용정보",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "579.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000717"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00260745:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "서울평가정보를 알아보면서 재무상태표를 펼쳐 봤어요. 2025년 부채총계는 61.0억원, 자본총계는 325.1억원이에요. 2025년 부채비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "15.8%",
+    "533.0%",
+    "18.8%",
+    "84.2%"
+   ],
+   "answer": "18.8%",
+   "explanation": "부채총계 ÷ 자본총계 × 100 = 18.8%예요. 자산(부채+자본)으로 나누면 조금 더 작은 숫자가 나오고, 자본을 부채로 거꾸로 나누면 몇백 %가 돼. 부채비율의 분모는 꼭 자본이라는 것만 기억해 줘!",
+   "evidence": [
+    {
+     "company": "서울평가정보",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "61.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000571"
+    },
+    {
+     "company": "서울평가정보",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "325.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000571"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:00336297:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "고려신용정보 면접 준비 중에 손익계산서도 살펴봤어요. 2025년 영업이익은 149.2억원, 같은 해 매출액은 1,743.0억원이에요. 2025년 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "6.9%",
+    "15.1%",
+    "1,168.2%",
+    "8.6%"
+   ],
+   "answer": "8.6%",
+   "explanation": "영업이익 ÷ 매출액 × 100을 하면 8.6%가 나와요. 매출액을 영업이익으로 거꾸로 나누면 천 단위가 넘는 숫자가 되고, 다른 값으로 나누면 비슷한 듯 다른 숫자가 나와. 분모가 매출액인지 꼭 체크해 봐!",
+   "evidence": [
+    {
+     "company": "고려신용정보",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "149.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000717"
+    },
+    {
+     "company": "고려신용정보",
+     "year": 2025,
+     "label": "매출액",
+     "display": "1,743.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000717"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:00363769:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "NICE인프라 지원을 앞두고 실적을 정리하고 있어요. 2025년 영업이익은 257.5억원, 같은 해 매출액은 3,324.5억원이에요. 2025년 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "1,291.1%",
+    "7.7%",
+    "4.5%",
+    "1.9%"
+   ],
+   "answer": "7.7%",
+   "explanation": "영업이익 ÷ 매출액 × 100 = 7.7%예요. 매출액을 영업이익으로 거꾸로 나누면 엄청 큰 숫자가 되고, 자산 같은 다른 값으로 나누면 더 작은 숫자가 나와. 영업이익률은 매출에서 영업이익이 차지하는 비율이라는 걸 떠올려 봐!",
+   "evidence": [
+    {
+     "company": "NICE인프라",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "257.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001581"
+    },
+    {
+     "company": "NICE인프라",
+     "year": 2025,
+     "label": "매출액",
+     "display": "3,324.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001581"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:01429840:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "아이티아이즈 면접 전에 재무상태표를 확인해 봤어요. 2025년 부채총계는 215.8억원, 자본총계는 102.6억원이에요. 이 회사의 2025년 부채비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "47.5%",
+    "32.2%",
+    "67.8%",
+    "210.3%"
+   ],
+   "answer": "210.3%",
+   "explanation": "부채총계 ÷ 자본총계 × 100 = 210.3%예요. 부채가 자본보다 크면 부채비율은 100%를 넘는 게 자연스러워! 자산(부채+자본)으로 나누거나 자본을 부채로 거꾸로 나누면 100%보다 작은 숫자가 나오니 헷갈리지 마.",
+   "evidence": [
+    {
+     "company": "아이티아이즈",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "215.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000846"
+    },
+    {
+     "company": "아이티아이즈",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "102.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000846"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:revenue_growth:01244601:2025",
+   "type": "calc",
+   "lesson_key": "revenue_growth",
+   "stem": "카카오페이 면접을 준비하며 매출 흐름을 보고 있어요. 2025년 올해 매출은 6,852.0억원, 2024년 작년 매출은 6,188.6억원이에요. 2025년 매출액증가율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "9.7%",
+    "110.7%",
+    "10.7%",
+    "-9.7%"
+   ],
+   "answer": "10.7%",
+   "explanation": "(올해 매출 ÷ 작년 매출 − 1) × 100 = 10.7%예요. 올해 ÷ 작년만 하고 1을 빼지 않으면 100%가 넘는 숫자가 나오고, 증가한 금액을 올해 매출로 나누면 살짝 작은 숫자가 나와. 기준은 언제나 작년 매출이야!",
+   "evidence": [
+    {
+     "company": "카카오페이",
+     "year": 2025,
+     "label": "올해 매출",
+     "display": "6,852.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001366"
+    },
+    {
+     "company": "카카오페이",
+     "year": 2024,
+     "label": "작년 매출",
+     "display": "6,188.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001366"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:01113499:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "아이티센피엔에스를 살펴보며 재무상태표를 열어 봤어요. 2025년 부채총계는 326.0억원, 자본총계는 188.5억원이에요. 2025년 부채비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "63.4%",
+    "36.6%",
+    "172.9%",
+    "57.8%"
+   ],
+   "answer": "172.9%",
+   "explanation": "부채총계 ÷ 자본총계 × 100 = 172.9%예요. 부채가 자본보다 크니까 100%를 넘는 게 맞아! 자산(부채+자본)으로 나누거나 자본을 부채로 거꾸로 나누면 100%보다 작은 숫자가 나오니까 분모가 자본인지 꼭 확인해 줘.",
+   "evidence": [
+    {
+     "company": "아이티센피엔에스",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "326.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001634"
+    },
+    {
+     "company": "아이티센피엔에스",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "188.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001634"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:revenue_growth:00158325:2025",
+   "type": "calc",
+   "lesson_key": "revenue_growth",
+   "stem": "NICE평가정보 면접 전에 매출 변화를 확인하고 있어요. 2025년 올해 매출은 4,759.1억원, 2024년 작년 매출은 4,425.9억원이에요. 2025년 매출액증가율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "7.5%",
+    "107.5%",
+    "-7.0%",
+    "7.0%"
+   ],
+   "answer": "7.5%",
+   "explanation": "(올해 매출 ÷ 작년 매출 − 1) × 100 = 7.5%예요. 1을 빼지 않으면 100%가 넘는 숫자가 나오고, 증가한 금액을 올해 매출로 나누면 조금 더 작은 숫자가 돼. 매출이 늘었으니 마이너스가 나올 수도 없지!",
+   "evidence": [
+    {
+     "company": "NICE평가정보",
+     "year": 2025,
+     "label": "올해 매출",
+     "display": "4,759.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001207"
+    },
+    {
+     "company": "NICE평가정보",
+     "year": 2024,
+     "label": "작년 매출",
+     "display": "4,425.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001207"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00405278:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "면접 준비로 KG파이낸셜 재무제표를 살펴보니 2025년 부채총계는 1,630.1억원, 자본총계는 3,552.0억원이에요. 이 회사의 2025년 부채비율은 얼마일까요? (소수 첫째 자리까지)",
+   "options": [
+    "68.5%",
+    "31.5%",
+    "45.9%",
+    "217.9%"
+   ],
+   "answer": "45.9%",
+   "explanation": "부채비율은 부채총계 ÷ 자본총계 × 100이라서 45.9%가 나와요. 분모를 자본 대신 자산(부채+자본)으로 바꾸면 31.5% 같은 다른 비율이 되고, 거꾸로 자본 ÷ 부채로 나누면 217.9%가 돼요. 분모가 '자본'이라는 것만 꼭 기억해요!",
+   "evidence": [
+    {
+     "company": "KG파이낸셜",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "1,630.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001362"
+    },
+    {
+     "company": "KG파이낸셜",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "3,552.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001362"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00264945:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "면접 전에 나이스정보통신 재무제표를 살펴보니 2025년 부채총계는 7,231.9억원, 자본총계는 3,643.1억원이에요. 이 회사의 부채비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "198.5%",
+    "66.5%",
+    "33.5%",
+    "50.4%"
+   ],
+   "answer": "198.5%",
+   "explanation": "부채비율은 부채총계 ÷ 자본총계 × 100이라서 198.5%가 돼요. 부채가 자본보다 크면 100%를 넘는 게 자연스러워요. 분모를 자산으로 바꾸거나 자본을 부채로 거꾸로 나누면 전혀 다른 숫자가 나오니 꼭 '자본'으로 나눠 줘요!",
+   "evidence": [
+    {
+     "company": "나이스정보통신",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "7,231.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001148"
+    },
+    {
+     "company": "나이스정보통신",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "3,643.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001148"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:00349732:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "코나아이 면접을 준비하며 실적을 보니 2025년 영업이익은 671.2억원, 매출액은 2,971.7억원이에요. 이 회사의 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "442.7%",
+    "22.6%",
+    "19.2%",
+    "12.4%"
+   ],
+   "answer": "22.6%",
+   "explanation": "영업이익률은 영업이익 ÷ 매출액 × 100이라 22.6%예요. 매출에서 본업으로 얼마를 남겼는지 보는 비율이에요. 매출을 영업이익으로 거꾸로 나누면 100%를 훌쩍 넘는 숫자가 나오니, 영업이익이 위에 온다는 걸 기억해 줘요!",
+   "evidence": [
+    {
+     "company": "코나아이",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "671.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003779"
+    },
+    {
+     "company": "코나아이",
+     "year": 2025,
+     "label": "매출액",
+     "display": "2,971.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003779"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:equity_ratio:00156956:2025",
+   "type": "calc",
+   "lesson_key": "equity_ratio",
+   "stem": "한국기업평가에 지원하려고 재무상태표를 열어 보니 2025년 자본총계는 1,268.9억원, 자산총계는 1,584.1억원이에요. 자기자본비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "80.1%",
+    "19.9%",
+    "124.8%",
+    "402.4%"
+   ],
+   "answer": "80.1%",
+   "explanation": "자기자본비율은 자본총계 ÷ 자산총계 × 100이라 80.1%예요. 전체 자산 중 자기 돈이 차지하는 몫을 보는 거예요. 부채를 자산으로 나누면 부채 쪽 비중이 나오고, 자본을 부채로 나누면 100%를 넘는 숫자가 나와서 헷갈리기 쉬워요.",
+   "evidence": [
+    {
+     "company": "한국기업평가",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "1,268.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260326001257"
+    },
+    {
+     "company": "한국기업평가",
+     "year": 2025,
+     "label": "자산총계",
+     "display": "1,584.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260326001257"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:01142075:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "핑거에 지원하려고 회사 숫자를 확인해 봤어요. 2025년 부채총계는 153.1억원, 자본총계는 448.7억원이에요. 2025년 부채비율은 얼마일까요? (소수 첫째 자리까지)",
+   "options": [
+    "293.1%",
+    "74.6%",
+    "25.4%",
+    "34.1%"
+   ],
+   "answer": "34.1%",
+   "explanation": "부채총계 ÷ 자본총계 × 100을 하면 34.1%예요. 자산(부채+자본)으로 나누면 25.4%처럼 다른 숫자가 나오고, 자본을 부채로 나누면 293.1%가 돼요. 부채비율의 분모는 자본이라는 점, 같이 기억해 둬요!",
+   "evidence": [
+    {
+     "company": "핑거",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "153.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001250"
+    },
+    {
+     "company": "핑거",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "448.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001250"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:01563667:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "더즌 면접을 앞두고 실적을 정리하고 있어요. 2025년 영업이익은 146.6억원, 매출액은 599.8억원이에요. 2025년 영업이익률은 얼마일까요? (소수 첫째 자리까지)",
+   "options": [
+    "24.4%",
+    "409.1%",
+    "19.1%",
+    "7.6%"
+   ],
+   "answer": "24.4%",
+   "explanation": "영업이익률은 영업이익 ÷ 매출액 × 100이라서 24.4%예요. 거꾸로 매출을 영업이익으로 나누면 409.1%처럼 100%를 훌쩍 넘는 숫자가 나와요. 매출 중 얼마가 영업이익으로 남았는지 보는 비율이니까 매출이 분모예요!",
+   "evidence": [
+    {
+     "company": "더즌",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "146.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000486"
+    },
+    {
+     "company": "더즌",
+     "year": 2025,
+     "label": "매출액",
+     "display": "599.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000486"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:00595182:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "아톤의 사업보고서를 보며 면접 준비를 하고 있어요. 2025년 영업이익은 67.2억원, 매출액은 326.6억원이에요. 2025년 영업이익률은 얼마일까요? (소수 첫째 자리까지)",
+   "options": [
+    "1.3%",
+    "486.0%",
+    "5.3%",
+    "20.6%"
+   ],
+   "answer": "20.6%",
+   "explanation": "영업이익 ÷ 매출액 × 100을 하면 20.6%예요. 매출을 영업이익으로 거꾸로 나누면 486.0%가 나오고, 매출이 아닌 다른 값(예: 자산)으로 나누면 훨씬 작은 숫자가 나와요. 영업이익률의 분모는 늘 매출이에요!",
+   "evidence": [
+    {
+     "company": "아톤",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "67.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001370"
+    },
+    {
+     "company": "아톤",
+     "year": 2025,
+     "label": "매출액",
+     "display": "326.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001370"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:01138595:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "뱅크웨어글로벌 면접을 준비하며 실적을 보니 2025년 영업이익은 -17.5억원, 매출액은 629.2억원이에요. 이 회사의 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "-3.5%",
+    "-0.3%",
+    "-27.8%",
+    "-2.8%"
+   ],
+   "answer": "-2.8%",
+   "explanation": "영업이익 ÷ 매출액 × 100이라 -2.8%예요. 영업이익이 마이너스면 영업이익률도 마이너스로 나와요. 보기가 전부 마이너스라 소수점 자리를 잘못 옮기기 쉬운데, 10배나 100배 차이 나는 보기에 속지 말고 차근차근 계산해 봐요!",
+   "evidence": [
+    {
+     "company": "뱅크웨어글로벌",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "-17.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260828001550"
+    },
+    {
+     "company": "뱅크웨어글로벌",
+     "year": 2025,
+     "label": "매출액",
+     "display": "629.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260828001550"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:equity_ratio:01429840:2025",
+   "type": "calc",
+   "lesson_key": "equity_ratio",
+   "stem": "아이티아이즈에 지원하기 전에 재무상태표를 열어 봤어요. 2025년 자본총계는 102.6억원, 자산총계는 318.4억원이에요. 2025년 자기자본비율은 얼마일까요? (소수 첫째 자리까지)",
+   "options": [
+    "32.2%",
+    "47.5%",
+    "67.8%",
+    "310.3%"
+   ],
+   "answer": "32.2%",
+   "explanation": "자기자본비율은 자본총계 ÷ 자산총계 × 100이라서 32.2%예요. 부채를 자산으로 나누면 67.8%가 나오고, 자본을 부채로 나누면 47.5%가 돼요. 전체 자산 중 자본이 얼마인지 보는 거라 분모는 자산이에요!",
+   "evidence": [
+    {
+     "company": "아이티아이즈",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "102.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000846"
+    },
+    {
+     "company": "아이티아이즈",
+     "year": 2025,
+     "label": "자산총계",
+     "display": "318.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000846"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:equity_ratio:00763701:2025",
+   "type": "calc",
+   "lesson_key": "equity_ratio",
+   "stem": "헥토파이낸셜에 지원하려고 재무제표를 살펴보니 2025년 자본총계는 1,732.5억원, 자산총계는 5,073.4억원이에요. 이 회사의 자기자본비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "51.9%",
+    "292.8%",
+    "65.9%",
+    "34.1%"
+   ],
+   "answer": "34.1%",
+   "explanation": "자본총계 ÷ 자산총계 × 100을 하면 34.1%예요. 부채를 자산으로 나누면 부채 비중이 나오고, 자본을 부채로 나누면 또 다른 숫자가 나와요. 자기자본비율의 분모는 '자산총계'라는 걸 꼭 기억해 줘요!",
+   "evidence": [
+    {
+     "company": "헥토파이낸셜",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "1,732.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001380"
+    },
+    {
+     "company": "헥토파이낸셜",
+     "year": 2025,
+     "label": "자산총계",
+     "display": "5,073.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001380"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:revenue_growth:00353610:2025",
+   "type": "calc",
+   "lesson_key": "revenue_growth",
+   "stem": "이니텍 면접을 준비하며 매출 흐름을 보고 있어요. 2025년 매출은 327.1억원, 2024년 매출은 388.8억원이에요. 2025년 매출액증가율은 얼마일까요? (소수 첫째 자리까지)",
+   "options": [
+    "-15.9%",
+    "-18.9%",
+    "84.1%",
+    "18.9%"
+   ],
+   "answer": "-15.9%",
+   "explanation": "(올해 매출 ÷ 작년 매출 − 1) × 100을 하면 -15.9%예요. 1을 빼지 않으면 84.1%가 나오고, 작년 매출이 아닌 올해 매출을 기준으로 나누면 -18.9%가 돼요. 매출이 줄었으니 부호가 마이너스인 것도 꼭 확인해요!",
+   "evidence": [
+    {
+     "company": "이니텍",
+     "year": 2025,
+     "label": "올해 매출",
+     "display": "327.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001193"
+    },
+    {
+     "company": "이니텍",
+     "year": 2024,
+     "label": "작년 매출",
+     "display": "388.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001193"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00634728:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "이크레더블에 대해 알아보다가 재무 숫자를 찾았어요. 2025년 부채총계는 90.7억원, 자본총계는 413.1억원이에요. 2025년 부채비율은 얼마일까요? (소수 첫째 자리까지)",
+   "options": [
+    "22.0%",
+    "82.0%",
+    "18.0%",
+    "455.5%"
+   ],
+   "answer": "22.0%",
+   "explanation": "부채총계 ÷ 자본총계 × 100을 하면 22.0%예요. 자산(부채+자본)으로 나누면 18.0%가 나오고, 자본을 부채로 거꾸로 나누면 455.5%가 돼요. 부채비율은 '자본 대비 부채'라는 것만 잡아 두면 헷갈리지 않아요!",
+   "evidence": [
+    {
+     "company": "이크레더블",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "90.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000576"
+    },
+    {
+     "company": "이크레더블",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "413.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000576"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:equity_ratio:00491415:2025",
+   "type": "calc",
+   "lesson_key": "equity_ratio",
+   "stem": "인포바인 면접을 준비하며 재무상태표를 살펴봤어요. 2025년 자본총계는 949.2억원, 자산총계는 1,042.1억원이에요. 2025년 자기자본비율은 얼마일까요? (소수 첫째 자리까지)",
+   "options": [
+    "109.8%",
+    "91.1%",
+    "8.9%",
+    "1,021.7%"
+   ],
+   "answer": "91.1%",
+   "explanation": "자본총계 ÷ 자산총계 × 100을 하면 91.1%예요. 자산을 자본으로 거꾸로 나누면 109.8%가 나오는데, 자본은 자산의 일부라서 자기자본비율은 100%를 넘을 수 없어요. 부채를 자산으로 나눈 8.9%와도 헷갈리지 말아요!",
+   "evidence": [
+    {
+     "company": "인포바인",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "949.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000903"
+    },
+    {
+     "company": "인포바인",
+     "year": 2025,
+     "label": "자산총계",
+     "display": "1,042.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000903"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:equity_ratio:01113499:2025",
+   "type": "calc",
+   "lesson_key": "equity_ratio",
+   "stem": "면접 전에 아이티센피엔에스 재무제표를 펼쳐 봤어요. 2025년 자본총계는 188.5억원, 자산총계는 514.6억원이에요. 이 회사의 자기자본비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "273.0%",
+    "36.6%",
+    "57.8%",
+    "63.4%"
+   ],
+   "answer": "36.6%",
+   "explanation": "자기자본비율은 자본총계 ÷ 자산총계 × 100이라서 36.6%가 정답이에요. 거꾸로 자산을 자본으로 나누면 273.0%가 나오고, 부채를 자산으로 나누면 63.4%가 나오니까 분모가 '자산'인지 꼭 확인해 줘요!",
+   "evidence": [
+    {
+     "company": "아이티센피엔에스",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "188.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001634"
+    },
+    {
+     "company": "아이티센피엔에스",
+     "year": 2025,
+     "label": "자산총계",
+     "display": "514.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001634"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:01429840:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "아이티아이즈 면접을 준비하면서 손익계산서를 봤어요. 2025년 영업이익은 -38.2억원, 매출액은 682.4억원이에요. 이 회사의 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "-56.0%",
+    "-5.6%",
+    "-12.0%",
+    "-12.1%"
+   ],
+   "answer": "-5.6%",
+   "explanation": "영업이익률은 영업이익 ÷ 매출액 × 100이라서 -5.6%가 정답이에요. 영업이익이 마이너스면 비율도 마이너스로 나와요. 소수점 자리를 한 칸 잘못 옮기면 -56.0%처럼 열 배 큰 숫자가 되니 조심해요!",
+   "evidence": [
+    {
+     "company": "아이티아이즈",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "-38.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000846"
+    },
+    {
+     "company": "아이티아이즈",
+     "year": 2025,
+     "label": "매출액",
+     "display": "682.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000846"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00389970:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "다날 면접을 앞두고 재무상태표를 살펴봤어요. 2025년 부채총계는 4,047.7억원, 자본총계는 2,970.8억원이에요. 이 회사의 부채비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "136.2%",
+    "73.4%",
+    "42.3%",
+    "57.7%"
+   ],
+   "answer": "136.2%",
+   "explanation": "부채비율은 부채총계 ÷ 자본총계 × 100이라서 136.2%가 정답이에요. 자본을 부채로 나누면 73.4%, 부채를 자산으로 나누면 57.7%가 나와요. 부채비율의 분모는 '자본'이라는 것만 기억해 줘요!",
+   "evidence": [
+    {
+     "company": "다날",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "4,047.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000938"
+    },
+    {
+     "company": "다날",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "2,970.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000938"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00763701:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "헥토파이낸셜에 지원하려고 재무상태표를 열어 봤어요. 2025년 부채총계는 3,340.9억원, 자본총계는 1,732.5억원이에요. 이 회사의 부채비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "65.9%",
+    "51.9%",
+    "34.1%",
+    "192.8%"
+   ],
+   "answer": "192.8%",
+   "explanation": "부채비율은 부채총계 ÷ 자본총계 × 100이라서 192.8%가 정답이에요. 부채비율은 100%를 넘을 수도 있어요. 부채를 자산으로 나눈 65.9%나, 자본을 부채로 나눈 51.9%와 헷갈리지 않게 분모를 꼭 확인해요!",
+   "evidence": [
+    {
+     "company": "헥토파이낸셜",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "3,340.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001380"
+    },
+    {
+     "company": "헥토파이낸셜",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "1,732.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001380"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:revenue_growth:00238199:2025",
+   "type": "calc",
+   "lesson_key": "revenue_growth",
+   "stem": "로지시스 면접 준비 중에 매출 추이를 확인했어요. 2025년 매출은 485.4억원, 2024년 매출은 428.6억원이에요. 이 회사의 매출액증가율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "-11.7%",
+    "13.3%",
+    "11.7%",
+    "113.3%"
+   ],
+   "answer": "13.3%",
+   "explanation": "매출액증가율은 (올해 매출 ÷ 작년 매출 − 1) × 100이라서 13.3%가 정답이에요. 1을 빼지 않으면 113.3%가 되고, 작년을 올해로 나누면 -11.7%가 나와요. 기준은 항상 '작년'이라는 걸 기억해요!",
+   "evidence": [
+    {
+     "company": "로지시스",
+     "year": 2025,
+     "label": "올해 매출",
+     "display": "485.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001482"
+    },
+    {
+     "company": "로지시스",
+     "year": 2024,
+     "label": "작년 매출",
+     "display": "428.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001482"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:revenue_growth:00405278:2025",
+   "type": "calc",
+   "lesson_key": "revenue_growth",
+   "stem": "KG파이낸셜 면접을 준비하며 매출 변화를 살펴봤어요. 2025년 매출은 2,050.8억원, 2024년 매출은 2,296.4억원이에요. 이 회사의 매출액증가율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "-10.7%",
+    "89.3%",
+    "12.0%",
+    "-12.0%"
+   ],
+   "answer": "-10.7%",
+   "explanation": "(올해 매출 ÷ 작년 매출 − 1) × 100을 하면 -10.7%가 정답이에요. 매출이 줄었으니 마이너스가 나와요. 1을 빼는 걸 잊으면 89.3%, 작년과 올해를 거꾸로 넣으면 12.0%가 나오니 순서를 꼭 지켜요!",
+   "evidence": [
+    {
+     "company": "KG파이낸셜",
+     "year": 2025,
+     "label": "올해 매출",
+     "display": "2,050.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001362"
+    },
+    {
+     "company": "KG파이낸셜",
+     "year": 2024,
+     "label": "작년 매출",
+     "display": "2,296.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001362"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00306454:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "한국정보인증 면접 전에 재무상태표를 확인했어요. 2025년 부채총계는 399.5억원, 자본총계는 2,018.8억원이에요. 이 회사의 부채비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "505.3%",
+    "19.8%",
+    "83.5%",
+    "16.5%"
+   ],
+   "answer": "19.8%",
+   "explanation": "부채비율은 부채총계 ÷ 자본총계 × 100이라서 19.8%가 정답이에요. 자본을 부채로 나누면 505.3%, 부채를 자산으로 나누면 16.5%가 나와요. 위에는 부채, 아래에는 자본! 이것만 기억해요.",
+   "evidence": [
+    {
+     "company": "한국정보인증",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "399.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001623"
+    },
+    {
+     "company": "한국정보인증",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "2,018.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001623"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:equity_ratio:00353610:2025",
+   "type": "calc",
+   "lesson_key": "equity_ratio",
+   "stem": "이니텍에 지원하려고 재무상태표를 펼쳐 봤어요. 2025년 자본총계는 1,388.4억원, 자산총계는 1,472.7억원이에요. 이 회사의 자기자본비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "1,648.9%",
+    "5.7%",
+    "94.3%",
+    "106.1%"
+   ],
+   "answer": "94.3%",
+   "explanation": "자기자본비율은 자본총계 ÷ 자산총계 × 100이라서 94.3%가 정답이에요. 자산을 자본으로 나누면 106.1%, 부채를 자산으로 나누면 5.7%가 나와요. 자기자본비율은 100%를 넘을 수 없다는 점도 힌트예요!",
+   "evidence": [
+    {
+     "company": "이니텍",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "1,388.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001193"
+    },
+    {
+     "company": "이니텍",
+     "year": 2025,
+     "label": "자산총계",
+     "display": "1,472.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001193"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:00306454:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "한국정보인증 면접을 준비하며 손익계산서를 봤어요. 2025년 영업이익은 179.9억원, 매출액은 866.1억원이에요. 이 회사의 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "7.4%",
+    "20.8%",
+    "30.4%",
+    "481.4%"
+   ],
+   "answer": "20.8%",
+   "explanation": "영업이익률은 영업이익 ÷ 매출액 × 100이라서 20.8%가 정답이에요. 거꾸로 매출을 영업이익으로 나누면 481.4%처럼 엄청 큰 숫자가 나와요. 영업이익은 매출의 일부라서 보통 100%를 넘지 않아요!",
+   "evidence": [
+    {
+     "company": "한국정보인증",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "179.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001623"
+    },
+    {
+     "company": "한국정보인증",
+     "year": 2025,
+     "label": "매출액",
+     "display": "866.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001623"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:00353610:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "이니텍 면접 전에 손익계산서를 살펴봤어요. 2025년 영업이익은 -15.6억원, 매출액은 327.1억원이에요. 이 회사의 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "-47.7%",
+    "-1.1%",
+    "11.2%",
+    "-4.8%"
+   ],
+   "answer": "-4.8%",
+   "explanation": "영업이익률은 영업이익 ÷ 매출액 × 100이라서 -4.8%가 정답이에요. 영업이익이 마이너스라 결과도 마이너스예요. 분모를 매출이 아닌 다른 숫자로 바꾸면 -1.1%나 -47.7% 같은 엉뚱한 값이 나오니 분모를 꼭 확인해요!",
+   "evidence": [
+    {
+     "company": "이니텍",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "-15.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001193"
+    },
+    {
+     "company": "이니텍",
+     "year": 2025,
+     "label": "매출액",
+     "display": "327.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001193"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:00159342:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "한국정보통신 면접을 앞두고 손익계산서를 열어 봤어요. 2025년 영업이익은 470.4억원, 매출액은 8,289.3억원이에요. 이 회사의 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "9.2%",
+    "1,762.2%",
+    "4.8%",
+    "5.7%"
+   ],
+   "answer": "5.7%",
+   "explanation": "영업이익률은 영업이익 ÷ 매출액 × 100이라서 5.7%가 정답이에요. 매출을 영업이익으로 나누면 1,762.2%가 나오는데, 영업이익은 매출의 일부라 이렇게 클 수 없어요. 분자에 영업이익, 분모에 매출!",
+   "evidence": [
+    {
+     "company": "한국정보통신",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "470.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001132"
+    },
+    {
+     "company": "한국정보통신",
+     "year": 2025,
+     "label": "매출액",
+     "display": "8,289.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001132"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:00641171:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "인지소프트에 지원하려고 손익계산서를 확인했어요. 2025년 영업이익은 23.6억원, 매출액은 189.2억원이에요. 이 회사의 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "801.7%",
+    "2.8%",
+    "12.5%",
+    "113.1%"
+   ],
+   "answer": "12.5%",
+   "explanation": "영업이익률은 영업이익 ÷ 매출액 × 100이라서 12.5%가 정답이에요. 거꾸로 매출을 영업이익으로 나누면 801.7%가 나와요. 매출을 자산 같은 다른 숫자로 바꿔 넣지 않도록 분모를 꼭 확인해요!",
+   "evidence": [
+    {
+     "company": "인지소프트",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "23.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814001568"
+    },
+    {
+     "company": "인지소프트",
+     "year": 2025,
+     "label": "매출액",
+     "display": "189.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814001568"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:revenue_growth:00763701:2025",
+   "type": "calc",
+   "lesson_key": "revenue_growth",
+   "stem": "면접 준비하면서 헥토파이낸셜의 실적을 살펴보고 있어요. 2025년 매출은 1,646.9억원, 2024년 매출은 1,441.7억원이에요. 작년보다 매출이 얼마나 늘었는지, 매출액증가율을 구해 볼까요? (소수 첫째 자리까지)",
+   "options": [
+    "114.2%",
+    "12.5%",
+    "-12.5%",
+    "14.2%"
+   ],
+   "answer": "14.2%",
+   "explanation": "매출액증가율은 (올해 매출 ÷ 작년 매출 − 1) × 100으로 구해서 14.2%가 돼요. 올해 ÷ 작년까지만 하고 1을 빼지 않으면 100%가 넘는 숫자가 나오니까 조심해요. 늘어난 만큼만 보는 거라서 마이너스 부호가 붙은 보기도 답이 아니에요!",
+   "evidence": [
+    {
+     "company": "헥토파이낸셜",
+     "year": 2025,
+     "label": "올해 매출",
+     "display": "1,646.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001380"
+    },
+    {
+     "company": "헥토파이낸셜",
+     "year": 2024,
+     "label": "작년 매출",
+     "display": "1,441.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001380"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:00156956:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "신용평가사 면접을 앞두고 한국기업평가의 손익을 보고 있어요. 2025년 영업이익은 187.6억원, 매출액은 598.1억원이에요. 매출에서 영업이익이 차지하는 비율, 영업이익률은 얼마일까요? (소수 첫째 자리까지)",
+   "options": [
+    "31.4%",
+    "49.3%",
+    "11.8%",
+    "318.8%"
+   ],
+   "answer": "31.4%",
+   "explanation": "영업이익률은 영업이익 ÷ 매출액 × 100이라서 31.4%예요. 매출액을 영업이익으로 거꾸로 나누면 100%를 훌쩍 넘는 숫자가 나와요. 분모 자리에 자산 같은 다른 숫자를 넣어도 엉뚱한 값이 되니 '매출 중 몇 %가 영업이익인가'만 기억해요!",
+   "evidence": [
+    {
+     "company": "한국기업평가",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "187.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260326001257"
+    },
+    {
+     "company": "한국기업평가",
+     "year": 2025,
+     "label": "매출액",
+     "display": "598.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260326001257"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:equity_ratio:00606293:2025",
+   "type": "calc",
+   "lesson_key": "equity_ratio",
+   "stem": "면접 전에 나이스디앤비의 재무상태표를 펼쳐 봤어요. 2025년 자본총계는 875.8억원, 자산총계는 1,037.1억원이에요. 전체 자산 중 자기 돈의 비중인 자기자본비율은 얼마일까요? (소수 첫째 자리까지)",
+   "options": [
+    "84.4%",
+    "118.4%",
+    "15.6%",
+    "543.0%"
+   ],
+   "answer": "84.4%",
+   "explanation": "자기자본비율은 자본총계 ÷ 자산총계 × 100이라서 84.4%예요. 자본을 부채로 나누거나, 부채를 자산으로 나누는 실수가 자주 나와요. 분모는 늘 '자산 전체'라는 걸 기억하면 헷갈리지 않아요!",
+   "evidence": [
+    {
+     "company": "나이스디앤비",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "875.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000091"
+    },
+    {
+     "company": "나이스디앤비",
+     "year": 2025,
+     "label": "자산총계",
+     "display": "1,037.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000091"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00264547:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "KG이니시스 면접을 준비하며 재무상태표를 보고 있어요. 2025년 부채총계는 5,645.5억원, 자본총계는 3,985.0억원이에요. 자본 대비 부채가 얼마인지 보여 주는 부채비율은 얼마일까요? (소수 첫째 자리까지)",
+   "options": [
+    "70.6%",
+    "41.4%",
+    "58.6%",
+    "141.7%"
+   ],
+   "answer": "141.7%",
+   "explanation": "부채비율은 부채총계 ÷ 자본총계 × 100이라서 141.7%예요. 많이들 자산으로 나누는데, 그러면 전혀 다른 비율이 나와요. 부채비율은 100%를 넘을 수도 있으니 숫자가 크다고 놀라지 마요!",
+   "evidence": [
+    {
+     "company": "KG이니시스",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "5,645.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000474"
+    },
+    {
+     "company": "KG이니시스",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "3,985.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000474"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:revenue_growth:00634728:2025",
+   "type": "calc",
+   "lesson_key": "revenue_growth",
+   "stem": "면접 준비 중에 이크레더블의 실적을 확인하고 있어요. 2025년 매출은 484.4억원, 2024년 매출은 437.0억원이에요. 1년 사이 매출이 얼마나 늘었는지, 매출액증가율을 구해 볼까요? (소수 첫째 자리까지)",
+   "options": [
+    "-9.8%",
+    "9.8%",
+    "10.8%",
+    "110.8%"
+   ],
+   "answer": "10.8%",
+   "explanation": "(올해 매출 ÷ 작년 매출 − 1) × 100을 하면 10.8%예요. 1을 빼지 않으면 100%가 넘는 숫자가 나오고, 작년 기준이 아니라 올해 기준으로 나누면 조금 작은 값이 나와서 헷갈려요. 기준은 항상 '작년 매출'이에요!",
+   "evidence": [
+    {
+     "company": "이크레더블",
+     "year": 2025,
+     "label": "올해 매출",
+     "display": "484.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000576"
+    },
+    {
+     "company": "이크레더블",
+     "year": 2024,
+     "label": "작년 매출",
+     "display": "437.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000576"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:equity_ratio:00158325:2025",
+   "type": "calc",
+   "lesson_key": "equity_ratio",
+   "stem": "NICE평가정보 면접을 앞두고 재무상태표를 살펴보고 있어요. 2025년 자본총계는 4,331.8억원, 자산총계는 5,568.2억원이에요. 자산 중 자기 돈의 비중, 자기자본비율은 얼마일까요? (소수 첫째 자리까지)",
+   "options": [
+    "350.4%",
+    "22.2%",
+    "128.5%",
+    "77.8%"
+   ],
+   "answer": "77.8%",
+   "explanation": "자기자본비율은 자본총계 ÷ 자산총계 × 100이라서 77.8%예요. 자본을 부채로 나누면 100%가 넘는 숫자가 나오고, 부채를 자산으로 나누면 부채 쪽 비중이 나와요. 분모는 '자산 전체'로 기억해요!",
+   "evidence": [
+    {
+     "company": "NICE평가정보",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "4,331.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001207"
+    },
+    {
+     "company": "NICE평가정보",
+     "year": 2025,
+     "label": "자산총계",
+     "display": "5,568.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001207"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:00405278:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "KG파이낸셜 면접을 준비하며 손익 숫자를 보고 있어요. 2025년 영업이익은 328.6억원, 매출액은 2,050.8억원이에요. 매출 중 영업이익의 비중인 영업이익률은 얼마일까요? (소수 첫째 자리까지)",
+   "options": [
+    "16.0%",
+    "6.3%",
+    "11.2%",
+    "624.1%"
+   ],
+   "answer": "16.0%",
+   "explanation": "영업이익률은 영업이익 ÷ 매출액 × 100이라서 16.0%예요. 매출을 영업이익으로 거꾸로 나누면 100%를 훨씬 넘는 숫자가 나와요. 자산처럼 다른 숫자로 나눈 값도 답이 아니니, 분모는 꼭 매출액이에요!",
+   "evidence": [
+    {
+     "company": "KG파이낸셜",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "328.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001362"
+    },
+    {
+     "company": "KG파이낸셜",
+     "year": 2025,
+     "label": "매출액",
+     "display": "2,050.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001362"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00491415:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "인포바인의 재무 숫자를 하나 더 볼게요. 2025년 부채총계는 92.9억원, 자본총계는 949.2억원이에요. 2025년 부채비율은 얼마일까요? (소수 첫째 자리까지)",
+   "options": [
+    "9.8%",
+    "1,021.7%",
+    "91.1%",
+    "8.9%"
+   ],
+   "answer": "9.8%",
+   "explanation": "부채총계 ÷ 자본총계 × 100을 하면 9.8%예요. 자산(부채+자본)으로 나누면 8.9%가 나오고, 자본을 부채로 나누면 1,021.7%가 돼요. 분모가 자본인지 자산인지에 따라 숫자가 달라지니 꼭 확인해요!",
+   "evidence": [
+    {
+     "company": "인포바인",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "92.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000903"
+    },
+    {
+     "company": "인포바인",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "949.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000903"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:revenue_growth:01445024:2025",
+   "type": "calc",
+   "lesson_key": "revenue_growth",
+   "stem": "한패스 면접을 앞두고 실적을 살펴보고 있어요. 2025년 매출은 661.7억원, 2024년 매출은 550.2억원이에요. 작년과 비교해 매출이 얼마나 늘었는지, 매출액증가율을 구해 볼까요? (소수 첫째 자리까지)",
+   "options": [
+    "-16.9%",
+    "16.9%",
+    "20.3%",
+    "120.3%"
+   ],
+   "answer": "20.3%",
+   "explanation": "(올해 매출 ÷ 작년 매출 − 1) × 100을 하면 20.3%예요. 1을 빼지 않으면 100%가 넘는 숫자가 되고, 올해 매출로 나누면 조금 작은 값이 나와서 헷갈리기 쉬워요. 기준은 언제나 작년 매출이에요!",
+   "evidence": [
+    {
+     "company": "한패스",
+     "year": 2025,
+     "label": "올해 매출",
+     "display": "661.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327001386"
+    },
+    {
+     "company": "한패스",
+     "year": 2024,
+     "label": "작년 매출",
+     "display": "550.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327001386"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:revenue_growth:01138595:2025",
+   "type": "calc",
+   "lesson_key": "revenue_growth",
+   "stem": "면접 준비하면서 뱅크웨어글로벌의 실적을 보고 있어요. 2025년 매출은 629.2억원, 2024년 매출은 498.3억원이에요. 1년 동안 매출이 얼마나 늘었는지, 매출액증가율은 얼마일까요? (소수 첫째 자리까지)",
+   "options": [
+    "20.8%",
+    "-20.8%",
+    "26.3%",
+    "126.3%"
+   ],
+   "answer": "26.3%",
+   "explanation": "(올해 매출 ÷ 작년 매출 − 1) × 100을 하면 26.3%예요. 1을 빼먹으면 100%가 넘는 숫자가 나오고, 올해 매출을 기준으로 나누면 더 작은 값이 나와요. 작년 매출을 분모로 두는 게 핵심이에요!",
+   "evidence": [
+    {
+     "company": "뱅크웨어글로벌",
+     "year": 2025,
+     "label": "올해 매출",
+     "display": "629.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260828001550"
+    },
+    {
+     "company": "뱅크웨어글로벌",
+     "year": 2024,
+     "label": "작년 매출",
+     "display": "498.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260828001550"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:revenue_growth:00264945:2025",
+   "type": "calc",
+   "lesson_key": "revenue_growth",
+   "stem": "나이스정보통신 면접을 준비하며 실적을 확인하고 있어요. 2025년 매출은 5,020.3억원, 2024년 매출은 2,909.0억원이에요. 작년 대비 매출이 얼마나 늘었는지, 매출액증가율을 구해 볼까요? (소수 첫째 자리까지)",
+   "options": [
+    "42.1%",
+    "-42.1%",
+    "172.6%",
+    "72.6%"
+   ],
+   "answer": "72.6%",
+   "explanation": "(올해 매출 ÷ 작년 매출 − 1) × 100을 하면 72.6%예요. 1을 빼지 않으면 100%가 넘는 숫자가 나오고, 올해 매출로 나누면 훨씬 작은 값이 나와서 속기 쉬워요. 분모는 늘 작년 매출이에요!",
+   "evidence": [
+    {
+     "company": "나이스정보통신",
+     "year": 2025,
+     "label": "올해 매출",
+     "display": "5,020.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001148"
+    },
+    {
+     "company": "나이스정보통신",
+     "year": 2024,
+     "label": "작년 매출",
+     "display": "2,909.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001148"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00159342:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "면접 전에 한국정보통신의 재무상태표를 살펴보고 있어요. 2025년 부채총계는 1,748.8억원, 자본총계는 3,382.4억원이에요. 자본 대비 부채가 얼마인지 보여 주는 부채비율은 얼마일까요? (소수 첫째 자리까지)",
+   "options": [
+    "34.1%",
+    "65.9%",
+    "51.7%",
+    "193.4%"
+   ],
+   "answer": "51.7%",
+   "explanation": "부채비율은 부채총계 ÷ 자본총계 × 100이라서 51.7%예요. 부채를 자산으로 나누면 더 작은 값이, 자본을 부채로 거꾸로 나누면 100%가 넘는 값이 나와요. 분모는 '자본'이라는 것만 기억해요!",
+   "evidence": [
+    {
+     "company": "한국정보통신",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "1,748.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001132"
+    },
+    {
+     "company": "한국정보통신",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "3,382.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001132"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:equity_ratio:00306454:2025",
+   "type": "calc",
+   "lesson_key": "equity_ratio",
+   "stem": "면접 전에 한국정보인증의 재무제표를 살펴보고 있어요. 2025년 자본총계는 2,018.8억원, 자산총계는 2,418.3억원이에요. 이 회사의 자기자본비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "16.5%",
+    "505.3%",
+    "83.5%",
+    "119.8%"
+   ],
+   "answer": "83.5%",
+   "explanation": "자기자본비율은 자본총계 ÷ 자산총계 × 100이라서 83.5%가 정답이에요. 16.5%는 부채를 자산으로 나눈 값이고, 505.3%는 자본을 부채로 나눈 값이에요. 분모가 '자산'이라는 것만 기억하면 헷갈리지 않아요!",
+   "evidence": [
+    {
+     "company": "한국정보인증",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "2,018.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001623"
+    },
+    {
+     "company": "한국정보인증",
+     "year": 2025,
+     "label": "자산총계",
+     "display": "2,418.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001623"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00331016:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "면접을 앞두고 에프앤가이드의 재무 상태를 확인하고 있어요. 2025년 부채총계는 195.3억원, 자본총계는 689.4억원이에요. 이 회사의 부채비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "28.3%",
+    "353.0%",
+    "77.9%",
+    "22.1%"
+   ],
+   "answer": "28.3%",
+   "explanation": "부채비율은 부채총계 ÷ 자본총계 × 100이라서 28.3%가 정답이에요. 22.1%는 부채를 자산으로 나눈 값이고, 353.0%는 자본을 부채로 거꾸로 나눈 값이에요. 부채비율의 분모는 자산이 아니라 자본이라는 점, 꼭 기억해요!",
+   "evidence": [
+    {
+     "company": "에프앤가이드",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "195.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260309001578"
+    },
+    {
+     "company": "에프앤가이드",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "689.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260309001578"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:00634728:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "면접 준비를 하며 이크레더블의 손익계산서를 보고 있어요. 2025년 영업이익은 149.4억원, 매출액은 484.4억원이에요. 이 회사의 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "30.8%",
+    "324.2%",
+    "41.9%",
+    "29.7%"
+   ],
+   "answer": "30.8%",
+   "explanation": "영업이익률은 영업이익 ÷ 매출액 × 100이라서 30.8%가 정답이에요. 324.2%는 매출을 영업이익으로 거꾸로 나눈 값이고, 29.7%는 매출 대신 자산으로 나눈 값이에요. 분모는 언제나 매출액이에요!",
+   "evidence": [
+    {
+     "company": "이크레더블",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "149.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000576"
+    },
+    {
+     "company": "이크레더블",
+     "year": 2025,
+     "label": "매출액",
+     "display": "484.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000576"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:revenue_growth:00491415:2025",
+   "type": "calc",
+   "lesson_key": "revenue_growth",
+   "stem": "면접 전에 인포바인의 매출 흐름을 살펴보고 있어요. 2025년 매출은 287.1억원, 2024년 매출은 248.7억원이에요. 이 회사의 매출액증가율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "115.4%",
+    "-13.4%",
+    "13.4%",
+    "15.4%"
+   ],
+   "answer": "15.4%",
+   "explanation": "매출액증가율은 (올해 매출 ÷ 작년 매출 − 1) × 100이라서 15.4%가 정답이에요. 1을 빼지 않으면 115.4%가 나오고, 증가분을 올해 매출로 나누면 13.4%가 나와요. 기준은 항상 '작년' 매출이라는 걸 잊지 마요!",
+   "evidence": [
+    {
+     "company": "인포바인",
+     "year": 2025,
+     "label": "올해 매출",
+     "display": "287.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000903"
+    },
+    {
+     "company": "인포바인",
+     "year": 2024,
+     "label": "작년 매출",
+     "display": "248.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000903"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:equity_ratio:00336297:2025",
+   "type": "calc",
+   "lesson_key": "equity_ratio",
+   "stem": "면접을 준비하며 고려신용정보의 재무제표를 들여다보고 있어요. 2025년 자본총계는 579.9억원, 자산총계는 985.8억원이에요. 이 회사의 자기자본비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "142.9%",
+    "58.8%",
+    "170.0%",
+    "41.2%"
+   ],
+   "answer": "58.8%",
+   "explanation": "자기자본비율은 자본총계 ÷ 자산총계 × 100이라서 58.8%가 정답이에요. 41.2%는 부채를 자산으로 나눈 값이고, 142.9%는 자본을 부채로 나눈 값이에요. 분모를 자산으로 두는 것만 챙기면 돼요!",
+   "evidence": [
+    {
+     "company": "고려신용정보",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "579.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000717"
+    },
+    {
+     "company": "고려신용정보",
+     "year": 2025,
+     "label": "자산총계",
+     "display": "985.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000717"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:equity_ratio:00363769:2025",
+   "type": "calc",
+   "lesson_key": "equity_ratio",
+   "stem": "면접 전에 NICE인프라의 재무 상태를 확인하고 있어요. 2025년 자본총계는 1,776.6억원, 자산총계는 5,684.2억원이에요. 이 회사의 자기자본비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "68.7%",
+    "319.9%",
+    "45.5%",
+    "31.3%"
+   ],
+   "answer": "31.3%",
+   "explanation": "자기자본비율은 자본총계 ÷ 자산총계 × 100이라서 31.3%가 정답이에요. 68.7%는 부채를 자산으로 나눈 값이고, 45.5%는 자본을 부채로 나눈 값이에요. 자본이 자산에서 차지하는 몫이라고 생각하면 쉬워요!",
+   "evidence": [
+    {
+     "company": "NICE인프라",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "1,776.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001581"
+    },
+    {
+     "company": "NICE인프라",
+     "year": 2025,
+     "label": "자산총계",
+     "display": "5,684.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001581"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:equity_ratio:00634728:2025",
+   "type": "calc",
+   "lesson_key": "equity_ratio",
+   "stem": "면접 준비 중에 이크레더블의 재무상태표를 살펴보고 있어요. 2025년 자본총계는 413.1억원, 자산총계는 503.8억원이에요. 이 회사의 자기자본비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "82.0%",
+    "455.5%",
+    "122.0%",
+    "18.0%"
+   ],
+   "answer": "82.0%",
+   "explanation": "자기자본비율은 자본총계 ÷ 자산총계 × 100이라서 82.0%가 정답이에요. 18.0%는 부채를 자산으로 나눈 값이고, 455.5%는 자본을 부채로 나눈 값이에요. 분모는 자산총계라는 것, 같이 기억해요!",
+   "evidence": [
+    {
+     "company": "이크레더블",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "413.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000576"
+    },
+    {
+     "company": "이크레더블",
+     "year": 2025,
+     "label": "자산총계",
+     "display": "503.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000576"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00595182:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "면접을 앞두고 아톤의 재무제표를 확인하고 있어요. 2025년 부채총계는 308.7억원, 자본총계는 953.3억원이에요. 이 회사의 부채비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "75.5%",
+    "32.4%",
+    "24.5%",
+    "308.8%"
+   ],
+   "answer": "32.4%",
+   "explanation": "부채비율은 부채총계 ÷ 자본총계 × 100이라서 32.4%가 정답이에요. 24.5%는 부채를 자산으로 나눈 값이고, 308.8%는 자본을 부채로 거꾸로 나눈 값이에요. 분모는 자산이 아니라 자본이에요!",
+   "evidence": [
+    {
+     "company": "아톤",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "308.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001370"
+    },
+    {
+     "company": "아톤",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "953.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001370"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00238199:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "면접 전에 로지시스의 재무 상태를 살펴보고 있어요. 2025년 부채총계는 88.5억원, 자본총계는 210.2억원이에요. 이 회사의 부채비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "70.4%",
+    "42.1%",
+    "237.5%",
+    "29.6%"
+   ],
+   "answer": "42.1%",
+   "explanation": "부채비율은 부채총계 ÷ 자본총계 × 100이라서 42.1%가 정답이에요. 29.6%는 부채를 자산으로 나눈 값이고, 237.5%는 자본을 부채로 거꾸로 나눈 값이에요. 부채를 자본과 비교한다고 떠올리면 쉬워요!",
+   "evidence": [
+    {
+     "company": "로지시스",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "88.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001482"
+    },
+    {
+     "company": "로지시스",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "210.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001482"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:01244601:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "면접 준비를 하며 카카오페이의 손익계산서를 보고 있어요. 2025년 영업이익은 564.3억원, 매출액은 6,852.0억원이에요. 이 회사의 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "8.2%",
+    "1.6%",
+    "1,214.2%",
+    "9.6%"
+   ],
+   "answer": "8.2%",
+   "explanation": "영업이익률은 영업이익 ÷ 매출액 × 100이라서 8.2%가 정답이에요. 1,214.2%는 매출을 영업이익으로 거꾸로 나눈 값이라 숫자가 엄청 커졌어요. 매출 100원 중 영업이익이 얼마인지 묻는 거라 분모는 매출액이에요!",
+   "evidence": [
+    {
+     "company": "카카오페이",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "564.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001366"
+    },
+    {
+     "company": "카카오페이",
+     "year": 2025,
+     "label": "매출액",
+     "display": "6,852.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001366"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:equity_ratio:00389970:2025",
+   "type": "calc",
+   "lesson_key": "equity_ratio",
+   "stem": "면접을 앞두고 다날의 재무상태표를 들여다보고 있어요. 2025년 자본총계는 2,970.8억원, 자산총계는 7,018.6억원이에요. 이 회사의 자기자본비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "42.3%",
+    "236.3%",
+    "57.7%",
+    "73.4%"
+   ],
+   "answer": "42.3%",
+   "explanation": "자기자본비율은 자본총계 ÷ 자산총계 × 100이라서 42.3%가 정답이에요. 57.7%는 부채를 자산으로 나눈 값이고, 73.4%는 자본을 부채로 나눈 값이에요. 분모를 자산으로 두는 것만 기억해요!",
+   "evidence": [
+    {
+     "company": "다날",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "2,970.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000938"
+    },
+    {
+     "company": "다날",
+     "year": 2025,
+     "label": "자산총계",
+     "display": "7,018.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000938"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:01445024:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "면접 전에 한패스의 손익계산서를 살펴보고 있어요. 2025년 영업이익은 85.5억원, 매출액은 661.7억원이에요. 이 회사의 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "12.9%",
+    "773.9%",
+    "10.4%",
+    "7.0%"
+   ],
+   "answer": "12.9%",
+   "explanation": "영업이익률은 영업이익 ÷ 매출액 × 100이라서 12.9%가 정답이에요. 773.9%는 매출을 영업이익으로 거꾸로 나눈 값이에요. 영업이익을 위에, 매출액을 아래에 두면 헷갈리지 않아요!",
+   "evidence": [
+    {
+     "company": "한패스",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "85.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327001386"
+    },
+    {
+     "company": "한패스",
+     "year": 2025,
+     "label": "매출액",
+     "display": "661.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327001386"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:00331016:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "면접 준비로 에프앤가이드의 사업보고서를 열어 봤어요. 2025년 영업이익은 104.2억원, 매출액은 328.2억원이에요. 이 회사의 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "31.7%",
+    "11.8%",
+    "315.0%",
+    "30.1%"
+   ],
+   "answer": "31.7%",
+   "explanation": "영업이익률은 영업이익 ÷ 매출액 × 100이라서 31.7%가 정답이에요. 나누는 순서를 거꾸로 하면 315.0%처럼 엉뚱하게 큰 숫자가 나오니까, 항상 매출액을 아래(분모)에 두는 걸 기억해 줘요!",
+   "evidence": [
+    {
+     "company": "에프앤가이드",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "104.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260309001578"
+    },
+    {
+     "company": "에프앤가이드",
+     "year": 2025,
+     "label": "매출액",
+     "display": "328.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260309001578"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:equity_ratio:00260745:2025",
+   "type": "calc",
+   "lesson_key": "equity_ratio",
+   "stem": "서울평가정보 면접을 앞두고 재무상태표를 살펴보고 있어요. 2025년 자본총계는 325.1억원, 자산총계는 386.1억원이에요. 자기자본비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "15.8%",
+    "118.8%",
+    "533.0%",
+    "84.2%"
+   ],
+   "answer": "84.2%",
+   "explanation": "자기자본비율은 자본총계 ÷ 자산총계 × 100이라서 84.2%예요. 15.8%는 부채를 자산으로 나눈 값이고, 533.0%는 자본을 부채로 나눈 값이라 헷갈리기 쉬워요. 분모는 꼭 자산총계로!",
+   "evidence": [
+    {
+     "company": "서울평가정보",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "325.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000571"
+    },
+    {
+     "company": "서울평가정보",
+     "year": 2025,
+     "label": "자산총계",
+     "display": "386.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000571"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:equity_ratio:00595182:2025",
+   "type": "calc",
+   "lesson_key": "equity_ratio",
+   "stem": "아톤에 지원하려고 회사 숫자를 정리하는 중이에요. 2025년 자본총계는 953.3억원, 자산총계는 1,261.9억원이에요. 이 회사의 자기자본비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "24.5%",
+    "75.5%",
+    "132.4%",
+    "308.8%"
+   ],
+   "answer": "75.5%",
+   "explanation": "자본총계 ÷ 자산총계 × 100을 하면 75.5%가 나와요. 24.5%는 부채를 자산으로 나눈 값이고, 308.8%는 자본을 부채로 나눈 값이에요. 자기자본비율은 '전체 자산 중 내 돈의 몫'이라고 생각하면 쉬워요!",
+   "evidence": [
+    {
+     "company": "아톤",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "953.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001370"
+    },
+    {
+     "company": "아톤",
+     "year": 2025,
+     "label": "자산총계",
+     "display": "1,261.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001370"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00363769:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "NICE인프라 면접 전에 재무상태표를 훑어보고 있어요. 2025년 부채총계는 3,907.5억원, 자본총계는 1,776.6억원이에요. 이 회사의 부채비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "68.7%",
+    "31.3%",
+    "45.5%",
+    "219.9%"
+   ],
+   "answer": "219.9%",
+   "explanation": "부채비율은 부채총계 ÷ 자본총계 × 100이라서 219.9%예요. 68.7%는 부채를 자산으로 나눈 값이라 자주 헷갈리는 오답이에요. 부채비율의 분모는 자산이 아니라 자본이라는 걸 꼭 기억해 줘요!",
+   "evidence": [
+    {
+     "company": "NICE인프라",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "3,907.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001581"
+    },
+    {
+     "company": "NICE인프라",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "1,776.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001581"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:01466832:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "라피치에 지원하기 전에 회사 재무 숫자를 확인하고 있어요. 2025년 부채총계는 80.4억원, 자본총계는 91.7억원이에요. 이 회사의 부채비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "87.7%",
+    "53.3%",
+    "114.1%",
+    "46.7%"
+   ],
+   "answer": "87.7%",
+   "explanation": "부채총계 ÷ 자본총계 × 100을 하면 87.7%가 나와요. 46.7%는 부채를 자산으로 나눈 값이고, 114.1%는 자본을 부채로 거꾸로 나눈 값이에요. 부채가 위, 자본이 아래라고 외워 두면 편해요!",
+   "evidence": [
+    {
+     "company": "라피치",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "80.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003697"
+    },
+    {
+     "company": "라피치",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "91.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003697"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:revenue_growth:00978075:2025",
+   "type": "calc",
+   "lesson_key": "revenue_growth",
+   "stem": "머니무브 면접을 준비하며 매출 흐름을 보고 있어요. 2025년 매출은 5.7억원, 2024년 매출은 2.0억원이에요. 작년보다 매출이 얼마나 늘었는지, 매출액증가율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "285.0%",
+    "-64.9%",
+    "64.9%",
+    "185.0%"
+   ],
+   "answer": "185.0%",
+   "explanation": "(올해 매출 ÷ 작년 매출 − 1) × 100을 하면 185.0%예요. 올해 ÷ 작년만 하고 1을 빼지 않으면 285.0%가 나오는데, 이건 '늘어난 만큼'이 아니라 '올해가 작년의 몇 배인지'를 나타낸 거라 오답이에요!",
+   "evidence": [
+    {
+     "company": "머니무브",
+     "year": 2025,
+     "label": "올해 매출",
+     "display": "5.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000299"
+    },
+    {
+     "company": "머니무브",
+     "year": 2024,
+     "label": "작년 매출",
+     "display": "2.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000299"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00156956:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "한국기업평가 면접을 앞두고 재무상태표를 펼쳐 봤어요. 2025년 부채총계는 315.3억원, 자본총계는 1,268.9억원이에요. 이 회사의 부채비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "24.8%",
+    "19.9%",
+    "402.4%",
+    "80.1%"
+   ],
+   "answer": "24.8%",
+   "explanation": "부채비율은 부채총계 ÷ 자본총계 × 100이라서 24.8%예요. 19.9%는 부채를 자산으로 나눈 값이고, 402.4%는 자본을 부채로 거꾸로 나눈 값이에요. 분모는 자본이라는 것만 기억하면 돼요!",
+   "evidence": [
+    {
+     "company": "한국기업평가",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "315.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260326001257"
+    },
+    {
+     "company": "한국기업평가",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "1,268.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260326001257"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:00978075:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "머니무브의 손익계산서를 보다가 영업이익이 마이너스인 걸 발견했어요. 2025년 영업이익은 -32.6억원, 매출액은 5.7억원이에요. 이 회사의 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "-472.5%",
+    "-568.4%",
+    "-5,719.3%",
+    "-571.9%"
+   ],
+   "answer": "-571.9%",
+   "explanation": "영업이익 ÷ 매출액 × 100을 하면 -571.9%예요. 영업이익이 마이너스면 영업이익률도 마이너스로 나와요. -5,719.3%는 자릿수를 헷갈렸을 때 나오는 숫자라 계산할 때 소수점 위치를 꼭 다시 확인해 줘요!",
+   "evidence": [
+    {
+     "company": "머니무브",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "-32.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000299"
+    },
+    {
+     "company": "머니무브",
+     "year": 2025,
+     "label": "매출액",
+     "display": "5.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000299"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:op_margin:00323868:2025",
+   "type": "calc",
+   "lesson_key": "op_margin",
+   "stem": "웹케시 면접을 준비하며 손익계산서를 읽고 있어요. 2025년 영업이익은 134.7억원, 매출액은 743.6억원이에요. 이 회사의 영업이익률은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "552.0%",
+    "16.8%",
+    "18.1%",
+    "10.2%"
+   ],
+   "answer": "18.1%",
+   "explanation": "영업이익 ÷ 매출액 × 100이라서 18.1%가 정답이에요. 매출을 영업이익으로 거꾸로 나누면 552.0%가 나오고, 매출 대신 다른 숫자로 나누면 또 다른 값이 돼요. 분모는 언제나 매출액이에요!",
+   "evidence": [
+    {
+     "company": "웹케시",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "134.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001112"
+    },
+    {
+     "company": "웹케시",
+     "year": 2025,
+     "label": "매출액",
+     "display": "743.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001112"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:calc:debt_ratio:00606293:2025",
+   "type": "calc",
+   "lesson_key": "debt_ratio",
+   "stem": "나이스디앤비에 지원하려고 재무상태표를 정리하고 있어요. 2025년 부채총계는 161.3억원, 자본총계는 875.8억원이에요. 이 회사의 부채비율은 얼마일까요? (소수 첫째 자리)",
+   "options": [
+    "15.6%",
+    "84.4%",
+    "18.4%",
+    "543.0%"
+   ],
+   "answer": "18.4%",
+   "explanation": "부채총계 ÷ 자본총계 × 100을 하면 18.4%예요. 15.6%는 부채를 자산으로 나눈 값이라 정말 헷갈리기 쉬운 오답이고, 543.0%는 자본을 부채로 거꾸로 나눈 값이에요. 부채비율의 분모는 자본!",
+   "evidence": [
+    {
+     "company": "나이스디앤비",
+     "year": 2025,
+     "label": "부채총계",
+     "display": "161.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000091"
+    },
+    {
+     "company": "나이스디앤비",
+     "year": 2025,
+     "label": "자본총계",
+     "display": "875.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000091"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:trap:00158325:00349732:2025",
+   "type": "trap",
+   "lesson_key": "op_margin",
+   "stem": "면접 준비로 두 회사를 비교하고 있어요. 2025년 NICE평가정보는 매출 4,759.1억원에 영업이익 907.0억원, 코나아이는 매출 2,971.7억원에 영업이익 671.2억원이에요. 영업이익률이 더 높은 회사는 어디일까요?",
+   "options": [
+    "두 회사가 같아요",
+    "이 숫자들로는 알 수 없어요",
+    "NICE평가정보",
+    "코나아이"
+   ],
+   "answer": "코나아이",
+   "explanation": "영업이익률을 계산하면 NICE평가정보는 19.1%, 코나아이는 22.6%라서 코나아이가 정답이에요. 영업이익 금액만 보고 NICE평가정보를 고르기 쉬운데, 매출이 훨씬 크면 100원어치 팔아 남기는 몫은 작아질 수 있어요!",
+   "evidence": [
+    {
+     "company": "NICE평가정보",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "907.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001207"
+    },
+    {
+     "company": "NICE평가정보",
+     "year": 2025,
+     "label": "매출액",
+     "display": "4,759.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001207"
+    },
+    {
+     "company": "코나아이",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "671.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003779"
+    },
+    {
+     "company": "코나아이",
+     "year": 2025,
+     "label": "매출액",
+     "display": "2,971.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003779"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:trap:00389970:00641171:2025",
+   "type": "trap",
+   "lesson_key": "op_margin",
+   "stem": "두 회사의 손익계산서를 나란히 놓고 보고 있어요. 2025년 다날은 매출 1,944.9억원에 영업이익 150.4억원, 인지소프트는 매출 189.2억원에 영업이익 23.6억원이에요. 영업이익률이 더 높은 회사는 어디일까요?",
+   "options": [
+    "이 숫자들로는 알 수 없어요",
+    "다날",
+    "두 회사가 같아요",
+    "인지소프트"
+   ],
+   "answer": "인지소프트",
+   "explanation": "영업이익률은 다날 7.7%, 인지소프트 12.5%라서 인지소프트가 정답이에요. 영업이익 금액이 큰 다날을 고르기 쉽지만, 영업이익률은 금액이 아니라 매출 대비 남긴 비율을 보는 거예요. 꼭 나눠서 비교해 봐요!",
+   "evidence": [
+    {
+     "company": "다날",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "150.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000938"
+    },
+    {
+     "company": "다날",
+     "year": 2025,
+     "label": "매출액",
+     "display": "1,944.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000938"
+    },
+    {
+     "company": "인지소프트",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "23.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814001568"
+    },
+    {
+     "company": "인지소프트",
+     "year": 2025,
+     "label": "매출액",
+     "display": "189.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814001568"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:trap:00264547:00306454:2025",
+   "type": "trap",
+   "lesson_key": "op_margin",
+   "stem": "면접 준비로 결제·인증 회사들을 살펴보는 중이에요. 2025년 KG이니시스는 매출 7,060.5억원에 영업이익 509.4억원, 한국정보인증은 매출 866.1억원에 영업이익 179.9억원이에요. 영업이익률이 더 높은 회사는 어디일까요?",
+   "options": [
+    "KG이니시스",
+    "이 숫자들로는 알 수 없어요",
+    "한국정보인증",
+    "두 회사가 같아요"
+   ],
+   "answer": "한국정보인증",
+   "explanation": "영업이익률은 영업이익을 매출로 나눈 값이라, 866.1억원 팔아서 179.9억원을 남긴 한국정보인증이 매출 대비 남는 몫이 더 커요. KG이니시스는 509.4억원으로 금액은 크지만 매출이 7,060.5억원이나 돼서 나누면 비율이 작아져요. 금액 크기만 보고 고르면 딱 함정에 걸리는 문제예요!",
+   "evidence": [
+    {
+     "company": "KG이니시스",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "509.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000474"
+    },
+    {
+     "company": "KG이니시스",
+     "year": 2025,
+     "label": "매출액",
+     "display": "7,060.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000474"
+    },
+    {
+     "company": "한국정보인증",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "179.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001623"
+    },
+    {
+     "company": "한국정보인증",
+     "year": 2025,
+     "label": "매출액",
+     "display": "866.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001623"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:trap:01563667:00491415:2025",
+   "type": "trap",
+   "lesson_key": "op_margin",
+   "stem": "핀테크 회사 면접을 앞두고 숫자를 비교해 보고 있어요. 2025년 더즌은 매출 599.8억원에 영업이익 146.6억원, 인포바인은 매출 287.1억원에 영업이익 78.8억원이에요. 영업이익률이 더 높은 회사는 어디일까요?",
+   "options": [
+    "더즌",
+    "이 숫자들로는 알 수 없어요",
+    "두 회사가 같아요",
+    "인포바인"
+   ],
+   "answer": "인포바인",
+   "explanation": "영업이익률은 영업이익÷매출이라, 인포바인은 287.1억원 매출에서 78.8억원을 남겨 비율로 보면 더즌보다 조금 더 높아요. 더즌은 146.6억원으로 금액이 거의 두 배지만 매출도 599.8억원으로 커서 비율은 살짝 뒤져요. 두 회사 차이가 크지 않으니 꼭 나눠 보고 판단해요!",
+   "evidence": [
+    {
+     "company": "더즌",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "146.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000486"
+    },
+    {
+     "company": "더즌",
+     "year": 2025,
+     "label": "매출액",
+     "display": "599.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000486"
+    },
+    {
+     "company": "인포바인",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "78.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000903"
+    },
+    {
+     "company": "인포바인",
+     "year": 2025,
+     "label": "매출액",
+     "display": "287.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000903"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:trap:01244601:01445024:2025",
+   "type": "trap",
+   "lesson_key": "op_margin",
+   "stem": "송금·결제 분야 기업을 공부하다 궁금해졌어요. 2025년 카카오페이는 매출 6,852.0억원에 영업이익 564.3억원, 한패스는 매출 661.7억원에 영업이익 85.5억원이에요. 영업이익률이 더 높은 회사는 어디일까요?",
+   "options": [
+    "카카오페이",
+    "한패스",
+    "이 숫자들로는 알 수 없어요",
+    "두 회사가 같아요"
+   ],
+   "answer": "한패스",
+   "explanation": "한패스는 661.7억원 매출에서 85.5억원을 남겨서, 영업이익을 매출로 나눈 비율이 카카오페이보다 높아요. 카카오페이는 564.3억원으로 금액은 훨씬 크지만 매출이 6,852.0억원이라 나눠 보면 비율은 더 작아요. 이익 '금액'과 이익 '비율'은 다른 이야기라는 걸 기억해요!",
+   "evidence": [
+    {
+     "company": "카카오페이",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "564.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001366"
+    },
+    {
+     "company": "카카오페이",
+     "year": 2025,
+     "label": "매출액",
+     "display": "6,852.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001366"
+    },
+    {
+     "company": "한패스",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "85.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327001386"
+    },
+    {
+     "company": "한패스",
+     "year": 2025,
+     "label": "매출액",
+     "display": "661.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327001386"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:trap:00159342:01311055:2025",
+   "type": "trap",
+   "lesson_key": "op_margin",
+   "stem": "금융 IT 회사 면접을 준비하며 실적을 펼쳐 봤어요. 2025년 한국정보통신은 매출 8,289.3억원에 영업이익 470.4억원, 쿠콘은 매출 694.6억원에 영업이익 188.6억원이에요. 영업이익률이 더 높은 회사는 어디일까요?",
+   "options": [
+    "한국정보통신",
+    "두 회사가 같아요",
+    "쿠콘",
+    "이 숫자들로는 알 수 없어요"
+   ],
+   "answer": "쿠콘",
+   "explanation": "쿠콘은 694.6억원 매출에서 188.6억원을 남겨서, 매출 대비 남는 몫이 한국정보통신보다 훨씬 커요. 한국정보통신은 470.4억원으로 금액은 더 크지만 매출이 8,289.3억원이라 나누면 비율이 작아져요. 큰 금액에 눈이 가도 꼭 매출로 나눠 보는 습관을 들여요!",
+   "evidence": [
+    {
+     "company": "한국정보통신",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "470.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001132"
+    },
+    {
+     "company": "한국정보통신",
+     "year": 2025,
+     "label": "매출액",
+     "display": "8,289.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001132"
+    },
+    {
+     "company": "쿠콘",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "188.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001041"
+    },
+    {
+     "company": "쿠콘",
+     "year": 2025,
+     "label": "매출액",
+     "display": "694.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001041"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:trap:00763701:00606293:2025",
+   "type": "trap",
+   "lesson_key": "op_margin",
+   "stem": "지원할 회사를 고르며 숫자를 비교하고 있어요. 2025년 헥토파이낸셜은 매출 1,646.9억원에 영업이익 187.3억원, 나이스디앤비는 매출 619.3억원에 영업이익 109.4억원이에요. 영업이익률이 더 높은 회사는 어디일까요?",
+   "options": [
+    "두 회사가 같아요",
+    "헥토파이낸셜",
+    "이 숫자들로는 알 수 없어요",
+    "나이스디앤비"
+   ],
+   "answer": "나이스디앤비",
+   "explanation": "나이스디앤비는 619.3억원 매출에서 109.4억원을 남겨, 영업이익÷매출 비율이 헥토파이낸셜보다 높아요. 헥토파이낸셜은 187.3억원으로 금액은 크지만 매출이 1,646.9억원이라 비율로 보면 더 낮아요. 영업이익률은 '100원 팔아 얼마 남기나'로 생각하면 쉬워요!",
+   "evidence": [
+    {
+     "company": "헥토파이낸셜",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "187.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001380"
+    },
+    {
+     "company": "헥토파이낸셜",
+     "year": 2025,
+     "label": "매출액",
+     "display": "1,646.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001380"
+    },
+    {
+     "company": "나이스디앤비",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "109.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000091"
+    },
+    {
+     "company": "나이스디앤비",
+     "year": 2025,
+     "label": "매출액",
+     "display": "619.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000091"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:trap:00357740:00595182:2025",
+   "type": "trap",
+   "lesson_key": "op_margin",
+   "stem": "PG사와 금융 보안 회사를 함께 살펴보는 중이에요. 2025년 NHN KCP는 매출 11,680.6억원에 영업이익 540.6억원, 아톤은 매출 326.6억원에 영업이익 67.2억원이에요. 영업이익률이 더 높은 회사는 어디일까요?",
+   "options": [
+    "두 회사가 같아요",
+    "아톤",
+    "이 숫자들로는 알 수 없어요",
+    "NHN KCP"
+   ],
+   "answer": "아톤",
+   "explanation": "아톤은 326.6억원 매출에서 67.2억원을 남겨서, 매출 대비 남는 몫이 NHN KCP보다 훨씬 커요. NHN KCP는 540.6억원으로 금액은 크지만 매출이 11,680.6억원이라 나누면 비율이 작아져요. 금액이 큰 쪽을 고르고 싶어지는 게 바로 이 문제의 함정이에요!",
+   "evidence": [
+    {
+     "company": "NHN KCP",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "540.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000635"
+    },
+    {
+     "company": "NHN KCP",
+     "year": 2025,
+     "label": "매출액",
+     "display": "11,680.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000635"
+    },
+    {
+     "company": "아톤",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "67.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001370"
+    },
+    {
+     "company": "아톤",
+     "year": 2025,
+     "label": "매출액",
+     "display": "326.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001370"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:trap:00405278:00634728:2025",
+   "type": "trap",
+   "lesson_key": "op_margin",
+   "stem": "면접 전에 두 회사 실적을 나란히 놓고 봤어요. 2025년 KG파이낸셜은 매출 2,050.8억원에 영업이익 328.6억원, 이크레더블은 매출 484.4억원에 영업이익 149.4억원이에요. 영업이익률이 더 높은 회사는 어디일까요?",
+   "options": [
+    "KG파이낸셜",
+    "이 숫자들로는 알 수 없어요",
+    "이크레더블",
+    "두 회사가 같아요"
+   ],
+   "answer": "이크레더블",
+   "explanation": "이크레더블은 484.4억원 매출에서 149.4억원을 남겨, 영업이익을 매출로 나눈 비율이 KG파이낸셜보다 높아요. KG파이낸셜은 328.6억원으로 금액은 더 크지만 매출이 2,050.8억원이라 비율은 더 작게 나와요. 숫자가 다 주어졌으니 '알 수 없다'도 정답이 아니에요!",
+   "evidence": [
+    {
+     "company": "KG파이낸셜",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "328.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001362"
+    },
+    {
+     "company": "KG파이낸셜",
+     "year": 2025,
+     "label": "매출액",
+     "display": "2,050.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001362"
+    },
+    {
+     "company": "이크레더블",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "149.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000576"
+    },
+    {
+     "company": "이크레더블",
+     "year": 2025,
+     "label": "매출액",
+     "display": "484.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000576"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:trap:00363769:00587457:2025",
+   "type": "trap",
+   "lesson_key": "op_margin",
+   "stem": "결제 인프라 회사들을 공부하다 비교해 봤어요. 2025년 NICE인프라는 매출 3,324.5억원에 영업이익 257.5억원, 갤럭시아머니트리는 매출 1,297.1억원에 영업이익 198.9억원이에요. 영업이익률이 더 높은 회사는 어디일까요?",
+   "options": [
+    "NICE인프라",
+    "갤럭시아머니트리",
+    "두 회사가 같아요",
+    "이 숫자들로는 알 수 없어요"
+   ],
+   "answer": "갤럭시아머니트리",
+   "explanation": "갤럭시아머니트리는 1,297.1억원 매출에서 198.9억원을 남겨서, 매출 대비 남는 몫이 NICE인프라보다 커요. NICE인프라는 257.5억원으로 금액은 크지만 매출이 3,324.5억원이라 나누면 비율이 낮아져요. 영업이익률은 꼭 '영업이익÷매출'로 계산해서 비교해요!",
+   "evidence": [
+    {
+     "company": "NICE인프라",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "257.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001581"
+    },
+    {
+     "company": "NICE인프라",
+     "year": 2025,
+     "label": "매출액",
+     "display": "3,324.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001581"
+    },
+    {
+     "company": "갤럭시아머니트리",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "198.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001081"
+    },
+    {
+     "company": "갤럭시아머니트리",
+     "year": 2025,
+     "label": "매출액",
+     "display": "1,297.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001081"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:trap:00264945:00156956:2025",
+   "type": "trap",
+   "lesson_key": "op_margin",
+   "stem": "금융 서비스 회사 면접을 준비하며 실적을 확인하고 있어요. 2025년 나이스정보통신은 매출 5,020.3억원에 영업이익 494.0억원, 한국기업평가는 매출 598.1억원에 영업이익 187.6억원이에요. 영업이익률이 더 높은 회사는 어디일까요?",
+   "options": [
+    "나이스정보통신",
+    "두 회사가 같아요",
+    "한국기업평가",
+    "이 숫자들로는 알 수 없어요"
+   ],
+   "answer": "한국기업평가",
+   "explanation": "한국기업평가는 598.1억원 매출에서 187.6억원을 남겨서, 영업이익÷매출 비율이 나이스정보통신보다 훨씬 높아요. 나이스정보통신은 494.0억원으로 금액은 크지만 매출이 5,020.3억원이라 비율로는 작아져요. 금액과 비율을 헷갈리지 않는 게 포인트예요!",
+   "evidence": [
+    {
+     "company": "나이스정보통신",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "494.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001148"
+    },
+    {
+     "company": "나이스정보통신",
+     "year": 2025,
+     "label": "매출액",
+     "display": "5,020.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260316001148"
+    },
+    {
+     "company": "한국기업평가",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "187.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260326001257"
+    },
+    {
+     "company": "한국기업평가",
+     "year": 2025,
+     "label": "매출액",
+     "display": "598.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260326001257"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:trap:00336297:00331016:2025",
+   "type": "trap",
+   "lesson_key": "op_margin",
+   "stem": "신용정보·금융데이터 회사를 살펴보는 중이에요. 2025년 고려신용정보는 매출 1,743.0억원에 영업이익 149.2억원, 에프앤가이드는 매출 328.2억원에 영업이익 104.2억원이에요. 영업이익률이 더 높은 회사는 어디일까요?",
+   "options": [
+    "이 숫자들로는 알 수 없어요",
+    "두 회사가 같아요",
+    "에프앤가이드",
+    "고려신용정보"
+   ],
+   "answer": "에프앤가이드",
+   "explanation": "에프앤가이드는 328.2억원 매출에서 104.2억원을 남겨서, 매출 대비 남는 몫이 고려신용정보보다 훨씬 커요. 고려신용정보는 149.2억원으로 금액은 더 크지만 매출이 1,743.0억원이라 나누면 비율이 작아요. 숫자가 다 있으니 직접 나눠 보면 바로 답이 나와요!",
+   "evidence": [
+    {
+     "company": "고려신용정보",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "149.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000717"
+    },
+    {
+     "company": "고려신용정보",
+     "year": 2025,
+     "label": "매출액",
+     "display": "1,743.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000717"
+    },
+    {
+     "company": "에프앤가이드",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "104.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260309001578"
+    },
+    {
+     "company": "에프앤가이드",
+     "year": 2025,
+     "label": "매출액",
+     "display": "328.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260309001578"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq3:trend:01244601:2024",
+   "type": "trend",
+   "lesson_key": "op_margin",
+   "stem": "카카오페이 면접을 준비하며 실적 흐름을 봤어요. 매출은 2023년 5,556.3억원에서 2024년 6,188.6억원으로 늘었고, 영업이익률은 같은 기간 5.9%에서 2.0%로 바뀌었어요. 영업이익(매출 × 영업이익률)은 어떻게 됐을까요?",
+   "options": [
+    "영업이익은 늘었어요",
+    "영업이익은 그대로예요",
+    "영업이익이 적자로 바뀌었어요",
+    "영업이익은 줄었어요"
+   ],
+   "answer": "영업이익은 줄었어요",
+   "explanation": "매출 × 영업이익률로 계산하면 영업이익은 약 328.3억원에서 122.0억원으로 줄었어요. 매출이 늘었다고 영업이익도 늘었다고 고르기 쉬운데, 이익률이 훨씬 크게 내려가면 이익은 줄 수 있어요. 이익률이 여전히 플러스라서 적자는 아니에요!",
+   "evidence": [
+    {
+     "company": "카카오페이",
+     "year": 2023,
+     "label": "매출액",
+     "display": "5,556.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001366"
+    },
+    {
+     "company": "카카오페이",
+     "year": 2024,
+     "label": "매출액",
+     "display": "6,188.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001366"
+    },
+    {
+     "company": "카카오페이",
+     "year": 2023,
+     "label": "영업이익",
+     "display": "328.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001366"
+    },
+    {
+     "company": "카카오페이",
+     "year": 2024,
+     "label": "영업이익",
+     "display": "122.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001366"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq3:trend:01563667:2025",
+   "type": "trend",
+   "lesson_key": "op_margin",
+   "stem": "더즌의 실적 흐름을 살펴볼게요. 매출은 2024년 627.0억원에서 2025년 599.8억원으로 줄었고, 영업이익률은 같은 기간 16.5%에서 24.4%로 바뀌었어요. 영업이익(매출 × 영업이익률)은 어떻게 됐을까요?",
+   "options": [
+    "영업이익은 그대로예요",
+    "영업이익은 줄었어요",
+    "영업이익이 적자로 바뀌었어요",
+    "영업이익은 늘었어요"
+   ],
+   "answer": "영업이익은 늘었어요",
+   "explanation": "매출 × 영업이익률로 계산하면 영업이익은 약 103.3억원에서 146.6억원으로 늘었어요. 매출이 줄었으니 영업이익도 줄었다고 생각하기 쉽지만, 이익률이 더 크게 올라서 결과는 반대예요. 매출과 이익률을 꼭 같이 봐야 해요!",
+   "evidence": [
+    {
+     "company": "더즌",
+     "year": 2024,
+     "label": "매출액",
+     "display": "627.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000486"
+    },
+    {
+     "company": "더즌",
+     "year": 2025,
+     "label": "매출액",
+     "display": "599.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000486"
+    },
+    {
+     "company": "더즌",
+     "year": 2024,
+     "label": "영업이익",
+     "display": "103.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000486"
+    },
+    {
+     "company": "더즌",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "146.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000486"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq3:trend:00491415:2025",
+   "type": "trend",
+   "lesson_key": "op_margin",
+   "stem": "인포바인의 실적 흐름도 확인해 봤어요. 매출은 2024년 248.7억원에서 2025년 287.1억원으로 늘었고, 영업이익률은 같은 기간 35.7%에서 27.4%로 바뀌었어요. 영업이익(매출 × 영업이익률)은 어떻게 됐을까요?",
+   "options": [
+    "영업이익은 그대로예요",
+    "영업이익은 줄었어요",
+    "영업이익이 적자로 바뀌었어요",
+    "영업이익은 늘었어요"
+   ],
+   "answer": "영업이익은 줄었어요",
+   "explanation": "매출 × 영업이익률로 계산하면 영업이익은 약 88.8억원에서 78.8억원으로 줄었어요. 매출이 늘어서 영업이익도 늘었다고 고르기 쉽지만, 이익률이 내려간 폭이 더 커서 이익은 줄었어요. 이익률이 플러스니까 적자로 바뀐 건 아니에요!",
+   "evidence": [
+    {
+     "company": "인포바인",
+     "year": 2024,
+     "label": "매출액",
+     "display": "248.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000903"
+    },
+    {
+     "company": "인포바인",
+     "year": 2025,
+     "label": "매출액",
+     "display": "287.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000903"
+    },
+    {
+     "company": "인포바인",
+     "year": 2024,
+     "label": "영업이익",
+     "display": "88.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000903"
+    },
+    {
+     "company": "인포바인",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "78.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000903"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq3:trend:00405278:2025",
+   "type": "trend",
+   "lesson_key": "op_margin",
+   "stem": "면접 준비로 KG파이낸셜 실적을 보니 매출이 2024년 2,296.4억원에서 2025년 2,050.8억원으로 줄었어요. 같은 기간 영업이익률은 3.9%에서 16.0%로 바뀌었고요. 영업이익(매출 × 영업이익률)은 어떻게 됐을까요?",
+   "options": [
+    "영업이익은 늘었어요",
+    "영업이익은 그대로예요",
+    "영업이익은 줄었어요",
+    "영업이익이 적자로 바뀌었어요"
+   ],
+   "answer": "영업이익은 늘었어요",
+   "explanation": "매출 × 영업이익률로 계산해 보면 영업이익은 약 89.8억원에서 328.6억원으로 늘었어요. 매출이 줄었다고 '줄었어요'를 고르기 쉬운데, 이익률이 훨씬 크게 올라서 영업이익은 반대로 커졌답니다. 매출과 이익률을 꼭 같이 봐 줘요!",
+   "evidence": [
+    {
+     "company": "KG파이낸셜",
+     "year": 2024,
+     "label": "매출액",
+     "display": "2,296.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001362"
+    },
+    {
+     "company": "KG파이낸셜",
+     "year": 2025,
+     "label": "매출액",
+     "display": "2,050.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001362"
+    },
+    {
+     "company": "KG파이낸셜",
+     "year": 2024,
+     "label": "영업이익",
+     "display": "89.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001362"
+    },
+    {
+     "company": "KG파이낸셜",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "328.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001362"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq3:trend:01311055:2025",
+   "type": "trend",
+   "lesson_key": "op_margin",
+   "stem": "쿠콘을 살펴보니 매출이 2024년 730.4억원에서 2025년 694.6억원으로 줄었어요. 같은 기간 영업이익률은 22.7%에서 27.2%로 바뀌었어요. 영업이익(매출 × 영업이익률)은 어떻게 됐을까요?",
+   "options": [
+    "영업이익은 늘었어요",
+    "영업이익이 적자로 바뀌었어요",
+    "영업이익은 줄었어요",
+    "영업이익은 그대로예요"
+   ],
+   "answer": "영업이익은 늘었어요",
+   "explanation": "매출 × 영업이익률로 계산하면 영업이익은 약 165.9억원에서 188.6억원으로 늘었어요. 매출만 보고 '줄었어요'를 고르기 쉽지만, 이익률이 오른 폭이 매출이 줄어든 효과보다 커서 영업이익은 오히려 커졌어요.",
+   "evidence": [
+    {
+     "company": "쿠콘",
+     "year": 2024,
+     "label": "매출액",
+     "display": "730.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001041"
+    },
+    {
+     "company": "쿠콘",
+     "year": 2025,
+     "label": "매출액",
+     "display": "694.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001041"
+    },
+    {
+     "company": "쿠콘",
+     "year": 2024,
+     "label": "영업이익",
+     "display": "165.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001041"
+    },
+    {
+     "company": "쿠콘",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "188.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001041"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq3:trend:00389970:2025",
+   "type": "trend",
+   "lesson_key": "op_margin",
+   "stem": "다날 실적을 확인해 보니 매출이 2024년 2,118.4억원에서 2025년 1,944.9억원으로 줄었어요. 같은 기간 영업이익률은 6.4%에서 7.7%로 바뀌었어요. 영업이익(매출 × 영업이익률)은 어떻게 됐을까요?",
+   "options": [
+    "영업이익은 그대로예요",
+    "영업이익은 늘었어요",
+    "영업이익이 적자로 바뀌었어요",
+    "영업이익은 줄었어요"
+   ],
+   "answer": "영업이익은 늘었어요",
+   "explanation": "매출 × 영업이익률로 계산하면 영업이익은 약 135.6억원에서 150.4억원으로 늘었어요. 매출이 줄었으니 영업이익도 줄었겠지 싶지만, 이익률이 오른 효과가 더 커서 결과는 반대가 됐어요.",
+   "evidence": [
+    {
+     "company": "다날",
+     "year": 2024,
+     "label": "매출액",
+     "display": "2,118.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000938"
+    },
+    {
+     "company": "다날",
+     "year": 2025,
+     "label": "매출액",
+     "display": "1,944.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000938"
+    },
+    {
+     "company": "다날",
+     "year": 2024,
+     "label": "영업이익",
+     "display": "135.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000938"
+    },
+    {
+     "company": "다날",
+     "year": 2025,
+     "label": "영업이익",
+     "display": "150.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000938"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq3:cash:00405278:2023",
+   "type": "cash",
+   "lesson_key": "operating_cf",
+   "stem": "KG파이낸셜의 2023년 재무제표를 보니 당기순이익은 435.8억원인데, 영업활동현금흐름은 -583.3억원이에요. 이 두 숫자를 바르게 읽은 설명은 무엇일까요?",
+   "options": [
+    "장부상 흑자였지만 본업에서 현금은 빠져나갔어요",
+    "적자였고 본업에서 현금도 빠져나갔어요",
+    "현금흐름이 마이너스이니 순이익 숫자가 잘못된 거예요",
+    "흑자였고 본업에서 현금도 그만큼 들어왔어요"
+   ],
+   "answer": "장부상 흑자였지만 본업에서 현금은 빠져나갔어요",
+   "explanation": "순이익은 장부에 기록한 이익이고, 영업활동현금흐름은 본업에서 실제로 오간 현금이에요. 그래서 435.8억원 흑자인데도 현금은 빠져나갈 수 있어요. 외상 매출이나 정산 시점 차이로 부호가 달라질 수 있으니 '숫자가 잘못됐다'는 보기는 틀린 거예요.",
+   "evidence": [
+    {
+     "company": "KG파이낸셜",
+     "year": 2023,
+     "label": "당기순이익",
+     "display": "435.8억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001362"
+    },
+    {
+     "company": "KG파이낸셜",
+     "year": 2023,
+     "label": "영업활동현금흐름",
+     "display": "-583.3억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001362"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq3:cash:00357740:2024",
+   "type": "cash",
+   "lesson_key": "operating_cf",
+   "stem": "NHN KCP의 2024년 숫자를 살펴보니 당기순이익은 466.0억원, 영업활동현금흐름은 -611.7억원이에요. 이 두 숫자를 바르게 읽은 설명은 무엇일까요?",
+   "options": [
+    "장부상 흑자였지만 본업에서 현금은 빠져나갔어요",
+    "현금흐름이 마이너스이니 순이익 숫자가 잘못된 거예요",
+    "흑자였고 본업에서 현금도 그만큼 들어왔어요",
+    "적자였고 본업에서 현금도 빠져나갔어요"
+   ],
+   "answer": "장부상 흑자였지만 본업에서 현금은 빠져나갔어요",
+   "explanation": "순이익은 장부상 이익, 영업활동현금흐름은 본업에서 실제로 들어오고 나간 현금이라 둘은 따로 움직일 수 있어요. 466.0억원 흑자였지만 현금은 -611.7억원으로 빠져나갔어요. 정산 시점 같은 이유로 생기는 차이라서 숫자가 틀린 게 아니에요.",
+   "evidence": [
+    {
+     "company": "NHN KCP",
+     "year": 2024,
+     "label": "당기순이익",
+     "display": "466.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000635"
+    },
+    {
+     "company": "NHN KCP",
+     "year": 2024,
+     "label": "영업활동현금흐름",
+     "display": "-611.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000635"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq3:cash:00159342:2024",
+   "type": "cash",
+   "lesson_key": "operating_cf",
+   "stem": "한국정보통신의 2024년 재무제표를 보니 당기순이익은 445.9억원, 영업활동현금흐름은 -101.9억원이에요. 이 두 숫자를 바르게 읽은 설명은 무엇일까요?",
+   "options": [
+    "장부상 흑자였지만 본업에서 현금은 빠져나갔어요",
+    "현금흐름이 마이너스이니 순이익 숫자가 잘못된 거예요",
+    "흑자였고 본업에서 현금도 그만큼 들어왔어요",
+    "적자였고 본업에서 현금도 빠져나갔어요"
+   ],
+   "answer": "장부상 흑자였지만 본업에서 현금은 빠져나갔어요",
+   "explanation": "순이익 445.9억원은 장부에 적힌 이익이고, -101.9억원은 본업에서 실제로 현금이 빠져나갔다는 뜻이에요. 외상 매출이나 정산 시점 때문에 둘의 부호가 다를 수 있어서, 흑자인데 현금이 '그만큼 들어왔다'거나 숫자가 잘못됐다는 보기는 맞지 않아요.",
+   "evidence": [
+    {
+     "company": "한국정보통신",
+     "year": 2024,
+     "label": "당기순이익",
+     "display": "445.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001132"
+    },
+    {
+     "company": "한국정보통신",
+     "year": 2024,
+     "label": "영업활동현금흐름",
+     "display": "-101.9억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260312001132"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq3:cash:01138595:2024",
+   "type": "cash",
+   "lesson_key": "operating_cf",
+   "stem": "뱅크웨어글로벌의 2024년 숫자를 보니 당기순이익은 -128.0억원, 영업활동현금흐름은 36.5억원이에요. 이 두 숫자를 바르게 읽은 설명은 무엇일까요?",
+   "options": [
+    "장부상 적자였지만 본업에서 현금은 들어왔어요",
+    "흑자였고 본업에서 현금도 들어왔어요",
+    "순이익이 마이너스이니 현금흐름 숫자가 잘못된 거예요",
+    "적자였고 본업에서 현금도 빠져나갔어요"
+   ],
+   "answer": "장부상 적자였지만 본업에서 현금은 들어왔어요",
+   "explanation": "순이익은 장부상 이익, 영업활동현금흐름은 본업에서 실제로 오간 현금이에요. 그래서 -128.0억원 적자여도 본업에서 현금은 36.5억원 들어올 수 있어요. 둘은 기록 기준이 달라 부호가 다를 수 있으니 숫자가 잘못된 게 아니랍니다.",
+   "evidence": [
+    {
+     "company": "뱅크웨어글로벌",
+     "year": 2024,
+     "label": "당기순이익",
+     "display": "-128.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260828001550"
+    },
+    {
+     "company": "뱅크웨어글로벌",
+     "year": 2024,
+     "label": "영업활동현금흐름",
+     "display": "36.5억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260828001550"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq3:cash:01466832:2025",
+   "type": "cash",
+   "lesson_key": "operating_cf",
+   "stem": "라피치의 2025년 재무제표를 살펴보니 당기순이익은 6.2억원, 영업활동현금흐름은 -54.6억원이에요. 이 두 숫자를 바르게 읽은 설명은 무엇일까요?",
+   "options": [
+    "현금흐름이 마이너스이니 순이익 숫자가 잘못된 거예요",
+    "적자였고 본업에서 현금도 빠져나갔어요",
+    "장부상 흑자였지만 본업에서 현금은 빠져나갔어요",
+    "흑자였고 본업에서 현금도 그만큼 들어왔어요"
+   ],
+   "answer": "장부상 흑자였지만 본업에서 현금은 빠져나갔어요",
+   "explanation": "순이익 6.2억원은 장부상 흑자이고, 영업활동현금흐름 -54.6억원은 본업에서 현금이 실제로 빠져나갔다는 뜻이에요. 외상 매출, 재고, 정산 시점 때문에 둘의 부호가 다를 수 있어서 숫자가 틀렸다고 볼 필요는 없어요.",
+   "evidence": [
+    {
+     "company": "라피치",
+     "year": 2025,
+     "label": "당기순이익",
+     "display": "6.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003697"
+    },
+    {
+     "company": "라피치",
+     "year": 2025,
+     "label": "영업활동현금흐름",
+     "display": "-54.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003697"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq3:cash:01142075:2024",
+   "type": "cash",
+   "lesson_key": "operating_cf",
+   "stem": "핑거의 2024년 숫자를 보니 당기순이익은 -21.6억원, 영업활동현금흐름은 7.6억원이에요. 이 두 숫자를 바르게 읽은 설명은 무엇일까요?",
+   "options": [
+    "순이익이 마이너스이니 현금흐름 숫자가 잘못된 거예요",
+    "흑자였고 본업에서 현금도 들어왔어요",
+    "장부상 적자였지만 본업에서 현금은 들어왔어요",
+    "적자였고 본업에서 현금도 빠져나갔어요"
+   ],
+   "answer": "장부상 적자였지만 본업에서 현금은 들어왔어요",
+   "explanation": "순이익 -21.6억원은 장부상 적자지만, 영업활동현금흐름 7.6억원은 본업에서 현금이 들어왔다는 뜻이에요. 장부 이익과 실제 현금은 기록 시점이 달라 부호가 엇갈릴 수 있어요. 그래서 '현금흐름 숫자가 잘못됐다'는 보기는 틀린 거예요.",
+   "evidence": [
+    {
+     "company": "핑거",
+     "year": 2024,
+     "label": "당기순이익",
+     "display": "-21.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001250"
+    },
+    {
+     "company": "핑거",
+     "year": 2024,
+     "label": "영업활동현금흐름",
+     "display": "7.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001250"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq3:cash:01445024:2024",
+   "type": "cash",
+   "lesson_key": "operating_cf",
+   "stem": "한패스의 2024년 재무제표를 보니 당기순이익은 46.4억원, 영업활동현금흐름은 -53.7억원이에요. 이 두 숫자를 바르게 읽은 설명은 무엇일까요?",
+   "options": [
+    "장부상 흑자였지만 본업에서 현금은 빠져나갔어요",
+    "현금흐름이 마이너스이니 순이익 숫자가 잘못된 거예요",
+    "적자였고 본업에서 현금도 빠져나갔어요",
+    "흑자였고 본업에서 현금도 그만큼 들어왔어요"
+   ],
+   "answer": "장부상 흑자였지만 본업에서 현금은 빠져나갔어요",
+   "explanation": "순이익 46.4억원은 장부에 기록한 흑자이고, -53.7억원은 본업에서 실제로 현금이 빠져나갔다는 뜻이에요. 정산 시점이나 외상 매출 때문에 둘의 부호가 다를 수 있어서, 숫자가 잘못됐다는 보기는 맞지 않아요.",
+   "evidence": [
+    {
+     "company": "한패스",
+     "year": 2024,
+     "label": "당기순이익",
+     "display": "46.4억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327001386"
+    },
+    {
+     "company": "한패스",
+     "year": 2024,
+     "label": "영업활동현금흐름",
+     "display": "-53.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327001386"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq3:cash:00353610:2025",
+   "type": "cash",
+   "lesson_key": "operating_cf",
+   "stem": "이니텍의 2025년 숫자를 살펴보니 당기순이익은 36.6억원, 영업활동현금흐름은 -8.0억원이에요. 이 두 숫자를 바르게 읽은 설명은 무엇일까요?",
+   "options": [
+    "흑자였고 본업에서 현금도 그만큼 들어왔어요",
+    "장부상 흑자였지만 본업에서 현금은 빠져나갔어요",
+    "적자였고 본업에서 현금도 빠져나갔어요",
+    "현금흐름이 마이너스이니 순이익 숫자가 잘못된 거예요"
+   ],
+   "answer": "장부상 흑자였지만 본업에서 현금은 빠져나갔어요",
+   "explanation": "순이익 36.6억원은 장부상 흑자, 영업활동현금흐름 -8.0억원은 본업에서 현금이 실제로 빠져나갔다는 뜻이에요. 흑자라고 현금도 '그만큼 들어왔다'고 생각하기 쉽지만, 외상 매출이나 정산 시점 때문에 둘은 따로 움직일 수 있어요.",
+   "evidence": [
+    {
+     "company": "이니텍",
+     "year": 2025,
+     "label": "당기순이익",
+     "display": "36.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001193"
+    },
+    {
+     "company": "이니텍",
+     "year": 2025,
+     "label": "영업활동현금흐름",
+     "display": "-8.0억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001193"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq3:cash:00389970:2025",
+   "type": "cash",
+   "lesson_key": "operating_cf",
+   "stem": "다날의 2025년 재무제표를 보니 당기순이익은 -621.6억원, 영업활동현금흐름은 259.2억원이에요. 이 두 숫자를 바르게 읽은 설명은 무엇일까요?",
+   "options": [
+    "순이익이 마이너스이니 현금흐름 숫자가 잘못된 거예요",
+    "장부상 적자였지만 본업에서 현금은 들어왔어요",
+    "흑자였고 본업에서 현금도 들어왔어요",
+    "적자였고 본업에서 현금도 빠져나갔어요"
+   ],
+   "answer": "장부상 적자였지만 본업에서 현금은 들어왔어요",
+   "explanation": "순이익 -621.6억원은 장부상 적자지만, 영업활동현금흐름 259.2억원은 본업에서 현금이 들어왔다는 뜻이에요. 장부 이익과 실제 현금은 기준이 달라 부호가 엇갈릴 수 있으니, 숫자가 잘못됐다는 보기는 틀린 거예요.",
+   "evidence": [
+    {
+     "company": "다날",
+     "year": 2025,
+     "label": "당기순이익",
+     "display": "-621.6억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000938"
+    },
+    {
+     "company": "다날",
+     "year": 2025,
+     "label": "영업활동현금흐름",
+     "display": "259.2억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000938"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq3:cash:00587457:2025",
+   "type": "cash",
+   "lesson_key": "operating_cf",
+   "stem": "면접을 앞두고 갤럭시아머니트리의 2025년 재무제표를 살펴보니, 당기순이익은 92.7억원이고 영업활동현금흐름은 -12.1억원이었어요. 이 두 숫자를 바르게 읽은 설명은 무엇일까요?",
+   "options": [
+    "현금흐름이 마이너스이니 순이익 숫자가 잘못된 거예요",
+    "흑자였고 본업에서 현금도 그만큼 들어왔어요",
+    "적자였고 본업에서 현금도 빠져나갔어요",
+    "장부상 흑자였지만 본업에서 현금은 빠져나갔어요"
+   ],
+   "answer": "장부상 흑자였지만 본업에서 현금은 빠져나갔어요",
+   "explanation": "순이익은 장부에 기록한 이익이고, 영업활동현금흐름은 본업에서 실제로 들어오고 나간 현금이에요. 그래서 순이익 92.7억원은 장부상 흑자, 현금흐름 -12.1억원은 본업에서 현금이 빠져나갔다는 뜻이에요. 외상 매출이나 재고, 정산 시점 때문에 두 숫자의 부호가 다를 수 있으니, 현금흐름이 마이너스라고 순이익 숫자가 잘못된 건 아니랍니다!",
+   "evidence": [
+    {
+     "company": "갤럭시아머니트리",
+     "year": 2025,
+     "label": "당기순이익",
+     "display": "92.7억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001081"
+    },
+    {
+     "company": "갤럭시아머니트리",
+     "year": 2025,
+     "label": "영업활동현금흐름",
+     "display": "-12.1억원",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001081"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:debt_ratio:general:00331016:2025",
+   "type": "meaning",
+   "lesson_key": "debt_ratio",
+   "stem": "면접을 앞두고 에프앤가이드의 재무 지표를 보는 중이에요. 2025년 부채비율이 28.3%라고 나와 있는데, 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자본 100원당 부채가 28.3원이에요",
+    "부채 100원당 자본이 28.3원이에요",
+    "자산 100원당 부채가 28.3원이에요",
+    "매출 100원당 부채가 28.3원이에요"
+   ],
+   "answer": "자본 100원당 부채가 28.3원이에요",
+   "explanation": "부채비율은 부채를 자본으로 나눈 값이라서, 28.3%는 자본 100원당 부채가 28.3원이라는 뜻이에요. '부채 100원당 자본'은 분자와 분모를 거꾸로 뒤집은 거라 헷갈리기 쉬워요. 분모가 자본이라는 것만 기억하면 돼요!",
+   "evidence": [
+    {
+     "company": "에프앤가이드",
+     "year": 2025,
+     "label": "부채비율",
+     "display": "28.3%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260309001578"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:debt_ratio:general:01113499:2025",
+   "type": "meaning",
+   "lesson_key": "debt_ratio",
+   "stem": "아이티센피엔에스 면접을 준비하며 재무 지표를 찾아봤어요. 2025년 부채비율이 172.9%라고 하는데, 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "매출 100원당 부채가 172.9원이에요",
+    "자산 100원당 부채가 172.9원이에요",
+    "자본 100원당 부채가 172.9원이에요",
+    "부채 100원당 자본이 172.9원이에요"
+   ],
+   "answer": "자본 100원당 부채가 172.9원이에요",
+   "explanation": "부채비율은 부채를 자본으로 나눈 값이라 172.9%는 자본 100원당 부채가 172.9원이라는 뜻이에요. '자산 100원당 부채'는 분모가 자산인 다른 지표라서 틀려요. 분모가 자본인지 먼저 확인하는 습관을 들여 봐요!",
+   "evidence": [
+    {
+     "company": "아이티센피엔에스",
+     "year": 2025,
+     "label": "부채비율",
+     "display": "172.9%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001634"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:current_ratio:general:00264547:2025",
+   "type": "meaning",
+   "lesson_key": "current_ratio",
+   "stem": "KG이니시스를 공부하다가 2025년 유동비율이 65.4%라는 걸 봤어요. 면접에서 물어볼 수도 있는데, 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 65.4원이에요",
+    "3개월 안에 갚을 빚 100원당 현금이 65.4원이에요",
+    "자본 100원당 부채가 65.4원이에요",
+    "전체 부채 100원당 전체 자산이 65.4원이에요"
+   ],
+   "answer": "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 65.4원이에요",
+   "explanation": "유동비율은 1년 안에 현금화할 수 있는 유동자산을 1년 안에 갚을 유동부채로 나눈 값이에요. 그래서 65.4%는 유동부채 100원당 유동자산이 65.4원이라는 뜻이에요. '3개월'은 저축은행 유동성비율 기준이라 여기선 틀린 보기예요!",
+   "evidence": [
+    {
+     "company": "KG이니시스",
+     "year": 2025,
+     "label": "유동비율",
+     "display": "65.4%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000474"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_small_loan_delinquency:finance:fb169:2025",
+   "type": "meaning",
+   "lesson_key": "sb_small_loan_delinquency",
+   "stem": "한화저축은행 면접을 준비하며 공시를 보니 2025년 소액신용대출 연체비율이 2.2%였어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "예금 100원 중 2.2원이 소액 예금이에요",
+    "소액신용대출 100원 중 2.2원이 제때 갚아지지 않았어요",
+    "전체 대출 100원 중 2.2원이 소액신용대출이에요",
+    "전체 대출 100원 중 2.2원이 연체됐어요"
+   ],
+   "answer": "소액신용대출 100원 중 2.2원이 제때 갚아지지 않았어요",
+   "explanation": "이 비율의 분모는 전체 대출이 아니라 소액신용대출이에요. 그래서 2.2%는 소액신용대출 100원 중 2.2원이 제때 갚아지지 않았다는 뜻이에요. '전체 대출 100원 중 2.2원이 연체'는 분모가 달라서 틀린 보기랍니다!",
+   "evidence": [
+    {
+     "company": "한화저축은행",
+     "year": 2025,
+     "label": "소액신용대출 연체비율",
+     "display": "2.2%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_substandard_ratio:finance:fb169:2025",
+   "type": "meaning",
+   "lesson_key": "sb_substandard_ratio",
+   "stem": "한화저축은행 공시를 계속 살펴보니 2025년 고정이하여신비율이 7.5%로 나와 있어요. 면접 전에 짚고 가고 싶은데, 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "전체 대출 100원 중 7.5원이 소액신용대출이에요",
+    "전체 예금 100원 중 7.5원이 인출됐어요",
+    "전체 대출 100원 중 7.5원이 고정이하(부실 우려)로 분류됐어요",
+    "자본 100원당 대출이 7.5원이에요"
+   ],
+   "answer": "전체 대출 100원 중 7.5원이 고정이하(부실 우려)로 분류됐어요",
+   "explanation": "고정이하여신비율은 전체 대출 중 고정·회수의문·추정손실처럼 부실 우려로 분류된 대출의 비중이에요. 그래서 7.5%는 전체 대출 100원 중 7.5원이 고정이하로 분류됐다는 뜻이에요. 소액신용대출 비중과는 전혀 다른 지표라 헷갈리지 마요!",
+   "evidence": [
+    {
+     "company": "한화저축은행",
+     "year": 2025,
+     "label": "고정이하여신비율",
+     "display": "7.5%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb058:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "페퍼저축은행 면접을 준비하며 지표를 보니 2025년 예대율이 89.8%였어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "받은 예금 100원당 내준 대출이 89.8원이에요",
+    "자산 100원 중 89.8원이 대출이에요",
+    "내준 대출 100원당 받은 예금이 89.8원이에요",
+    "대출 100원 중 89.8원이 연체됐어요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 89.8원이에요",
+   "explanation": "예대율은 대출을 예금으로 나눈 값이라 89.8%는 받은 예금 100원당 내준 대출이 89.8원이라는 뜻이에요. '대출 100원당 예금'은 분자와 분모를 거꾸로 한 보기라 틀려요. 이름 순서대로 '예금 대비 대출'로 기억하면 쉬워요!",
+   "evidence": [
+    {
+     "company": "페퍼저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "89.8%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_liquidity_ratio:finance:fb151:2025",
+   "type": "meaning",
+   "lesson_key": "sb_liquidity_ratio",
+   "stem": "바로저축은행을 공부하다 보니 2025년 유동성비율이 163.9%라고 나와 있어요. 면접 전에 확실히 알고 싶은데, 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 163.9원이에요",
+    "받은 예금 100원당 대출이 163.9원이에요",
+    "자본 100원당 부채가 163.9원이에요",
+    "1년 안에 갚을 빚 100원당 자산이 163.9원이에요"
+   ],
+   "answer": "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 163.9원이에요",
+   "explanation": "저축은행 유동성비율은 3개월 안에 쓸 수 있는 자산을 3개월 안에 내줘야 할 부채로 나눈 값이에요. 그래서 163.9%는 그 부채 100원당 자산이 163.9원이라는 뜻이에요. '1년 안에 갚을 빚'은 일반 기업의 유동비율 기준이라 헷갈리기 쉬워요!",
+   "evidence": [
+    {
+     "company": "바로저축은행",
+     "year": 2025,
+     "label": "유동성비율",
+     "display": "163.9%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb120:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "대한저축은행 면접을 앞두고 공시를 보니 2025년 예대율이 93.9%였어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "대출 100원 중 93.9원이 연체됐어요",
+    "자산 100원 중 93.9원이 대출이에요",
+    "내준 대출 100원당 받은 예금이 93.9원이에요",
+    "받은 예금 100원당 내준 대출이 93.9원이에요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 93.9원이에요",
+   "explanation": "예대율은 대출을 예금으로 나눈 값이에요. 그래서 93.9%는 받은 예금 100원당 내준 대출이 93.9원이라는 뜻이에요. '내준 대출 100원당 받은 예금'은 분모를 거꾸로 잡은 보기라 틀렸어요. 분모가 예금이라는 걸 꼭 기억해요!",
+   "evidence": [
+    {
+     "company": "대한저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "93.9%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_small_loan_delinquency:finance:fb232:2025",
+   "type": "meaning",
+   "lesson_key": "sb_small_loan_delinquency",
+   "stem": "웰컴저축은행 면접을 준비하며 지표를 찾아보니 2025년 소액신용대출 연체비율이 6.2%였어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "예금 100원 중 6.2원이 소액 예금이에요",
+    "전체 대출 100원 중 6.2원이 소액신용대출이에요",
+    "전체 대출 100원 중 6.2원이 연체됐어요",
+    "소액신용대출 100원 중 6.2원이 제때 갚아지지 않았어요"
+   ],
+   "answer": "소액신용대출 100원 중 6.2원이 제때 갚아지지 않았어요",
+   "explanation": "이 비율은 소액신용대출만 분모로 놓고 계산해요. 그래서 6.2%는 소액신용대출 100원 중 6.2원이 제때 갚아지지 않았다는 뜻이에요. '전체 대출 100원 중 6.2원이 연체'는 분모가 전체 대출이라 틀린 보기예요!",
+   "evidence": [
+    {
+     "company": "웰컴저축은행",
+     "year": 2025,
+     "label": "소액신용대출 연체비율",
+     "display": "6.2%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb036:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "우리저축은행을 살펴보다가 2025년 예대율이 74.2%라는 걸 발견했어요. 면접에서 나올 수도 있는데, 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자산 100원 중 74.2원이 대출이에요",
+    "내준 대출 100원당 받은 예금이 74.2원이에요",
+    "대출 100원 중 74.2원이 연체됐어요",
+    "받은 예금 100원당 내준 대출이 74.2원이에요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 74.2원이에요",
+   "explanation": "예대율은 대출을 예금으로 나눈 값이라 74.2%는 받은 예금 100원당 내준 대출이 74.2원이라는 뜻이에요. '자산 100원 중 대출'은 분모가 자산이라 다른 이야기고, '대출 100원당 예금'은 거꾸로 뒤집은 거예요. 분모부터 확인해요!",
+   "evidence": [
+    {
+     "company": "우리저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "74.2%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_substandard_ratio:finance:fb146:2025",
+   "type": "meaning",
+   "lesson_key": "sb_substandard_ratio",
+   "stem": "NH저축은행 면접을 준비하며 공시를 보니 2025년 고정이하여신비율이 13.6%라고 나와 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "전체 예금 100원 중 13.6원이 인출됐어요",
+    "자본 100원당 대출이 13.6원이에요",
+    "전체 대출 100원 중 13.6원이 소액신용대출이에요",
+    "전체 대출 100원 중 13.6원이 고정이하(부실 우려)로 분류됐어요"
+   ],
+   "answer": "전체 대출 100원 중 13.6원이 고정이하(부실 우려)로 분류됐어요",
+   "explanation": "고정이하여신비율 13.6%는 전체 대출 중 13.6%가 고정이하, 즉 부실 우려로 분류됐다는 뜻이에요. '여신'은 대출을 말하니까 분모는 전체 대출이에요. 소액신용대출 보기는 분자가 대출 종류여서 다르고, 예금 인출 보기는 아예 대출 이야기가 아니라서 틀려요.",
+   "evidence": [
+    {
+     "company": "NH저축은행",
+     "year": 2025,
+     "label": "고정이하여신비율",
+     "display": "13.6%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb195:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "예가람저축은행 면접을 앞두고 경영공시를 살펴보니 2025년 예대율이 64.8%예요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "대출 100원 중 64.8원이 연체됐어요",
+    "내준 대출 100원당 받은 예금이 64.8원이에요",
+    "받은 예금 100원당 내준 대출이 64.8원이에요",
+    "자산 100원 중 64.8원이 대출이에요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 64.8원이에요",
+   "explanation": "예대율 64.8%는 받은 예금을 기준으로 내준 대출이 64.8% 수준이라는 뜻이에요. 분모가 예금, 분자가 대출이라는 게 핵심이에요! 순서를 뒤집은 '대출당 예금' 보기가 가장 헷갈리는데, 이름의 '예'가 먼저 나와도 분모가 예금이라는 점을 기억해 두면 돼요.",
+   "evidence": [
+    {
+     "company": "예가람저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "64.8%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb225:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "하나저축은행 지원서를 쓰다가 회사 숫자를 찾아보니 2025년 예대율이 64.1%라고 해요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자산 100원 중 64.1원이 대출이에요",
+    "내준 대출 100원당 받은 예금이 64.1원이에요",
+    "받은 예금 100원당 내준 대출이 64.1원이에요",
+    "대출 100원 중 64.1원이 연체됐어요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 64.1원이에요",
+   "explanation": "예대율 64.1%는 받은 예금 대비 내준 대출이 64.1%라는 뜻이에요. 분모는 예금이에요. '대출당 예금' 보기는 분모와 분자가 뒤바뀌었고, '자산 중 대출' 보기는 분모가 자산이라서 다른 지표예요.",
+   "evidence": [
+    {
+     "company": "하나저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "64.1%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb157:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "애큐온저축은행 면접 준비 중에 경영공시를 열어 보니 2025년 예대율이 87.5%로 나와 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "받은 예금 100원당 내준 대출이 87.5원이에요",
+    "내준 대출 100원당 받은 예금이 87.5원이에요",
+    "자산 100원 중 87.5원이 대출이에요",
+    "대출 100원 중 87.5원이 연체됐어요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 87.5원이에요",
+   "explanation": "예대율 87.5%는 받은 예금을 분모로 놓았을 때 내준 대출이 87.5%라는 뜻이에요. 예금으로 모은 돈을 얼마나 대출로 내보냈는지 보는 지표예요. 연체 보기는 대출의 질을 묻는 다른 이야기라서 여기선 맞지 않아요.",
+   "evidence": [
+    {
+     "company": "애큐온저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "87.5%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:equity_ratio:general:00323868:2025",
+   "type": "meaning",
+   "lesson_key": "equity_ratio",
+   "stem": "웹케시 면접을 준비하며 재무제표를 보니 2025년 자기자본비율이 84.6%예요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "부채 100원당 자본이 84.6원이에요",
+    "자산 100원 중 84.6원이 자본(자기 돈)이에요",
+    "매출 100원 중 84.6원이 이익이에요",
+    "자산 100원 중 84.6원이 부채(빌린 돈)예요"
+   ],
+   "answer": "자산 100원 중 84.6원이 자본(자기 돈)이에요",
+   "explanation": "자기자본비율 84.6%는 전체 자산 중 84.6%가 자본, 즉 회사 자기 돈이라는 뜻이에요. 분모는 자산이에요. '자산 중 부채' 보기는 반대 몫을 말하고, '부채당 자본' 보기는 분모가 부채라서 달라요.",
+   "evidence": [
+    {
+     "company": "웹케시",
+     "year": 2025,
+     "label": "자기자본비율",
+     "display": "84.6%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001112"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_liquidity_ratio:finance:fb036:2025",
+   "type": "meaning",
+   "lesson_key": "sb_liquidity_ratio",
+   "stem": "우리저축은행 면접을 앞두고 공시 자료를 보니 2025년 유동성비율이 260.3%라고 적혀 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "받은 예금 100원당 대출이 260.3원이에요",
+    "1년 안에 갚을 빚 100원당 자산이 260.3원이에요",
+    "자본 100원당 부채가 260.3원이에요",
+    "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 260.3원이에요"
+   ],
+   "answer": "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 260.3원이에요",
+   "explanation": "저축은행의 유동성비율 260.3%는 3개월 안에 내줘야 할 부채 대비 3개월 안에 쓸 수 있는 자산이 260.3%라는 뜻이에요. 가장 헷갈리는 건 '1년 안에 갚을 빚' 보기인데, 저축은행 기준은 기간이 3개월이라는 점이 달라요.",
+   "evidence": [
+    {
+     "company": "우리저축은행",
+     "year": 2025,
+     "label": "유동성비율",
+     "display": "260.3%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb103:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "드림저축은행 지원을 준비하며 회사 지표를 찾아보니 2025년 예대율이 94.8%예요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "내준 대출 100원당 받은 예금이 94.8원이에요",
+    "받은 예금 100원당 내준 대출이 94.8원이에요",
+    "자산 100원 중 94.8원이 대출이에요",
+    "대출 100원 중 94.8원이 연체됐어요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 94.8원이에요",
+   "explanation": "예대율 94.8%는 받은 예금 대비 내준 대출이 94.8%라는 뜻이에요. 분모가 예금이에요! '대출당 예금' 보기는 순서가 뒤집혔고, '자산 중 대출' 보기는 분모가 자산이라 다른 지표예요.",
+   "evidence": [
+    {
+     "company": "드림저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "94.8%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_liquidity_ratio:finance:fb171:2025",
+   "type": "meaning",
+   "lesson_key": "sb_liquidity_ratio",
+   "stem": "안국저축은행 면접 준비 중에 경영공시를 보니 2025년 유동성비율이 257.7%로 나와 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "받은 예금 100원당 대출이 257.7원이에요",
+    "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 257.7원이에요",
+    "1년 안에 갚을 빚 100원당 자산이 257.7원이에요",
+    "자본 100원당 부채가 257.7원이에요"
+   ],
+   "answer": "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 257.7원이에요",
+   "explanation": "유동성비율 257.7%는 3개월 안에 내줘야 할 부채 대비 3개월 안에 쓸 수 있는 자산이 257.7%라는 뜻이에요. 분모는 단기에 내줘야 할 부채예요. '1년 안에 갚을 빚' 보기는 일반 기업의 유동비율과 헷갈리기 쉬운데, 기간이 달라서 틀려요.",
+   "evidence": [
+    {
+     "company": "안국저축은행",
+     "year": 2025,
+     "label": "유동성비율",
+     "display": "257.7%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb062:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "세람저축은행 면접을 앞두고 공시를 살펴보니 2025년 예대율이 88.1%라고 해요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "내준 대출 100원당 받은 예금이 88.1원이에요",
+    "받은 예금 100원당 내준 대출이 88.1원이에요",
+    "대출 100원 중 88.1원이 연체됐어요",
+    "자산 100원 중 88.1원이 대출이에요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 88.1원이에요",
+   "explanation": "예대율 88.1%는 받은 예금을 기준으로 내준 대출이 88.1%라는 뜻이에요. 분모가 예금이라는 것만 기억하면 '대출당 예금' 보기를 바로 걸러낼 수 있어요. 연체 보기는 대출 중 못 받은 돈 이야기라서 예대율과는 상관없어요.",
+   "evidence": [
+    {
+     "company": "세람저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "88.1%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_substandard_ratio:finance:fb219:2025",
+   "type": "meaning",
+   "lesson_key": "sb_substandard_ratio",
+   "stem": "BNK저축은행 면접을 준비하며 경영공시를 열어 보니 2025년 고정이하여신비율이 8.7%예요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자본 100원당 대출이 8.7원이에요",
+    "전체 대출 100원 중 8.7원이 고정이하(부실 우려)로 분류됐어요",
+    "전체 대출 100원 중 8.7원이 소액신용대출이에요",
+    "전체 예금 100원 중 8.7원이 인출됐어요"
+   ],
+   "answer": "전체 대출 100원 중 8.7원이 고정이하(부실 우려)로 분류됐어요",
+   "explanation": "고정이하여신비율 8.7%는 전체 대출 중 8.7%가 고정이하, 즉 부실 우려로 분류됐다는 뜻이에요. 분모는 전체 대출이에요. '자본당 대출' 보기는 분모가 자본이라 다르고, 소액신용대출 보기는 대출의 종류를 말해서 틀려요.",
+   "evidence": [
+    {
+     "company": "BNK저축은행",
+     "year": 2025,
+     "label": "고정이하여신비율",
+     "display": "8.7%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb049:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "모아저축은행 지원서를 쓰며 회사 숫자를 확인해 보니 2025년 예대율이 89.9%예요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "받은 예금 100원당 내준 대출이 89.9원이에요",
+    "내준 대출 100원당 받은 예금이 89.9원이에요",
+    "자산 100원 중 89.9원이 대출이에요",
+    "대출 100원 중 89.9원이 연체됐어요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 89.9원이에요",
+   "explanation": "예대율 89.9%는 받은 예금 대비 내준 대출이 89.9%라는 뜻이에요. 분모는 예금이에요. 순서를 뒤집은 '대출당 예금' 보기가 제일 헷갈리니 분모부터 확인하는 습관을 들여 봐요!",
+   "evidence": [
+    {
+     "company": "모아저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "89.9%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb135:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "국제저축은행 면접을 앞두고 경영공시를 보니 2025년 예대율이 97.7%로 나와 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "대출 100원 중 97.7원이 연체됐어요",
+    "자산 100원 중 97.7원이 대출이에요",
+    "내준 대출 100원당 받은 예금이 97.7원이에요",
+    "받은 예금 100원당 내준 대출이 97.7원이에요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 97.7원이에요",
+   "explanation": "예대율 97.7%는 받은 예금을 분모로 놓았을 때 내준 대출이 97.7%라는 뜻이에요. '대출당 예금' 보기는 분모와 분자가 뒤바뀌었고, '자산 중 대출' 보기는 분모가 자산이라서 다른 지표예요.",
+   "evidence": [
+    {
+     "company": "국제저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "97.7%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb117:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "면접 준비로 우리금융저축은행 공시를 보다가 2025년 예대율이 61.5%라는 걸 발견했어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "내준 대출 100원당 받은 예금이 61.5원이에요",
+    "받은 예금 100원당 내준 대출이 61.5원이에요",
+    "자산 100원 중 61.5원이 대출이에요",
+    "대출 100원 중 61.5원이 연체됐어요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 61.5원이에요",
+   "explanation": "예대율은 받은 예금을 기준(분모)으로 대출이 얼마나 나갔는지 보는 숫자라서, 61.5%는 받은 예금 100원당 내준 대출이 61.5원이라는 뜻이에요. '내준 대출 100원당 받은 예금'은 분모와 분자를 거꾸로 뒤집은 거라 헷갈리기 쉬우니 조심해요!",
+   "evidence": [
+    {
+     "company": "우리금융저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "61.5%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_substandard_ratio:finance:fb168:2025",
+   "type": "meaning",
+   "lesson_key": "sb_substandard_ratio",
+   "stem": "부림저축은행 면접을 앞두고 재무 자료를 보니 2025년 고정이하여신비율이 12.8%라고 나와 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자본 100원당 대출이 12.8원이에요",
+    "전체 대출 100원 중 12.8원이 소액신용대출이에요",
+    "전체 예금 100원 중 12.8원이 인출됐어요",
+    "전체 대출 100원 중 12.8원이 고정이하(부실 우려)로 분류됐어요"
+   ],
+   "answer": "전체 대출 100원 중 12.8원이 고정이하(부실 우려)로 분류됐어요",
+   "explanation": "고정이하여신비율은 전체 대출 중에서 '고정이하', 즉 부실 우려로 분류된 대출이 얼마인지 보는 숫자예요. 그래서 12.8%는 전체 대출 100원 중 12.8원이 고정이하로 분류됐다는 뜻이에요. 분모가 똑같이 전체 대출인 '소액신용대출' 보기는 대출 종류를 나눈 거라 다른 이야기랍니다.",
+   "evidence": [
+    {
+     "company": "부림저축은행",
+     "year": 2025,
+     "label": "고정이하여신비율",
+     "display": "12.8%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_liquidity_ratio:finance:fb161:2025",
+   "type": "meaning",
+   "lesson_key": "sb_liquidity_ratio",
+   "stem": "에스앤티저축은행을 살펴보다가 2025년 유동성비율이 134.4%라는 숫자를 봤어요. 면접에서 물어볼지도 모르는데, 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "1년 안에 갚을 빚 100원당 자산이 134.4원이에요",
+    "자본 100원당 부채가 134.4원이에요",
+    "받은 예금 100원당 대출이 134.4원이에요",
+    "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 134.4원이에요"
+   ],
+   "answer": "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 134.4원이에요",
+   "explanation": "저축은행 유동성비율은 3개월 안에 내줘야 할 부채를 분모로, 3개월 안에 쓸 수 있는 자산을 분자로 놓고 계산해요. 그래서 134.4%는 그 부채 100원당 쓸 수 있는 자산이 134.4원이라는 뜻이에요. '1년 안에 갚을 빚' 보기는 일반 회사에서 쓰는 기준이라 기간이 달라서 헷갈리기 쉬워요.",
+   "evidence": [
+    {
+     "company": "에스앤티저축은행",
+     "year": 2025,
+     "label": "유동성비율",
+     "display": "134.4%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb183:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "스타저축은행 지원을 준비하며 자료를 보니 2025년 예대율이 95.3%예요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "내준 대출 100원당 받은 예금이 95.3원이에요",
+    "자산 100원 중 95.3원이 대출이에요",
+    "받은 예금 100원당 내준 대출이 95.3원이에요",
+    "대출 100원 중 95.3원이 연체됐어요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 95.3원이에요",
+   "explanation": "예대율은 받은 예금이 분모, 내준 대출이 분자라서 95.3%는 받은 예금 100원당 내준 대출이 95.3원이라는 뜻이에요. '내준 대출 100원당 받은 예금'은 순서를 뒤집은 오답이고, '자산 100원 중 대출'은 분모가 자산이라 다른 숫자예요.",
+   "evidence": [
+    {
+     "company": "스타저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "95.3%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:op_margin:general:00260745:2025",
+   "type": "meaning",
+   "lesson_key": "op_margin",
+   "stem": "서울평가정보 면접을 준비하며 실적을 보니 2025년 영업이익률이 18.4%라고 해요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "영업이익이 작년보다 18.4% 늘었어요",
+    "매출 100원당 현금이 18.4원 들어왔어요",
+    "자산 100원당 영업이익이 18.4원이에요",
+    "매출 100원당 영업이익이 18.4원이에요"
+   ],
+   "answer": "매출 100원당 영업이익이 18.4원이에요",
+   "explanation": "영업이익률은 매출을 분모로, 영업이익을 분자로 놓은 숫자라서 18.4%는 매출 100원당 영업이익이 18.4원이라는 뜻이에요. '작년보다 18.4% 늘었다'는 증가율 이야기라서 이익률과는 전혀 다른 개념이니 헷갈리지 마요!",
+   "evidence": [
+    {
+     "company": "서울평가정보",
+     "year": 2025,
+     "label": "영업이익률",
+     "display": "18.4%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000571"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_substandard_ratio:finance:fb129:2025",
+   "type": "meaning",
+   "lesson_key": "sb_substandard_ratio",
+   "stem": "유니온저축은행 공시를 훑어보다가 2025년 고정이하여신비율이 7.8%인 걸 봤어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "전체 대출 100원 중 7.8원이 소액신용대출이에요",
+    "자본 100원당 대출이 7.8원이에요",
+    "전체 대출 100원 중 7.8원이 고정이하(부실 우려)로 분류됐어요",
+    "전체 예금 100원 중 7.8원이 인출됐어요"
+   ],
+   "answer": "전체 대출 100원 중 7.8원이 고정이하(부실 우려)로 분류됐어요",
+   "explanation": "고정이하여신비율은 전체 대출 가운데 고정이하(부실 우려)로 분류된 대출의 몫이에요. 그래서 7.8%는 전체 대출 100원 중 7.8원이 고정이하로 분류됐다는 뜻이에요. '소액신용대출' 보기도 분모는 전체 대출이지만, 대출 종류를 나눈 거라 다른 숫자랍니다.",
+   "evidence": [
+    {
+     "company": "유니온저축은행",
+     "year": 2025,
+     "label": "고정이하여신비율",
+     "display": "7.8%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:debt_ratio:general:00389970:2025",
+   "type": "meaning",
+   "lesson_key": "debt_ratio",
+   "stem": "다날에 지원하려고 재무제표를 보니 2025년 부채비율이 136.2%예요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자산 100원당 부채가 136.2원이에요",
+    "매출 100원당 부채가 136.2원이에요",
+    "부채 100원당 자본이 136.2원이에요",
+    "자본 100원당 부채가 136.2원이에요"
+   ],
+   "answer": "자본 100원당 부채가 136.2원이에요",
+   "explanation": "부채비율은 자본을 분모로, 부채를 분자로 계산해서 136.2%는 자본 100원당 부채가 136.2원이라는 뜻이에요. '자산 100원당 부채'는 분모가 자산이라 다른 지표이고, '부채 100원당 자본'은 순서를 뒤집은 오답이에요.",
+   "evidence": [
+    {
+     "company": "다날",
+     "year": 2025,
+     "label": "부채비율",
+     "display": "136.2%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000938"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb115:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "청주저축은행 면접 준비 중에 2025년 예대율이 88.1%라는 걸 알게 됐어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "받은 예금 100원당 내준 대출이 88.1원이에요",
+    "대출 100원 중 88.1원이 연체됐어요",
+    "자산 100원 중 88.1원이 대출이에요",
+    "내준 대출 100원당 받은 예금이 88.1원이에요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 88.1원이에요",
+   "explanation": "예대율은 받은 예금을 기준으로 대출이 얼마나 나갔는지 보는 숫자라, 88.1%는 받은 예금 100원당 내준 대출이 88.1원이라는 뜻이에요. '내준 대출 100원당 받은 예금'은 분모와 분자가 뒤바뀐 거라 자주 헷갈리는 오답이에요.",
+   "evidence": [
+    {
+     "company": "청주저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "88.1%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb130:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "엠에스저축은행을 알아보다가 2025년 예대율이 84.3%라는 숫자를 봤어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "받은 예금 100원당 내준 대출이 84.3원이에요",
+    "내준 대출 100원당 받은 예금이 84.3원이에요",
+    "자산 100원 중 84.3원이 대출이에요",
+    "대출 100원 중 84.3원이 연체됐어요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 84.3원이에요",
+   "explanation": "예대율의 분모는 받은 예금, 분자는 내준 대출이에요. 그래서 84.3%는 받은 예금 100원당 내준 대출이 84.3원이라는 뜻이에요. '대출 100원 중 연체'는 연체율 이야기라 예대율과는 관계없는 보기랍니다.",
+   "evidence": [
+    {
+     "company": "엠에스저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "84.3%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb176:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "인천저축은행 지원 전에 공시를 보니 2025년 예대율이 89.0%라고 나와요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "내준 대출 100원당 받은 예금이 89.0원이에요",
+    "자산 100원 중 89.0원이 대출이에요",
+    "받은 예금 100원당 내준 대출이 89.0원이에요",
+    "대출 100원 중 89.0원이 연체됐어요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 89.0원이에요",
+   "explanation": "예대율은 받은 예금 대비 내준 대출을 보는 숫자라서, 89.0%는 받은 예금 100원당 내준 대출이 89.0원이라는 뜻이에요. '자산 100원 중 대출'은 분모가 자산이라 다른 지표이니, 분모가 무엇인지 꼭 먼저 확인해요!",
+   "evidence": [
+    {
+     "company": "인천저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "89.0%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb081:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "오투저축은행 면접을 준비하며 자료를 보는데 2025년 예대율이 83.4%예요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "대출 100원 중 83.4원이 연체됐어요",
+    "자산 100원 중 83.4원이 대출이에요",
+    "내준 대출 100원당 받은 예금이 83.4원이에요",
+    "받은 예금 100원당 내준 대출이 83.4원이에요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 83.4원이에요",
+   "explanation": "예대율은 받은 예금을 분모로 놓고 내준 대출을 나눈 숫자라, 83.4%는 받은 예금 100원당 내준 대출이 83.4원이라는 뜻이에요. '내준 대출 100원당 받은 예금'은 거꾸로 뒤집힌 보기라서 특히 헷갈리기 쉬워요.",
+   "evidence": [
+    {
+     "company": "오투저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "83.4%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_small_loan_delinquency:finance:fb118:2025",
+   "type": "meaning",
+   "lesson_key": "sb_small_loan_delinquency",
+   "stem": "한성저축은행 공시를 보다가 2025년 소액신용대출 연체비율이 4.2%라는 걸 봤어요. 면접 전에 알아두고 싶은데, 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "예금 100원 중 4.2원이 소액 예금이에요",
+    "전체 대출 100원 중 4.2원이 연체됐어요",
+    "소액신용대출 100원 중 4.2원이 제때 갚아지지 않았어요",
+    "전체 대출 100원 중 4.2원이 소액신용대출이에요"
+   ],
+   "answer": "소액신용대출 100원 중 4.2원이 제때 갚아지지 않았어요",
+   "explanation": "이 지표는 분모가 전체 대출이 아니라 소액신용대출이에요. 그래서 4.2%는 소액신용대출 100원 중 4.2원이 제때 갚아지지 않았다는 뜻이에요. '전체 대출 100원 중 연체'는 분모가 더 넓은 다른 숫자라서 헷갈리지 않게 조심해요!",
+   "evidence": [
+    {
+     "company": "한성저축은행",
+     "year": 2025,
+     "label": "소액신용대출 연체비율",
+     "display": "4.2%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_substandard_ratio:finance:fb141:2025",
+   "type": "meaning",
+   "lesson_key": "sb_substandard_ratio",
+   "stem": "면접 준비로 흥국저축은행 경영공시를 살펴보다가 2025년 고정이하여신비율이 10.8%라고 적힌 걸 봤어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "전체 대출 100원 중 10.8원이 소액신용대출이에요",
+    "전체 예금 100원 중 10.8원이 인출됐어요",
+    "자본 100원당 대출이 10.8원이에요",
+    "전체 대출 100원 중 10.8원이 고정이하(부실 우려)로 분류됐어요"
+   ],
+   "answer": "전체 대출 100원 중 10.8원이 고정이하(부실 우려)로 분류됐어요",
+   "explanation": "고정이하여신비율은 전체 대출을 분모로 놓고, 그중 돌려받기 어려울 수 있는 '고정이하' 대출이 얼마인지 보는 지표예요. 그래서 10.8%는 대출 100원 중 10.8원이 고정이하로 분류됐다는 뜻이에요. '여신'은 대출을 말하니까 예금 인출이나 소액신용대출 비중 보기와 헷갈리지 말아요!",
+   "evidence": [
+    {
+     "company": "흥국저축은행",
+     "year": 2025,
+     "label": "고정이하여신비율",
+     "display": "10.8%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:op_margin:general:00238199:2025",
+   "type": "meaning",
+   "lesson_key": "op_margin",
+   "stem": "로지시스 면접을 앞두고 재무 자료를 보는데, 2025년 영업이익률이 5.9%라고 나와 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "매출 100원당 현금이 5.9원 들어왔어요",
+    "자산 100원당 영업이익이 5.9원이에요",
+    "매출 100원당 영업이익이 5.9원이에요",
+    "영업이익이 작년보다 5.9% 늘었어요"
+   ],
+   "answer": "매출 100원당 영업이익이 5.9원이에요",
+   "explanation": "영업이익률은 영업이익을 매출로 나눈 값이라, 5.9%는 매출 100원당 영업이익이 5.9원 남았다는 뜻이에요. 분모가 자산이면 전혀 다른 지표가 되고, '작년보다 늘었다'는 증가율 이야기라서 여기엔 맞지 않아요.",
+   "evidence": [
+    {
+     "company": "로지시스",
+     "year": 2025,
+     "label": "영업이익률",
+     "display": "5.9%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001482"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_liquidity_ratio:finance:fb135:2025",
+   "type": "meaning",
+   "lesson_key": "sb_liquidity_ratio",
+   "stem": "국제저축은행 지원을 준비하며 경영공시를 열어 보니 2025년 유동성비율이 263.0%예요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "받은 예금 100원당 대출이 263.0원이에요",
+    "1년 안에 갚을 빚 100원당 자산이 263.0원이에요",
+    "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 263.0원이에요",
+    "자본 100원당 부채가 263.0원이에요"
+   ],
+   "answer": "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 263.0원이에요",
+   "explanation": "저축은행 유동성비율은 3개월 안에 내줘야 할 부채를 분모로, 3개월 안에 쓸 수 있는 자산을 분자로 놓아요. 일반 기업의 유동비율은 기준이 1년이라서, '1년 안에 갚을 빚'이라고 적힌 보기와 헷갈리기 쉬워요. 이름이 비슷하니 기간을 꼭 확인해요!",
+   "evidence": [
+    {
+     "company": "국제저축은행",
+     "year": 2025,
+     "label": "유동성비율",
+     "display": "263.0%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:op_margin:general:00264547:2025",
+   "type": "meaning",
+   "lesson_key": "op_margin",
+   "stem": "KG이니시스 면접 전에 회사 실적을 정리하다 보니 2025년 영업이익률이 7.2%라고 해요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자산 100원당 영업이익이 7.2원이에요",
+    "매출 100원당 현금이 7.2원 들어왔어요",
+    "매출 100원당 영업이익이 7.2원이에요",
+    "영업이익이 작년보다 7.2% 늘었어요"
+   ],
+   "answer": "매출 100원당 영업이익이 7.2원이에요",
+   "explanation": "영업이익률은 영업이익을 매출로 나눈 값이에요. 그래서 7.2%는 매출 100원당 영업이익이 7.2원이라는 뜻이에요. 자산으로 나눈 보기나 '작년보다 늘었다'는 증가율 보기는 분모나 개념이 달라서 틀린 답이에요.",
+   "evidence": [
+    {
+     "company": "KG이니시스",
+     "year": 2025,
+     "label": "영업이익률",
+     "display": "7.2%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000474"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_substandard_ratio:finance:fb199:2025",
+   "type": "meaning",
+   "lesson_key": "sb_substandard_ratio",
+   "stem": "삼호저축은행에 대해 알아보려고 공시를 봤더니 2025년 고정이하여신비율이 12.0%로 나와 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "전체 대출 100원 중 12.0원이 소액신용대출이에요",
+    "자본 100원당 대출이 12.0원이에요",
+    "전체 대출 100원 중 12.0원이 고정이하(부실 우려)로 분류됐어요",
+    "전체 예금 100원 중 12.0원이 인출됐어요"
+   ],
+   "answer": "전체 대출 100원 중 12.0원이 고정이하(부실 우려)로 분류됐어요",
+   "explanation": "고정이하여신비율의 분모는 전체 대출이고, 분자는 부실 우려로 분류된 '고정이하' 대출이에요. 그래서 12.0%는 대출 100원 중 12.0원이 고정이하로 분류됐다는 뜻이에요. 예금 인출이나 자본 대비 대출 보기는 분모부터 달라서 틀린 답이에요.",
+   "evidence": [
+    {
+     "company": "삼호저축은행",
+     "year": 2025,
+     "label": "고정이하여신비율",
+     "display": "12.0%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb041:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "대백저축은행 면접을 준비하며 경영공시를 보다가 2025년 예대율이 82.6%라는 걸 알게 됐어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자산 100원 중 82.6원이 대출이에요",
+    "내준 대출 100원당 받은 예금이 82.6원이에요",
+    "받은 예금 100원당 내준 대출이 82.6원이에요",
+    "대출 100원 중 82.6원이 연체됐어요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 82.6원이에요",
+   "explanation": "예대율은 대출을 예금으로 나눈 값이라 분모는 예금이에요. 그래서 82.6%는 받은 예금 100원당 내준 대출이 82.6원이라는 뜻이에요. 분자와 분모를 거꾸로 적은 '대출 100원당 예금' 보기가 제일 헷갈리기 쉬우니 조심해요!",
+   "evidence": [
+    {
+     "company": "대백저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "82.6%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:equity_ratio:general:01311055:2025",
+   "type": "meaning",
+   "lesson_key": "equity_ratio",
+   "stem": "쿠콘 면접 전에 재무상태를 살펴보니 2025년 자기자본비율이 54.4%라고 해요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "부채 100원당 자본이 54.4원이에요",
+    "자산 100원 중 54.4원이 자본(자기 돈)이에요",
+    "자산 100원 중 54.4원이 부채(빌린 돈)예요",
+    "매출 100원 중 54.4원이 이익이에요"
+   ],
+   "answer": "자산 100원 중 54.4원이 자본(자기 돈)이에요",
+   "explanation": "자기자본비율은 자본을 총자산으로 나눈 값이에요. 그래서 54.4%는 자산 100원 중 54.4원이 회사 자기 돈이라는 뜻이에요. 분모를 부채로 놓은 보기나 부채 비중을 말하는 보기와 헷갈리지 말아요!",
+   "evidence": [
+    {
+     "company": "쿠콘",
+     "year": 2025,
+     "label": "자기자본비율",
+     "display": "54.4%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001041"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:op_margin:general:00357740:2025",
+   "type": "meaning",
+   "lesson_key": "op_margin",
+   "stem": "NHN KCP 지원서를 쓰다가 실적 자료를 봤더니 2025년 영업이익률이 4.6%라고 적혀 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "매출 100원당 영업이익이 4.6원이에요",
+    "영업이익이 작년보다 4.6% 늘었어요",
+    "매출 100원당 현금이 4.6원 들어왔어요",
+    "자산 100원당 영업이익이 4.6원이에요"
+   ],
+   "answer": "매출 100원당 영업이익이 4.6원이에요",
+   "explanation": "영업이익률은 영업이익을 매출로 나눈 값이라, 4.6%는 매출 100원당 영업이익이 4.6원이라는 뜻이에요. '작년보다 늘었다'는 보기는 증가율이고, 자산으로 나눈 보기는 분모가 달라서 둘 다 틀린 답이에요.",
+   "evidence": [
+    {
+     "company": "NHN KCP",
+     "year": 2025,
+     "label": "영업이익률",
+     "display": "4.6%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000635"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_substandard_ratio:finance:fb114:2025",
+   "type": "meaning",
+   "lesson_key": "sb_substandard_ratio",
+   "stem": "대명저축은행을 공부하려고 경영공시를 열었더니 2025년 고정이하여신비율이 10.8%예요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "전체 대출 100원 중 10.8원이 소액신용대출이에요",
+    "전체 대출 100원 중 10.8원이 고정이하(부실 우려)로 분류됐어요",
+    "자본 100원당 대출이 10.8원이에요",
+    "전체 예금 100원 중 10.8원이 인출됐어요"
+   ],
+   "answer": "전체 대출 100원 중 10.8원이 고정이하(부실 우려)로 분류됐어요",
+   "explanation": "고정이하여신비율은 전체 대출 중 부실 우려로 분류된 '고정이하' 대출의 비중이에요. 그래서 10.8%는 대출 100원 중 10.8원이 고정이하로 분류됐다는 뜻이에요. 소액신용대출 비중이나 예금 인출 보기는 가리키는 대상이 달라서 틀린 답이에요.",
+   "evidence": [
+    {
+     "company": "대명저축은행",
+     "year": 2025,
+     "label": "고정이하여신비율",
+     "display": "10.8%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_small_loan_delinquency:finance:fb231:2025",
+   "type": "meaning",
+   "lesson_key": "sb_small_loan_delinquency",
+   "stem": "OK저축은행 면접을 준비하며 공시를 보는데, 2025년 소액신용대출 연체비율이 3.0%라고 나와요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "소액신용대출 100원 중 3.0원이 제때 갚아지지 않았어요",
+    "전체 대출 100원 중 3.0원이 연체됐어요",
+    "전체 대출 100원 중 3.0원이 소액신용대출이에요",
+    "예금 100원 중 3.0원이 소액 예금이에요"
+   ],
+   "answer": "소액신용대출 100원 중 3.0원이 제때 갚아지지 않았어요",
+   "explanation": "이 지표는 분모가 전체 대출이 아니라 '소액신용대출'이에요. 그래서 3.0%는 소액신용대출 100원 중 3.0원이 제때 갚아지지 않았다는 뜻이에요. '전체 대출 100원 중 연체'라는 보기는 분모를 넓게 잡아서 가장 헷갈리기 쉬운 오답이에요.",
+   "evidence": [
+    {
+     "company": "OK저축은행",
+     "year": 2025,
+     "label": "소액신용대출 연체비율",
+     "display": "3.0%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:current_ratio:general:01311055:2025",
+   "type": "meaning",
+   "lesson_key": "current_ratio",
+   "stem": "쿠콘의 재무제표를 보며 면접 준비를 하는데 2025년 유동비율이 123.5%라고 해요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자본 100원당 부채가 123.5원이에요",
+    "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 123.5원이에요",
+    "전체 부채 100원당 전체 자산이 123.5원이에요",
+    "3개월 안에 갚을 빚 100원당 현금이 123.5원이에요"
+   ],
+   "answer": "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 123.5원이에요",
+   "explanation": "유동비율은 유동자산을 유동부채로 나눈 값이고, 여기서 '유동'은 1년 안을 뜻해요. 그래서 123.5%는 1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 123.5원이라는 뜻이에요. 3개월 기준 보기는 저축은행 유동성비율과 헷갈린 거고, 전체 부채·자산 보기는 기간 구분이 빠져 있어요.",
+   "evidence": [
+    {
+     "company": "쿠콘",
+     "year": 2025,
+     "label": "유동비율",
+     "display": "123.5%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001041"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_liquidity_ratio:finance:fb177:2025",
+   "type": "meaning",
+   "lesson_key": "sb_liquidity_ratio",
+   "stem": "평택저축은행 지원을 앞두고 경영공시를 확인해 보니 2025년 유동성비율이 147.0%예요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자본 100원당 부채가 147.0원이에요",
+    "받은 예금 100원당 대출이 147.0원이에요",
+    "1년 안에 갚을 빚 100원당 자산이 147.0원이에요",
+    "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 147.0원이에요"
+   ],
+   "answer": "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 147.0원이에요",
+   "explanation": "저축은행 유동성비율은 3개월 안에 내줘야 할 부채를 분모로, 3개월 안에 쓸 수 있는 자산을 분자로 놓아요. 그래서 147.0%는 그 부채 100원당 쓸 수 있는 자산이 147.0원이라는 뜻이에요. '1년 안에 갚을 빚' 보기는 일반 기업 유동비율 기준이라 헷갈리기 쉬우니 기간을 꼭 봐요!",
+   "evidence": [
+    {
+     "company": "평택저축은행",
+     "year": 2025,
+     "label": "유동성비율",
+     "display": "147.0%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_liquidity_ratio:finance:fb054:2025",
+   "type": "meaning",
+   "lesson_key": "sb_liquidity_ratio",
+   "stem": "면접을 앞두고 삼정저축은행의 2025년 공시를 살펴보다가 유동성비율이 138.6%라는 걸 봤어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 138.6원이에요",
+    "자본 100원당 부채가 138.6원이에요",
+    "받은 예금 100원당 대출이 138.6원이에요",
+    "1년 안에 갚을 빚 100원당 자산이 138.6원이에요"
+   ],
+   "answer": "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 138.6원이에요",
+   "explanation": "저축은행의 유동성비율은 3개월 안에 내줘야 할 부채를 분모로 두고, 3개월 안에 쓸 수 있는 자산이 얼마인지 보는 비율이에요. 그래서 138.6%는 그 부채 100원당 자산이 138.6원이라는 뜻이에요. '1년 안에 갚을 빚' 보기는 일반 회사의 유동비율과 헷갈리게 만든 함정이니까, 저축은행은 3개월 기준이라는 걸 꼭 기억해 둬요!",
+   "evidence": [
+    {
+     "company": "삼정저축은행",
+     "year": 2025,
+     "label": "유동성비율",
+     "display": "138.6%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_substandard_ratio:finance:fb135:2025",
+   "type": "meaning",
+   "lesson_key": "sb_substandard_ratio",
+   "stem": "국제저축은행 면접을 준비하며 2025년 자료를 보니 고정이하여신비율이 11.5%로 나와 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "전체 대출 100원 중 11.5원이 소액신용대출이에요",
+    "전체 대출 100원 중 11.5원이 고정이하(부실 우려)로 분류됐어요",
+    "자본 100원당 대출이 11.5원이에요",
+    "전체 예금 100원 중 11.5원이 인출됐어요"
+   ],
+   "answer": "전체 대출 100원 중 11.5원이 고정이하(부실 우려)로 분류됐어요",
+   "explanation": "고정이하여신비율은 전체 대출을 분모로 두고, 그중 고정이하(부실 우려)로 분류된 대출이 얼마인지 보는 비율이에요. 그래서 11.5%는 전체 대출 100원 중 11.5원이 고정이하로 분류됐다는 뜻이에요. '소액신용대출' 보기는 분모는 같지만 분자가 대출의 종류라서 달라요. 이름 속 '고정이하'가 바로 분자라는 걸 떠올려 봐요!",
+   "evidence": [
+    {
+     "company": "국제저축은행",
+     "year": 2025,
+     "label": "고정이하여신비율",
+     "display": "11.5%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb118:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "한성저축은행을 조사하다가 2025년 예대율이 91.3%라는 숫자를 발견했어요. 면접에서 물어볼 수도 있는 이 숫자, 무슨 뜻일까요?",
+   "options": [
+    "내준 대출 100원당 받은 예금이 91.3원이에요",
+    "대출 100원 중 91.3원이 연체됐어요",
+    "받은 예금 100원당 내준 대출이 91.3원이에요",
+    "자산 100원 중 91.3원이 대출이에요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 91.3원이에요",
+   "explanation": "예대율은 받은 예금을 분모로 두고, 내준 대출이 얼마인지 보는 비율이에요. 그래서 91.3%는 예금 100원당 대출이 91.3원이라는 뜻이에요. '대출 100원당 예금' 보기는 분모와 분자를 거꾸로 뒤집은 함정이에요. 이름도 '예(금)'가 먼저, '대(출)'가 뒤라고 생각하면 덜 헷갈려요!",
+   "evidence": [
+    {
+     "company": "한성저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "91.3%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb101:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "라온저축은행 지원을 준비하며 2025년 숫자를 훑어보니 예대율이 65.5%였어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "내준 대출 100원당 받은 예금이 65.5원이에요",
+    "자산 100원 중 65.5원이 대출이에요",
+    "대출 100원 중 65.5원이 연체됐어요",
+    "받은 예금 100원당 내준 대출이 65.5원이에요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 65.5원이에요",
+   "explanation": "예대율은 받은 예금을 기준(분모)으로 두고 내준 대출이 얼마인지 보는 비율이라, 65.5%는 예금 100원당 대출이 65.5원이라는 뜻이에요. '대출 100원당 예금' 보기는 순서를 뒤집은 거고, '자산 100원 중 대출'은 분모가 예금이 아니라 자산이라 달라요. 분모부터 확인하는 습관이면 금방 골라낼 수 있어요!",
+   "evidence": [
+    {
+     "company": "라온저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "65.5%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_liquidity_ratio:finance:fb183:2025",
+   "type": "meaning",
+   "lesson_key": "sb_liquidity_ratio",
+   "stem": "스타저축은행 면접을 준비하면서 2025년 공시를 보니 유동성비율이 174.5%라고 적혀 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자본 100원당 부채가 174.5원이에요",
+    "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 174.5원이에요",
+    "1년 안에 갚을 빚 100원당 자산이 174.5원이에요",
+    "받은 예금 100원당 대출이 174.5원이에요"
+   ],
+   "answer": "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 174.5원이에요",
+   "explanation": "저축은행 유동성비율은 3개월 안에 내줘야 할 부채 대비 3개월 안에 쓸 수 있는 자산을 보는 비율이라, 174.5%는 그 부채 100원당 자산이 174.5원이라는 뜻이에요. '1년 안에 갚을 빚' 보기는 일반 회사의 유동비율 기준이라 기간이 달라요. 저축은행은 3개월 기준이라는 것만 기억하면 돼요!",
+   "evidence": [
+    {
+     "company": "스타저축은행",
+     "year": 2025,
+     "label": "유동성비율",
+     "display": "174.5%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:debt_ratio:general:00158325:2025",
+   "type": "meaning",
+   "lesson_key": "debt_ratio",
+   "stem": "NICE평가정보 면접을 앞두고 재무 자료를 보니 2025년 부채비율이 28.5%로 나와 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자산 100원당 부채가 28.5원이에요",
+    "부채 100원당 자본이 28.5원이에요",
+    "매출 100원당 부채가 28.5원이에요",
+    "자본 100원당 부채가 28.5원이에요"
+   ],
+   "answer": "자본 100원당 부채가 28.5원이에요",
+   "explanation": "부채비율은 자본(자기 돈)을 분모로 두고 부채가 얼마인지 보는 비율이라, 28.5%는 자본 100원당 부채가 28.5원이라는 뜻이에요. '자산 100원당 부채' 보기는 분모를 자산으로 바꾼 거라 다른 지표이고, '부채 100원당 자본'은 거꾸로 뒤집은 함정이에요. 분모가 자본이라는 것만 잡아두면 돼요!",
+   "evidence": [
+    {
+     "company": "NICE평가정보",
+     "year": 2025,
+     "label": "부채비율",
+     "display": "28.5%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001207"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_substandard_ratio:finance:fb118:2025",
+   "type": "meaning",
+   "lesson_key": "sb_substandard_ratio",
+   "stem": "한성저축은행의 2025년 자료를 살펴보던 중 고정이하여신비율 6.8%라는 숫자가 눈에 띄었어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자본 100원당 대출이 6.8원이에요",
+    "전체 대출 100원 중 6.8원이 고정이하(부실 우려)로 분류됐어요",
+    "전체 대출 100원 중 6.8원이 소액신용대출이에요",
+    "전체 예금 100원 중 6.8원이 인출됐어요"
+   ],
+   "answer": "전체 대출 100원 중 6.8원이 고정이하(부실 우려)로 분류됐어요",
+   "explanation": "고정이하여신비율은 전체 대출 중 고정이하(부실 우려)로 분류된 대출이 얼마인지 보는 비율이라, 6.8%는 전체 대출 100원 중 6.8원이 고정이하로 분류됐다는 뜻이에요. '소액신용대출' 보기는 분모는 같아도 분자가 대출 종류라서 달라요. 이름에 들어 있는 '고정이하'가 분자라고 생각하면 쉬워요!",
+   "evidence": [
+    {
+     "company": "한성저축은행",
+     "year": 2025,
+     "label": "고정이하여신비율",
+     "display": "6.8%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:equity_ratio:general:00331016:2025",
+   "type": "meaning",
+   "lesson_key": "equity_ratio",
+   "stem": "에프앤가이드 면접을 준비하며 2025년 재무 자료를 보니 자기자본비율이 77.9%라고 해요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "매출 100원 중 77.9원이 이익이에요",
+    "자산 100원 중 77.9원이 부채(빌린 돈)예요",
+    "자산 100원 중 77.9원이 자본(자기 돈)이에요",
+    "부채 100원당 자본이 77.9원이에요"
+   ],
+   "answer": "자산 100원 중 77.9원이 자본(자기 돈)이에요",
+   "explanation": "자기자본비율은 전체 자산을 분모로 두고 그중 자본(자기 돈)이 얼마인지 보는 비율이라, 77.9%는 자산 100원 중 77.9원이 자본이라는 뜻이에요. '자산 100원 중 부채' 보기는 분모는 같지만 분자가 빌린 돈이라 반대쪽 이야기예요. '자기자본'이라는 이름 그대로 자기 돈의 몫이라고 기억해요!",
+   "evidence": [
+    {
+     "company": "에프앤가이드",
+     "year": 2025,
+     "label": "자기자본비율",
+     "display": "77.9%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260309001578"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:current_ratio:general:00634728:2025",
+   "type": "meaning",
+   "lesson_key": "current_ratio",
+   "stem": "이크레더블에 대해 공부하다가 2025년 유동비율이 439.1%라는 숫자를 봤어요. 면접 전에 짚어 둘 이 숫자, 무슨 뜻일까요?",
+   "options": [
+    "자본 100원당 부채가 439.1원이에요",
+    "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 439.1원이에요",
+    "3개월 안에 갚을 빚 100원당 현금이 439.1원이에요",
+    "전체 부채 100원당 전체 자산이 439.1원이에요"
+   ],
+   "answer": "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 439.1원이에요",
+   "explanation": "유동비율은 1년 안에 갚을 빚을 분모로 두고, 1년 안에 현금화할 수 있는 자산이 얼마인지 보는 비율이에요. 그래서 439.1%는 그 빚 100원당 자산이 439.1원이라는 뜻이에요. '3개월' 보기는 저축은행 유동성비율과 헷갈리게 만든 것이고, '전체 부채당 전체 자산'은 1년이라는 기간 조건이 빠져 있어서 달라요!",
+   "evidence": [
+    {
+     "company": "이크레더블",
+     "year": 2025,
+     "label": "유동비율",
+     "display": "439.1%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000576"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:current_ratio:general:00587457:2025",
+   "type": "meaning",
+   "lesson_key": "current_ratio",
+   "stem": "갤럭시아머니트리 면접을 준비하며 2025년 숫자를 보니 유동비율이 128.9%로 나와 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자본 100원당 부채가 128.9원이에요",
+    "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 128.9원이에요",
+    "3개월 안에 갚을 빚 100원당 현금이 128.9원이에요",
+    "전체 부채 100원당 전체 자산이 128.9원이에요"
+   ],
+   "answer": "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 128.9원이에요",
+   "explanation": "유동비율은 1년 안에 갚을 빚 대비 1년 안에 현금화할 수 있는 자산을 보는 비율이라, 128.9%는 그 빚 100원당 자산이 128.9원이라는 뜻이에요. '전체 부채 100원당 전체 자산' 보기는 기간 구분 없이 모든 걸 넣어서 달라요. '유동'이라는 말이 1년 안이라는 뜻이라는 것, 같이 기억해 둬요!",
+   "evidence": [
+    {
+     "company": "갤럭시아머니트리",
+     "year": 2025,
+     "label": "유동비율",
+     "display": "128.9%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001081"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_liquidity_ratio:finance:fb146:2025",
+   "type": "meaning",
+   "lesson_key": "sb_liquidity_ratio",
+   "stem": "NH저축은행 면접을 앞두고 2025년 공시를 보니 유동성비율이 118.0%로 적혀 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "받은 예금 100원당 대출이 118.0원이에요",
+    "자본 100원당 부채가 118.0원이에요",
+    "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 118.0원이에요",
+    "1년 안에 갚을 빚 100원당 자산이 118.0원이에요"
+   ],
+   "answer": "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 118.0원이에요",
+   "explanation": "저축은행 유동성비율은 3개월 안에 내줘야 할 부채를 분모로, 3개월 안에 쓸 수 있는 자산을 분자로 놓은 비율이라, 118.0%는 그 부채 100원당 자산이 118.0원이라는 뜻이에요. '1년 안에 갚을 빚' 보기는 일반 회사 유동비율의 기준이고, '예금 100원당 대출'은 예대율이에요. 이름이 비슷해도 기준 기간을 꼭 확인해요!",
+   "evidence": [
+    {
+     "company": "NH저축은행",
+     "year": 2025,
+     "label": "유동성비율",
+     "display": "118.0%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_substandard_ratio:finance:fb073:2025",
+   "type": "meaning",
+   "lesson_key": "sb_substandard_ratio",
+   "stem": "한국투자저축은행에 대해 알아보다가 2025년 고정이하여신비율이 11.6%라는 숫자를 봤어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "전체 대출 100원 중 11.6원이 소액신용대출이에요",
+    "자본 100원당 대출이 11.6원이에요",
+    "전체 예금 100원 중 11.6원이 인출됐어요",
+    "전체 대출 100원 중 11.6원이 고정이하(부실 우려)로 분류됐어요"
+   ],
+   "answer": "전체 대출 100원 중 11.6원이 고정이하(부실 우려)로 분류됐어요",
+   "explanation": "고정이하여신비율은 전체 대출을 분모로 두고, 그중 고정이하(부실 우려)로 분류된 대출이 얼마인지 보는 비율이에요. 그래서 11.6%는 전체 대출 100원 중 11.6원이 고정이하로 분류됐다는 뜻이에요. '소액신용대출' 보기는 분모는 같지만 분자가 대출의 종류라 달라요. 이름의 '고정이하'가 곧 분자라고 기억해요!",
+   "evidence": [
+    {
+     "company": "한국투자저축은행",
+     "year": 2025,
+     "label": "고정이하여신비율",
+     "display": "11.6%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:debt_ratio:general:01311055:2025",
+   "type": "meaning",
+   "lesson_key": "debt_ratio",
+   "stem": "면접 준비로 쿠콘의 재무제표를 보다가 2025년 부채비율이 83.9%라는 걸 발견했어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자본 100원당 부채가 83.9원이에요",
+    "부채 100원당 자본이 83.9원이에요",
+    "매출 100원당 부채가 83.9원이에요",
+    "자산 100원당 부채가 83.9원이에요"
+   ],
+   "answer": "자본 100원당 부채가 83.9원이에요",
+   "explanation": "부채비율은 부채를 자본으로 나눈 값이라서, 83.9%는 자본 100원당 부채가 83.9원이라는 뜻이에요. 분모를 자산으로 착각하면 '자산 100원당 부채' 보기를 고르기 쉬운데, 그건 부채비율이 아니라 다른 지표예요. 나눗셈의 아래쪽이 자본이라는 것만 기억해 두자!",
+   "evidence": [
+    {
+     "company": "쿠콘",
+     "year": 2025,
+     "label": "부채비율",
+     "display": "83.9%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001041"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:equity_ratio:general:00363769:2025",
+   "type": "meaning",
+   "lesson_key": "equity_ratio",
+   "stem": "NICE인프라를 살펴보는데 2025년 자기자본비율이 31.3%라고 나와 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자산 100원 중 31.3원이 자본(자기 돈)이에요",
+    "매출 100원 중 31.3원이 이익이에요",
+    "부채 100원당 자본이 31.3원이에요",
+    "자산 100원 중 31.3원이 부채(빌린 돈)예요"
+   ],
+   "answer": "자산 100원 중 31.3원이 자본(자기 돈)이에요",
+   "explanation": "자기자본비율은 자본을 자산으로 나눈 값이라, 31.3%는 자산 100원 중 31.3원이 자기 돈(자본)이라는 뜻이에요. '자산 100원 중 31.3원이 부채'라는 보기는 분자를 거꾸로 본 거라 헷갈리기 쉬워요. 이름에 '자기자본'이 들어 있으니 분자가 자본이라고 떠올리면 돼요!",
+   "evidence": [
+    {
+     "company": "NICE인프라",
+     "year": 2025,
+     "label": "자기자본비율",
+     "display": "31.3%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001581"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_liquidity_ratio:finance:fb090:2025",
+   "type": "meaning",
+   "lesson_key": "sb_liquidity_ratio",
+   "stem": "동원제일저축은행 면접을 앞두고 경영공시를 보니 2025년 유동성비율이 221.0%예요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "받은 예금 100원당 대출이 221.0원이에요",
+    "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 221.0원이에요",
+    "자본 100원당 부채가 221.0원이에요",
+    "1년 안에 갚을 빚 100원당 자산이 221.0원이에요"
+   ],
+   "answer": "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 221.0원이에요",
+   "explanation": "저축은행의 유동성비율은 3개월 안에 내줘야 할 부채를 분모로, 3개월 안에 쓸 수 있는 자산을 분자로 놓은 값이에요. 일반 회사의 유동비율처럼 '1년 안에 갚을 빚' 기준으로 착각하기 쉬운데, 저축은행은 기간이 3개월이라는 점이 달라요. 이름도 비슷하니 꼭 구분해 두자!",
+   "evidence": [
+    {
+     "company": "동원제일저축은행",
+     "year": 2025,
+     "label": "유동성비율",
+     "display": "221.0%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_small_loan_delinquency:finance:fb199:2025",
+   "type": "meaning",
+   "lesson_key": "sb_small_loan_delinquency",
+   "stem": "삼호저축은행 자료를 살펴보다가 2025년 소액신용대출 연체비율이 8.4%라는 숫자를 봤어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "소액신용대출 100원 중 8.4원이 제때 갚아지지 않았어요",
+    "전체 대출 100원 중 8.4원이 연체됐어요",
+    "예금 100원 중 8.4원이 소액 예금이에요",
+    "전체 대출 100원 중 8.4원이 소액신용대출이에요"
+   ],
+   "answer": "소액신용대출 100원 중 8.4원이 제때 갚아지지 않았어요",
+   "explanation": "이 비율의 분모는 전체 대출이 아니라 소액신용대출이에요. 그래서 8.4%는 소액신용대출 100원 중 8.4원이 제때 갚아지지 않았다는 뜻이에요. '전체 대출 100원 중 연체'라는 보기는 분모를 넓게 잡은 거라 틀렸어요!",
+   "evidence": [
+    {
+     "company": "삼호저축은행",
+     "year": 2025,
+     "label": "소액신용대출 연체비율",
+     "display": "8.4%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb122:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "라인저축은행을 공부하는데 2025년 예대율이 93.7%라고 해요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "받은 예금 100원당 내준 대출이 93.7원이에요",
+    "자산 100원 중 93.7원이 대출이에요",
+    "대출 100원 중 93.7원이 연체됐어요",
+    "내준 대출 100원당 받은 예금이 93.7원이에요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 93.7원이에요",
+   "explanation": "예대율은 대출을 예금으로 나눈 값이라, 93.7%는 받은 예금 100원당 내준 대출이 93.7원이라는 뜻이에요. '대출 100원당 예금'은 분자와 분모를 뒤집은 보기라 조심해야 해요. '예'금 대비 '대'출이라고 이름 순서대로 읽으면 쉬워요!",
+   "evidence": [
+    {
+     "company": "라인저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "93.7%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_liquidity_ratio:finance:fb176:2025",
+   "type": "meaning",
+   "lesson_key": "sb_liquidity_ratio",
+   "stem": "인천저축은행 면접 준비 중에 2025년 유동성비율이 144.6%라는 걸 알게 됐어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자본 100원당 부채가 144.6원이에요",
+    "1년 안에 갚을 빚 100원당 자산이 144.6원이에요",
+    "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 144.6원이에요",
+    "받은 예금 100원당 대출이 144.6원이에요"
+   ],
+   "answer": "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 144.6원이에요",
+   "explanation": "저축은행 유동성비율은 3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 얼마인지 보여 줘요. 그래서 144.6%는 그 자산이 144.6원이라는 뜻이에요. '1년 안에 갚을 빚' 보기는 일반 회사의 유동비율 기준이라 여기선 맞지 않아요!",
+   "evidence": [
+    {
+     "company": "인천저축은행",
+     "year": 2025,
+     "label": "유동성비율",
+     "display": "144.6%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:debt_ratio:general:00306454:2025",
+   "type": "meaning",
+   "lesson_key": "debt_ratio",
+   "stem": "한국정보인증의 재무 정보를 보니 2025년 부채비율이 19.8%예요. 면접 전에 정확히 알아 두고 싶은데, 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자본 100원당 부채가 19.8원이에요",
+    "부채 100원당 자본이 19.8원이에요",
+    "매출 100원당 부채가 19.8원이에요",
+    "자산 100원당 부채가 19.8원이에요"
+   ],
+   "answer": "자본 100원당 부채가 19.8원이에요",
+   "explanation": "부채비율은 부채를 자본으로 나눈 값이니까, 19.8%는 자본 100원당 부채가 19.8원이라는 뜻이에요. '부채 100원당 자본'은 분자와 분모를 뒤집은 보기라 헷갈리기 쉬워요. 분모가 자본이라는 것만 기억하면 끝!",
+   "evidence": [
+    {
+     "company": "한국정보인증",
+     "year": 2025,
+     "label": "부채비율",
+     "display": "19.8%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318001623"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_loan_deposit_ratio:finance:fb164:2025",
+   "type": "meaning",
+   "lesson_key": "sb_loan_deposit_ratio",
+   "stem": "진주저축은행 경영공시를 살펴보다가 2025년 예대율 77.5%를 발견했어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "받은 예금 100원당 내준 대출이 77.5원이에요",
+    "자산 100원 중 77.5원이 대출이에요",
+    "내준 대출 100원당 받은 예금이 77.5원이에요",
+    "대출 100원 중 77.5원이 연체됐어요"
+   ],
+   "answer": "받은 예금 100원당 내준 대출이 77.5원이에요",
+   "explanation": "예대율은 예금을 분모로, 대출을 분자로 둔 값이라 77.5%는 받은 예금 100원당 내준 대출이 77.5원이라는 뜻이에요. '대출 100원당 예금'은 순서를 거꾸로 본 거고, '자산 100원 중 대출'은 분모가 아예 달라요. 예금이 기준이라는 것만 잡아 두자!",
+   "evidence": [
+    {
+     "company": "진주저축은행",
+     "year": 2025,
+     "label": "예대율",
+     "display": "77.5%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:current_ratio:general:00595182:2025",
+   "type": "meaning",
+   "lesson_key": "current_ratio",
+   "stem": "아톤을 조사하는데 2025년 유동비율이 322.5%라고 나와요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 322.5원이에요",
+    "3개월 안에 갚을 빚 100원당 현금이 322.5원이에요",
+    "자본 100원당 부채가 322.5원이에요",
+    "전체 부채 100원당 전체 자산이 322.5원이에요"
+   ],
+   "answer": "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 322.5원이에요",
+   "explanation": "유동비율은 1년 안에 갚을 빚(유동부채) 100원당 1년 안에 현금화할 수 있는 자산(유동자산)이 얼마인지 보여 줘요. '3개월' 보기는 저축은행 유동성비율과 섞인 거고, '전체 부채 대비 전체 자산'은 기간 구분이 빠져 있어요. 유동 = 1년이라고 기억하면 쉬워요!",
+   "evidence": [
+    {
+     "company": "아톤",
+     "year": 2025,
+     "label": "유동비율",
+     "display": "322.5%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320001370"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:current_ratio:general:00156956:2025",
+   "type": "meaning",
+   "lesson_key": "current_ratio",
+   "stem": "한국기업평가 면접을 준비하며 재무제표를 보니 2025년 유동비율이 420.0%예요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "3개월 안에 갚을 빚 100원당 현금이 420.0원이에요",
+    "전체 부채 100원당 전체 자산이 420.0원이에요",
+    "자본 100원당 부채가 420.0원이에요",
+    "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 420.0원이에요"
+   ],
+   "answer": "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 420.0원이에요",
+   "explanation": "420.0%는 1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 420.0원이라는 뜻이에요. '전체 부채 100원당 전체 자산'은 1년이라는 기간 기준이 빠져서 틀렸어요. 유동비율은 '1년 안'이라는 짧은 기간만 따로 떼어 본다는 게 핵심이야!",
+   "evidence": [
+    {
+     "company": "한국기업평가",
+     "year": 2025,
+     "label": "유동비율",
+     "display": "420.0%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260326001257"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_liquidity_ratio:finance:fb123:2025",
+   "type": "meaning",
+   "lesson_key": "sb_liquidity_ratio",
+   "stem": "센트럴저축은행 자료를 보다가 2025년 유동성비율이 158.2%라는 걸 봤어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 158.2원이에요",
+    "자본 100원당 부채가 158.2원이에요",
+    "1년 안에 갚을 빚 100원당 자산이 158.2원이에요",
+    "받은 예금 100원당 대출이 158.2원이에요"
+   ],
+   "answer": "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 158.2원이에요",
+   "explanation": "저축은행 유동성비율은 3개월 안에 내줘야 할 부채를 분모로 두고, 3개월 안에 쓸 수 있는 자산을 비교해요. 그래서 158.2%는 그 자산이 158.2원이라는 뜻이에요. 이름이 비슷한 일반 회사 유동비율(1년 기준)과 헷갈리지 않게 조심하자!",
+   "evidence": [
+    {
+     "company": "센트럴저축은행",
+     "year": 2025,
+     "label": "유동성비율",
+     "display": "158.2%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_small_loan_delinquency:finance:fb217:2025",
+   "type": "meaning",
+   "lesson_key": "sb_small_loan_delinquency",
+   "stem": "IBK저축은행 면접을 앞두고 경영공시를 보니 2025년 소액신용대출 연체비율이 9.1%예요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "소액신용대출 100원 중 9.1원이 제때 갚아지지 않았어요",
+    "전체 대출 100원 중 9.1원이 소액신용대출이에요",
+    "예금 100원 중 9.1원이 소액 예금이에요",
+    "전체 대출 100원 중 9.1원이 연체됐어요"
+   ],
+   "answer": "소액신용대출 100원 중 9.1원이 제때 갚아지지 않았어요",
+   "explanation": "분모가 소액신용대출이라서, 9.1%는 소액신용대출 100원 중 9.1원이 제때 갚아지지 않았다는 뜻이에요. '전체 대출 100원 중 9.1원이 소액신용대출'은 연체가 아니라 비중을 말하는 보기라 틀렸어요. 무엇을 무엇으로 나눴는지 먼저 보면 헷갈리지 않아요!",
+   "evidence": [
+    {
+     "company": "IBK저축은행",
+     "year": 2025,
+     "label": "소액신용대출 연체비율",
+     "display": "9.1%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:equity_ratio:general:00336297:2025",
+   "type": "meaning",
+   "lesson_key": "equity_ratio",
+   "stem": "면접 전에 고려신용정보의 재무제표를 살펴보는데, 2025년 자기자본비율이 58.8%라고 나와 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "매출 100원 중 58.8원이 이익이에요",
+    "자산 100원 중 58.8원이 자본(자기 돈)이에요",
+    "부채 100원당 자본이 58.8원이에요",
+    "자산 100원 중 58.8원이 부채(빌린 돈)예요"
+   ],
+   "answer": "자산 100원 중 58.8원이 자본(자기 돈)이에요",
+   "explanation": "자기자본비율은 회사가 가진 전체 자산 가운데 빌리지 않은 자기 돈, 즉 자본이 얼마인지 보여 줘요. 그래서 58.8%는 자산 중 그만큼이 자본이라는 뜻이에요. 자산 중 부채 비중을 묻는 보기와 헷갈리기 쉬운데, 그건 부채비율 쪽 이야기라 방향이 반대랍니다!",
+   "evidence": [
+    {
+     "company": "고려신용정보",
+     "year": 2025,
+     "label": "자기자본비율",
+     "display": "58.8%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260317000717"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_small_loan_delinquency:finance:fb197:2025",
+   "type": "meaning",
+   "lesson_key": "sb_small_loan_delinquency",
+   "stem": "JT저축은행 면접을 준비하며 공시를 보니, 2025년 소액신용대출 연체비율이 1.8%래요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "예금 100원 중 1.8원이 소액 예금이에요",
+    "전체 대출 100원 중 1.8원이 소액신용대출이에요",
+    "소액신용대출 100원 중 1.8원이 제때 갚아지지 않았어요",
+    "전체 대출 100원 중 1.8원이 연체됐어요"
+   ],
+   "answer": "소액신용대출 100원 중 1.8원이 제때 갚아지지 않았어요",
+   "explanation": "이 비율의 분모는 전체 대출이 아니라 '소액신용대출'이에요. 그래서 1.8%는 소액신용대출 가운데 제때 갚지 못한 돈의 비중을 말해요. '전체 대출 중 연체'라는 보기가 비슷해 보이지만, 나누는 기준이 달라서 정답이 아니에요.",
+   "evidence": [
+    {
+     "company": "JT저축은행",
+     "year": 2025,
+     "label": "소액신용대출 연체비율",
+     "display": "1.8%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:debt_ratio:general:01563667:2025",
+   "type": "meaning",
+   "lesson_key": "debt_ratio",
+   "stem": "더즌에 지원하려고 재무 정보를 찾아보니, 2025년 부채비율이 161.7%로 나와 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "부채 100원당 자본이 161.7원이에요",
+    "매출 100원당 부채가 161.7원이에요",
+    "자본 100원당 부채가 161.7원이에요",
+    "자산 100원당 부채가 161.7원이에요"
+   ],
+   "answer": "자본 100원당 부채가 161.7원이에요",
+   "explanation": "부채비율은 부채를 자본으로 나눈 값이라, 161.7%는 자기 돈 대비 빌린 돈이 얼마인지 보여 줘요. 분모를 자산으로 착각하기 쉬운데, 자산으로 나누는 건 부채비율이 아니에요. 분모가 자본이라는 것만 기억하면 끝!",
+   "evidence": [
+    {
+     "company": "더즌",
+     "year": 2025,
+     "label": "부채비율",
+     "display": "161.7%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260320000486"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_substandard_ratio:finance:fb149:2025",
+   "type": "meaning",
+   "lesson_key": "sb_substandard_ratio",
+   "stem": "스카이저축은행 면접을 앞두고 경영공시를 읽다 보니, 2025년 고정이하여신비율이 19.1%라고 해요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "전체 대출 100원 중 19.1원이 고정이하(부실 우려)로 분류됐어요",
+    "자본 100원당 대출이 19.1원이에요",
+    "전체 대출 100원 중 19.1원이 소액신용대출이에요",
+    "전체 예금 100원 중 19.1원이 인출됐어요"
+   ],
+   "answer": "전체 대출 100원 중 19.1원이 고정이하(부실 우려)로 분류됐어요",
+   "explanation": "고정이하여신비율은 전체 대출 가운데 '고정·회수의문·추정손실'처럼 부실 우려로 분류된 대출의 비중이에요. 그래서 19.1%는 전체 대출 중 그만큼이 고정이하로 분류됐다는 뜻이에요. 소액신용대출 비중과는 전혀 다른 지표니까 헷갈리지 마!",
+   "evidence": [
+    {
+     "company": "스카이저축은행",
+     "year": 2025,
+     "label": "고정이하여신비율",
+     "display": "19.1%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_liquidity_ratio:finance:fb195:2025",
+   "type": "meaning",
+   "lesson_key": "sb_liquidity_ratio",
+   "stem": "예가람저축은행에 대해 알아보다가 2025년 유동성비율이 384.3%라는 걸 발견했어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "1년 안에 갚을 빚 100원당 자산이 384.3원이에요",
+    "자본 100원당 부채가 384.3원이에요",
+    "받은 예금 100원당 대출이 384.3원이에요",
+    "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 384.3원이에요"
+   ],
+   "answer": "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 384.3원이에요",
+   "explanation": "저축은행의 유동성비율은 석 달 안에 내줘야 할 부채 대비 석 달 안에 쓸 수 있는 자산을 비교해요. 일 년 기준으로 보는 보기는 일반 회사의 '유동비율'과 섞인 설명이라 틀렸어요. 기간이 석 달이라는 점이 핵심이에요!",
+   "evidence": [
+    {
+     "company": "예가람저축은행",
+     "year": 2025,
+     "label": "유동성비율",
+     "display": "384.3%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:current_ratio:general:00331016:2025",
+   "type": "meaning",
+   "lesson_key": "current_ratio",
+   "stem": "에프앤가이드 면접을 준비하며 재무제표를 보니, 2025년 유동비율이 262.6%로 적혀 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "전체 부채 100원당 전체 자산이 262.6원이에요",
+    "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 262.6원이에요",
+    "자본 100원당 부채가 262.6원이에요",
+    "3개월 안에 갚을 빚 100원당 현금이 262.6원이에요"
+   ],
+   "answer": "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 262.6원이에요",
+   "explanation": "유동비율은 일 년 안에 갚을 빚(유동부채) 대비 일 년 안에 현금으로 바꿀 수 있는 자산(유동자산)을 비교해요. 전체 부채와 전체 자산을 비교하는 보기는 기간 구분이 빠져 있어서 틀렸어요. '유동'은 일 년 안이라는 뜻이라고 기억해 둬!",
+   "evidence": [
+    {
+     "company": "에프앤가이드",
+     "year": 2025,
+     "label": "유동비율",
+     "display": "262.6%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260309001578"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_substandard_ratio:finance:fb059:2025",
+   "type": "meaning",
+   "lesson_key": "sb_substandard_ratio",
+   "stem": "안양저축은행 지원을 앞두고 공시를 살펴보니, 2025년 고정이하여신비율이 3.7%라고 나와요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "전체 대출 100원 중 3.7원이 고정이하(부실 우려)로 분류됐어요",
+    "자본 100원당 대출이 3.7원이에요",
+    "전체 대출 100원 중 3.7원이 소액신용대출이에요",
+    "전체 예금 100원 중 3.7원이 인출됐어요"
+   ],
+   "answer": "전체 대출 100원 중 3.7원이 고정이하(부실 우려)로 분류됐어요",
+   "explanation": "고정이하여신비율은 전체 대출 중 부실 우려(고정이하)로 분류된 대출이 얼마인지 보여 줘요. 그래서 3.7%는 전체 대출에서 그만큼이 고정이하로 분류됐다는 뜻이에요. 분모가 자본이나 예금인 보기는 이 지표와 상관없어요.",
+   "evidence": [
+    {
+     "company": "안양저축은행",
+     "year": 2025,
+     "label": "고정이하여신비율",
+     "display": "3.7%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_substandard_ratio:finance:fb225:2025",
+   "type": "meaning",
+   "lesson_key": "sb_substandard_ratio",
+   "stem": "하나저축은행 면접을 준비하면서 경영공시를 보니, 2025년 고정이하여신비율이 10.6%래요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "전체 대출 100원 중 10.6원이 소액신용대출이에요",
+    "전체 예금 100원 중 10.6원이 인출됐어요",
+    "전체 대출 100원 중 10.6원이 고정이하(부실 우려)로 분류됐어요",
+    "자본 100원당 대출이 10.6원이에요"
+   ],
+   "answer": "전체 대출 100원 중 10.6원이 고정이하(부실 우려)로 분류됐어요",
+   "explanation": "이 지표는 전체 대출을 분모로 놓고, 그중 부실 우려(고정이하)로 분류된 대출의 비중을 계산해요. 그래서 10.6%는 전체 대출 중 그만큼이 고정이하라는 뜻이에요. '소액신용대출 비중'은 대출 종류를 나눈 것이라 이 지표와 달라요.",
+   "evidence": [
+    {
+     "company": "하나저축은행",
+     "year": 2025,
+     "label": "고정이하여신비율",
+     "display": "10.6%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:current_ratio:general:01445024:2025",
+   "type": "meaning",
+   "lesson_key": "current_ratio",
+   "stem": "한패스에 지원하려고 재무 정보를 찾아보니, 2025년 유동비율이 136.8%라고 해요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자본 100원당 부채가 136.8원이에요",
+    "전체 부채 100원당 전체 자산이 136.8원이에요",
+    "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 136.8원이에요",
+    "3개월 안에 갚을 빚 100원당 현금이 136.8원이에요"
+   ],
+   "answer": "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 136.8원이에요",
+   "explanation": "유동비율은 일 년 안에 갚을 빚 대비 일 년 안에 현금화할 수 있는 자산을 비교한 값이에요. '석 달 안 빚 대비 현금'은 기간도 자산 범위도 달라서 틀렸어요. 자본 대비 부채는 부채비율이니 이것도 다른 지표예요!",
+   "evidence": [
+    {
+     "company": "한패스",
+     "year": 2025,
+     "label": "유동비율",
+     "display": "136.8%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327001386"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_small_loan_delinquency:finance:fb107:2025",
+   "type": "meaning",
+   "lesson_key": "sb_small_loan_delinquency",
+   "stem": "참저축은행 면접을 앞두고 공시를 읽어 보니, 2025년 소액신용대출 연체비율이 5.7%로 나와요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "전체 대출 100원 중 5.7원이 소액신용대출이에요",
+    "예금 100원 중 5.7원이 소액 예금이에요",
+    "전체 대출 100원 중 5.7원이 연체됐어요",
+    "소액신용대출 100원 중 5.7원이 제때 갚아지지 않았어요"
+   ],
+   "answer": "소액신용대출 100원 중 5.7원이 제때 갚아지지 않았어요",
+   "explanation": "분모가 '소액신용대출'이라서, 5.7%는 소액신용대출 가운데 제때 갚지 못한 돈의 비중이에요. '전체 대출 중 연체'는 분모가 전체 대출이라 다른 이야기예요. 이름에 붙은 대출 종류가 곧 분모라고 생각하면 쉬워요!",
+   "evidence": [
+    {
+     "company": "참저축은행",
+     "year": 2025,
+     "label": "소액신용대출 연체비율",
+     "display": "5.7%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_liquidity_ratio:finance:fb107:2025",
+   "type": "meaning",
+   "lesson_key": "sb_liquidity_ratio",
+   "stem": "참저축은행 공시를 더 살펴보니 2025년 유동성비율이 127.9%라고 적혀 있어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "받은 예금 100원당 대출이 127.9원이에요",
+    "1년 안에 갚을 빚 100원당 자산이 127.9원이에요",
+    "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 127.9원이에요",
+    "자본 100원당 부채가 127.9원이에요"
+   ],
+   "answer": "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 127.9원이에요",
+   "explanation": "저축은행 유동성비율은 석 달 안에 내줘야 할 부채 대비 석 달 안에 쓸 수 있는 자산을 비교해요. 일 년 기준 보기는 일반 회사의 유동비율과 헷갈린 설명이에요. 예금 대비 대출은 예대율 쪽 개념이라 이것도 아니에요!",
+   "evidence": [
+    {
+     "company": "참저축은행",
+     "year": 2025,
+     "label": "유동성비율",
+     "display": "127.9%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:op_margin:general:00156956:2025",
+   "type": "meaning",
+   "lesson_key": "op_margin",
+   "stem": "한국기업평가 면접을 준비하며 손익계산서를 보니, 2025년 영업이익률이 31.4%라고 해요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자산 100원당 영업이익이 31.4원이에요",
+    "매출 100원당 영업이익이 31.4원이에요",
+    "영업이익이 작년보다 31.4% 늘었어요",
+    "매출 100원당 현금이 31.4원 들어왔어요"
+   ],
+   "answer": "매출 100원당 영업이익이 31.4원이에요",
+   "explanation": "영업이익률은 영업이익을 매출로 나눈 값이라, 31.4%는 매출 대비 본업으로 남긴 이익의 비중이에요. '작년보다 늘었다'는 보기는 증가율 이야기라 전혀 다른 개념이에요. 분모가 자산이면 이익률이 아니라 수익성 지표 중 다른 거랍니다!",
+   "evidence": [
+    {
+     "company": "한국기업평가",
+     "year": 2025,
+     "label": "영업이익률",
+     "display": "31.4%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260326001257"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:equity_ratio:general:00763701:2025",
+   "type": "meaning",
+   "lesson_key": "equity_ratio",
+   "stem": "면접 준비로 헥토파이낸셜의 재무제표를 살펴보다가 2025년 자기자본비율이 34.1%라는 걸 봤어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자산 100원 중 34.1원이 자본(자기 돈)이에요",
+    "부채 100원당 자본이 34.1원이에요",
+    "자산 100원 중 34.1원이 부채(빌린 돈)예요",
+    "매출 100원 중 34.1원이 이익이에요"
+   ],
+   "answer": "자산 100원 중 34.1원이 자본(자기 돈)이에요",
+   "explanation": "자기자본비율은 자본을 자산으로 나눈 값이라서, 34.1%는 자산 100원 중 34.1원이 자본(자기 돈)이라는 뜻이에요. 부채 100원당 자본으로 읽으면 분모가 달라져서 틀려요. 자산 중 부채 몫은 부채비중이니까 헷갈리지 마요!",
+   "evidence": [
+    {
+     "company": "헥토파이낸셜",
+     "year": 2025,
+     "label": "자기자본비율",
+     "display": "34.1%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319001380"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:op_margin:general:00634728:2025",
+   "type": "meaning",
+   "lesson_key": "op_margin",
+   "stem": "이크레더블 면접을 앞두고 회사 실적을 찾아보니 2025년 영업이익률이 30.8%라고 나와 있어요. 이 숫자는 어떤 뜻일까요?",
+   "options": [
+    "매출 100원당 현금이 30.8원 들어왔어요",
+    "매출 100원당 영업이익이 30.8원이에요",
+    "영업이익이 작년보다 30.8% 늘었어요",
+    "자산 100원당 영업이익이 30.8원이에요"
+   ],
+   "answer": "매출 100원당 영업이익이 30.8원이에요",
+   "explanation": "영업이익률은 영업이익을 매출로 나눈 값이라 매출 100원당 영업이익이 30.8원이라는 뜻이에요. 작년보다 늘어난 정도는 증가율이고, 자산으로 나누면 다른 지표가 돼요. 분모가 매출인지 먼저 확인해 봐요!",
+   "evidence": [
+    {
+     "company": "이크레더블",
+     "year": 2025,
+     "label": "영업이익률",
+     "display": "30.8%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260318000576"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_small_loan_delinquency:finance:fb216:2025",
+   "type": "meaning",
+   "lesson_key": "sb_small_loan_delinquency",
+   "stem": "대신저축은행 지원을 준비하며 공시 자료를 보니 2025년 소액신용대출 연체비율이 7.4%예요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "전체 대출 100원 중 7.4원이 연체됐어요",
+    "예금 100원 중 7.4원이 소액 예금이에요",
+    "소액신용대출 100원 중 7.4원이 제때 갚아지지 않았어요",
+    "전체 대출 100원 중 7.4원이 소액신용대출이에요"
+   ],
+   "answer": "소액신용대출 100원 중 7.4원이 제때 갚아지지 않았어요",
+   "explanation": "이 비율의 분모는 전체 대출이 아니라 소액신용대출이에요. 그래서 소액신용대출 100원 중 7.4원이 제때 갚아지지 않았다는 뜻이에요. 전체 대출에서 연체된 비중이나 소액대출이 차지하는 비중과는 다른 이야기라 헷갈리지 마요!",
+   "evidence": [
+    {
+     "company": "대신저축은행",
+     "year": 2025,
+     "label": "소액신용대출 연체비율",
+     "display": "7.4%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_substandard_ratio:finance:fb175:2025",
+   "type": "meaning",
+   "lesson_key": "sb_substandard_ratio",
+   "stem": "인성저축은행 면접을 준비하면서 경영공시를 읽다가 2025년 고정이하여신비율 6.8%를 발견했어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "전체 대출 100원 중 6.8원이 소액신용대출이에요",
+    "자본 100원당 대출이 6.8원이에요",
+    "전체 예금 100원 중 6.8원이 인출됐어요",
+    "전체 대출 100원 중 6.8원이 고정이하(부실 우려)로 분류됐어요"
+   ],
+   "answer": "전체 대출 100원 중 6.8원이 고정이하(부실 우려)로 분류됐어요",
+   "explanation": "고정이하여신비율은 전체 대출 중 고정·회수의문·추정손실로 분류된 대출의 비중이에요. 그래서 전체 대출 100원 중 6.8원이 고정이하(부실 우려)로 분류됐다는 뜻이에요. 소액신용대출 비중이나 예금 인출과는 관계없는 지표랍니다!",
+   "evidence": [
+    {
+     "company": "인성저축은행",
+     "year": 2025,
+     "label": "고정이하여신비율",
+     "display": "6.8%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:current_ratio:general:01466832:2025",
+   "type": "meaning",
+   "lesson_key": "current_ratio",
+   "stem": "라피치에 대해 알아보다가 2025년 유동비율이 326.4%라는 숫자를 봤어요. 면접에서 물어볼 수도 있는데, 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "3개월 안에 갚을 빚 100원당 현금이 326.4원이에요",
+    "전체 부채 100원당 전체 자산이 326.4원이에요",
+    "자본 100원당 부채가 326.4원이에요",
+    "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 326.4원이에요"
+   ],
+   "answer": "1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 326.4원이에요",
+   "explanation": "유동비율은 유동자산을 유동부채로 나눈 값이라, 1년 안에 갚을 빚 100원당 1년 안에 현금화할 수 있는 자산이 326.4원이라는 뜻이에요. 기준은 3개월이 아니라 1년이고, 전체 부채·자산을 비교하는 것도 아니에요. 기간과 분모를 꼭 챙겨 봐요!",
+   "evidence": [
+    {
+     "company": "라피치",
+     "year": 2025,
+     "label": "유동비율",
+     "display": "326.4%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260311003697"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_small_loan_delinquency:finance:fb027:2025",
+   "type": "meaning",
+   "lesson_key": "sb_small_loan_delinquency",
+   "stem": "다올저축은행 면접을 준비하며 공시를 보니 2025년 소액신용대출 연체비율이 3.6%라고 해요. 이 숫자는 어떤 뜻일까요?",
+   "options": [
+    "소액신용대출 100원 중 3.6원이 제때 갚아지지 않았어요",
+    "전체 대출 100원 중 3.6원이 연체됐어요",
+    "예금 100원 중 3.6원이 소액 예금이에요",
+    "전체 대출 100원 중 3.6원이 소액신용대출이에요"
+   ],
+   "answer": "소액신용대출 100원 중 3.6원이 제때 갚아지지 않았어요",
+   "explanation": "분모가 소액신용대출이라서, 소액신용대출 100원 중 3.6원이 제때 갚아지지 않았다는 뜻이에요. 전체 대출 중 연체 비중으로 읽으면 분모가 바뀌어 틀려요. 이름 앞의 '소액신용대출'이 분모라는 힌트예요!",
+   "evidence": [
+    {
+     "company": "다올저축은행",
+     "year": 2025,
+     "label": "소액신용대출 연체비율",
+     "display": "3.6%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:debt_ratio:general:00156956:2025",
+   "type": "meaning",
+   "lesson_key": "debt_ratio",
+   "stem": "한국기업평가 지원을 앞두고 재무 정보를 살펴보니 2025년 부채비율이 24.8%예요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "매출 100원당 부채가 24.8원이에요",
+    "자산 100원당 부채가 24.8원이에요",
+    "자본 100원당 부채가 24.8원이에요",
+    "부채 100원당 자본이 24.8원이에요"
+   ],
+   "answer": "자본 100원당 부채가 24.8원이에요",
+   "explanation": "부채비율은 부채를 자본으로 나눈 값이라 자본 100원당 부채가 24.8원이라는 뜻이에요. 자산으로 나누는 것으로 많이 헷갈리는데, 분모는 자산이 아니라 자본이에요. 거꾸로 부채 100원당 자본으로 읽어도 틀리니 조심해요!",
+   "evidence": [
+    {
+     "company": "한국기업평가",
+     "year": 2025,
+     "label": "부채비율",
+     "display": "24.8%",
+     "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260326001257"
+    }
+   ],
+   "text_source": "llm"
+  },
+  {
+   "key": "kq2:meaning:sb_liquidity_ratio:finance:fb124:2025",
+   "type": "meaning",
+   "lesson_key": "sb_liquidity_ratio",
+   "stem": "스마트저축은행 면접을 준비하며 경영공시를 보다가 2025년 유동성비율 117.2%를 봤어요. 이 숫자는 무슨 뜻일까요?",
+   "options": [
+    "자본 100원당 부채가 117.2원이에요",
+    "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 117.2원이에요",
+    "1년 안에 갚을 빚 100원당 자산이 117.2원이에요",
+    "받은 예금 100원당 대출이 117.2원이에요"
+   ],
+   "answer": "3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 117.2원이에요",
+   "explanation": "저축은행 유동성비율은 3개월 안에 내줘야 할 부채 100원당 3개월 안에 쓸 수 있는 자산이 117.2원이라는 뜻이에요. 일반 회사의 유동비율은 1년 기준이라 기간이 달라요. 예금 대비 대출 비율과도 다른 지표랍니다!",
+   "evidence": [
+    {
+     "company": "스마트저축은행",
+     "year": 2025,
+     "label": "유동성비율",
+     "display": "117.2%",
+     "url": ""
+    }
+   ],
+   "text_source": "llm"
+  }
+ ]
+}
