@@ -18,7 +18,7 @@
 | **담당 역할** | DB 설계(정규화·비정규화 검토), 결측 원인 검증 및 보완, 데이터 분석 |
 | **핵심 기술** | Python, DuckDB, PostgreSQL(Supabase), SQLite, pandas, NumPy, Streamlit, JavaScript, Vercel |
 | **데이터&nbsp;출처** | [Open DART](https://opendart.fss.or.kr/)(핀테크·금융IT 34사 재무·직원 현황), [저축은행중앙회](https://www.fsb.or.kr/)(저축은행 79곳 결산공시)<br>[금감원 FISIS](https://fisis.fss.or.kr/)(저축은행 계정별 원자료), [공공데이터포털](https://www.data.go.kr/)(국민연금 가입 사업장), 카카오 로컬·길찾기 API |
-| **배포 링크** | [바로가기](DEPLOY_URL) |
+| **배포 링크** | [compick-three.vercel.app](https://compick-three.vercel.app) |
 
 이 프로젝트는 취업준비생이 회사를 볼 때 궁금한 **11개 분석 질문**에 답합니다. 질문마다 데이터 성격에 맞는 분석법을 골라 CRISP-DM과 KDD 순서로 접근했습니다.
 
@@ -424,7 +424,7 @@ compick/
 ## 🚀 빠른 시작
 
 ```bash
-git clone https://github.com/GITHUB_USER/compick.git
+git clone https://github.com/David9733/compick.git
 cd compick
 ```
 
