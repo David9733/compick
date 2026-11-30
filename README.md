@@ -27,7 +27,9 @@ DART·저축은행중앙회·금감원 FISIS·국민연금 공시를 DB로 정�
 
 <img width="880" alt="기업 비교와 금융 데이터 분석 시연" src="docs/demo/demo_compare.gif" />
 
-<!-- CHATBOT_GIF -->
+**③ 콕이 챗봇 (Gemini)**: 회사 이름과 질문을 넣으면 DB 숫자를 근거로 답하고 이어서 물어볼 질문을 제안합니다.
+
+<img width="880" alt="챗봇 시연" src="docs/demo/demo_chatbot.gif" />
 
 ---
 
