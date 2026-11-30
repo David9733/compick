@@ -3,7 +3,7 @@
   "framework": null,
   "outputDirectory": "frontend",
   "regions": [
-    "icn1"
+    "syd1"
   ],
   "functions": {
     "api/index.py": {

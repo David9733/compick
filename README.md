@@ -166,7 +166,7 @@ FY2023~2025 공시, DB 2.12.2 기준입니다. 모든 분석은 DB를 읽기 전
 | **ReportLab · Playwright** | 5.1.0 · 1.64.1 | 화면과 같은 리포트 HTML을 A4 PDF로 변환 |
 | **Gemini API** | google-genai 1.47.0 | 챗봇 답변 생성(예비 Claude → Groq). 숫자는 DB 값을 사실로 따로 전달 |
 | **Supabase (PostgreSQL)** | - | 배포판 DB. 분석 DB 3개를 스키마 3개로 옮기고(`tools/migrate_duckdb_to_supabase.py`), 회원·커뮤니티·세션 테이블은 RLS로 공개 API 차단 |
-| **Vercel** | Python 서버리스 | `api/index.py` 하나로 기업 자료·회원·챗봇·출퇴근·뉴스 API 제공, 서울 리전(icn1) |
+| **Vercel** | Python 서버리스 | `api/index.py` 하나로 기업 자료·회원·챗봇·출퇴근·뉴스 API 제공, Supabase와 같은 리전(syd1) |
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
@@ -371,7 +371,7 @@ flowchart LR
 ```mermaid
 flowchart LR
     U[브라우저] -->|정적 화면| V[Vercel CDN<br/>frontend/]
-    U -->|/api/*| F[Vercel Python 함수<br/>api/index.py · icn1]
+    U -->|/api/*| F[Vercel Python 함수<br/>api/index.py · syd1]
     F -->|기업 재무·고용 읽기| S1[(Supabase<br/>compick_general · compick_finance · compick_fisis)]
     F -->|회원·커뮤니티·세션 읽기/쓰기| S2[(Supabase<br/>public 스키마 · RLS)]
     D[(DuckDB 3개<br/>db/*.duckdb)] -.->|tools/migrate_duckdb_to_supabase.py| S1

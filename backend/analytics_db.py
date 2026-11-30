@@ -124,7 +124,10 @@ def _open():
     if not url:
         raise DataSourceError('COMPICK_DATA_SOURCE=supabase 인데 DATABASE_URL이 비어 있어요.')
     # 읽기만 하므로 autocommit. prepare_threshold=None: Supabase 트랜잭션 풀러와 충돌하지 않게
-    return psycopg.connect(url, autocommit=True, prepare_threshold=None, connect_timeout=10)
+    con = psycopg.connect(url, autocommit=True, prepare_threshold=None, connect_timeout=10)
+    # Supabase 풀러는 extra_float_digits=0(유효숫자 15자리)으로 실수를 보낸다. DuckDB와 같은 값이 나오게 전체 자릿수로 받는다
+    con.execute('SET extra_float_digits = 3')
+    return con
 
 
 class _Result:
