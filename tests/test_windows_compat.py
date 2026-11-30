@@ -27,7 +27,7 @@ def test_app_code_names_encoding_for_every_text_file():
 
 
 def test_windows_batch_files_use_crlf():
-    for name in ('START_WINDOWS.bat', 'set_api_keys.bat'):
+    for name in ('START_WINDOWS.bat', 'tools/set_api_keys.bat'):
         raw = (ROOT / name).read_bytes()
         assert raw.count(b'\n') == raw.count(b'\r\n') > 0, name
 

@@ -300,5 +300,5 @@ flowchart LR
 - ERD · 테이블 명세서: DuckDB 3개와 SQLite 2개의 전체 테이블·열·키
 - DB 적재 규정: 값 상태 코드, 결측 처리, 정규화·비정규화 규칙
 - [데이터 분석 기록](../analysis/analysis.md): 질문 1~11의 KDD 과정, 결과, 검증과 재현 스크립트 ([scripts](../analysis/scripts), [outputs](../analysis/outputs))
-- [수집·필터 코드 안내](../data_pipeline/00_안내.md)
-- [로컬 실행·API 키 가이드](실행가이드.md)
+- [수집·필터 코드 안내](../data_pipeline/README.md)
+- [로컬 실행·API 키 가이드](RUN_GUIDE.md)

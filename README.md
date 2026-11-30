@@ -23,13 +23,13 @@ DART·저축은행중앙회·금감원 FISIS·국민연금 공시를 DB로 정�
 
 <img width="880" alt="내 점수표 시연" src="docs/demo/demo_scorecard.gif" />
 
-**② 두 회사 비교 → 금융 데이터 분석**: 기준별 기여 점수와 공시 원값을 나란히 보고, 이익·현금 산점도와 3개년 변화를 확인합니다.
+**② 두 회사 비교**: 같은 업권 두 회사의 내 점수, 기준별 기여 점수, 공시 원값을 나란히 놓고 더 나은 쪽을 표시합니다.
 
-<img width="880" alt="기업 비교와 금융 데이터 분석 시연" src="docs/demo/demo_compare.gif" />
+<img width="880" alt="두 회사 비교 시연" src="docs/demo/demo_compare.gif" />
 
-**③ 콕이 챗봇 (Gemini)**: 회사 이름과 질문을 넣으면 DB 숫자를 근거로 답하고 이어서 물어볼 질문을 제안합니다.
+**③ 금융 데이터 분석**: 핀테크 34곳의 순이익률–영업현금흐름률 산점도에서 기업을 바꿔 위치를 보고, 3개년 영업이익 변화와 저축은행 금리차·대손비용률 추이를 확인합니다.
 
-<img width="880" alt="챗봇 시연" src="docs/demo/demo_chatbot.gif" />
+<img width="880" alt="금융 데이터 분석 시연" src="docs/demo/demo_analysis.gif" />
 
 ---
 
@@ -100,7 +100,7 @@ python launcher.py        # Windows: START_WINDOWS.bat 더블클릭 / macOS: STA
 
 | 환경변수 | 기능 | 발급 (무료) |
 |---|---|---|
-| `GEMINI_API_KEY` | 콕이 챗봇 | [Google AI Studio](https://aistudio.google.com/apikey) → Create API key |
+| `GEMINI_API_KEY` | 챗봇 | [Google AI Studio](https://aistudio.google.com/apikey) → Create API key |
 | `KAKAO_REST_API_KEY` | 출퇴근 길찾기 | [Kakao Developers](https://developers.kakao.com) → 앱 만들기 → 앱 키의 **REST API 키**, 카카오맵 사용 설정 ON |
 
 ### 4) 내 Supabase·Vercel로 배포
@@ -123,9 +123,11 @@ compick/
 ├─ backend/         점수·리포트·챗봇·출퇴근·커뮤니티, DB 어댑터
 ├─ frontend/        화면 (HTML/CSS/JS)
 ├─ api/index.py     Vercel 서버 함수
-├─ tools/           Supabase 이관, 로컬 배포 시험 서버
+├─ company_report/  기업 분석 리포트(HTML·PDF) 생성기
+├─ report_inputs/   리포트용 고용·급여 입력값
+├─ tools/           Supabase 이관, API 키 설정, 로컬 배포 시험 서버
 ├─ tests/           자동 테스트
-└─ docs/            시연 GIF·캡처, 상세 문서
+└─ docs/            시연 GIF, 상세 문서, 실행 가이드, 팀 작업 기록(team-notes)
 ```
 
 ## ⚠️ 한계

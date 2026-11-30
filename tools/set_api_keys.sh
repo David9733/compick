@@ -3,7 +3,7 @@
 # GEMINI_API_KEY(챗봇), KAKAO_REST_API_KEY(출퇴근), ANTHROPIC_API_KEY(챗봇 예비), OPINET_API_KEY(기름값)를 입력받아 .env 파일에 안전하게 저장합니다.
 # 빈칸으로 두고 Enter를 누르면 기존 값을 그대로 유지하거나 건너뜁니다.
 set -euo pipefail
-cd "$(dirname "$0")"
+cd "$(dirname "$0")/.."
 
 clean_key() {
   local kname="$1"
