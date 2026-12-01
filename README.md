@@ -401,7 +401,7 @@ COMPICK_DATA_SOURCE=supabase                # 배포판만
 
 | 기준 | 핀테크와 금융IT 34사 | 저축은행 79곳 |
 |---|---|---|
-| 회사와 사업 | 7개 재무지표 E70 점수 가중합 (성장 15, 수익 31, 재무구조 31, 현금 23) | 9지표 중간순위 백분위 (수익 15, 건전성 40, 자본 30, 유동성 15) |
+| 회사와 사업 | 7개 재무지표 E70 점수 가중합<br>(성장 15, 수익 31, 재무구조 31, 현금 23) | 9지표 중간순위 백분위<br>(수익 15, 건전성 40, 자본 30, 유동성 15) |
 | 고용 | 정규직 비율 20, 근속 40, 국민연금 상실률 40 | H4 고용 참고점수 |
 | 급여 | 공시 평균급여 백분위 | 국민연금 기준 추정 연봉 백분위 |
 | 출퇴근 | 편도 30분 100점 → 90분 0점 | 같음 |
@@ -430,4 +430,7 @@ compick/
 
 </details>
 
-- [분석 기록 전체 (analysis.md)](analysis/analysis.md), [상세 문서](docs/PROJECT_DETAILS.md), [로컬 실행 가이드](docs/RUN_GUIDE.md)
+- [분석 기록 전체 (analysis.md)](analysis/analysis.md)
+- [상세 문서](docs/PROJECT_DETAILS.md)
+- [로컬 실행 가이드](docs/RUN_GUIDE.md)
+- [테스트 관리 표 (엑셀)](docs/test_management.xlsx)
