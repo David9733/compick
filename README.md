@@ -412,25 +412,7 @@ COMPICK_DATA_SOURCE=supabase                # 배포판만
 
 </details>
 
-<details>
-<summary>폴더 구조 보기</summary>
-
-```text
-compick/
-├─ analysis/        데이터 분석 11개 질문: 기록, 재현 스크립트, 결과
-├─ data_pipeline/   DART, 중앙회, FISIS, 국민연금 수집, 필터, 적재 코드
-├─ db/              분석 DB (DuckDB 3개)
-├─ backend/         점수, 리포트, 챗봇, 출퇴근, 커뮤니티, DB 어댑터
-├─ frontend/        화면 (HTML/CSS/JS)
-├─ api/             Vercel 서버 함수
-├─ tools/           Supabase 이관, API 키 설정
-├─ tests/           자동 테스트
-└─ docs/            시연 GIF, 상세 문서, 팀 작업 기록
-```
-
-</details>
-
 - [분석 기록 전체 (analysis.md)](analysis/analysis.md)
 - [상세 문서](docs/PROJECT_DETAILS.md)
 - [로컬 실행 가이드](docs/RUN_GUIDE.md)
-- [테스트 관리 표 보기 (엑셀 다운로드)](https://github.com/David9733/compick/raw/main/docs/test_management.xlsx)
+- [테스트 관리 표 보기](https://github.com/David9733/compick/raw/main/docs/test_management.xlsx)
