@@ -1,4 +1,4 @@
-<img width="1344" alt="COMPICK" src="docs/images/hero.png" />
+<img width="1344" alt="COMPICK" src="docs/images/banner.png" />
 
 # COMPICK
 
