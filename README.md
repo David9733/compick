@@ -217,7 +217,7 @@ DuckDB 3개에 **3정규형 원본과 화면용 테이블**로 적재하고, 배
 | 5 | 이익과<br>영업현금흐름 | 부호 조합, Spearman | 흑자 3곳 현금 음수 | [Sloan (1996)](https://www.jstor.org/stable/248290)<br>[Dechow (1994)](https://doi.org/10.1016/0165-4101(94)90016-7) |
 | 6 | 평균급여와<br>근속, 규모 | Spearman, Holm | 근속과 약한 경향 | [Brown & Medoff (1989)](https://doi.org/10.1086/261642)<br>[Topel (1991)](https://doi.org/10.1086/261744) |
 | 7 | 핀테크 재무 유형 | PCA, k-means | 유형 없음 | [Gupta & Huefner (1972)](https://doi.org/10.2307/2490219) |
-| 8 | 저축은행 영업 유형 | PCA, k-means | 유형 없음,<br>규모 연속 | [Roengpitya, Tarashev & Tsatsaronis (2014), BIS](https://www.bis.org/publ/qtrpdf/r_qt1412g.htm) |
+| 8 | 저축은행 영업 유형 | PCA, k-means | 유형 없음,<br>규모 연속 | [Roengpitya,<br>Tarashev & Tsatsaronis (2014), BIS](https://www.bis.org/publ/qtrpdf/r_qt1412g.htm) |
 | 9 | 저축은행 인력, 점포 | 추세, 순열검정 | 기준 불명확, 미사용 | - |
 | 10 | 규모별 건전성 | Kruskal-Wallis | 작은 은행 부실 높음 | [Louzis, Vouldis & Metaxas (2012)](https://doi.org/10.1016/j.jbankfin.2011.10.012) |
 | 11 | 사업 설명이<br>비슷한 회사 | TF-IDF, k-means | 참고용 유형 6개 | [Hoberg & Phillips (2016)](https://doi.org/10.1086/688176) |
