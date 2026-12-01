@@ -13,7 +13,7 @@
 | **진행&nbsp;기간** | 2026.10 ~ 2026.11 (3주) |
 | **팀원** | 5명 |
 | **담당&nbsp;역할** | 분석 방향 설정, 질문 6~11 분석, DB 설계와 품질 검증 |
-| **핵심&nbsp;기술** | Python, SQL(DuckDB), PostgreSQL(Supabase), Streamlit, JavaScript |
+| **핵심&nbsp;기술** | Python, SQL(DuckDB), Streamlit, JavaScript |
 | **데이터** | 핀테크와 금융IT 34사, 저축은행 79곳, 2023~2025 공시, FISIS 원자료 |
 | **배포&nbsp;링크** | [바로가기](https://compick-service.vercel.app/) |
 
