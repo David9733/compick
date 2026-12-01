@@ -222,7 +222,20 @@ DuckDB 3개에 **3정규형 원본과 화면용 테이블**로 적재하고, 배
 | 10 | 규모별 건전성 | Kruskal-Wallis | 작은 은행 부실 높음 | [11](https://doi.org/10.1016/j.jbankfin.2011.10.012) |
 | 11 | 사업 설명이 비슷한 회사 | TF-IDF, k-means | 참고용 유형 6개 | [12](https://doi.org/10.1086/688176) |
 
-근거 논문: [1] [Frank & Goyal (2009)](https://doi.org/10.1111/j.1755-053X.2009.01026.x), [2] [Mann & Whitney (1947)](https://doi.org/10.1214/aoms/1177730491), [3] [Haltiwanger, Jarmin & Miranda (2013)](https://doi.org/10.1162/REST_a_00288), [4] [Burgess, Lane & Stevens (2000)](https://doi.org/10.1086/209967), [5] [Dechow (1994)](https://doi.org/10.1016/0165-4101(94)90016-7), [6] [Sloan (1996)](https://www.jstor.org/stable/248290), [7] [Brown & Medoff (1989)](https://doi.org/10.1086/261642), [8] [Topel (1991)](https://doi.org/10.1086/261744), [9] [Gupta & Huefner (1972)](https://doi.org/10.2307/2490219), [10] [Roengpitya, Tarashev & Tsatsaronis (2014), BIS](https://www.bis.org/publ/qtrpdf/r_qt1412g.htm), [11] [Louzis, Vouldis & Metaxas (2012)](https://doi.org/10.1016/j.jbankfin.2011.10.012), [12] [Hoberg & Phillips (2016)](https://doi.org/10.1086/688176)
+| # | 근거 논문 | 내용 |
+|---|---|---|
+| 1 | [Frank & Goyal (2009)](https://doi.org/10.1111/j.1755-053X.2009.01026.x) | 업종과 부채비율 |
+| 2 | [Mann & Whitney (1947)](https://doi.org/10.1214/aoms/1177730491) | 비모수 검정 |
+| 3 | [Haltiwanger, Jarmin & Miranda (2013)](https://doi.org/10.1162/REST_a_00288) | 기업 성장과 일자리 |
+| 4 | [Burgess, Lane & Stevens (2000)](https://doi.org/10.1086/209967) | 인력 이동과 일자리 증감 |
+| 5 | [Dechow (1994)](https://doi.org/10.1016/0165-4101(94)90016-7) | 이익과 현금흐름 |
+| 6 | [Sloan (1996)](https://www.jstor.org/stable/248290) | 발생액의 지속성 |
+| 7 | [Brown & Medoff (1989)](https://doi.org/10.1086/261642) | 기업 규모와 임금 |
+| 8 | [Topel (1991)](https://doi.org/10.1086/261744) | 근속과 임금 |
+| 9 | [Gupta & Huefner (1972)](https://doi.org/10.2307/2490219) | 재무비율 군집 |
+| 10 | [Roengpitya, Tarashev & Tsatsaronis (2014), BIS](https://www.bis.org/publ/qtrpdf/r_qt1412g.htm) | 은행 사업모델 군집 |
+| 11 | [Louzis, Vouldis & Metaxas (2012)](https://doi.org/10.1016/j.jbankfin.2011.10.012) | 부실채권의 은행별 요인 |
+| 12 | [Hoberg & Phillips (2016)](https://doi.org/10.1086/688176) | 텍스트 유사도 기반 기업 네트워크 |
 
 질문 1번부터 5번은 팀원, 6번부터 11번은 본인이 분석했습니다.
 
