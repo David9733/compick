@@ -12,8 +12,8 @@
 |------|------|
 | **진행 기간** | 2026.10 ~ 2026.11 (3주) |
 | **팀원** | 5명 |
-| **담당 역할** | 분석 질문 11개 설계, 질문 6~11 분석, DB 설계, DB 테스트케이스 43건 작성으로 결측 원인 검증 및 DART 원문 보완 요청 |
-| **분석 도구** | Python, pandas, NumPy, DuckDB(SQL), PostgreSQL(Supabase) |
+| **담당 역할** | 분석 질문 설계, 질문 6~11 분석, DB 설계와 품질 검증 |
+| **핵심 기술** | Python, pandas, NumPy, SQL(DuckDB), PostgreSQL(Supabase), Streamlit, JavaScript |
 | **데이터** | 핀테크와 금융IT 34사, 저축은행 79곳, 2023~2025 공시, FISIS 원자료 146,940행 |
 | **배포 링크** | [바로가기](https://compick-service.vercel.app/) |
 
@@ -173,6 +173,17 @@ DuckDB 3개에 **3정규형 원본 + 화면용 비정규화 테이블(`app_*`)**
 - 순이익-영업CF Spearman ρ 0.49~0.76: 같이 움직이지만 회사별로는 일치하지 않음
 - → 화면: *"매출과 영업이익은 3년 흐름을, 순이익과 영업현금흐름은 함께 보세요"*
 
+### 📈 분석 결과가 반영된 화면 (한국기업평가 예시)
+
+| 기업 분석 보고서: 3개년 매출액과 영업이익 | 이익과 현금이 함께 움직이나요? (34곳 산점도) |
+|:---:|:---:|
+| <img src="docs/images/charts/chart_report_finance.png" width="440" alt="매출액과 영업이익"/> | <img src="docs/images/charts/chart_profit_cash.png" width="440" alt="이익과 현금 산점도"/> |
+| **3개년 흐름: 순이익률과 영업현금흐름률** | **영업이익 변화 분해: 매출 규모 효과와 이익률 효과** |
+| <img src="docs/images/charts/chart_three_year.png" width="440" alt="3개년 흐름"/> | <img src="docs/images/charts/chart_op_change.png" width="440" alt="영업이익 변화 분해"/> |
+
+- 매출, 영업이익의 **3년 흐름**을 같이 보여 주고(질문 4), 순이익과 영업현금흐름의 **차이**를 산점도와 추이로 보여 줍니다(질문 5).
+- 영업이익 변화(+10.4억 원)를 **매출 규모 효과 +2.4억 원**과 **이익률 효과 +8.0억 원**으로 나눠, 이익이 왜 늘었는지 읽게 합니다.
+
 <details>
 <summary>분석 질문 11개 전체 보기</summary>
 
@@ -224,8 +235,31 @@ flowchart LR
 - **결측은 채우지 않고 이유를 저장**: 값마다 상태 코드(`observed`, `not_confirmed`, `exempt`, `presumed_exempt`, `capital_impaired`)를 두고 화면에 "공시 면제", "계산 불가(자본잠식)"처럼 이유를 그대로 표시
 - **원본은 정규화, 화면은 비정규화**: 3정규형 원본(PK, FK) + 조인 없이 읽는 `app_*` 테이블, 정의 뷰 `v_app_*`와 행 단위로 다르면 적재 거부
 - **숫자 정확성 검증**: 표본 12개사 화면과 리포트 숫자 **636/636 원문 일치**, 결측 처리 3층(DB, 계산, 화면) 검증 PASS
-- **테스트**: DB, 화면 테스트케이스 56건(본인 작성 43건)으로 결측과 표시 오류를 찾아 보완, 사용자 흐름 테스트 80건 PASS, 자동 회귀 테스트 487개 PASS
+- **테스트**: 테스트케이스 43건 작성(FAIL 18건, BLOCK 6건 발견), 화면 개선 요청 65건 반영, 사용자 흐름 테스트 80건 PASS, 자동 회귀 테스트 487개 PASS
 - **배포 이관 검증**: DuckDB → Supabase 이관 후 표마다 행 수 대조, 화면용 자료 JSON이 **바이트 단위로 동일**한지 확인
+
+<details>
+<summary>SQL 예시: 점수 순위를 정렬하면 점수가 없는(NULL) 회사가 1등이 된다?</summary>
+
+비전공 팀원에게 "왜 정렬 SQL에 `NULLS LAST`를 꼭 붙여야 하는지" 설명할 때 쓴 예시입니다. 핀테크 34곳 중 2곳(이니텍, 머니무브)은 자료가 부족해 회사 점수가 보류(NULL)됩니다.
+
+```sql
+-- ① 점수 높은 순으로 정렬 (PostgreSQL은 내림차순에서 NULL을 맨 위에 둠)
+SELECT name, company_score
+FROM app_company_card
+ORDER BY company_score DESC;
+-- 결과: 머니무브(NULL), 이니텍(NULL), 이크레더블 82.3, 서울평가정보 78.8 ...  → 점수 없는 회사가 1, 2등
+
+-- ② NULL을 맨 뒤로 보내고, 동점이면 이름순
+SELECT name, company_score
+FROM app_company_card
+ORDER BY company_score DESC NULLS LAST, name;
+-- 결과: 이크레더블 82.3, 서울평가정보 78.8, 한국기업평가 78.5, 인지소프트 76.0 ...
+```
+
+DuckDB는 기본으로 NULL을 뒤로 보내지만 PostgreSQL은 내림차순에서 NULL을 맨 위에 둡니다. 실제로 같은 데이터에서 ①은 DuckDB와 PostgreSQL의 결과가 달랐습니다. 그래서 DB 종류와 상관없이 같은 순위가 나오도록 정렬마다 `NULLS LAST`를 명시했습니다.
+
+</details>
 
 ---
 
@@ -257,6 +291,7 @@ flowchart LR
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ---
 
@@ -264,11 +299,17 @@ flowchart LR
 
 ### 데이터 수집과 정제
 
+- **AI와 협업하기 위한 컬럼 설계** : 손으로 코딩하면 컬럼 이름을 마음대로 지어도 되지만, 바이브 코딩(AI가 코드 작성)에서는 이름이 다르면 AI가 엉뚱한 값을 연결할 위험이 있었습니다. DB 컬럼명을 **OpenAPI 가이드의 응답 키와 똑같이** 맞추고, 작업을 맡길 때 OpenAPI 가이드와 참고자료를 함께 넘겼습니다. 그 결과 비어 있던 값이 상당수 채워졌고, 그래도 들어오지 않은 직원 수는 사업보고서 원문에서 직접 찾았습니다. 남은 결측이 합당한지는 금융 도메인 지식이 있는 팀원과 하나씩 논의해 판단했습니다. AI와 일할 때는 **이름 규칙과 근거 자료를 먼저 맞춰 주는 것**이 결과 품질을 좌우한다는 것을 배웠습니다.
+
 - **원문끼리 숫자가 다름** : 같은 항목인데 공시마다 값이 달랐습니다(로지시스 평균근속 DART API 6.39년 vs 원문 합계행 4.7년, 대아저축은행 2024 ROE −224.28% vs 다음 해 공시 −22.42%). 그해 공시 → 감사받은 재무제표 본문 → 원문 합계행 순으로 채택 규칙을 정하고 채택 근거를 함께 저장했습니다. 데이터 출처가 여러 개일 때는 값보다 **어떤 값을 믿을지의 규칙**을 먼저 정해야 한다는 것을 배웠습니다.
 
 - **DB 테스트로 찾은 결측 (정규직 수 4곳)** : DB 테스트케이스(정규직, 계약직 인원과 평균근속 null 확인)를 작성해 점검하던 중, API 응답에서 정규직 수가 비어 있지만 사업보고서 원문에는 값이 있는 회사를 발견하고 DART 원문 보완을 요청했습니다. 결측이 "원래 없는 값"인지 "수집 누락"인지 원문으로 판단해 4곳을 원문 합계행으로 보완(→ 0곳)하고, 원문도 '-'인 계약직 3곳은 결측을 유지했습니다. 결측은 채울지 말지보다 **왜 비었는지**를 먼저 확인해야 한다는 것을 확인했습니다.
 
 - **국민연금 사업장과 회사 불일치** : 국민연금 사업장 단위가 회사 전체와 맞지 않아 상실률이 비정상적으로 나오는 회사가 있었습니다. 가입자 50명 미만이거나 가입자÷직원 비율이 0.8~1.2 밖이면 상실률을 표시하지 않도록 규칙을 두었습니다.
+
+### 품질 검증과 피드백
+
+- **테스트 관리 표로 문제를 찾고 수정 요청** : 테스트케이스 43건을 직접 작성해 DB(정규화, 비정규화 구조와 결측), 화면 작동 오류, 사용자 불편(브라우저와 페이지 안 뒤로가기, 버튼 클릭 후 스크롤 위치 등)을 점검했고 FAIL 18건, BLOCK 6건을 찾아 수정을 요청했습니다. 화면 개선 요청 65건은 모두 반영(PASS)됐습니다. 분석 결과뿐 아니라 **사용자가 그 숫자를 보는 화면까지 검증**해야 분석이 제대로 전달된다는 것을 배웠습니다.
 
 ### 분석 설계
 
