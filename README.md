@@ -328,7 +328,7 @@ cd compick
 python launcher.py
 ```
 
-환경변수 설정 (`.env.example` → `.env`, 없어도 챗봇과 실시간 길찾기 외 모든 기능 동작)
+환경변수 설정
 ```
 GEMINI_API_KEY=your_gemini_api_key          # 챗봇
 KAKAO_REST_API_KEY=your_kakao_rest_api_key  # 출퇴근 길찾기
