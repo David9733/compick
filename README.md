@@ -210,19 +210,19 @@ DuckDB 3개에 **3정규형 원본과 화면용 테이블**로 적재하고, 배
 
 | # | 질문 | 분석 | 결론 | 근거 논문 |
 |---|---|---|---|---|
-| 1 | 정산금을 맡는 회사의 부채비율이 다른가? | Mann-Whitney U, 순열검정 | 분포 차이 뚜렷, 인과 단정 불가 | [Frank & Goyal (2009)](https://doi.org/10.1111/j.1755-053X.2009.01026.x), [Mann & Whitney (1947)](https://doi.org/10.1214/aoms/1177730491) |
-| 2 | 성장하는 회사가 실제로 사람을 뽑나? | Spearman | 매출과 국민연금 기간 불일치로 **분석 불가** | [Haltiwanger, Jarmin & Miranda (2013)](https://doi.org/10.1162/REST_a_00288) |
-| 3 | 국민연금 취득률과 상실률로 인력 흐름을 구분할 수 있나? | 규칙 기반 분류 + 민감도 | 실제 입사와 퇴사를 알 수 없어 서비스 미사용 | [Burgess, Lane & Stevens (2000)](https://doi.org/10.1086/209967) |
-| 4 | 매출과 영업이익은 같은 방향이었나? | 추세 방향 교차표 | 연속 증가 19곳 중 14곳 | [Dechow (1994)](https://doi.org/10.1016/0165-4101(94)90016-7) |
-| 5 | 이익과 영업현금흐름은 얼마나 다른가? | 부호 조합, Spearman | 흑자 29곳 중 3곳 CF 음수 | [Sloan (1996)](https://www.jstor.org/stable/248290), [Dechow (1994)](https://doi.org/10.1016/0165-4101(94)90016-7) |
-| 6 | 평균급여는 근속, 규모와 함께 움직이나? | Spearman, 회귀, Holm 보정 | 근속과 약한 경향, 규모와 관계 없음 | [Brown & Medoff (1989)](https://doi.org/10.1086/261642), [Topel (1991)](https://doi.org/10.1086/261744) |
-| 7 | 재무 구조로 핀테크 유형이 나뉘나? | PCA + k-means | 유형 없음 | [Gupta & Huefner (1972)](https://doi.org/10.2307/2490219) |
-| 8 | 저축은행 영업 방식 유형이 있나? | PCA + k-means, Jaccard | 유형 없음, 규모 따라 연속 | [Roengpitya, Tarashev & Tsatsaronis (2014), BIS](https://www.bis.org/publ/qtrpdf/r_qt1412g.htm) |
-| 9 | 저축은행 인력과 점포는 어떻게 변했나? | 추세, 부호 뒤집기 순열검정 | 집계 기준 불명확으로 미사용 | - |
-| 10 | 은행 규모별 건전성이 다른가? | Kruskal-Wallis, 회귀 | 작은 은행일수록 고정이하여신 높음 | [Louzis, Vouldis & Metaxas (2012)](https://doi.org/10.1016/j.jbankfin.2011.10.012) |
-| 11 | 사업 설명이 비슷한 회사는? | TF-IDF, LSA, k-means | 참고용 유형 6개 | [Hoberg & Phillips (2016)](https://doi.org/10.1086/688176) |
+| 1 | 정산금 회사의 부채비율 | Mann-Whitney U | 차이 뚜렷, 인과 아님 | [Frank & Goyal (2009)](https://doi.org/10.1111/j.1755-053X.2009.01026.x), [Mann & Whitney (1947)](https://doi.org/10.1214/aoms/1177730491) |
+| 2 | 성장과 채용의 관계 | Spearman | 기간 불일치, **분석 불가** | [Haltiwanger, Jarmin & Miranda (2013)](https://doi.org/10.1162/REST_a_00288) |
+| 3 | 국민연금 인력 흐름 | 규칙 기반 분류 | 입퇴사 불명, 미사용 | [Burgess, Lane & Stevens (2000)](https://doi.org/10.1086/209967) |
+| 4 | 매출과 영업이익 방향 | 추세 교차표 | 19곳 중 14곳 같은 방향 | [Dechow (1994)](https://doi.org/10.1016/0165-4101(94)90016-7) |
+| 5 | 이익과 영업현금흐름 | 부호 조합, Spearman | 흑자 3곳 현금 음수 | [Sloan (1996)](https://www.jstor.org/stable/248290), [Dechow (1994)](https://doi.org/10.1016/0165-4101(94)90016-7) |
+| 6 | 평균급여와 근속, 규모 | Spearman, Holm | 근속과 약한 경향 | [Brown & Medoff (1989)](https://doi.org/10.1086/261642), [Topel (1991)](https://doi.org/10.1086/261744) |
+| 7 | 핀테크 재무 유형 | PCA, k-means | 유형 없음 | [Gupta & Huefner (1972)](https://doi.org/10.2307/2490219) |
+| 8 | 저축은행 영업 유형 | PCA, k-means | 유형 없음, 규모 연속 | [Roengpitya, Tarashev & Tsatsaronis (2014), BIS](https://www.bis.org/publ/qtrpdf/r_qt1412g.htm) |
+| 9 | 저축은행 인력, 점포 | 추세, 순열검정 | 기준 불명확, 미사용 | - |
+| 10 | 규모별 건전성 | Kruskal-Wallis | 작은 은행 부실 높음 | [Louzis, Vouldis & Metaxas (2012)](https://doi.org/10.1016/j.jbankfin.2011.10.012) |
+| 11 | 사업 설명이 비슷한 회사 | TF-IDF, k-means | 참고용 유형 6개 | [Hoberg & Phillips (2016)](https://doi.org/10.1086/688176) |
 
-질문 1~5는 팀원, 6~11은 본인이 분석했습니다.
+질문 1번부터 5번은 팀원, 6번부터 11번은 본인이 분석했습니다.
 
 질문별 KDD 기록과 재현 스크립트: [`analysis/`](analysis/), [analysis.md](analysis/analysis.md), [scripts](analysis/scripts), [outputs](analysis/outputs)
 
