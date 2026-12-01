@@ -293,16 +293,56 @@ COMPICK_DATA_SOURCE=supabase                # 배포판만
 ## 📎 참고자료
 
 <details>
-<summary>ERD 보기</summary>
+<summary>ERD 보기 (DuckDB 3개, SQLite 2개)</summary>
 
-**핀테크 DB: 회사, 재무지표, 출처**
-<img alt="ERD 핀테크 재무" src="docs/images/erd_fintech_metrics.png" />
+| DB | 종류 | 테이블 | 외래키 | 내용 |
+|---|---|---:|---:|---|
+| 핀테크 DB | DuckDB | 30 (뷰 11) | 28 | 핀테크와 금융IT 34곳 재무지표, 점수, 직원과 국민연금 |
+| 저축은행 중앙회 DB | DuckDB | 31 (뷰 6) | 25 | 저축은행 79곳 결산공시 3개년, 점수 v0.2, 고용과 급여 점수, 본점 주소 |
+| 저축은행 FISIS DB | DuckDB | 10 (뷰 1) | 7 | 금감원 FISIS 원자료 (79곳, 통계표 9개) |
+| 회원, 커뮤니티 DB | SQLite (배포: Supabase) | 13 | 19 | 회원, 로그인, 커뮤니티 글과 댓글, 관심기업, 비교함, 퀴즈 |
+| 출퇴근 캐시 DB | SQLite | 1 | 0 | 길찾기 결과 캐시 |
 
-**핀테크 DB: 점수와 경고**
-<img alt="ERD 핀테크 점수" src="docs/images/erd_fintech_scores.png" />
+#### 1. 핀테크 DB (DuckDB)
 
-**저축은행 DB: 점수 v0.2**
-<img alt="ERD 저축은행 점수" src="docs/images/erd_bank_scores.png" />
+**회사, 재무지표, 출처**
+<img alt="핀테크 회사 재무지표 출처" src="docs/images/erd_01.png" />
+
+**점수와 경고**
+<img alt="핀테크 점수 경고" src="docs/images/erd_02.png" />
+
+**직원과 국민연금**
+<img alt="핀테크 직원 국민연금" src="docs/images/erd_03.png" />
+
+#### 2. 저축은행 중앙회 DB (DuckDB)
+
+**공시, 지표, 본점 주소**
+<img alt="저축은행 공시 지표 본점 주소" src="docs/images/erd_04.png" />
+
+**저축은행 점수 v0.2**
+<img alt="저축은행 점수" src="docs/images/erd_05.png" />
+
+**고용과 급여 점수**
+<img alt="저축은행 고용 급여 점수" src="docs/images/erd_06.png" />
+
+#### 3. 저축은행 FISIS DB (DuckDB)
+
+<img alt="FISIS 전체" src="docs/images/erd_07.png" />
+
+#### 4. 회원, 커뮤니티 DB (SQLite)
+
+**회원, 로그인, 복구, 퀴즈**
+<img alt="회원 로그인 복구 퀴즈" src="docs/images/erd_08.png" />
+
+**회원별 비교, 관심, 중요도**
+<img alt="회원별 비교 관심 중요도" src="docs/images/erd_09.png" />
+
+**커뮤니티 글, 댓글, 알림**
+<img alt="커뮤니티 글 댓글 알림" src="docs/images/erd_10.png" />
+
+#### 5. 출퇴근 캐시 DB (SQLite)
+
+<img width="420" alt="출퇴근 캐시" src="docs/images/erd_11.png" />
 
 </details>
 
