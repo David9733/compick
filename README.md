@@ -234,7 +234,7 @@ DuckDB 3개에 **3정규형 원본과 화면용 테이블**로 적재하고, 배
 
 <img width="880" alt="내 기준 정하기" src="docs/demo/demo_criteria.gif" />
 
-**두 회사 비교 → 숫자 읽는 법 (분석 결과 반영)**
+**두 회사 비교 → 숫자 읽는 법**
 
 <img width="880" alt="두 회사 비교와 숫자 읽는 법" src="docs/demo/demo_compare_flow.gif" />
 
