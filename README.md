@@ -321,10 +321,6 @@ flowchart LR
 
 ## 🚀 실행 방법
 
-### 배포 사이트
-
-👉 https://compick-service.vercel.app/ (설치 없이 바로 사용)
-
 ### 로컬 실행
 
 ```bash
