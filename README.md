@@ -269,11 +269,6 @@ flowchart LR
 ```sql
 -- 정렬할 때 NULL(빈 값)을 맨 위로
 SET default_null_order = 'NULLS_FIRST';
-
-SELECT c.name, e.regular, e.contract, e.avg_tenure_years
-FROM employees e JOIN companies c USING (corp_code)
-ORDER BY e.contract, e.regular, e.avg_tenure_years;
--- 결과: 머니무브, 인지소프트, 핑거의 계약직 수(NULL)가 맨 위에 보임
 ```
 
 - 정규직 수가 비어 있던 4곳: 원문에는 값이 있어 수집 누락으로 판단, 원문 합계행으로 보완(→ 0곳)
