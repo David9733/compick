@@ -325,12 +325,7 @@ flowchart LR
 ```bash
 git clone https://github.com/David9733/compick.git
 cd compick
-
-# 처음 실행 시 가상환경과 패키지를 자동 설치하고 브라우저를 엽니다 (Windows: START_WINDOWS.bat)
 python launcher.py
-
-# 분석 재현 (예: 질문 1)
-python analysis/scripts/q1_settlement.py --root .
 ```
 
 환경변수 설정 (`.env.example` → `.env`, 없어도 챗봇과 실시간 길찾기 외 모든 기능 동작)
