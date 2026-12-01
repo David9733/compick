@@ -262,25 +262,22 @@ flowchart LR
 - **결측 처리 검증**: 빈 값이 DB, 점수 계산, 화면 3단계에서 모두 0으로 채워지지 않고 같은 규칙으로 처리되는지 확인
 
 <details>
-<summary>SQL 예시: 점수 순위를 정렬하면 점수가 없는(NULL) 회사가 1등이 된다?</summary>
+<summary>SQL 예시: 빈 값(NULL)을 맨 위로 올려 원문과 하나씩 확인</summary>
 
-비전공 팀원에게 "왜 정렬 SQL에 `NULLS LAST`를 꼭 붙여야 하는지" 설명할 때 쓴 예시입니다. 핀테크 34곳 중 2곳(이니텍, 머니무브)은 자료가 부족해 회사 점수가 보류(NULL)됩니다.
+비전공 팀원과 결측을 함께 점검할 때 쓴 방법입니다. 정렬하면 NULL이 맨 위에 오도록 설정해, 빈 값부터 보면서 DART 원문에 실제로 값이 없는지, 수집하지 못한 것인지를 같이 확인했습니다.
 
 ```sql
--- ① 점수 높은 순으로 정렬 (PostgreSQL은 내림차순에서 NULL을 맨 위에 둠)
-SELECT name, company_score
-FROM app_company_card
-ORDER BY company_score DESC;
--- 결과: 머니무브(NULL), 이니텍(NULL), 이크레더블 82.3, 서울평가정보 78.8 ...  → 점수 없는 회사가 1, 2등
+-- 정렬할 때 NULL(빈 값)을 맨 위로
+SET default_null_order = 'NULLS_FIRST';
 
--- ② NULL을 맨 뒤로 보내고, 동점이면 이름순
-SELECT name, company_score
-FROM app_company_card
-ORDER BY company_score DESC NULLS LAST, name;
--- 결과: 이크레더블 82.3, 서울평가정보 78.8, 한국기업평가 78.5, 인지소프트 76.0 ...
+SELECT c.name, e.regular, e.contract, e.avg_tenure_years
+FROM employees e JOIN companies c USING (corp_code)
+ORDER BY e.contract, e.regular, e.avg_tenure_years;
+-- 결과: 머니무브, 인지소프트, 핑거의 계약직 수(NULL)가 맨 위에 보임
 ```
 
-DuckDB는 기본으로 NULL을 뒤로 보내지만 PostgreSQL은 내림차순에서 NULL을 맨 위에 둡니다. 실제로 같은 데이터에서 ①은 DuckDB와 PostgreSQL의 결과가 달랐습니다. 그래서 DB 종류와 상관없이 같은 순위가 나오도록 정렬마다 `NULLS LAST`를 명시했습니다.
+- 정규직 수가 비어 있던 4곳: 원문에는 값이 있어 수집 누락으로 판단, 원문 합계행으로 보완(→ 0곳)
+- 계약직 수가 비어 있는 3곳: 원문에도 '-'로 적혀 있어 실제로 없는 값으로 판단, 결측 유지
 
 </details>
 
