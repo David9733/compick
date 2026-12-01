@@ -281,7 +281,6 @@ flowchart LR
 | **pandas** | 3.1.0 | DuckDB 조회 결과를 표로 받아 질문별 집계와 구간 나누기, 결과표 정리 |
 | **NumPy** | 2.5.4 | 순열검정, 부트스트랩 구간, PCA, k-means, TF-IDF를 직접 구현해 각 단계를 검증 가능하게 유지 |
 | **DuckDB** | 2.0.0 | 서버 없이 파일 하나로 분석 DB를 배포, 표준 SQL이라 PostgreSQL로 그대로 이관 가능<br>분석 시 `read_only`로 열고 실행 전후 SHA-256 비교로 원본 변경 차단 |
-| **PostgreSQL (Supabase)** | 17 | 배포판 DB. 분석 DB 3개를 스키마 3개로 이관, 회원 테이블은 RLS로 공개 API 차단 |
 | **Streamlit** | 1.64.0 | HTML/JS 화면을 컴포넌트로 품어 로컬에서 한 번에 실행 |
 | **JavaScript** | ES6+ | 개인 중요도 점수와 업권별 순위를 브라우저에서 즉시 재계산 |
 
@@ -289,8 +288,6 @@ flowchart LR
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
