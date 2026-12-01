@@ -433,4 +433,4 @@ compick/
 - [분석 기록 전체 (analysis.md)](analysis/analysis.md)
 - [상세 문서](docs/PROJECT_DETAILS.md)
 - [로컬 실행 가이드](docs/RUN_GUIDE.md)
-- [테스트 관리 표](docs/TEST_MANAGEMENT.md)
+- [테스트 관리 표 (엑셀)](docs/test_management.xlsx)
