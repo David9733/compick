@@ -416,3 +416,4 @@ COMPICK_DATA_SOURCE=supabase                # 배포판만
 
 - [분석 기록 전체 (analysis.md)](analysis/analysis.md)
 - [테스트 관리 표 보기](https://github.com/David9733/compick/raw/main/docs/test_management.xlsx)
+- [발표 PPT 보기](https://github.com/David9733/compick/raw/main/docs/presentation.pptx)
